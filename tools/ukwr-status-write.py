@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""UKWR status writer (28 Nov 2026). Used by the GitHub Actions checks (page watch, guidance quote check).
+Writes one "I ran" row for a job into a checkout of the "status" branch, plus the job's report files.
+Never touches main. Never publishes anything. Prints one line.
+
+Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
+
+JOB          page-watch | quote-check | govuk-quick
+OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
+STATUS_DIR   a checkout of the status branch
+EXIT_CODE    the check script's exit code
+RUN_URL      link to this GitHub Actions run
+DUE_DAYS     days until the job is due again (7 for weekly; +1 day grace is added)
+Exit code: 0 = ran (with or without findings), 1 = the check failed or looks broken (so GitHub marks the run red).
+"""
+import sys, os, json, gzip, shutil, datetime, glob
+
+job, out, st, rc, run_url, due_days, fpr = sys.argv[1:8]
+rc = int(rc); due_days = float(due_days)   # days; may be a fraction for hourly jobs
+now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+try:
+    from zoneinfo import ZoneInfo
+    london = now.astimezone(ZoneInfo('Europe/London')).strftime('%Y-%m-%d %H:%M')
+except Exception:
+    london = ''
+today = now.strftime('%Y-%m-%d')
+rep_path = os.path.join(out, 'report.json')
+rep = json.load(open(rep_path, encoding='utf-8')) if os.path.exists(rep_path) else None
+
+counts = {}; result = 'ok'; why = ''
+if rep is None or rc != 0:
+    result = 'failed'; why = 'script exit code %d, report %s' % (rc, 'missing' if rep is None else 'written')
+elif job == 'page-watch':
+    counts = {'pages': rep['pages'], 'read': rep['read'], 'changed': len(rep['changed']),
+              'with_lost_boxes': sum(1 for c in rep['changed'] if c['boxes_no_longer_on_page']),
+              'gone': len(rep['gone']), 'unread': len(rep['unread']), 'new_pages': len(rep['new_pages']),
+              'baseline': rep['baseline']}
+    if rep['read'] < 3500 or len(rep['changed']) > 400:
+        result = 'check looks broken'; why = 'read under 3,500 or more than 400 changed (same floor as the Claude task)'
+    elif rep['baseline']:
+        result = 'baseline'
+    elif rep['changed'] or rep['gone']:
+        result = 'findings'
+elif job == 'govuk-quick':
+    counts = {'govuk_changes_seen': rep['seen'], 'our_pages_changed': len(rep['changed']), 'since': rep['since'], 'until': rep['until'], 'our_govuk_pages': rep.get('ourGovukPages', 0)}
+    if rep['changed']:
+        result = 'findings'
+elif job == 'quote-check':
+    counts = {'boxes': rep['boxes'], 'source_pages': rep['urls'], 'checked': rep['checked'], 'ok': rep['ok'],
+              'changed': len(rep['changed']), 'changed_pages': len({c['url'] for c in rep['changed']}),
+              'gone': len(rep['gone']), 'unread': len(rep['unread']),
+              'unread_boxes': sum(u['boxes'] for u in rep['unread'])}
+    if rep['checked'] < 35000 or len(rep['changed']) > 600:
+        result = 'check looks broken'; why = 'checked under 35,000 or more than 600 flagged (same floor as the Claude task)'
+    elif rep['changed'] or rep['gone']:
+        result = 'findings'
+
+row = {'job': job, 'ran_at': now.isoformat(), 'ran_at_london': london, 'result': result, 'why': why,
+       'counts': counts, 'run_url': run_url, 'script_fingerprint': fpr,
+       'due_again_by': (now + datetime.timedelta(days=due_days + min(1.0, due_days))).isoformat(),   # grace: one cycle, at most a day
+       'report': '%s/reports/%s.json' % (job, today) if rep else ''}
+
+# files on the status branch
+os.makedirs(os.path.join(st, 'status'), exist_ok=True)
+os.makedirs(os.path.join(st, job, 'reports'), exist_ok=True)
+json.dump(row, open(os.path.join(st, 'status', job + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+log = os.path.join(st, 'status', 'runs.jsonl')
+lines = open(log, encoding='utf-8').read().splitlines() if os.path.exists(log) else []
+lines = (lines + [json.dumps(row, ensure_ascii=False)])[-500:]
+open(log, 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
+if rep is not None:
+    shutil.copy(rep_path, os.path.join(st, job, 'reports', today + '.json'))
+    shutil.copy(rep_path, os.path.join(st, job, 'report-latest.json'))
+    for old in sorted(glob.glob(os.path.join(st, job, 'reports', '*.json')))[:-8]:   # keep the last 8 reports
+        os.remove(old)
+fp_new = os.path.join(out, 'fingerprints.json.gz')
+if job == 'page-watch' and rep is not None and os.path.exists(fp_new):
+    shutil.copy(fp_new, os.path.join(st, job, 'fingerprints.json.gz'))
+# keeps Netlify from building this branch if branch deploys are ever switched on
+open(os.path.join(st, 'netlify.toml'), 'w').write('# status branch: data only, never a site\n[build]\n  ignore = "exit 0"\n')
+open(os.path.join(st, 'README.md'), 'w').write(
+    'UKWR status branch. Data only, written by the GitHub Actions checks. Never merge this into main.\n'
+    'status/<job>.json = the last run of each job; status/runs.jsonl = the last 500 runs.\n')
+print(job, result, json.dumps(counts), why)
+sys.exit(1 if result in ('failed', 'check looks broken') else 0)

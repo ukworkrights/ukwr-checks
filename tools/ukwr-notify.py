@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+"""UKWR notify (28 Nov 2026). Opens a GitHub issue when a check script finds something, so GitHub tells Matt
+(GitHub app or email). A message to Matt himself only: nothing is sent to anyone else.
+Stand-in until the website management page sends its own phone notifications (automation plan step 3).
+Usage: ukwr-notify.py JOB STATUS_ROW_JSON
+Opens an issue only for result "findings". Failed or broken runs go red, and GitHub emails about those itself.
+Needs GITHUB_TOKEN and GITHUB_REPOSITORY. Never fails the run (exit 0 always)."""
+import sys, os, json, urllib.request
+
+job, row_path = sys.argv[1], sys.argv[2]
+try:
+    row = json.load(open(row_path, encoding='utf-8'))
+except Exception as e:
+    print('notify: no status row', e); sys.exit(0)
+if row.get('result') != 'findings':
+    print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
+c = row.get('counts', {})
+repo = os.environ['GITHUB_REPOSITORY']
+day = row['ran_at'][:10]
+report = 'https://github.com/%s/blob/status/%s' % (repo, row['report']) if row.get('report') else ''
+if job == 'page-watch':
+    title = 'Page watch %s: %d official pages changed, %d gone' % (day, c.get('changed', 0), c.get('gone', 0))
+    lines = ['%d pages read of %d.' % (c.get('read', 0), c.get('pages', 0)),
+             '%d changed (%d where one of our boxes is no longer on the page), %d gone, %d could not be read.'
+             % (c.get('changed', 0), c.get('with_lost_boxes', 0), c.get('gone', 0), c.get('unread', 0)),
+             'Some changes are only noise (a date stamp, a menu line). Claude sorts that out.']
+elif job == 'govuk-quick':
+    title = 'GOV.UK quick check %s: %d of our source pages changed' % (row['ran_at'][:16].replace('T', ' '), c.get('our_pages_changed', 0))
+    lines = ['GOV.UK lists these pages as changed since %s (GOV.UK only lists bigger edits; the page watch catches the rest).' % c.get('since', '')]
+else:
+    title = 'Quote check %s: %d boxes no longer match, %d sources gone' % (day, c.get('changed', 0), c.get('gone', 0))
+    lines = ['%d boxes checked, %d matched.' % (c.get('checked', 0), c.get('ok', 0)),
+             '%d boxes on %d pages no longer match, %d source pages gone, %d pages could not be read (%d boxes).'
+             % (c.get('changed', 0), c.get('changed_pages', 0), c.get('gone', 0), c.get('unread', 0), c.get('unread_boxes', 0))]
+body = '\n\n'.join(lines + [
+    'Report: ' + report, 'Run: ' + row.get('run_url', ''),
+    'To act on it: in a UKWR chat say "build the %s findings". Claude checks each one, builds, gets the independent check, '
+    'and sends you a preview to merge. Nothing is live until you merge.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' ')),
+    'Close this issue once it is dealt with.'])
+req = urllib.request.Request('https://api.github.com/repos/%s/issues' % repo, method='POST',
+    data=json.dumps({'title': title, 'body': body}).encode(),
+    headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+try:
+    with urllib.request.urlopen(req, timeout=30) as r:
+        print('notify: issue opened', json.load(r).get('html_url'))
+except Exception as e:
+    print('notify: could not open the issue', e)

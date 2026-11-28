@@ -1,0 +1,9 @@
+# UKWR checks
+
+Scheduled checks for a UK rights information website. They only read public official pages (GOV.UK, nidirect, mygov.scot,
+gov.wales and others) and compare them with the words the website quotes. Results are saved on the `status` branch, and an
+issue is opened when something changed. Nothing in this repository can edit, build or publish the website.
+
+- `ukwr-govuk-quick.yml`: every hour, GOV.UK's list of changed pages against the GOV.UK pages quoted.
+- `ukwr-page-watch.yml`: every day, a fingerprint of every official page quoted.
+- `ukwr-quote-check.yml`: Mondays and Thursdays, every quote box word for word against today's official page.

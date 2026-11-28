@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""UKWR GOV.UK quick check (28 Nov 2026). Runs every hour on GitHub.
+GOV.UK publishes a list of every page it has changed (its search API, ordered by public_timestamp). This reads the
+changes since the last run (a few requests, a few seconds) and matches them against the GOV.UK pages our guides quote
+(the page watch's fingerprint list on the status branch). It only LOOKS: no fetching of our site, no edits.
+GOV.UK only lists bigger edits ("major changes"); small corrections are caught by the daily page watch.
+Usage: ukwr-govuk-quick.py OUT_DIR STATUS_DIR
+Writes OUT_DIR/report.json {since, until, seen, changed:[{url, link, title, public_timestamp}]}. Prints one line."""
+import sys, os, json, gzip, datetime, urllib.request, urllib.parse, time
+
+O, ST = sys.argv[1], sys.argv[2]
+os.makedirs(O, exist_ok=True)
+UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+
+fpf = os.path.join(ST, 'page-watch', 'fingerprints.json.gz')
+if not os.path.exists(fpf):
+    print('STOP: no page watch fingerprints on the status branch yet'); sys.exit(1)
+ours = {}
+for u in json.load(gzip.open(fpf, 'rt', encoding='utf-8')):
+    p = urllib.parse.urlparse(u)
+    if p.netloc in ('www.gov.uk', 'gov.uk') and not p.path.startswith(('/government/uploads', '/api/')):
+        ours.setdefault(p.path.rstrip('/'), []).append(u)
+
+since = now - datetime.timedelta(hours=24)
+try:
+    last = json.load(open(os.path.join(ST, 'status', 'govuk-quick.json'), encoding='utf-8'))
+    if last.get('result') in ('ok', 'findings') and last.get('counts', {}).get('until'):
+        since = datetime.datetime.fromisoformat(last['counts']['until']) - datetime.timedelta(minutes=10)   # small overlap
+except Exception:
+    pass
+
+def get(url):
+    for a in range(3):
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'})
+            with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
+        except Exception as e:
+            err = e; time.sleep(5 * (a + 1))
+    raise err
+
+seen = 0; changed = []; start = 0; done = False
+while not done and start < 20000:
+    q = urllib.parse.urlencode({'filter_public_timestamp': 'from:' + since.strftime('%Y-%m-%d'), 'order': '-public_timestamp',
+                                'count': 1000, 'start': start, 'fields': 'link,public_timestamp,title'})
+    d = get('https://www.gov.uk/api/search.json?' + q)
+    res = d.get('results', [])
+    if not res: break
+    for r in res:
+        ts = r.get('public_timestamp') or ''
+        try: t = datetime.datetime.fromisoformat(ts.replace('Z', '+00:00'))
+        except Exception: continue
+        if t < since: done = True; break
+        seen += 1
+        link = (r.get('link') or '').rstrip('/')
+        if not link.startswith('/'): continue
+        for path, urls in ours.items():
+            if path == link or path.startswith(link + '/'):
+                for u in urls: changed.append({'url': u, 'link': link, 'title': r.get('title', ''), 'public_timestamp': ts})
+    start += len(res)
+    if len(res) < 1000: break
+
+rep = {'since': since.isoformat(), 'until': now.isoformat(), 'ourGovukPages': sum(len(v) for v in ours.values()), 'seen': seen, 'changed': changed}
+json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
+print('govuk quick: since', since.isoformat(), 'GOV.UK changes', seen, 'our pages', rep['ourGovukPages'], 'changed', len(changed))

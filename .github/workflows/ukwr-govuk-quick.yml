@@ -1,0 +1,39 @@
+# UKWR GOV.UK quick check (28 Nov 2026). Every hour: reads GOV.UK's own list of changed pages (a few seconds) and matches it
+# against the GOV.UK pages our guides quote. Saves to the "status" branch and opens an issue when one of our pages changed.
+# It only LOOKS: it cannot edit, build or publish the website.
+name: UKWR GOV.UK quick check
+
+on:
+  schedule:
+    - cron: '23 * * * *'   # every hour at 23 minutes past
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ukwr-govuk-quick
+  cancel-in-progress: false
+
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (for the page list and the last run time)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: GOV.UK quick check
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-govuk-quick.py /tmp/gq /tmp/st-read > /tmp/gq.log 2>&1
+          RC=$?; cat /tmp/gq.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch
+        if: always()
+        run: bash tools/ukwr-status-save.sh govuk-quick /tmp/gq "${{ steps.run.outputs.rc || 1 }}" 0.125 none

@@ -1,0 +1,62 @@
+# UKWR guidance quote check (public checks repo ukworkrights/ukwr-checks, from 28 Nov 2026). It only LOOKS: it checks every
+# guidance quote box on the live site word for word against today's official page, saves the report to the "status" branch
+# of this repo and opens an issue when a box no longer matches. It cannot edit, build or publish the website.
+name: UKWR guidance quote check
+
+on:
+  schedule:
+    - cron: '41 9 * * 1,4'   # Mondays and Thursdays 09:41 UTC; the Claude quote check still runs Thursdays 12:41 London, side by side
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+  issues: write            # opens an issue when the check finds something (GitHub then tells Matt)
+
+concurrency:
+  group: ukwr-quote-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      EXPECTED_FINGERPRINT: b7235915c011
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: PDF reader
+        run: sudo apt-get install -y -qq poppler-utils >/dev/null || echo "pdftotext missing, PDF sources will show as unread"
+
+      - name: Script fingerprint
+        id: fp
+        run: |
+          FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-guidance-quote-check.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
+          echo "fp=$FP" >> "$GITHUB_OUTPUT"
+          if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::quote check script fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
+
+      - name: Guidance quote check (20 to 40 minutes)
+        id: run
+        run: |
+          set +e
+          mkdir -p /tmp/qc
+          python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/out > /tmp/qc/run.log 2>&1
+          RC=$?
+          if [ $RC -ne 0 ] || ! tail -n 1 /tmp/qc/run.log | grep -q '^boxes'; then
+            echo "first try failed, once more (fetched pages are kept)"
+            python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/out >> /tmp/qc/run.log 2>&1; RC=$?
+          fi
+          tail -n 3 /tmp/qc/run.log
+          echo "rc=$RC" >> "$GITHUB_OUTPUT"
+
+      - name: Save to the status branch (never main)
+        if: always() && steps.fp.outcome == 'success'
+        run: bash tools/ukwr-status-save.sh quote-check /tmp/qc/out "${{ steps.run.outputs.rc || 1 }}" 4 "${{ steps.fp.outputs.fp }}"
+
+      - name: Summary
+        if: always()
+        run: |
+          { echo "### UKWR guidance quote check"; echo '```'; tail -n 3 /tmp/qc/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

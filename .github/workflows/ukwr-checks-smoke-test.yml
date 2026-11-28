@@ -1,0 +1,43 @@
+# UKWR smoke test for the check scripts (28 Nov 2026). Runs only on a pull request that changes them.
+# A short run (a few minutes): fingerprints, the page watch list of sources, and the quote check on 25 source pages.
+# It writes nothing anywhere (no status branch, no main).
+name: UKWR checks smoke test
+
+on:
+  pull_request:
+    paths:
+      - 'tools/ukwr-page-watch.py'
+      - 'tools/ukwr-guidance-quote-check.py'
+      - 'tools/ukwr-status-write.py'
+      - 'tools/ukwr-status-save.sh'
+      - 'tools/ukwr-notify.py'
+      - 'tools/ukwr-govuk-quick.py'
+      - '.github/workflows/ukwr-*.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fingerprints match the workflows
+        run: |
+          fp(){ python3 -c "import re,hashlib,sys;print(hashlib.sha256(re.sub(r'\s+','',open(sys.argv[1],encoding='utf-8').read()).encode()).hexdigest()[:12])" "$1"; }
+          A=$(fp tools/ukwr-page-watch.py); B=$(fp tools/ukwr-guidance-quote-check.py); echo "page watch $A, quote check $B"
+          grep -q "EXPECTED_FINGERPRINT: $A" .github/workflows/ukwr-page-watch.yml || { echo "::error::page watch fingerprint not in its workflow"; exit 1; }
+          grep -q "EXPECTED_FINGERPRINT: $B" .github/workflows/ukwr-quote-check.yml || { echo "::error::quote check fingerprint not in its workflow"; exit 1; }
+      - name: PDF reader
+        run: sudo apt-get install -y -qq poppler-utils >/dev/null
+      - name: Page watch, list of sources only
+        run: python3 tools/ukwr-page-watch.py live /tmp/pw --list | tail -n 2
+      - name: Quote check on 25 source pages
+        run: |
+          python3 tools/ukwr-guidance-quote-check.py /tmp/pw/pages /tmp/qc 25 | tail -n 1
+          mkdir -p /tmp/st && python3 tools/ukwr-status-write.py quote-check /tmp/qc /tmp/st 0 local 7 test || true
+          cat /tmp/st/status/quote-check.json
+          python3 -m py_compile tools/ukwr-notify.py tools/ukwr-govuk-quick.py && echo scripts compile

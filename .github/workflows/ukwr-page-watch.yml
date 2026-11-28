@@ -1,0 +1,71 @@
+# UKWR page watch (public checks repo ukworkrights/ukwr-checks, from 28 Nov 2026; moved from the site's private repo so the
+# minutes are free). It only LOOKS at public official pages: it saves fingerprints and a report to the "status" branch of
+# this repo and opens an issue when it finds something. It cannot edit, build or publish the website.
+name: UKWR page watch
+
+on:
+  schedule:
+    - cron: '47 5 * * *'   # every day 05:47 UTC (05:47 London in winter, 06:47 in summer); the Claude page watch still runs Mondays 08:47 London, side by side
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+  issues: write            # opens an issue when the check finds something (GitHub then tells Matt)
+
+concurrency:
+  group: ukwr-page-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      EXPECTED_FINGERPRINT: 0ae9907d422e
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: PDF reader
+        run: sudo apt-get install -y -qq poppler-utils >/dev/null || echo "pdftotext missing, PDF sources will show as unread"
+
+      - name: Script fingerprint
+        id: fp
+        run: |
+          FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-page-watch.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
+          echo "fp=$FP" >> "$GITHUB_OUTPUT"
+          if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::page watch script fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
+
+      - name: Last week's fingerprints from the status branch
+        run: |
+          mkdir -p /tmp/pw
+          if git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/prev-status 2>/dev/null \
+             && [ -f /tmp/prev-status/page-watch/fingerprints.json.gz ]; then
+            cp /tmp/prev-status/page-watch/fingerprints.json.gz /tmp/pw/prev.json.gz; echo "compare run"
+          else
+            echo "no fingerprints yet: this run is the baseline"
+          fi
+
+      - name: Page watch (30 to 60 minutes)
+        id: run
+        run: |
+          set +e
+          ARGS="live /tmp/pw/out"; [ -f /tmp/pw/prev.json.gz ] && ARGS="$ARGS /tmp/pw/prev.json.gz"
+          python3 tools/ukwr-page-watch.py $ARGS > /tmp/pw/run.log 2>&1
+          RC=$?
+          if [ $RC -ne 0 ] || ! tail -n 1 /tmp/pw/run.log | grep -q '^pages'; then
+            echo "first try failed, once more"; python3 tools/ukwr-page-watch.py $ARGS >> /tmp/pw/run.log 2>&1; RC=$?
+          fi
+          tail -n 3 /tmp/pw/run.log
+          echo "rc=$RC" >> "$GITHUB_OUTPUT"
+
+      - name: Save to the status branch (never main)
+        if: always() && steps.fp.outcome == 'success'
+        run: bash tools/ukwr-status-save.sh page-watch /tmp/pw/out "${{ steps.run.outputs.rc || 1 }}" 1 "${{ steps.fp.outputs.fp }}"
+
+      - name: Summary
+        if: always()
+        run: |
+          { echo "### UKWR page watch"; echo '```'; tail -n 3 /tmp/pw/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
