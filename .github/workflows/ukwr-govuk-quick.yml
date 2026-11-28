@@ -7,7 +7,12 @@ name: UKWR GOV.UK quick check
 on:
   schedule:
     - cron: '23 * * * *'   # every hour at 23 minutes past
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      since_hours:
+        description: 'Test only: look back this many hours'
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -23,6 +28,7 @@ jobs:
     timeout-minutes: 30
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      SINCE_HOURS: ${{ github.event.inputs.since_hours }}
     steps:
       - uses: actions/checkout@v4
         with:

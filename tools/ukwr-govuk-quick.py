@@ -32,6 +32,9 @@ try:
 except Exception:
     pass
 
+if os.environ.get('SINCE_HOURS'):   # test runs only (workflow_dispatch input): look further back
+    since = now - datetime.timedelta(hours=float(os.environ['SINCE_HOURS']))
+
 def get(url):
     for a in range(3):
         try:
