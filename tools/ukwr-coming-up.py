@@ -134,7 +134,9 @@ prev = os.path.join(ST, 'coming-up', 'report-latest.json')
 if os.path.exists(prev):
     try:
         for it in json.load(open(prev, encoding='utf-8')).get('items', []):
-            if it.get('first_seen', today) >= (now - datetime.timedelta(days=60)).date().isoformat() and match(it['title']): keep[it['id']] = it
+            if it.get('first_seen', today) >= (now - datetime.timedelta(days=60)).date().isoformat() and match(it['title']) \
+                    and not (it.get('date') and it['date'] < (datetime.date.fromisoformat(it.get('first_seen', today)) - datetime.timedelta(days=30)).isoformat()):
+                keep[it['id']] = it
     except Exception:
         pass
 added = 0
