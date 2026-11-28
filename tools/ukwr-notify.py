@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""UKWR notify (28 Nov 2026). Opens a GitHub issue when a check script finds something, so GitHub tells Matt
-(GitHub app or email). A message to Matt himself only: nothing is sent to anyone else.
+"""UKWR notify (28 Nov 2026). Opens a GitHub issue when a check script finds something, so GitHub tells the owner
+(GitHub app or email). A message to the owner only: nothing is sent to anyone else.
 Stand-in until the website management page sends its own phone notifications (automation plan step 3).
 Usage: ukwr-notify.py JOB STATUS_ROW_JSON
 Opens an issue only for result "findings". Failed or broken runs go red, and GitHub emails about those itself.

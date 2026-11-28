@@ -10,7 +10,7 @@ on:
 
 permissions:
   contents: write          # only used to push the status branch
-  issues: write            # opens an issue when the check finds something (GitHub then tells Matt)
+  issues: write            # opens an issue when the check finds something (GitHub then tells the owner)
 
 concurrency:
   group: ukwr-page-watch
