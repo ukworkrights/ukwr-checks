@@ -151,7 +151,7 @@ def ai_check(it):
         return True
     j = ukwr_ai.ask_json('UK Work Rights is a free site of UK rights guides. Its guides (address slugs): ' + ', '.join(GUIDES[:400]) +
         '\n\nA new official item: ' + it['kind'] + ': "' + it['title'] + '" (' + it['source'] + ').\n'
-        'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 200)
+        'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 400)
     ai_calls += 1
     if j is None:
         return True
@@ -163,6 +163,7 @@ def ai_check(it):
 
 for k in list(keep):   # items already on the list that the AI step has not looked at yet
     if not ai_check(keep[k]): del keep[k]
+print('ai step:', json.dumps(ukwr_ai.USAGE))
 for it in items:
     it['title'] = ' '.join(html.unescape(it['title']).split())
     m = match(it['title'])
