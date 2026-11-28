@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
-      EXPECTED_FINGERPRINT: b7235915c011
+      EXPECTED_FINGERPRINT: f36fcacae315   # 28 Nov 2026 18:20: updated for the ONLY_URLS lines added at 13:29 (the GOV.UK quick check reuses this script)
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}
