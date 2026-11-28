@@ -41,6 +41,25 @@ else:
     lines = ['%d boxes checked, %d matched.' % (c.get('checked', 0), c.get('ok', 0)),
              '%d boxes on %d pages no longer match, %d source pages gone, %d pages could not be read (%d boxes).'
              % (c.get('changed', 0), c.get('changed_pages', 0), c.get('gone', 0), c.get('unread', 0), c.get('unread_boxes', 0))]
+# 28 Nov 2026 (owner's yes): a one-line plain-English summary of what changed, written by a small AI model with the owner's
+# API credit (repo secret ANTHROPIC_API_KEY). No key or any error: no summary, the issue is the same as before.
+try:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ukwr_ai
+    rp = os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json')
+    r = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else {}
+    items = []
+    if job == 'quote-check': items = [{'guide': x.get('guide'), 'ours': x.get('ours'), 'page_now': x.get('now')} for x in r.get('changed', [])[:10]]
+    elif job == 'govuk-quick': items = [{'guide': x.get('guide'), 'ours': x.get('ours'), 'page_now': x.get('now')} for x in (r.get('box_check') or {}).get('changed', [])[:10]]
+    elif job == 'page-watch': items = [{'page': x.get('url'), 'boxes_gone': x.get('boxes_no_longer_on_page', [])[:3], 'new_lines': x.get('added', [])[:5]} for x in r.get('changed', []) if x.get('boxes_no_longer_on_page')][:10]
+    gone = [g.get('url') for g in (r.get('gone') or (r.get('box_check') or {}).get('gone') or [])][:5]
+    if items or gone:
+        summ = ukwr_ai.ask('These are findings from an automatic check of official UK government pages quoted word for word on a rights website. '
+            'In at most 2 short plain-English sentences, say what changed on the official pages (for example a new rate, a reworded sentence, a page moved). '
+            'No advice, no guesses beyond what is shown.\n\n' + json.dumps({'changed': items, 'pages_gone': gone}, ensure_ascii=False)[:12000], 200)
+        if summ: lines.insert(0, 'In short: ' + summ)
+except Exception as e:
+    print('notify: no AI summary', str(e)[:80])
 body = '\n\n'.join(lines + [
     'Report: ' + report, 'Run: ' + row.get('run_url', ''),
     ('To act on it: in a UKWR chat say "look at the site check". Claude finds the cause and sends you a preview to merge if a fix is needed.' if job.startswith('site-') else

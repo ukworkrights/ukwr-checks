@@ -9,6 +9,8 @@ Usage: ukwr-coming-up.py OUT_DIR STATUS_DIR
 Writes OUT_DIR/report.json {at, items:[{id, source, kind, title, url, date, matched, first_seen}], new_7d, sources:{name: ok|error}}.
 Items stay on the list for 60 days. Prints one line."""
 import sys, os, re, json, datetime, urllib.request, urllib.parse, time, html, xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ukwr_ai   # 28 Nov 2026: optional small AI step (owner's API credit); no key = skipped
 
 O, ST = sys.argv[1], sys.argv[2]
 os.makedirs(O, exist_ok=True)
@@ -50,9 +52,11 @@ STOP = {'and', 'the', 'for', 'your', 'you', 'what', 'how', 'when', 'with', 'from
         'after', 'before', 'during', 'standards', 'standard', 'rules', 'code', 'practice', 'body', 'bodies', 'board', 'review',
         'reviews', 'safety', 'requirements', 'products', 'subjects', 'level', 'levels', 'information', 'notice', 'notices',
         'system', 'claim', 'claims', 'cases', 'case', 'people', 'person', 'persons', 'new', 'changes', 'change', 'reform'}
+GUIDES = []
 try:   # add words from our guide addresses (the live sitemap)
     sm = get('https://ukworkrights.co.uk/sitemap.xml', 'application/xml').decode('utf-8', 'ignore')
     for slug in re.findall(r'<loc>\s*https://ukworkrights\.co\.uk/guide-([^<\s.]+)', sm):
+        GUIDES.append(slug)
         for w in slug.split('-'):
             if len(w) > 3 and w not in STOP: WORDS.add(w)
     WORDS -= STOP
@@ -139,7 +143,7 @@ if os.path.exists(prev):
                 keep[it['id']] = it
     except Exception:
         pass
-added = 0
+added = 0; ai_calls = 0; ai_dropped = 0
 for it in items:
     it['title'] = ' '.join(html.unescape(it['title']).split())
     m = match(it['title'])
@@ -147,12 +151,22 @@ for it in items:
     if it.get('date') and it['date'] < (now - datetime.timedelta(days=30)).date().isoformat(): continue   # the feeds also list older items
     if not m: continue
     it['matched'] = m[:6]; it['first_seen'] = today
+    # AI step (if the owner's API key is set): does it really touch a guide, and which ones? Irrelevant items are dropped.
+    if ai_calls < 80:
+        j = ukwr_ai.ask_json('UK Work Rights is a free site of UK rights guides. Its guides (address slugs): ' + ', '.join(GUIDES[:400]) +
+            '\n\nA new official item: ' + it['kind'] + ': "' + it['title'] + '" (' + it['source'] + ').\n'
+            'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 200)
+        ai_calls += 1
+        if j is not None:
+            if not j.get('relevant'):
+                ai_dropped += 1; continue
+            it['guides'] = [g for g in (j.get('guides') or []) if g in GUIDES][:3]; it['why'] = str(j.get('why') or '')[:140]
     keep[it['id']] = it; added += 1
 lst = sorted(keep.values(), key=lambda i: (i['first_seen'], i.get('date', '')), reverse=True)
 week = (now - datetime.timedelta(days=7)).date().isoformat()
 bad = [k for k, v in sources.items() if v.startswith('error')]
 rep = {'at': now.isoformat(), 'items': lst, 'added_today': added, 'new_7d': sum(1 for i in lst if i['first_seen'] > week),
-       'sources': sources, 'sources_failed': len(bad), 'sources_total': len(sources)}
+       'sources': sources, 'sources_failed': len(bad), 'sources_total': len(sources), 'ai_checked': ai_calls, 'ai_dropped': ai_dropped}
 json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
 print('coming up: read', len(items), 'items, on our topics', len(lst), 'new today', added, 'new in 7 days', rep['new_7d'], 'sources failed', len(bad), bad[:5])
 if len(bad) == len(sources): sys.exit(1)
