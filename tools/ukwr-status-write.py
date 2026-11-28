@@ -73,8 +73,14 @@ elif job == 'site-seo':
 elif job == 'coming-up':
     counts = {'items': len(rep['items']), 'new_7d': rep['new_7d'], 'added_today': rep['added_today'],
               'sources_failed': rep['sources_failed'], 'sources_total': rep['sources_total']}
+    au = rep.get('ai_usage') or {}
+    counts.update(ai_calls=au.get('calls', 0), ai_input_tokens=au.get('input_tokens', 0), ai_output_tokens=au.get('output_tokens', 0), ai_dropped=rep.get('ai_dropped', 0), ai_credit_low=bool(au.get('credit_low')))
+    if au.get('credit_low'):
+        result = 'check looks broken'; why = 'Claude API credit has run out: top it up at console.anthropic.com (Billing). The list still works without the AI step.'
     # A heads-up list only: never a finding. Mondays with new items get "heads-up" (one Monday alert on the Checks tab).
-    if rep['sources_failed'] * 2 > rep['sources_total']:
+    if result == 'check looks broken':
+        pass
+    elif rep['sources_failed'] * 2 > rep['sources_total']:
         result = 'check looks broken'; why = 'more than half the official lists could not be read'
     elif now.weekday() == 0 and rep['new_7d']:
         result = 'heads-up'

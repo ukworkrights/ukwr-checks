@@ -166,7 +166,7 @@ lst = sorted(keep.values(), key=lambda i: (i['first_seen'], i.get('date', '')), 
 week = (now - datetime.timedelta(days=7)).date().isoformat()
 bad = [k for k, v in sources.items() if v.startswith('error')]
 rep = {'at': now.isoformat(), 'items': lst, 'added_today': added, 'new_7d': sum(1 for i in lst if i['first_seen'] > week),
-       'sources': sources, 'sources_failed': len(bad), 'sources_total': len(sources), 'ai_checked': ai_calls, 'ai_dropped': ai_dropped}
+       'sources': sources, 'sources_failed': len(bad), 'sources_total': len(sources), 'ai_checked': ai_calls, 'ai_dropped': ai_dropped, 'ai_usage': ukwr_ai.USAGE}
 json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
 print('coming up: read', len(items), 'items, on our topics', len(lst), 'new today', added, 'new in 7 days', rep['new_7d'], 'sources failed', len(bad), bad[:5])
 if len(bad) == len(sources): sys.exit(1)
