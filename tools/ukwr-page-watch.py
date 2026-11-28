@@ -36,6 +36,7 @@ def get(url):
     for a in range(3):
         r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
         b=r.stdout; i=b.rfind(b'\n'); code=b[i+1:].decode(errors='ignore').strip(); body=b[:i]
+        if r.returncode!=0 and code=='200': code='000'   # v3: a cut-off download (timeout) is not a read page
         if code in('200','202','403','404','410'): break
         time.sleep(4*(a+1))
     return code,body
@@ -64,7 +65,7 @@ for f in sorted(glob.glob(P+'/guide-*.html')):
         u=html.unescape(urls[0]).split('#')[0]
         bq=re.search(r'<blockquote class="q-text">(.*?)</blockquote>',m.group(1),re.S)
         first=' '.join(html.unescape(strip(bq.group(1))).split()[:12]) if bq else ''
-        src.setdefault(u,[]).append([g,first,norm(strip(bq.group(1)))[:120] if bq else ''])
+        src.setdefault(u,[]).append([g,first,max((norm(x) for x in re.split(r'\.\.\.|\u2026',html.unescape(strip(bq.group(1))))),key=len)[:120] if bq else ''])   # v3: key = longest piece between our ... marks
 print('source pages',len(src),'quote boxes',sum(len(v) for v in src.values()),'guides',len({b[0] for v in src.values() for b in v}))
 if LIST: sys.exit(0)
 # 3. fingerprints
@@ -91,12 +92,14 @@ def fp(u):
             code,b=get(u)
             if code!='200': return u,{'status':code}
             if u.lower().endswith('.pdf') or b[:5]==b'%PDF-':
-                open(O+'/t.pdf','wb').write(b)
-                text=subprocess.run(['pdftotext','-layout',O+'/t.pdf','-'],capture_output=True).stdout.decode('utf-8','ignore')
+                # v3 (28 Nov 2026): the PDF goes in through stdin. v2 wrote every PDF to one shared t.pdf from 6 threads at
+                # once, so a page could be read as another page's PDF (47 false 'box gone' alerts on 28 Nov). No -layout:
+                # columns came out interleaved and boxes could not be found.
+                text=subprocess.run(['pdftotext','-','-'],input=b,capture_output=True).stdout.decode('utf-8','ignore')
             else: text=strip(b.decode('utf-8','ignore'))
         ps=paras(text)
         if len(ps)<3: return u,{'status':'empty'}
-        return u,{'status':'200','updated':upd,'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps}}
+        return u,{'status':'200','updated':upd,'txt':norm(text),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps}}
     except Exception as e: return u,{'status':'error'}
 urls=sorted(src)
 with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp,urls))
@@ -109,7 +112,7 @@ for u in slow:
 if slow: print('second try one at a time',len(slow),'read now',sum(1 for u in slow if now[u]['status']=='200'))
 old={}
 if PREV and os.path.exists(PREV): old=json.load(gzip.open(PREV,'rt',encoding='utf-8'))
-store={u:{'status':v['status'],'updated':v.get('updated',''),'h':sorted(v.get('paras',{}))} for u,v in now.items()}
+store={u:{'status':v['status'],'updated':v.get('updated',''),'h':sorted(v.get('paras',{})),'v':3} for u,v in now.items()}
 # keep last week's fingerprint for a page that could not be read this time, so a later run still compares
 for u,v in old.items():
     if u in store and store[u]['status']!='200' and v.get('status')=='200': store[u]=dict(v,kept=True)
@@ -120,10 +123,11 @@ for u in urls:
     if v['status'] in('404','410'): gone.append({'url':u,'status':v['status'],'boxes':src[u]}); continue
     if v['status']!='200': unread.append({'url':u,'status':v['status'],'boxes':len(src[u])}); continue
     if not o or o.get('status')!='200': new_pages.append(u); continue
+    if o.get('v')!=3: continue   # v3: saved by an older script (other PDF reading); this run is its new baseline
     oh=set(o['h']); nh=set(v['paras'])
     if oh==nh: continue
     added=[v['paras'][h] for h in v['paras'] if h not in oh]; removed=len(oh-nh)
-    pagetxt=norm(' '.join(v['paras'].values()))
+    pagetxt=v['txt']   # v3: the whole page (v2 joined paragraphs cut to 600 characters)
     lost=[[g,first] for g,first,key in src[u] if key and key[:60] not in pagetxt]
     changed.append({'url':u,'updated':v['updated'],'updated_before':o.get('updated',''),'added':added[:40],'added_count':len(added),'removed_count':removed,'boxes_no_longer_on_page':lost,'guides':sorted({b[0] for b in src[u]})})
 rep={'baseline':not old,'pages':len(urls),'read':sum(1 for v in now.values() if v['status']=='200'),'changed':changed,'gone':gone,'unread':unread,'new_pages':new_pages}
