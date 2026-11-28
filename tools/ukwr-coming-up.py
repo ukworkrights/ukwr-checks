@@ -27,7 +27,7 @@ def get(url, accept='application/json'):
     raise err
 
 # ── topic words ──
-WORDS = set('''employment employer employee worker workers work working wage wages pay salary minimum living holiday leave
+WORDS0 = set('''employment employer employee worker workers work working wage wages pay salary minimum living holiday leave
 maternity paternity adoption parental shared sick sickness redundancy redundant dismissal dismissed tribunal tribunals acas
 flexible zero hours agency apprentice apprenticeship apprenticeships pension pensions auto enrolment tax taxes income
 national insurance council benefit benefits universal credit allowance carer carers disability disabled pip esa jsa
@@ -35,28 +35,40 @@ attendance housing tenant tenants tenancy tenancies landlord landlords rent rent
 homeless homelessness leasehold leaseholders freehold deposit deposits mortgage repossession social equality discrimination
 harassment victimisation race religion sex sexual orientation gender pregnancy age equal immigration immigrant visa visas
 asylum nationality citizenship settlement sponsor right consumer consumers refund refunds energy gas electricity water
-broadband debt debts insolvency bankruptcy parking penalty penalties fines school schools education pupils exclusion
+debt debts insolvency bankruptcy parking penalty penalties fines school schools education pupils exclusion
 admissions special educational needs send child children childcare fostering foster adoption care social health nhs
 safety police policing court courts small claims legal aid data protection privacy whistleblowing trade union unions strike
-strikes picketing bereavement funeral divorce family travel flight flights rail passenger passengers transport student
-students loan loans fees vehicle driving licence mental capacity power attorney wills probate'''.split())
+strikes picketing bereavement funeral divorce travel flight flights passenger passengers student
+students loan loans vehicle driving licence mental capacity attorney wills probate renters abuse'''.split())
+WORDS = set(WORDS0)
 STOP = {'and', 'the', 'for', 'your', 'you', 'what', 'how', 'when', 'with', 'from', 'guide', 'england', 'wales', 'scotland',
-        'northern', 'ireland', 'uk', 'rights', 'html', 'a', 'of', 'to', 'in', 'on', 'or', 'if', 'an', 'is', 'are', 'can', 'do'}
+        'northern', 'ireland', 'uk', 'rights', 'html', 'a', 'of', 'to', 'in', 'on', 'or', 'if', 'an', 'is', 'are', 'can', 'do',
+        # too general to mean one of our topics on their own (28 Nov 2026 test run)
+        'bill', 'bills', 'order', 'orders', 'state', 'public', 'scheme', 'schemes', 'protection', 'subject', 'service', 'services',
+        'act', 'acts', 'regulations', 'general', 'local', 'authority', 'authorities', 'national', 'domestic', 'office', 'offices',
+        'help', 'support', 'help', 'making', 'getting', 'paying', 'other', 'about', 'where', 'which', 'more', 'over', 'under',
+        'after', 'before', 'during', 'standards', 'standard', 'rules', 'code', 'practice', 'body', 'bodies', 'board', 'review',
+        'reviews', 'safety', 'requirements', 'products', 'subjects', 'level', 'levels', 'information', 'notice', 'notices',
+        'system', 'claim', 'claims', 'cases', 'case', 'people', 'person', 'persons', 'new', 'changes', 'change', 'reform'}
 try:   # add words from our guide addresses (the live sitemap)
     sm = get('https://ukworkrights.co.uk/sitemap.xml', 'application/xml').decode('utf-8', 'ignore')
     for slug in re.findall(r'<loc>\s*https://ukworkrights\.co\.uk/guide-([^<\s.]+)', sm):
         for w in slug.split('-'):
             if len(w) > 3 and w not in STOP: WORDS.add(w)
+    WORDS -= STOP
 except Exception:
     pass
 NOISE = re.compile(r'(?i)\b(road traffic \(temporary|temporary (prohibition|restriction)|speed limit|trunk road|\(a\d+|a\d+ trunk|'
-                   r'parking places|prohibition of (waiting|driving|traffic)|bridge|harbour|pipeline|railway order|'
+                   r'parking places|parking and waiting restrictions|waiting restrictions|prohibition of (waiting|driving|traffic|right turn|left turn)|one-way|bridge|harbour|pipeline|railway order|'
                    r'drainage|tree preservation|sea fisheries|street works|electricity generating station)')
 
+STRONG = WORDS0 - STOP
 def match(title):
+    # kept if it has one of our everyday rights words, or two words from our guide addresses
     if NOISE.search(title): return []
     ws = set(re.findall(r'[a-z]+', title.lower()))
-    return sorted(ws & WORDS)
+    strong, weak = ws & STRONG, (ws & WORDS) - STRONG
+    return sorted(strong | weak) if strong or len(weak) >= 2 else []
 
 items = []; sources = {}
 
@@ -122,14 +134,16 @@ prev = os.path.join(ST, 'coming-up', 'report-latest.json')
 if os.path.exists(prev):
     try:
         for it in json.load(open(prev, encoding='utf-8')).get('items', []):
-            if it.get('first_seen', today) >= (now - datetime.timedelta(days=60)).date().isoformat(): keep[it['id']] = it
+            if it.get('first_seen', today) >= (now - datetime.timedelta(days=60)).date().isoformat() and match(it['title']): keep[it['id']] = it
     except Exception:
         pass
 added = 0
 for it in items:
     it['title'] = ' '.join(html.unescape(it['title']).split())
     m = match(it['title'])
-    if not m or it['id'] in keep: continue
+    if it['id'] in keep: continue
+    if it.get('date') and it['date'] < (now - datetime.timedelta(days=30)).date().isoformat(): continue   # the feeds also list older items
+    if not m: continue
     it['matched'] = m[:6]; it['first_seen'] = today
     keep[it['id']] = it; added += 1
 lst = sorted(keep.values(), key=lambda i: (i['first_seen'], i.get('date', '')), reverse=True)
