@@ -144,6 +144,25 @@ if os.path.exists(prev):
     except Exception:
         pass
 added = 0; ai_calls = 0; ai_dropped = 0
+def ai_check(it):
+    """AI step (if the owner's API key is set): does it really touch a guide, and which ones? Returns False to drop it."""
+    global ai_calls, ai_dropped
+    if ai_calls >= 80 or 'ai' in it:
+        return True
+    j = ukwr_ai.ask_json('UK Work Rights is a free site of UK rights guides. Its guides (address slugs): ' + ', '.join(GUIDES[:400]) +
+        '\n\nA new official item: ' + it['kind'] + ': "' + it['title'] + '" (' + it['source'] + ').\n'
+        'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 200)
+    ai_calls += 1
+    if j is None:
+        return True
+    it['ai'] = True
+    if not j.get('relevant'):
+        ai_dropped += 1; return False
+    it['guides'] = [g for g in (j.get('guides') or []) if g in GUIDES][:3]; it['why'] = str(j.get('why') or '')[:140]
+    return True
+
+for k in list(keep):   # items already on the list that the AI step has not looked at yet
+    if not ai_check(keep[k]): del keep[k]
 for it in items:
     it['title'] = ' '.join(html.unescape(it['title']).split())
     m = match(it['title'])
@@ -151,16 +170,7 @@ for it in items:
     if it.get('date') and it['date'] < (now - datetime.timedelta(days=30)).date().isoformat(): continue   # the feeds also list older items
     if not m: continue
     it['matched'] = m[:6]; it['first_seen'] = today
-    # AI step (if the owner's API key is set): does it really touch a guide, and which ones? Irrelevant items are dropped.
-    if ai_calls < 80:
-        j = ukwr_ai.ask_json('UK Work Rights is a free site of UK rights guides. Its guides (address slugs): ' + ', '.join(GUIDES[:400]) +
-            '\n\nA new official item: ' + it['kind'] + ': "' + it['title'] + '" (' + it['source'] + ').\n'
-            'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 200)
-        ai_calls += 1
-        if j is not None:
-            if not j.get('relevant'):
-                ai_dropped += 1; continue
-            it['guides'] = [g for g in (j.get('guides') or []) if g in GUIDES][:3]; it['why'] = str(j.get('why') or '')[:140]
+    if not ai_check(it): continue
     keep[it['id']] = it; added += 1
 lst = sorted(keep.values(), key=lambda i: (i['first_seen'], i.get('date', '')), reverse=True)
 week = (now - datetime.timedelta(days=7)).date().isoformat()
