@@ -23,10 +23,10 @@ if job == 'page-watch':
     lines = ['%d pages read of %d.' % (c.get('read', 0), c.get('pages', 0)),
              '%d changed (%d where one of our boxes is no longer on the page), %d gone, %d could not be read.'
              % (c.get('changed', 0), c.get('with_lost_boxes', 0), c.get('gone', 0), c.get('unread', 0)),
-             'Some changes are only noise (a date stamp, a menu line). Claude sorts that out.']
+             'This only opens when one of our quoted boxes is no longer on its page, or a page has gone.']
 elif job == 'govuk-quick':
-    title = 'GOV.UK quick check %s: %d of our source pages changed' % (row['ran_at'][:16].replace('T', ' '), c.get('our_pages_changed', 0))
-    lines = ['GOV.UK lists these pages as changed since %s (GOV.UK only lists bigger edits; the page watch catches the rest).' % c.get('since', '')]
+    title = 'GOV.UK quick check %s: %d of our boxes no longer match, %d pages gone' % (row['ran_at'][:16].replace('T', ' '), c.get('changed', 0), c.get('gone', 0))
+    lines = ['GOV.UK changed %d of our source pages since %s. Their boxes were checked word for word: %d checked, %d no longer match, %d pages gone.' % (c.get('our_pages_changed', 0), c.get('since', ''), c.get('boxes_checked', 0), c.get('changed', 0), c.get('gone', 0))]
 else:
     title = 'Quote check %s: %d boxes no longer match, %d sources gone' % (day, c.get('changed', 0), c.get('gone', 0))
     lines = ['%d boxes checked, %d matched.' % (c.get('checked', 0), c.get('ok', 0)),

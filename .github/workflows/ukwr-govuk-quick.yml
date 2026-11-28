@@ -1,5 +1,6 @@
 # UKWR GOV.UK quick check (28 Nov 2026). Every hour: reads GOV.UK's own list of changed pages (a few seconds) and matches it
-# against the GOV.UK pages our guides quote. Saves to the "status" branch and opens an issue when one of our pages changed.
+# against the GOV.UK pages our guides quote, then checks our boxes on those pages word for word. Saves to the "status"
+# branch and opens an issue only when one of our quoted boxes no longer matches, or a page has gone.
 # It only LOOKS: it cannot edit, build or publish the website.
 name: UKWR GOV.UK quick check
 
@@ -19,7 +20,7 @@ concurrency:
 jobs:
   quick:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:

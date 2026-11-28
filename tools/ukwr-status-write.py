@@ -5,7 +5,7 @@ Never touches main. Never publishes anything. Prints one line.
 
 Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
 
-JOB          page-watch | quote-check | govuk-quick
+JOB          page-watch | quote-check | govuk-quick | coming-up
 OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
 STATUS_DIR   a checkout of the status branch
 EXIT_CODE    the check script's exit code
@@ -45,9 +45,22 @@ elif job == 'page-watch':
         # for Claude's weekly look and the side-by-side, without a buzz.
         result = 'findings'
 elif job == 'govuk-quick':
-    counts = {'govuk_changes_seen': rep['seen'], 'our_pages_changed': len(rep['changed']), 'since': rep['since'], 'until': rep['until'], 'our_govuk_pages': rep.get('ourGovukPages', 0)}
-    if rep['changed']:
+    bc = rep.get('box_check') or {}
+    counts = {'govuk_changes_seen': rep['seen'], 'our_pages_changed': len(rep['changed']), 'since': rep['since'], 'until': rep['until'], 'our_govuk_pages': rep.get('ourGovukPages', 0),
+              'boxes_checked': bc.get('checked', 0), 'changed': len(bc.get('changed', [])), 'gone': len(bc.get('gone', []))}
+    # v2 (28 Nov 2026): a GOV.UK change is only a finding when one of our quoted boxes no longer matches, or the page has gone.
+    # If the box check could not run, it is a finding, so a real change is never missed.
+    if rep['changed'] and (bc.get('error') or not bc or bc.get('changed') or bc.get('gone')):
         result = 'findings'
+        if bc.get('error'): why = bc['error']
+elif job == 'coming-up':
+    counts = {'items': len(rep['items']), 'new_7d': rep['new_7d'], 'added_today': rep['added_today'],
+              'sources_failed': rep['sources_failed'], 'sources_total': rep['sources_total']}
+    # A heads-up list only: never a finding. Mondays with new items get "heads-up" (one Monday alert on the Checks tab).
+    if rep['sources_failed'] * 2 > rep['sources_total']:
+        result = 'check looks broken'; why = 'more than half the official lists could not be read'
+    elif now.weekday() == 0 and rep['new_7d']:
+        result = 'heads-up'
 elif job == 'quote-check':
     counts = {'boxes': rep['boxes'], 'source_pages': rep['urls'], 'checked': rep['checked'], 'ok': rep['ok'],
               'changed': len(rep['changed']), 'changed_pages': len({c['url'] for c in rep['changed']}),

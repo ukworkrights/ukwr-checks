@@ -171,6 +171,8 @@ for f in sorted(glob.glob(P+'/guide-*.html')):
         if not frs: continue
         h2=[t for p,t in heads if p<m.start()]
         boxes.append(dict(guide=g,heading=html.unescape(h2[-1]) if h2 else '',url=urls[0].split('#')[0],frs=frs,rp=rp,first=' '.join(html.unescape(strip(bq.group(1))).split()[:10])))
+if os.environ.get('ONLY_URLS'):   # 28 Nov 2026: the hourly GOV.UK quick check checks only the pages GOV.UK says changed
+    _only={l.strip() for l in open(os.environ['ONLY_URLS']) if l.strip()}; boxes=[b for b in boxes if b['url'] in _only]
 ul=sorted({b['url'] for b in boxes})[:MAXU]; us=set(ul)
 with cf.ThreadPoolExecutor(6) as ex: txt=dict(zip(ul,ex.map(fetch,ul)))
 for u in ul:   # 202/429 = the site asked us to slow down: one at a time, with a pause
