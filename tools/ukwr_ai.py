@@ -11,7 +11,7 @@ def ask(prompt, max_tokens=300):
     if not key:
         return None
     req = urllib.request.Request('https://api.anthropic.com/v1/messages', method='POST',
-        data=json.dumps({'model': MODEL, 'max_tokens': max_tokens, 'messages': [{'role': 'user', 'content': prompt}]}).encode(),
+        data=json.dumps({'model': MODEL, 'max_tokens': max_tokens + 1024, 'thinking': {'type': 'disabled'}, 'messages': [{'role': 'user', 'content': prompt}]}).encode(),   # room for the answer; no thinking
         headers={'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'})
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
