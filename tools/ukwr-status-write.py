@@ -39,7 +39,10 @@ elif job == 'page-watch':
         result = 'check looks broken'; why = 'read under 3,500 or more than 400 changed (same floor as the Claude task)'
     elif rep['baseline']:
         result = 'baseline'
-    elif rep['changed'] or rep['gone']:
+    elif any(c['boxes_no_longer_on_page'] for c in rep['changed']) or rep['gone']:
+        # 28 Nov 2026 (owner: only trigger work when a page has really changed for us): a finding only when one of OUR quoted
+        # boxes is no longer on its page, or a page has gone. Other edits (dates, menus, new paragraphs) stay in the report
+        # for Claude's weekly look and the side-by-side, without a buzz.
         result = 'findings'
 elif job == 'govuk-quick':
     counts = {'govuk_changes_seen': rep['seen'], 'our_pages_changed': len(rep['changed']), 'since': rep['since'], 'until': rep['until'], 'our_govuk_pages': rep.get('ourGovukPages', 0)}
