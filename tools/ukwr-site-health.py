@@ -61,6 +61,7 @@ elif MODE == 'links':
             for h in re.findall(r'href="([^"#]+)', b.decode('utf-8', 'ignore')):
                 h = html.unescape(h)
                 if h.startswith(('mailto:', 'tel:', 'javascript:', 'data:')): continue
+                if re.search(r"['+\s{}<>]", h): continue   # text inside page scripts, not a real link
                 full = urllib.parse.urljoin(u, h).split('#')[0]
                 if full.startswith(SITE + '/') and '/api/' not in full: links.add(full)
         return u, code, links
@@ -69,6 +70,17 @@ elif MODE == 'links':
     where = {}
     for u, c, ls in got:
         for l in ls: where.setdefault(l, []).append(u)
+    # the guide PDFs are linked by ukwr-chrome.js, not in the page HTML: one per guide in its list, plus the topic PDFs
+    code, js = get(SITE + '/ukwr-chrome.js')
+    js = js.decode('utf-8', 'ignore') if code == '200' else ''
+    m = re.search(r'UKWR_FREE_PDF_SINGLE\s*=\s*(\{.*?\});', js)
+    singles = set(json.loads(m.group(1))) if m else set()
+    for u in pages:
+        g = re.match(r'https://ukworkrights\.co\.uk/guide-([a-z0-9-]+)\.html$', u)
+        if g and g.group(1) in singles: where.setdefault(SITE + '/guide-pdfs/guides/UKWR-' + g.group(1) + '.pdf', []).append(u)
+    for t in set(re.findall(r'/?guide-pdfs/(UKWR-[A-Za-z0-9-]+\.pdf)', ''.join(b.decode('utf-8', 'ignore') for b in [get(SITE + '/guides.html')[1]]) + js)):
+        where.setdefault(SITE + '/guide-pdfs/' + t, []).append(SITE + '/guides.html')
+    rep_singles = len(singles)
     todo = sorted(set(where) - set(pages))
     def head(l):
         code, _ = get(l, body=False)
@@ -76,7 +88,7 @@ elif MODE == 'links':
     with cf.ThreadPoolExecutor(8) as ex: chk = list(ex.map(head, todo))
     broken = [{'url': l, 'status': c, 'on': sorted(where[l])[:5], 'onCount': len(where[l])} for l, c in chk if c not in ('200', '206')]
     pdfs = [l for l in todo if l.lower().endswith('.pdf')]
-    rep.update(pages=len(pages), pagesBad=bad_pages, linksChecked=len(todo), pdfsChecked=len(pdfs),
+    rep.update(pages=len(pages), pagesBad=bad_pages, linksChecked=len(todo) - len(pdfs), pdfsChecked=len(pdfs), pdfList=rep_singles,
                broken=broken, brokenPdfs=[b for b in broken if b['url'].lower().endswith('.pdf')])
 
 elif MODE == 'seo':
