@@ -23,6 +23,7 @@ jobs:
     env:
       EXPECTED_FINGERPRINT: 041281c93007
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:

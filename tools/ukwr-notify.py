@@ -37,6 +37,19 @@ body = '\n\n'.join(lines + [
     'To act on it: in a UKWR chat say "build the %s findings". Claude checks each one, builds, gets the independent check, '
     'and sends you a preview to merge. Nothing is live until you merge.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' ')),
     'Close this issue once it is dealt with.'])
+# 28 Nov 2026: one open issue per check. If this check already has an open issue, this finding is not new:
+# no second issue and no second wake-up (the earlier one is still being dealt with).
+PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check'}.get(job, job)
+try:
+    rq = urllib.request.Request('https://api.github.com/repos/%s/issues?state=open&per_page=50' % repo,
+        headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json'})
+    with urllib.request.urlopen(rq, timeout=30) as r:
+        if any((i.get('title') or '').startswith(PREFIX) and not i.get('pull_request') for i in json.load(r)):
+            print('notify: an issue for this check is already open, nothing new to send'); sys.exit(0)
+except SystemExit:
+    raise
+except Exception as e:
+    print('notify: could not list issues', e)
 req = urllib.request.Request('https://api.github.com/repos/%s/issues' % repo, method='POST',
     data=json.dumps({'title': title, 'body': body}).encode(),
     headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
@@ -45,3 +58,19 @@ try:
         print('notify: issue opened', json.load(r).get('html_url'))
 except Exception as e:
     print('notify: could not open the issue', e)
+
+# 28 Nov 2026 (owner's yes, step 4): wake the Claude task "UKWR build from GitHub finding" so it verifies the finding and
+# opens a preview pull request (it never merges). Needs the repo secret UKWR_WAKE_TOKEN, which the owner made himself.
+# One try only: the endpoint has no idempotency key, so a retry could start two sessions.
+tok = os.environ.get('UKWR_WAKE_TOKEN', '').strip()
+if tok and job in ('page-watch', 'govuk-quick', 'quote-check'):
+    wake = urllib.request.Request('https://api.anthropic.com/v1/claude_code/routines/trig_01GdcTTVAA1e3iDnXAkK9hfW/fire', method='POST',
+        data=json.dumps({'text': '%s found something: %s. Run: %s' % (PREFIX, title, row.get('run_url', ''))}).encode(),
+        headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
+    try:
+        with urllib.request.urlopen(wake, timeout=30) as r:
+            print('notify: Claude woken', json.load(r).get('claude_code_session_url', ''))
+    except Exception as e:
+        print('notify: could not wake Claude', str(e)[:120])
+elif job in ('page-watch', 'govuk-quick', 'quote-check'):
+    print('notify: no UKWR_WAKE_TOKEN secret yet, Claude not woken')
