@@ -6,7 +6,7 @@ name: UKWR coming up watch
 
 on:
   schedule:
-    - cron: '37 6 * * *'   # every day, 06:37 UTC (after the 07:00 quiet hours end in summer it lands at 07:37)
+    - cron: '37 6 */1 * *'   # every day, 06:37 UTC (after the 07:00 quiet hours end in summer it lands at 07:37)
   workflow_dispatch: {}
 
 permissions:

@@ -6,7 +6,7 @@ name: UKWR GOV.UK quick check
 
 on:
   schedule:
-    - cron: '23 * * * *'   # every hour at 23 minutes past
+    - cron: '23 * */1 * *'   # every hour at 23 minutes past
   workflow_dispatch:
     inputs:
       since_hours:

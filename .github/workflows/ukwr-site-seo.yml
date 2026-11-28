@@ -4,7 +4,7 @@ name: UKWR site SEO and certificate
 
 on:
   schedule:
-    - cron: '25 4 * * 0'
+    - cron: '25 4 */1 * 0'
   workflow_dispatch: {}
 
 permissions:
