@@ -5,7 +5,7 @@ Never touches main. Never publishes anything. Prints one line.
 
 Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
 
-JOB          page-watch | quote-check | govuk-quick | coming-up
+JOB          page-watch | quote-check | govuk-quick | coming-up | site-up | site-links | site-seo
 OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
 STATUS_DIR   a checkout of the status branch
 EXIT_CODE    the check script's exit code
@@ -53,6 +53,23 @@ elif job == 'govuk-quick':
     if rep['changed'] and (bc.get('error') or not bc or bc.get('changed') or bc.get('gone')):
         result = 'findings'
         if bc.get('error'): why = bc['error']
+elif job == 'site-up':
+    counts = {'pages': len(rep['pages']), 'failed_now': len(rep['failed']), 'slowest_ms': rep['slowestMs'], 'live_build': rep.get('liveBuild', '')}
+    if rep['down']:
+        result = 'findings'; why = 'down twice in a row: ' + ', '.join(rep['failed'])[:200]
+elif job == 'site-links':
+    counts = {'pages': rep['pages'], 'pages_bad': len(rep['pagesBad']), 'links_checked': rep['linksChecked'], 'pdfs_checked': rep['pdfsChecked'],
+              'broken': len(rep['broken']), 'broken_pdfs': len(rep['brokenPdfs']), 'changed': len(rep['pagesBad']) + len(rep['broken'])}
+    if rep['pages'] < 100:
+        result = 'check looks broken'; why = 'fewer than 100 pages in the sitemap'
+    elif rep['pagesBad'] or rep['broken']:
+        result = 'findings'
+elif job == 'site-seo':
+    counts = {'pages': rep['pages'], 'issues': rep['issueCount'], 'cert_days_left': rep.get('certDaysLeft'), 'changed': rep['issueCount']}
+    if rep.get('certDaysLeft') is not None and rep['certDaysLeft'] < 21:
+        result = 'findings'; why = 'security certificate has %s days left' % rep['certDaysLeft']
+    elif rep['issueCount']:
+        result = 'findings'
 elif job == 'coming-up':
     counts = {'items': len(rep['items']), 'new_7d': rep['new_7d'], 'added_today': rep['added_today'],
               'sources_failed': rep['sources_failed'], 'sources_total': rep['sources_total']}

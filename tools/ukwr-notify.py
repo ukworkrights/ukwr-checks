@@ -27,6 +27,15 @@ if job == 'page-watch':
 elif job == 'govuk-quick':
     title = 'GOV.UK quick check %s: %d of our boxes no longer match, %d pages gone' % (row['ran_at'][:16].replace('T', ' '), c.get('changed', 0), c.get('gone', 0))
     lines = ['GOV.UK changed %d of our source pages since %s. Their boxes were checked word for word: %d checked, %d no longer match, %d pages gone.' % (c.get('our_pages_changed', 0), c.get('since', ''), c.get('boxes_checked', 0), c.get('changed', 0), c.get('gone', 0))]
+elif job == 'site-up':
+    title = 'Site up %s: the site did not answer twice in a row' % row['ran_at'][:16].replace('T', ' ')
+    lines = [row.get('why', '')]
+elif job == 'site-links':
+    title = 'Site links %s: %d broken links or pages' % (day, c.get('changed', 0))
+    lines = ['%d sitemap pages, %d internal links and %d PDFs checked. %d pages and %d links do not answer (%d PDFs).' % (c.get('pages', 0), c.get('links_checked', 0), c.get('pdfs_checked', 0), c.get('pages_bad', 0), c.get('broken', 0), c.get('broken_pdfs', 0))]
+elif job == 'site-seo':
+    title = 'Site SEO %s: %d pages with problems' % (day, c.get('issues', 0))
+    lines = ['%d pages checked for title, description, canonical, noindex and one h1. Certificate days left: %s.' % (c.get('pages', 0), c.get('cert_days_left'))]
 else:
     title = 'Quote check %s: %d boxes no longer match, %d sources gone' % (day, c.get('changed', 0), c.get('gone', 0))
     lines = ['%d boxes checked, %d matched.' % (c.get('checked', 0), c.get('ok', 0)),
@@ -34,12 +43,13 @@ else:
              % (c.get('changed', 0), c.get('changed_pages', 0), c.get('gone', 0), c.get('unread', 0), c.get('unread_boxes', 0))]
 body = '\n\n'.join(lines + [
     'Report: ' + report, 'Run: ' + row.get('run_url', ''),
+    ('To act on it: in a UKWR chat say "look at the site check". Claude finds the cause and sends you a preview to merge if a fix is needed.' if job.startswith('site-') else
     'To act on it: in a UKWR chat say "build the %s findings". Claude checks each one, builds, gets the independent check, '
-    'and sends you a preview to merge. Nothing is live until you merge.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' ')),
+    'and sends you a preview to merge. Nothing is live until you merge.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' '))),
     'Close this issue once it is dealt with.'])
 # 28 Nov 2026: one open issue per check. If this check already has an open issue, this finding is not new:
 # no second issue and no second wake-up (the earlier one is still being dealt with).
-PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check'}.get(job, job)
+PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links', 'site-seo': 'Site SEO'}.get(job, job)
 try:
     rq = urllib.request.Request('https://api.github.com/repos/%s/issues?state=open&per_page=50' % repo,
         headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json'})

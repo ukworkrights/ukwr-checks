@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""UKWR site health (28 Nov 2026). Checks our own live site from GitHub, free. It only reads public pages.
+Usage: ukwr-site-health.py MODE OUT_DIR STATUS_DIR
+MODE up     every 30 minutes: the homepage, the guides page, two guides and ukwr-build.json answer 200 with real content.
+            down = a page failed in this run AND in the run before (one blip is not a finding).
+MODE links  daily: every page in the sitemap answers 200, and so does every internal link and PDF on those pages.
+MODE seo    weekly: every sitemap page has a title, a meta description, a canonical address that is its own address,
+            no noindex, and one h1; and the security certificate has more than 21 days left.
+Writes OUT_DIR/report.json. Prints one line."""
+import sys, os, re, json, ssl, socket, html, time, datetime, subprocess, urllib.parse, concurrent.futures as cf
+
+MODE, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
+os.makedirs(O, exist_ok=True)
+SITE = 'https://ukworkrights.co.uk'
+UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 ukwr-site-health'
+now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+
+def get(url, body=True, tries=2):
+    code, data = '000', b''
+    for a in range(tries):
+        args = ['curl', '-sL', '--compressed', '-m', '40', '-A', UA, '-w', '\n%{http_code}', url]
+        if not body: args[1:1] = ['-r', '0-2047']
+        r = subprocess.run(args, capture_output=True)
+        b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip(); data = b[:i]
+        if r.returncode != 0 and code in ('200', '206'): code = '000'
+        if code in ('200', '206', '404', '410'): break
+        time.sleep(5)
+    return code, data
+
+def sitemap():
+    code, sm = get(SITE + '/sitemap.xml')
+    if code != '200': return None
+    return sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/[^<\s]*)', sm.decode('utf-8', 'ignore'))))
+
+rep = {'mode': MODE, 'at': now.isoformat()}
+
+if MODE == 'up':
+    pages = [SITE + '/', SITE + '/guides.html', SITE + '/guide-holiday-entitlement.html', SITE + '/guide-statutory-sick-pay.html', SITE + '/ukwr-build.json']
+    res = []
+    for u in pages:
+        t = time.time(); code, b = get(u, tries=1); ms = int((time.time() - t) * 1000)
+        ok = code == '200' and (len(b) > 2000 or u.endswith('.json'))
+        if u.endswith('.json') and ok:
+            try: rep['liveBuild'] = json.loads(b).get('build', '')
+            except Exception: ok = False
+        res.append({'url': u, 'status': code, 'ms': ms, 'ok': ok})
+    failed = [r for r in res if not r['ok'] and r['status'] != '404']   # a renamed guide (404) is the links check's job
+    prev = {}
+    try: prev = json.load(open(os.path.join(ST, 'status', 'site-up.json'), encoding='utf-8')).get('counts', {})
+    except Exception: pass
+    rep.update(pages=res, failed=[r['url'] for r in failed], failedBefore=prev.get('failed_now', 0),
+               down=bool(failed) and prev.get('failed_now', 0) > 0, slowestMs=max(r['ms'] for r in res))
+
+elif MODE == 'links':
+    pages = sitemap()
+    if pages is None: print('STOP: sitemap not read'); sys.exit(1)
+    def page(u):
+        code, b = get(u)
+        links = set()
+        if code == '200':
+            for h in re.findall(r'href="([^"#]+)', b.decode('utf-8', 'ignore')):
+                h = html.unescape(h)
+                if h.startswith(('mailto:', 'tel:', 'javascript:', 'data:')): continue
+                full = urllib.parse.urljoin(u, h).split('#')[0]
+                if full.startswith(SITE + '/') and '/api/' not in full: links.add(full)
+        return u, code, links
+    with cf.ThreadPoolExecutor(8) as ex: got = list(ex.map(page, pages))
+    bad_pages = [{'url': u, 'status': c} for u, c, _ in got if c != '200']
+    where = {}
+    for u, c, ls in got:
+        for l in ls: where.setdefault(l, []).append(u)
+    todo = sorted(set(where) - set(pages))
+    def head(l):
+        code, _ = get(l, body=False)
+        return l, code
+    with cf.ThreadPoolExecutor(8) as ex: chk = list(ex.map(head, todo))
+    broken = [{'url': l, 'status': c, 'on': sorted(where[l])[:5], 'onCount': len(where[l])} for l, c in chk if c not in ('200', '206')]
+    pdfs = [l for l in todo if l.lower().endswith('.pdf')]
+    rep.update(pages=len(pages), pagesBad=bad_pages, linksChecked=len(todo), pdfsChecked=len(pdfs),
+               broken=broken, brokenPdfs=[b for b in broken if b['url'].lower().endswith('.pdf')])
+
+elif MODE == 'seo':
+    pages = sitemap()
+    if pages is None: print('STOP: sitemap not read'); sys.exit(1)
+    def look(u):
+        code, b = get(u)
+        if code != '200': return {'url': u, 'problems': ['answers ' + code]}
+        s = b.decode('utf-8', 'ignore'); p = []
+        head = s.split('</head>')[0]
+        t = re.search(r'<title[^>]*>(.*?)</title>', head, re.S)
+        if not t or not t.group(1).strip(): p.append('no title')
+        d = re.search(r'<meta[^>]+name=["\']description["\'][^>]*content=["\']([^"\']*)', head, re.I) or re.search(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]*name=["\']description', head, re.I)
+        if not d or not d.group(1).strip(): p.append('no meta description')
+        c = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', head, re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]*rel=["\']canonical', head, re.I)
+        norm = lambda x: x.rstrip('/').replace('.html', '')
+        if not c: p.append('no canonical')
+        elif norm(html.unescape(c.group(1))) != norm(u): p.append('canonical points elsewhere: ' + c.group(1)[:120])
+        if re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', head, re.I): p.append('noindex')
+        h1 = len(re.findall(r'<h1[\s>]', s, re.I))
+        if h1 != 1: p.append('%d h1 headings' % h1)
+        return {'url': u, 'problems': p}
+    with cf.ThreadPoolExecutor(8) as ex: res = list(ex.map(look, pages))
+    issues = [r for r in res if r['problems']]
+    days = None
+    try:
+        ctx = ssl.create_default_context()
+        with socket.create_connection(('ukworkrights.co.uk', 443), timeout=20) as sock:
+            with ctx.wrap_socket(sock, server_hostname='ukworkrights.co.uk') as ss:
+                exp = datetime.datetime.strptime(ss.getpeercert()['notAfter'], '%b %d %H:%M:%S %Y %Z').replace(tzinfo=datetime.timezone.utc)
+                days = (exp - now).days
+    except Exception as e:
+        rep['certError'] = str(e)[:120]
+    rep.update(pages=len(pages), issues=issues[:200], issueCount=len(issues), certDaysLeft=days)
+else:
+    print('unknown mode'); sys.exit(2)
+
+json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
+print('site health', MODE, json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in rep.items() if k not in ('at', 'mode')})[:400])
