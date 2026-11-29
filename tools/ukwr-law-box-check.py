@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""UKWR law box check v1 (29 Nov 2026). Runs every night on GitHub, free. It only LOOKS: it never changes the site.
+Checks the quote boxes whose source is legislation.gov.uk (the boxes the guidance quote check and the page watch skip).
+Usage: ukwr-law-box-check.py PAGES_DIR|live OUT_DIR STATUS_DIR [max_requests]
+Every night, with no fetching (all law boxes):
+  name_link    the source line names one provision ("Article 84(1)") and the link goes to another (article/100)
+  made_link    the link goes straight to a /made or /enacted version and the box has no note saying so
+Every night, with fetching (the next max_requests law links, default 300, one request every 2 seconds, carrying on
+the next night from where it stopped, so the whole list is covered about every 26 nights):
+  dead_link    the link answers 404 or 410 (tried twice)
+  not_in_law   a piece of the box is not in the law as legislation.gov.uk shows it today. If the piece is in the as made
+               or as enacted text, it says so ("as_made": true).
+  prospective  the provision the words sit in (or a part it sits in) is marked Prospective
+  extent       the provision the words sit in has an extent that leaves out the guide's nation
+  outstanding  legislation.gov.uk lists a change to this provision not yet applied, and that change reaches the guide's nation
+A finding is NEW the first night it is seen. The run only counts as "findings" when there is a new one.
+The first trip through the whole list is a baseline: everything it finds goes in the report as a backlog, with no alert.
+Stops early, politely, if legislation.gov.uk asks it to slow down (429, 503, 403) or stops answering. Never retries a refusal.
+Writes OUT_DIR/report.json and OUT_DIR/state.json (kept on the status branch as law-box-check/state.json)."""
+import re, sys, os, glob, html, json, subprocess, time, unicodedata, datetime
+import xml.etree.ElementTree as ET
+
+P, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
+MAXR = int(sys.argv[4]) if len(sys.argv) > 4 else 300
+PAUSE = float(os.environ.get('UKWR_PAUSE', '2.0'))
+os.makedirs(O, exist_ok=True)
+UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
+now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+
+def norm(s):
+    s = unicodedata.normalize('NFKC', html.unescape(s)).replace(chr(173), '')
+    return re.sub(r'[^a-z0-9£%]+', '', s.lower())
+def strip(h):
+    h = re.sub(r'(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>', ' ', h)
+    return re.sub(r'(?s)<[^>]+>', ' ', h)
+
+# 1. the guides
+if P == 'live':
+    P = O + '/pages'; os.makedirs(P, exist_ok=True)
+    sm = subprocess.run(['curl', '-sL', '-m', '60', '-A', UA, 'https://ukworkrights.co.uk/sitemap.xml'], capture_output=True).stdout.decode('utf-8', 'ignore')
+    gl = sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/guide-[^<\s]+)', sm)))
+    got = 0
+    for u in gl:
+        fn = P + '/' + u.rsplit('/', 1)[1]; fn = fn if fn.endswith('.html') else fn + '.html'
+        for a in range(3):
+            subprocess.run(['curl', '-sL', '-m', '60', '-A', UA, '-o', fn, u if u.endswith('.html') else u + '.html'])
+            if os.path.exists(fn) and os.path.getsize(fn) > 5000: got += 1; break
+            time.sleep(3)
+    print('guides in sitemap', len(gl), 'downloaded', got)
+    if got < len(gl) * 0.95: print('STOP: could not download the guides'); sys.exit(1)
+
+# 2. the law boxes
+NATION = [('-northern-ireland', {'N.I.'}), ('-england-wales', {'E', 'W'}), ('-scotland', {'S'}), ('-wales', {'W'}), ('-england', {'E'}), ('-gb', {'E', 'W', 'S'})]
+def nations(g):
+    for suffix, n in NATION:
+        if g.endswith(suffix + '.html'): return n
+    return set()   # an all-UK guide: no extent finding (the box may be for any nation)
+KIND = {'section': r'(?:sections?|s\.|ss\.)', 'regulation': r'(?:regulations?|regs?\.)', 'article': r'(?:articles?|arts?\.)',
+        'rule': r'(?:rules?|r\.)', 'paragraph': r'(?:paragraphs?|paras?\.)'}
+NOTE = re.compile(r'(?i)as (originally )?(made|enacted)|original version|not (yet )?(been )?updated|only (holds|has) (this|the original)')
+boxes = []
+for f in sorted(glob.glob(P + '/guide-*.html')):
+    s = open(f, encoding='utf-8').read(); g = os.path.basename(f)
+    heads = [(m.start(), re.sub('<[^>]+>', '', m.group(1))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>', s, re.S)]
+    for m in re.finditer(r'<div class="q-box[^"]*">(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>', s, re.S):
+        a = re.search(r'<a\b[^>]*href="(https?://(?:www\.)?legislation\.gov\.uk/[^"]+)"[^>]*>(.*?)</a>', m.group(2), re.S)
+        bq = re.search(r'<blockquote class="q-text">(.*?)</blockquote>', m.group(1), re.S)
+        if not a or not bq: continue
+        raw = re.sub(r'(?is)<summary\b[^>]*>.*?</summary>', ' ', html.unescape(bq.group(1)))
+        raw = re.sub(r'(?i)</?(?:li|p|ul|ol|table|div|h[1-6]|dt|dd|t[dhr]|thead|tbody|caption|details)\b[^>]*>|<br\s*/?>', '\x00', raw)
+        rp = [' '.join(x.split()) for x in re.split(r'\x00|\.\.\.|…', strip(raw))]
+        rp = [x for x in rp if len(norm(x)) >= 20]
+        if not rp: continue
+        h2 = [t for p, t in heads if p < m.start()]
+        outside = ' '.join(strip(m.group(0).replace(bq.group(0), ' ')).split())
+        boxes.append(dict(guide=g, heading=html.unescape(h2[-1]) if h2 else '', url=html.unescape(a.group(1)).split('#')[0].rstrip('/'),
+                          name=' '.join(html.unescape(re.sub('<[^>]+>', '', a.group(2))).split()), rp=rp, frs=[norm(x) for x in rp],
+                          note=bool(NOTE.search(outside))))
+print('law boxes', len(boxes), 'law links', len({b['url'] for b in boxes}))
+
+found = []   # every finding: {key, kind, guide, heading, url, name, detail}
+def add(kind, b, detail, piece=''):
+    found.append(dict(key='|'.join([kind, b['guide'], b['url'], norm(piece)[:40]]), kind=kind, guide=b['guide'], heading=b['heading'][:120],
+                      url=b['url'], name=b['name'][:160], detail=detail))
+
+# 3. checks with no fetching
+for b in boxes:
+    segs = re.findall(r'/(section|regulation|article|rule|paragraph)/([0-9]+[A-Za-z]*)(?=/|$)', b['url'])
+    if segs and not re.search(r'[0-9]n[0-9]+$', b['url']):   # "paragraph/2n1": legislation.gov.uk's own numbering, cannot be compared
+        k, num = segs[-1]
+        named = []
+        for m_ in re.finditer(r'(?i)\b' + KIND[k] + r'\s*((?:[0-9]+[A-Z]*(?:\([^)]{1,6}\))*(?:\s*(?:,|and|&|or)\s*)?)+)', b['name']):
+            named += [x.upper() for x in re.findall(r'(?i)(?:^|,|and|&|or|\s)\s*([0-9]+[A-Z]*)', m_.group(1))]
+        named = [x for x in named if not re.fullmatch(r'(19|20)\d\d', x)]   # "Regulations 2017" is a year, not a regulation
+        if named and num.upper() not in named:
+            rng = re.search(r'(?i)\b' + KIND[k] + r'\s*([0-9]+)[A-Z]*\s*(?:to|-|–)\s*([0-9]+)', b['name'])
+            if not (rng and int(rng.group(1)) <= int(re.match(r'\d+', num).group()) <= int(rng.group(2))):
+                add('name_link', b, 'source line names %s %s, the link goes to %s/%s' % (k, ', '.join(named[:3]), k, num))
+    if re.search(r'/(made|enacted)(/|$)', b['url']) and not b['note']:
+        add('made_link', b, 'links straight to the original version with no note')
+
+# 4. checks with fetching: tonight's share of the links
+state = {}
+try: state = json.load(open(os.path.join(ST, 'law-box-check', 'state.json'), encoding='utf-8'))
+except Exception: pass
+urls = sorted({b['url'] for b in boxes})
+after = state.get('after', '')
+todo = [u for u in urls if u > after] or urls           # carry on after last night's last link; at the end, start again
+requests = 0; stopped = ''; checked = []; fails = 0
+def get(url):
+    global requests
+    time.sleep(PAUSE); requests += 1
+    r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
+    b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip()
+    return ('000' if r.returncode != 0 else code), b[:i].decode('utf-8', 'ignore')
+def body_text(x):
+    x = re.sub(r'(?s)<ukm:Metadata\b.*?</ukm:Metadata>', ' ', x)
+    x = re.sub(r'(?s)<Commentaries\b.*?</Commentaries>', ' ', x)
+    return x
+def label(u):   # "reg. 3", "s. 12", "art. 84", "sch. 12" + "para. 7": how legislation.gov.uk names the provision in its change lists
+    out = []
+    m = re.search(r'/schedule/([0-9]+[A-Za-z]*)', u)
+    if m: out.append('sch. ' + m.group(1).lower())
+    m = re.search(r'/(section|regulation|article|rule|paragraph)/([0-9]+[A-Za-z]*)', u)
+    if m: out.append({'section': 's. ', 'regulation': 'reg. ', 'article': 'art. ', 'rule': 'rule ', 'paragraph': 'para. '}[m.group(1)] + m.group(2).lower())
+    return out
+def hits(affected, labs):
+    a = affected.lower()
+    return bool(labs) and all(re.search(r'(^|[^a-z0-9])' + re.escape(l) + r'($|[^a-z0-9])', a) for l in labs)
+def where(root, piece):
+    """The smallest part of the law that holds the piece, with the Status and RestrictExtent that apply to it."""
+    memo = {}
+    def nt(e):
+        if id(e) not in memo: memo[id(e)] = norm(''.join(e.itertext()))
+        return memo[id(e)]
+    status = set(); extent = ''; e = root
+    while True:
+        if e.get('Status'): status.add(e.get('Status'))
+        if e.get('RestrictExtent'): extent = e.get('RestrictExtent')
+        nxt = next((c for c in e if piece in nt(c)), None)
+        if nxt is None: return status, extent
+        e = nxt
+by_url = {}
+for b in boxes: by_url.setdefault(b['url'], []).append(b)
+for u in todo:
+    if requests >= MAXR: break
+    code, x = get(u + '/data.xml')
+    if code in ('404', '410'):
+        code2, _ = get(u)                                   # the page itself, once more, before calling it dead
+        if code2 in ('404', '410'):
+            for b in by_url[u]: add('dead_link', b, 'the link answers ' + code2)
+            checked.append(u); fails = 0; continue
+        code = code2 if code2 != '200' else 'no data file'
+    if code != '200' or '<Legislation' not in x[:3000]:
+        fails += 1
+        if code in ('429', '503', '000', '403') or fails >= 5:
+            stopped = 'legislation.gov.uk answered %s at %s: stopped for tonight' % (code, u); break
+        continue                                            # not read: left for the next time round, never a finding
+    fails = 0; checked.append(u)
+    try: root = ET.fromstring(body_text(x).encode('utf-8'))
+    except Exception: continue
+    T = norm(''.join(root.itertext()))
+    made_text = None
+    eff = [dict(re.findall(r'([A-Za-z]+)="([^"]*)"', t)) for t in re.findall(r'<ukm:UnappliedEffect\b([^>]*)>', x)]
+    labs = label(u)
+    for b in by_url[u]:
+        need = nations(b['guide'])
+        for piece, shown in zip(b['frs'], b['rp']):
+            if piece not in T:
+                as_made = False
+                if not re.search(r'/(made|enacted)$', u):
+                    if made_text is None:
+                        mv = re.search(r'<atom:link[^>]*rel="http://purl\.org/dc/terms/hasVersion"[^>]*href="([^"]+)"[^>]*title="(?:made|enacted)"', x) \
+                             or re.search(r'<atom:link[^>]*href="([^"]+)"[^>]*title="(?:made|enacted)"', x)
+                        made_text = ''
+                        if mv and requests < MAXR + 20:
+                            c3, x3 = get(mv.group(1).replace('http://', 'https://') + '/data.xml')
+                            if c3 == '200': made_text = norm(strip(body_text(x3)))
+                    as_made = bool(made_text) and piece in made_text
+                add('not_in_law', b, {'ours': shown[:300], 'as_made': as_made}, shown)
+                continue
+            status, extent = where(root, piece)
+            if 'Prospective' in status: add('prospective', b, {'ours': shown[:160]}, shown)
+            have = set(extent.replace(' ', '').split('+')) if extent else set()
+            if need and have and not need <= have:
+                add('extent', b, {'ours': shown[:160], 'law_extent': extent, 'guide_nation': '+'.join(sorted(need))}, shown)
+        for e in eff:
+            if e.get('RequiresApplied') == 'true' and hits(e.get('AffectedProvisions', ''), labs):
+                reach = set((e.get('AffectingEffectsExtent') or e.get('AffectedExtent') or '').replace(' ', '').split('+')) - {''}
+                if not need or not reach or need & reach:
+                    add('outstanding', b, {'change': e.get('Type', ''), 'by': e.get('AffectingURI', ''), 'provision': e.get('AffectedProvisions', ''),
+                                           'reaches': '+'.join(sorted(reach))}, e.get('AffectingURI', '') + e.get('AffectedProvisions', ''))
+
+found = list({f_['key']: f_ for f_ in found}.values())   # one finding per key (two boxes with the same words and link count once)
+# 5. what is new
+seen = state.get('open', {})                                # key -> the day it was first seen
+done = set(checked); keep = {}
+for k, day in seen.items():                                 # a finding on a link not read tonight stays open as it was
+    kind, g, u = k.split('|')[:3]
+    if kind in ('name_link', 'made_link') or u in done: continue
+    keep[k] = day
+new = []
+for f_ in found:
+    f_['first_seen'] = seen.get(f_['key'], now.date().isoformat()); keep[f_['key']] = f_['first_seen']
+    if f_['key'] not in seen: new.append(f_)
+rounds = int(state.get('rounds', 0))                        # whole trips through the list so far
+if stopped or requests >= MAXR: nxt = checked[-1] if checked else after     # carry on from here tomorrow
+else: nxt = ''; rounds += 1                                 # reached the end of the list: start again tomorrow
+state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds}
+json.dump(state, open(O + '/state.json', 'w'), ensure_ascii=False)
+kinds = {}
+for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
+rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_tonight': len(checked), 'requests': requests,
+       'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
+       'kinds': kinds, 'open': len(keep), 'baseline': rounds == 0, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
+json.dump(rep, open(O + '/report.json', 'w'), ensure_ascii=False, indent=1)
+print('law box check: boxes', len(boxes), 'links', len(urls), 'read tonight', len(checked), 'requests', requests, 'new', len(new), 'open', len(keep), kinds, stopped)

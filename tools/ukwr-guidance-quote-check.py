@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""UKWR guidance quote check v2 (26 Nov 2026). Usage: ukwr-guidance-quote-check.py PAGES_DIR|live OUT_DIR [max_urls]
+"""UKWR guidance quote check v3 (29 Nov 2026: honest checker name; lists where the words were found). Usage: ukwr-guidance-quote-check.py PAGES_DIR|live OUT_DIR [max_urls]
 Reads guide-*.html in PAGES_DIR ("live" = download the guides named in the live sitemap first). Checks every quote box
 whose source is NOT covered by the law watch against today's official page: every piece of the box (list items, lines,
 parts either side of "..." or of our own " and " joins) must be on the page, word for word, with spacing, case and
@@ -10,7 +10,7 @@ Re-running is cheap: fetched pages are kept in OUT_DIR/cache."""
 import re,sys,os,glob,html,json,subprocess,hashlib,unicodedata,time,collections,concurrent.futures as cf
 P,O=sys.argv[1],sys.argv[2]; MAXU=int(sys.argv[3]) if len(sys.argv)>3 else 10**9
 os.makedirs(O+'/cache',exist_ok=True)
-UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+UA='UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 SKIP=('legislation.gov.uk','caa.co.uk','niassembly.gov.uk')  # covered by the weekly law watch
 KNOWN=set()  # boxes checked by hand and fine: (guide file name, first 40 letters of the piece after norm())
 if P=='live':
@@ -73,6 +73,7 @@ def fetch(u):
                             for v in x: walk(v)
                     walk(d.get('details',{})); parts.append(d.get('title','')); parts.append(d.get('description') or '')
                     txt=strip(' '.join(parts))
+                    open(fn+'.api','w',encoding='utf-8').write(txt)
                 except Exception: txt=''
         if base.lower().endswith('.docx'):
             code,b=get(base,True)
@@ -89,7 +90,8 @@ def fetch(u):
             else: why='__HTTP_'+code
         else:
             code,h=get(base)
-            if code=='200': txt=txt+' '+strip(h)
+            if code=='200':
+                open(fn+'.shown','w',encoding='utf-8').write(strip(h)); txt=txt+' '+strip(h)
             elif not txt: why='__HTTP_'+code
     except Exception as e: why='__ERR'
     if why: txt=why
@@ -212,8 +214,22 @@ for b in boxes:
     miss=missing(b,nt[b['url']])
     if not miss: ok+=1
     else: changed.append(dict(guide=b['guide'],heading=b['heading'],first=b['first'],url=b['url'],missing=len(miss),of=len(b['frs']),ours=miss[0][:300],now=now(miss[0],b['url'])))
+# v3 (29 Nov 2026): WHERE the words were found. A box that passed may have its words only in GOV.UK's hidden data (a questionnaire
+# outcome, another part of a multi-part guide) or only in a child page or attachment, not on the linked page as a visitor sees it.
+elsewhere=[]; child=[]
+for b in boxes:
+    u=b['url']
+    if u not in us or txt[u].startswith('__') or len(nt[u])<200 or missing(b,nt[u]): continue      # only boxes that passed
+    fn=O+'/cache/'+hashlib.md5(u.encode()).hexdigest(); pdf=u.lower().endswith('.pdf')
+    own=norm(txt[u])                                                            # the address itself, without child pages
+    out=[r for x,r in zip(b['frs'],b['rp']) if x not in own and not near(x,own,pdf)]
+    if out: child.append(dict(guide=b['guide'],heading=b['heading'],url=u,ours=out[0][:300])); continue
+    if os.path.exists(fn+'.shown'):
+        shown=norm(open(fn+'.shown',encoding='utf-8',errors='ignore').read())
+        out=[r for x,r in zip(b['frs'],b['rp']) if x not in shown and not near(x,shown,False)]
+        if out: elsewhere.append(dict(guide=b['guide'],heading=b['heading'],url=u,ours=out[0][:300]))
 gone=[dict(url=u,why=w.replace('__HTTP_','HTTP '),boxes=n,guides=sorted({b['guide'] for b in boxes if b['url']==u})) for u,(w,n) in unread.items() if w[-3:] in('404','410')]
 unr=[dict(url=u,why=w.replace('__HTTP_','HTTP ').replace('__',''),boxes=n) for u,(w,n) in unread.items() if w[-3:] not in('404','410')]
-rep=dict(boxes=len(boxes),urls=len(ul),checked=ok+len(changed),ok=ok,changed=changed,gone=gone,unread=unr)
+rep=dict(boxes=len(boxes),urls=len(ul),checked=ok+len(changed),ok=ok,changed=changed,gone=gone,unread=unr,not_on_linked_page=elsewhere,only_in_child_page=child)
 json.dump(rep,open(O+'/report.json','w'),ensure_ascii=False,indent=1)
-print('boxes',len(boxes),'source pages',len(ul),'checked',rep['checked'],'ok',ok,'changed',len(changed),'on',len({c['url'] for c in changed}),'pages; source gone',len(gone),'pages',sum(g['boxes'] for g in gone),'boxes; unread',len(unr),'pages',sum(g['boxes'] for g in unr),'boxes')
+print('boxes',len(boxes),'source pages',len(ul),'checked',rep['checked'],'ok',ok,'changed',len(changed),'on',len({c['url'] for c in changed}),'pages; source gone',len(gone),'pages',sum(g['boxes'] for g in gone),'boxes; unread',len(unr),'pages',sum(g['boxes'] for g in unr),'boxes; not on the linked page',len(elsewhere),'only in a child page or attachment',len(child))

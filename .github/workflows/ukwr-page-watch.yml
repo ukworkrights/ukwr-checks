@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      EXPECTED_FINGERPRINT: 041281c93007
+      EXPECTED_FINGERPRINT: 75502aef859f   # 29 Nov 2026: honest checker name
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}

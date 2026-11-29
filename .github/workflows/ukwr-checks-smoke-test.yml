@@ -1,5 +1,6 @@
 # UKWR smoke test for the check scripts (28 Nov 2026). Runs only on a pull request that changes them.
-# A short run (a few minutes): fingerprints, the page watch list of sources, and the quote check on 25 source pages.
+# A short run (a few minutes): fingerprints, the page watch list of sources, the quote check on 25 source pages, and the two
+# 29 Nov 2026 checks (law box check on 5 links, site pages check on the downloaded guides).
 # It writes nothing anywhere (no status branch, no main).
 name: UKWR checks smoke test
 
@@ -12,6 +13,9 @@ on:
       - 'tools/ukwr-status-save.sh'
       - 'tools/ukwr-notify.py'
       - 'tools/ukwr-govuk-quick.py'
+      - 'tools/ukwr-law-box-check.py'
+      - 'tools/ukwr-site-pages.py'
+      - 'tools/ukwr-site-health.py'
       - '.github/workflows/ukwr-*.yml'
 
 permissions:
@@ -31,6 +35,8 @@ jobs:
           A=$(fp tools/ukwr-page-watch.py); B=$(fp tools/ukwr-guidance-quote-check.py); echo "page watch $A, quote check $B"
           grep -q "EXPECTED_FINGERPRINT: $A" .github/workflows/ukwr-page-watch.yml || { echo "::error::page watch fingerprint not in its workflow"; exit 1; }
           grep -q "EXPECTED_FINGERPRINT: $B" .github/workflows/ukwr-quote-check.yml || { echo "::error::quote check fingerprint not in its workflow"; exit 1; }
+          C=$(fp tools/ukwr-law-box-check.py); echo "law box check $C"
+          grep -q "EXPECTED_FINGERPRINT: $C" .github/workflows/ukwr-law-box-check.yml || { echo "::error::law box check fingerprint not in its workflow"; exit 1; }
       - name: PDF reader
         run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - name: Page watch, list of sources only
@@ -40,4 +46,12 @@ jobs:
           python3 tools/ukwr-guidance-quote-check.py /tmp/pw/pages /tmp/qc 25 | tail -n 1
           mkdir -p /tmp/st && python3 tools/ukwr-status-write.py quote-check /tmp/qc /tmp/st 0 local 7 test || true
           cat /tmp/st/status/quote-check.json
-          python3 -m py_compile tools/ukwr-notify.py tools/ukwr-govuk-quick.py && echo scripts compile
+          python3 -m py_compile tools/ukwr-notify.py tools/ukwr-govuk-quick.py tools/ukwr-law-box-check.py tools/ukwr-site-pages.py tools/ukwr-site-health.py && echo scripts compile
+      - name: Law box check on the downloaded guides, 5 links
+        run: |
+          UKWR_PAUSE=2 python3 tools/ukwr-law-box-check.py /tmp/pw/pages /tmp/lb /tmp/none 5 | tail -n 1
+          python3 tools/ukwr-status-write.py law-box-check /tmp/lb /tmp/st 0 local 1 test
+      - name: Site pages check on the downloaded guides (no fetching)
+        run: |
+          python3 tools/ukwr-site-pages.py /tmp/pw/pages /tmp/sp /tmp/none | tail -n 1
+          python3 tools/ukwr-status-write.py site-pages /tmp/sp /tmp/st 0 local 1 test

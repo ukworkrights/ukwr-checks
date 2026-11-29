@@ -5,14 +5,14 @@ Stand-in until the website management page sends its own phone notifications (au
 Usage: ukwr-notify.py JOB STATUS_ROW_JSON
 Opens an issue only for result "findings". Failed or broken runs go red, and GitHub emails about those itself.
 Needs GITHUB_TOKEN and GITHUB_REPOSITORY. Never fails the run (exit 0 always)."""
-import sys, os, json, urllib.request
+import sys, os, json, hashlib, urllib.request
 
 job, row_path = sys.argv[1], sys.argv[2]
 try:
     row = json.load(open(row_path, encoding='utf-8'))
 except Exception as e:
     print('notify: no status row', e); sys.exit(0)
-if row.get('result') != 'findings':
+if row.get('result') not in ('findings', 'heads-up') or (row.get('result') == 'heads-up' and job != 'quote-check'):
     print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
 c = row.get('counts', {})
 repo = os.environ['GITHUB_REPOSITORY']
@@ -33,6 +33,16 @@ elif job == 'site-up':
 elif job == 'site-links':
     title = 'Site links %s: %d broken links or pages' % (day, c.get('changed', 0))
     lines = ['%d sitemap pages, %d internal links and %d PDFs checked. %d pages and %d links do not answer (%d PDFs).' % (c.get('pages', 0), c.get('links_checked', 0), c.get('pdfs_checked', 0), c.get('pages_bad', 0), c.get('broken', 0), c.get('broken_pdfs', 0))]
+elif job == 'law-box-check':
+    title = 'Law box check %s: %d new things to look at' % (day, c.get('changed', 0))
+    lines = ['%d law boxes on %d links. Read tonight: %d. New: %d. Open in all: %d. By kind tonight: %s.' % (c.get('boxes', 0), c.get('links', 0), c.get('checked_tonight', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {}))),
+             'Every one of these is a question for the owner (a wording file), never an automatic change.']
+elif job == 'site-pages':
+    title = 'Site pages %s: %d new faults on our own pages' % (day, c.get('changed', 0))
+    lines = ['%d pages read. New: %d. Open in all: %d. By kind: %s.' % (c.get('pages', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {})))]
+elif job == 'quote-check' and row.get('result') == 'heads-up':
+    title = 'Quote check %s: some official sites have not been read for 14 days' % day
+    lines = [row.get('why', ''), 'Nothing changed on the site. These boxes are simply not being checked until the site lets the checker read it.']
 elif job == 'site-seo':
     title = 'Site SEO %s: %d pages with problems' % (day, c.get('issues', 0))
     lines = ['%d pages checked for title, description, canonical, noindex and one h1. Certificate days left: %s.' % (c.get('pages', 0), c.get('cert_days_left'))]
@@ -66,25 +76,46 @@ body = '\n\n'.join(lines + [
     'To act on it: in a UKWR chat say "build the %s findings". Claude checks each one, builds, gets the independent check, '
     'and sends you a preview to merge. Nothing is live until you merge.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' '))),
     'Close this issue once it is dealt with.'])
-# 28 Nov 2026: one open issue per check. If this check already has an open issue, this finding is not new:
-# no second issue and no second wake-up (the earlier one is still being dealt with).
-PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links', 'site-seo': 'Site SEO'}.get(job, job)
+# 29 Nov 2026 (audit fix 5): one open issue per check, but a NEW finding is never hidden behind an old open issue.
+# Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
+# as a comment (GitHub tells the owner) and the wake step below runs.
+PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links',
+          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages'}.get(job, job)
+try: r
+except NameError: r = {}
 try:
-    rq = urllib.request.Request('https://api.github.com/repos/%s/issues?state=open&per_page=50' % repo,
-        headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json'})
-    with urllib.request.urlopen(rq, timeout=30) as r:
-        if any((i.get('title') or '').startswith(PREFIX) and not i.get('pull_request') for i in json.load(r)):
-            print('notify: an issue for this check is already open, nothing new to send'); sys.exit(0)
+    rp_ = os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json')
+    r = json.load(open(rp_, encoding='utf-8')) if os.path.exists(rp_) else {}
+except Exception: r = {}
+lst = (r.get('changed') or (r.get('box_check') or {}).get('changed') or r.get('new') or r.get('broken') or r.get('pagesBad') or r.get('issues') or [])
+if isinstance(lst, list) and lst and isinstance(lst[0], dict):
+    sig_src = sorted(str(x.get('url', x.get('page', ''))) + str(x.get('ours', x.get('key', x.get('detail', ''))))[:60] for x in lst)
+else:
+    sig_src = [row.get('result', ''), row.get('why', ''), json.dumps(c, sort_keys=True)]
+sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()[:10]
+body += '\n\nFindings mark: ' + sig
+def gh(path, data=None):
+    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method='POST' if data is not None else 'GET',
+        data=json.dumps(data).encode() if data is not None else None,
+        headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+    with urllib.request.urlopen(rq, timeout=30) as resp: return json.load(resp)
+old_issue = None
+try:
+    old_issue = next((i for i in gh('/issues?state=open&per_page=50') if (i.get('title') or '').startswith(PREFIX) and not i.get('pull_request')), None)
+    if old_issue:
+        texts = [old_issue.get('body') or ''] + [cm.get('body') or '' for cm in gh('/issues/%d/comments?per_page=100' % old_issue['number'])]
+        if any(('Findings mark: ' + sig) in t for t in texts):
+            print('notify: same findings as the open issue, nothing new to send'); sys.exit(0)
 except SystemExit:
     raise
 except Exception as e:
     print('notify: could not list issues', e)
-req = urllib.request.Request('https://api.github.com/repos/%s/issues' % repo, method='POST',
-    data=json.dumps({'title': title, 'body': body}).encode(),
-    headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
 try:
-    with urllib.request.urlopen(req, timeout=30) as r:
-        print('notify: issue opened', json.load(r).get('html_url'))
+    if old_issue:
+        gh('/issues/%d/comments' % old_issue['number'], {'body': 'New findings on this run (' + title + ').\n\n' + body})
+        print('notify: new findings added to the open issue', old_issue.get('html_url'))
+    else:
+        print('notify: issue opened', gh('/issues', {'title': title, 'body': body}).get('html_url'))
 except Exception as e:
     print('notify: could not open the issue', e)
 
@@ -92,7 +123,7 @@ except Exception as e:
 # opens a preview pull request (it never merges). Needs the repo secret UKWR_WAKE_TOKEN, which the owner made himself.
 # One try only: the endpoint has no idempotency key, so a retry could start two sessions.
 tok = os.environ.get('UKWR_WAKE_TOKEN', '').strip()
-if tok and job in ('page-watch', 'govuk-quick', 'quote-check'):
+if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('result') == 'findings':
     wake = urllib.request.Request('https://api.anthropic.com/v1/claude_code/routines/trig_01GdcTTVAA1e3iDnXAkK9hfW/fire', method='POST',
         data=json.dumps({'text': '%s found something: %s. Run: %s' % (PREFIX, title, row.get('run_url', ''))}).encode(),
         headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})

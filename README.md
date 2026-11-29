@@ -10,4 +10,9 @@ issue is opened when something changed. Nothing in this repository can edit, bui
 - `ukwr-site-links.yml`: daily, every sitemap page, internal link and guide PDF on our site answers.
 - `ukwr-site-seo.yml`: weekly, every sitemap page has a title, description, its own canonical, no noindex and one h1; certificate has over 21 days left.
 - `ukwr-page-watch.yml`: every day, a fingerprint of every official page quoted.
-- `ukwr-quote-check.yml`: Mondays and Thursdays, every quote box word for word against today's official page.
+- `ukwr-quote-check.yml`: Mondays and Thursdays, every quote box word for word against today's official page; it also lists boxes whose words are not on the linked page as a visitor sees it.
+- `ukwr-law-box-check.yml`: every night, the boxes that quote legislation.gov.uk: source line against link, original-version links, and 300 links read (words still in the law, dead links, Prospective, extent, changes not yet applied). About 26 nights for the whole list.
+- `ukwr-site-pages.yml`: daily, our own page source: raw link code, titles, footer links, redirects, robots.txt, dead help links, passed dates in quotes, adviser lines, licence and disclaimer, "Official sources differ" order.
+- `ukwr-watch-the-watcher.yml`: every 6 hours, opens an issue if the Site up check has not run for 3 hours (the checks are started by a Netlify watcher; this one does not depend on it).
+
+Every script names itself honestly: `UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)`. It reads public pages only, slowly, and stops when a site asks it to slow down.
