@@ -5,7 +5,7 @@ name: UKWR guidance quote check
 
 on:
   schedule:
-    - cron: '41 9 * */1 1,4'   # Mondays and Thursdays 09:41 UTC; the Claude quote check still runs Thursdays 12:41 London, side by side
+    - cron: '41 9 * */1 1,4'   # Mondays and Thursdays 09:41 UTC
   workflow_dispatch: {}
 
 permissions:
