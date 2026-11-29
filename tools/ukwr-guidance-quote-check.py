@@ -101,7 +101,7 @@ MARK=re.compile(r'(?:footnote)?\d{1,3}|[a-z]|[ivx]{1,4}')
 def near(f,t,pdf):
     """The words are all there in order; the page only has footnote numbers or list letters between them
     (or, in a PDF, short page headers and footers)."""
-    G=3000 if pdf else 12
+    G=600 if pdf else 12   # 29 Nov 2026 (owner W24): was 3,000, which let sentences a page apart count as one quote
     def longest(r,lo_i,hi_i):
         lo,hi=0,len(r)
         while lo<hi:

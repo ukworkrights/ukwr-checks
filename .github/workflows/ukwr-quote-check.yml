@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
-      EXPECTED_FINGERPRINT: 2523b7f70f5f   # 29 Nov 2026: honest checker name
+      EXPECTED_FINGERPRINT: 71edb263732d   # 29 Nov 2026: honest checker name, where the words were found (v3), PDF gap 600
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}
