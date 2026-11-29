@@ -5,7 +5,7 @@ name: UKWR guidance quote check
 
 on:
   schedule:
-    - cron: '41 9 * */1 1,4'   # Mondays and Thursdays 09:41 UTC; the Claude quote check still runs Thursdays 12:41 London, side by side
+    - cron: '41 9 * */1 1,4'   # Mondays and Thursdays 09:41 UTC
   workflow_dispatch: {}
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
-      EXPECTED_FINGERPRINT: f36fcacae315   # 28 Nov 2026 18:20: updated for the ONLY_URLS lines added at 13:29 (the GOV.UK quick check reuses this script)
+      EXPECTED_FINGERPRINT: 71edb263732d   # 29 Nov 2026: honest checker name, where the words were found (v3), PDF gap 600
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}

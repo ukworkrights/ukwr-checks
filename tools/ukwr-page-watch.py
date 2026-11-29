@@ -12,7 +12,7 @@ import re,sys,os,glob,html,json,gzip,hashlib,subprocess,time,unicodedata,concurr
 args=[a for a in sys.argv[1:] if not a.startswith('--')]; LIST='--list' in sys.argv
 P,O=args[0],args[1]; PREV=args[2] if len(args)>2 else None
 os.makedirs(O,exist_ok=True)
-UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+UA='UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 SKIP=('legislation.gov.uk',)
 def norm(s):
     s=unicodedata.normalize('NFKC',html.unescape(s)).replace(chr(173),'')

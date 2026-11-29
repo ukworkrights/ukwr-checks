@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """UKWR site health (28 Nov 2026). Checks our own live site from GitHub, free. It only reads public pages.
 Usage: ukwr-site-health.py MODE OUT_DIR STATUS_DIR
-MODE up     every 30 minutes: the homepage, the guides page, two guides and ukwr-build.json answer 200 with real content.
+MODE up     every 30 minutes: the homepage, the guides page, two guides from today's sitemap and ukwr-build.json answer 200 with real content.
             down = a page failed in this run AND in the run before (one blip is not a finding).
 MODE links  daily: every page in the sitemap answers 200, and so does every internal link and PDF on those pages.
 MODE seo    weekly: every sitemap page has a title, a meta description, a canonical address that is its own address,
@@ -12,7 +12,7 @@ import sys, os, re, json, ssl, socket, html, time, datetime, subprocess, urllib.
 MODE, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(O, exist_ok=True)
 SITE = 'https://ukworkrights.co.uk'
-UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 ukwr-site-health'
+UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
 
 def get(url, body=True, tries=2):
@@ -35,7 +35,11 @@ def sitemap():
 rep = {'mode': MODE, 'at': now.isoformat()}
 
 if MODE == 'up':
-    pages = [SITE + '/', SITE + '/guides.html', SITE + '/guide-holiday-entitlement.html', SITE + '/guide-statutory-sick-pay.html', SITE + '/ukwr-build.json']
+    # 29 Nov 2026: the two guides come from today's sitemap (the old fixed addresses did not exist, so it tested 3 pages, not 5)
+    pages = [SITE + '/', SITE + '/guides.html', SITE + '/ukwr-build.json']
+    sm_ = sitemap()
+    gs = [u for u in (sm_ or []) if '/guide-' in u]
+    pages[2:2] = [gs[0], gs[len(gs) // 2]] if len(gs) > 1 else [SITE + '/sitemap.xml']   # no sitemap: test the sitemap itself (it fails, so a down site still shows as down)
     res = []
     for u in pages:
         t = time.time(); code, b = get(u, tries=1); ms = int((time.time() - t) * 1000)
@@ -44,7 +48,7 @@ if MODE == 'up':
             try: rep['liveBuild'] = json.loads(b).get('build', '')
             except Exception: ok = False
         res.append({'url': u, 'status': code, 'ms': ms, 'ok': ok})
-    failed = [r for r in res if not r['ok'] and r['status'] != '404']   # a renamed guide (404) is the links check's job
+    failed = [r for r in res if not r['ok']]   # the guides come from today's sitemap, so a 404 is a real fault
     prev = {}
     try: prev = json.load(open(os.path.join(ST, 'status', 'site-up.json'), encoding='utf-8')).get('counts', {})
     except Exception: pass
@@ -58,7 +62,7 @@ elif MODE == 'links':
         code, b = get(u)
         links = set()
         if code == '200':
-            for h in re.findall(r'href="([^"#]+)', b.decode('utf-8', 'ignore')):
+            for h in re.findall(r'href=["\']([^"\'#]+)', b.decode('utf-8', 'ignore')):   # 29 Nov 2026: live links can be single-quoted
                 h = html.unescape(h)
                 if h.startswith(('mailto:', 'tel:', 'javascript:', 'data:')): continue
                 if re.search(r"['+\s{}<>]", h): continue   # text inside page scripts, not a real link

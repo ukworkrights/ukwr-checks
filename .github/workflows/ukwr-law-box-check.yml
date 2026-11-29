@@ -1,0 +1,50 @@
+# UKWR law box check (29 Nov 2026). It only LOOKS: it reads the law boxes on the live site and legislation.gov.uk, politely
+# (one request every 2 seconds, 300 links a night, stops if asked to slow down). Results go to the "status" branch.
+# Every finding is a question for the owner (a wording file). It never wakes the build task and never changes the site.
+name: UKWR law box check
+
+on:
+  schedule:
+    - cron: '17 1 */1 * *'   # every night 01:17 UTC, a quiet hour for legislation.gov.uk
+  workflow_dispatch:
+    inputs:
+      max_requests:
+        description: 'links to read (trial run: 20)'
+        default: '300'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ukwr-law-box-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      EXPECTED_FINGERPRINT: 8d32d74bca95   # 29 Nov 2026: first version
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Script fingerprint
+        id: fp
+        run: |
+          FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-law-box-check.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
+          echo "fp=$FP" >> "$GITHUB_OUTPUT"
+          if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::law box check fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
+      - name: Status branch (where it stopped last night)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Law box check
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-law-box-check.py live /tmp/lb /tmp/st-read "${{ inputs.max_requests || '300' }}" > /tmp/lb.log 2>&1
+          RC=$?; tail -n 3 /tmp/lb.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: always() && steps.fp.outcome == 'success'
+        run: bash tools/ukwr-status-save.sh law-box-check /tmp/lb "${{ steps.run.outputs.rc || 1 }}" 1 "${{ steps.fp.outputs.fp }}"

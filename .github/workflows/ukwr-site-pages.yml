@@ -1,0 +1,46 @@
+# UKWR site pages (29 Nov 2026). It only LOOKS: it reads our own live pages as a browser first gets them (raw link code, titles,
+# footer links, redirects, robots.txt, dead help links two runs running, passed dates in quotes, adviser lines, licence and
+# disclaimer). Results go to the "status" branch; an issue opens only for a NEW finding.
+name: UKWR site pages
+
+on:
+  schedule:
+    - cron: '45 4 */1 * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ukwr-site-pages
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      EXPECTED_FINGERPRINT: c955b934485b   # 29 Nov 2026: first version
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Script fingerprint
+        id: fp
+        run: |
+          FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-site-pages.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
+          echo "fp=$FP" >> "$GITHUB_OUTPUT"
+          if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::site pages fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
+      - name: Status branch (for the run before)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Site pages
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-site-pages.py live /tmp/sp /tmp/st-read > /tmp/sp.log 2>&1
+          RC=$?; tail -n 3 /tmp/sp.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch
+        if: always() && steps.fp.outcome == 'success'
+        run: bash tools/ukwr-status-save.sh site-pages /tmp/sp "${{ steps.run.outputs.rc || 1 }}" 1 "${{ steps.fp.outputs.fp }}"

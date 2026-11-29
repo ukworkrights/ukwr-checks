@@ -5,7 +5,7 @@ name: UKWR page watch
 
 on:
   schedule:
-    - cron: '47 5 */1 * *'   # every day 05:47 UTC (05:47 London in winter, 06:47 in summer); the Claude page watch still runs Mondays 08:47 London, side by side
+    - cron: '47 5 */1 * *'   # every day 05:47 UTC (05:47 London in winter, 06:47 in summer)
   workflow_dispatch: {}
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      EXPECTED_FINGERPRINT: 041281c93007
+      EXPECTED_FINGERPRINT: 75502aef859f   # 29 Nov 2026: honest checker name
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}

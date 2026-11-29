@@ -1,0 +1,51 @@
+# UKWR watch the watcher (29 Nov 2026). Every check is started by the Netlify watcher, because GitHub's own timetable has not
+# started a run so far. If that watcher stops, nothing runs and nothing says so. This workflow does not depend on Netlify:
+# every 6 hours it reads the Site up row (due every 30 minutes) and opens ONE issue if it is over 3 hours old.
+# GitHub then emails the owner. Free; it changes nothing.
+name: UKWR watch the watcher
+
+on:
+  schedule:
+    - cron: '53 */6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Is Site up still running?
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime
+          repo = os.environ['GITHUB_REPOSITORY']; tok = os.environ['GITHUB_TOKEN']
+          def gh(path, data=None):
+              rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method='POST' if data else 'GET',
+                  data=json.dumps(data).encode() if data else None,
+                  headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+              with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
+          url = 'https://raw.githubusercontent.com/%s/status/status/site-up.json' % repo
+          age = None
+          try:
+              with urllib.request.urlopen(url, timeout=30) as r: row = json.load(r)
+              ran = datetime.datetime.fromisoformat(row['ran_at'])
+              age = (datetime.datetime.now(datetime.timezone.utc) - ran).total_seconds() / 3600
+          except Exception as e:
+              print('could not read the Site up row:', e)
+          print('Site up row age (hours):', age)
+          if age is not None and age <= 3:
+              print('fine'); raise SystemExit(0)
+          title = 'Watcher: no check has run for over 3 hours'
+          if any((i.get('title') or '').startswith('Watcher:') and not i.get('pull_request') for i in gh('/issues?state=open&per_page=50')):
+              print('issue already open'); raise SystemExit(0)
+          body = ('The Site up check (due every 30 minutes) last ran %s hours ago. Every check is started by the Netlify watcher, so it may have stopped '
+                  '(Netlify function, or its GitHub key UKWR_GH_READ_TOKEN). To act on it: in a UKWR chat say "the watcher has stopped". '
+                  'Close this issue once the checks run again.' % ('an unknown number of' if age is None else '%.1f' % age))
+          print('issue opened', gh('/issues', {'title': title, 'body': body}).get('html_url'))
+          PY

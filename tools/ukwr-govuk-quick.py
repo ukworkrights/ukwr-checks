@@ -12,7 +12,7 @@ import sys, os, json, gzip, datetime, urllib.request, urllib.parse, time, subpro
 
 O, ST = sys.argv[1], sys.argv[2]
 os.makedirs(O, exist_ok=True)
-UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36'
+UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
 
 fpf = os.path.join(ST, 'page-watch', 'fingerprints.json.gz')
