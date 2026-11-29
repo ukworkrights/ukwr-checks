@@ -93,7 +93,7 @@ for u, s in pages.items():
     if not name.startswith('guide-'): continue
     for seg in re.split(r'(?=<div class="q-box)', s)[1:]:    # each box runs to the next box or heading
         seg = re.split(r'<h2\b', seg)[0]
-        if '<blockquote' in seg and not re.search(r'<p class="q-src[^"]*">.*?<a\b[^>]*href="https?://', seg, re.S):
+        if '<blockquote' in seg and not re.search(r'<p class="q-src[^"]*">(?:(?!</p>).)*?<a\b[^>]*href="https?://', seg, re.S):
             add('box_no_source', u, ' '.join(html.unescape(re.sub('<[^>]+>', ' ', seg)).split())[:120])
     if 'class="q-licence"' not in s: add('no_licence', u, 'no licence line')
     if 'class="guide-disclaimer"' not in s: add('no_disclaimer', u, 'no disclaimer')

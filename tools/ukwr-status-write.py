@@ -55,10 +55,10 @@ elif job == 'govuk-quick':
         if bc.get('error'): why = bc['error']
 elif job == 'site-up':
     counts = {'pages': len(rep['pages']), 'failed_now': len(rep['failed']), 'slowest_ms': rep['slowestMs'], 'live_build': rep.get('liveBuild', ''), 'pages_tested': len(rep['pages'])}
-    if len(rep['pages']) < 5:
-        result = 'check looks broken'; why = 'only %d of 5 pages tested (sitemap not read?)' % len(rep['pages'])
-    elif rep['down']:
+    if rep['down']:      # checked first: when the site is down its sitemap is down too (review 29 Nov 2026)
         result = 'findings'; why = 'down twice in a row: ' + ', '.join(rep['failed'])[:200]
+    elif len(rep['pages']) < 4:
+        result = 'check looks broken'; why = 'only %d pages tested' % len(rep['pages'])
 elif job == 'site-links':
     counts = {'pages': rep['pages'], 'pages_bad': len(rep['pagesBad']), 'links_checked': rep['linksChecked'], 'pdfs_checked': rep['pdfsChecked'],
               'broken': len(rep['broken']), 'broken_pdfs': len(rep['brokenPdfs']), 'changed': len(rep['pagesBad']) + len(rep['broken'])}
@@ -112,10 +112,10 @@ elif job == 'quote-check':
     counts.update(not_on_linked_page=len(nolp), only_in_child_page=len(child))
     keyf = lambda x: x['guide'] + '|' + x['url'] + '|' + x['ours'][:40]
     prev_lists = 0; prev_keys = set()
+    cp = os.path.join(st, 'quote-check', 'where-runs.json')   # its own counter: runs.jsonl keeps only about a week of rows
+    try: prev_lists = int(json.load(open(cp, encoding='utf-8')).get('runs', 0))
+    except Exception: prev_lists = 0
     try:
-        for l in open(os.path.join(st, 'status', 'runs.jsonl'), encoding='utf-8'):
-            r_ = json.loads(l)
-            if r_.get('job') == 'quote-check' and 'not_on_linked_page' in (r_.get('counts') or {}): prev_lists += 1
         pr = json.load(open(os.path.join(st, 'quote-check', 'report-latest.json'), encoding='utf-8'))
         prev_keys = {keyf(x) for x in (pr.get('not_on_linked_page') or []) + (pr.get('only_in_child_page') or [])}
     except Exception: pass
@@ -143,6 +143,8 @@ elif job == 'quote-check':
         why = '; '.join('%d boxes on %s have not been checked since %s' % (v['boxes'], h, v['since']) for h, v in long_unread)[:300]
         for h, v in long_unread: v['told'] = True
     json.dump(hosts, open(hp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if 'not_on_linked_page' in rep and result != 'check looks broken':
+        json.dump({'runs': prev_lists + 1}, open(cp, 'w', encoding='utf-8'))
 
 row = {'job': job, 'ran_at': now.isoformat(), 'ran_at_london': london, 'result': result, 'why': why,
        'counts': counts, 'run_url': run_url, 'script_fingerprint': fpr,
@@ -166,7 +168,7 @@ fp_new = os.path.join(out, 'fingerprints.json.gz')
 if job == 'page-watch' and rep is not None and os.path.exists(fp_new):
     shutil.copy(fp_new, os.path.join(st, job, 'fingerprints.json.gz'))
 sf = os.path.join(out, 'state.json')       # 29 Nov 2026: the two new checks carry on from where they stopped
-if job in ('law-box-check', 'site-pages') and rep is not None and os.path.exists(sf):
+if job in ('law-box-check', 'site-pages') and rep is not None and os.path.exists(sf) and result not in ('failed', 'check looks broken'):
     shutil.copy(sf, os.path.join(st, job, 'state.json'))
 # keeps Netlify from building this branch if branch deploys are ever switched on
 open(os.path.join(st, 'netlify.toml'), 'w').write('# status branch: data only, never a site\n[build]\n  ignore = "exit 0"\n')

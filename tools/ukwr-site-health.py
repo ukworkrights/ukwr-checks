@@ -37,8 +37,9 @@ rep = {'mode': MODE, 'at': now.isoformat()}
 if MODE == 'up':
     # 29 Nov 2026: the two guides come from today's sitemap (the old fixed addresses did not exist, so it tested 3 pages, not 5)
     pages = [SITE + '/', SITE + '/guides.html', SITE + '/ukwr-build.json']
-    gs = [u for u in (sitemap() or []) if '/guide-' in u]
-    pages[2:2] = [gs[0], gs[len(gs) // 2]] if len(gs) > 1 else []
+    sm_ = sitemap()
+    gs = [u for u in (sm_ or []) if '/guide-' in u]
+    pages[2:2] = [gs[0], gs[len(gs) // 2]] if len(gs) > 1 else [SITE + '/sitemap.xml']   # no sitemap: test the sitemap itself (it fails, so a down site still shows as down)
     res = []
     for u in pages:
         t = time.time(); code, b = get(u, tries=1); ms = int((time.time() - t) * 1000)

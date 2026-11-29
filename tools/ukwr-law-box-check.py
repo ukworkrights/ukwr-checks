@@ -77,6 +77,7 @@ for f in sorted(glob.glob(P + '/guide-*.html')):
                           name=' '.join(html.unescape(re.sub('<[^>]+>', '', a.group(2))).split()), rp=rp, frs=[norm(x) for x in rp],
                           note=bool(NOTE.search(outside))))
 print('law boxes', len(boxes), 'law links', len({b['url'] for b in boxes}))
+if len(boxes) < 1000: print('STOP: fewer than 1,000 law boxes found (guides not read?)'); sys.exit(1)
 
 found = []   # every finding: {key, kind, guide, heading, url, name, detail}
 def add(kind, b, detail, piece=''):
@@ -204,6 +205,7 @@ for f_ in found:
     f_['first_seen'] = seen.get(f_['key'], now.date().isoformat()); keep[f_['key']] = f_['first_seen']
     if f_['key'] not in seen: new.append(f_)
 rounds = int(state.get('rounds', 0))                        # whole trips through the list so far
+baseline = rounds == 0                                      # tonight is part of the first trip (even if it finishes it)
 if stopped or requests >= MAXR: nxt = checked[-1] if checked else after     # carry on from here tomorrow
 else: nxt = ''; rounds += 1                                 # reached the end of the list: start again tomorrow
 state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds}
@@ -212,6 +214,6 @@ kinds = {}
 for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
 rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_tonight': len(checked), 'requests': requests,
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
-       'kinds': kinds, 'open': len(keep), 'baseline': rounds == 0, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
+       'kinds': kinds, 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
 json.dump(rep, open(O + '/report.json', 'w'), ensure_ascii=False, indent=1)
 print('law box check: boxes', len(boxes), 'links', len(urls), 'read tonight', len(checked), 'requests', requests, 'new', len(new), 'open', len(keep), kinds, stopped)

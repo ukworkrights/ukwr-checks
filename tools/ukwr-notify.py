@@ -46,6 +46,9 @@ elif job == 'quote-check' and row.get('result') == 'heads-up':
 elif job == 'site-seo':
     title = 'Site SEO %s: %d pages with problems' % (day, c.get('issues', 0))
     lines = ['%d pages checked for title, description, canonical, noindex and one h1. Certificate days left: %s.' % (c.get('pages', 0), c.get('cert_days_left'))]
+elif job == 'quote-check' and not c.get('changed') and not c.get('gone') and c.get('new_not_on_linked_page'):
+    title = 'Quote check %s: %d boxes whose words are not on the page they link' % (day, c.get('new_not_on_linked_page', 0))
+    lines = ['%d boxes newly found whose words are in GOV.UK data or a child page, not on the linked page as a visitor sees it. A link may need moving to the right part (a chat job, never automatic).' % c.get('new_not_on_linked_page', 0)]
 else:
     title = 'Quote check %s: %d boxes no longer match, %d sources gone' % (day, c.get('changed', 0), c.get('gone', 0))
     lines = ['%d boxes checked, %d matched.' % (c.get('checked', 0), c.get('ok', 0)),
@@ -87,7 +90,14 @@ try:
     rp_ = os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json')
     r = json.load(open(rp_, encoding='utf-8')) if os.path.exists(rp_) else {}
 except Exception: r = {}
-lst = (r.get('changed') or (r.get('box_check') or {}).get('changed') or r.get('new') or r.get('broken') or r.get('pagesBad') or r.get('issues') or [])
+if job == 'govuk-quick':
+    bc_ = r.get('box_check') or {}; lst = (bc_.get('changed') or []) + (bc_.get('gone') or [])
+elif job == 'quote-check':
+    lst = (r.get('changed') or []) + (r.get('gone') or []) + (r.get('not_on_linked_page') or []) + (r.get('only_in_child_page') or [])
+elif job == 'page-watch':
+    lst = [x for x in (r.get('changed') or []) if x.get('boxes_no_longer_on_page')] + (r.get('gone') or [])
+else:
+    lst = (r.get('new') or r.get('broken') or r.get('pagesBad') or r.get('issues') or [])
 if isinstance(lst, list) and lst and isinstance(lst[0], dict):
     sig_src = sorted(str(x.get('url', x.get('page', ''))) + str(x.get('ours', x.get('key', x.get('detail', ''))))[:60] for x in lst)
 else:
@@ -123,7 +133,7 @@ except Exception as e:
 # opens a preview pull request (it never merges). Needs the repo secret UKWR_WAKE_TOKEN, which the owner made himself.
 # One try only: the endpoint has no idempotency key, so a retry could start two sessions.
 tok = os.environ.get('UKWR_WAKE_TOKEN', '').strip()
-if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('result') == 'findings':
+if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
     wake = urllib.request.Request('https://api.anthropic.com/v1/claude_code/routines/trig_01GdcTTVAA1e3iDnXAkK9hfW/fire', method='POST',
         data=json.dumps({'text': '%s found something: %s. Run: %s' % (PREFIX, title, row.get('run_url', ''))}).encode(),
         headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
