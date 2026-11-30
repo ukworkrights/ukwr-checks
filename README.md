@@ -16,3 +16,4 @@ issue is opened when something changed. Nothing in this repository can edit, bui
 - `ukwr-watch-the-watcher.yml`: every 6 hours, opens an issue if the Site up check has not run for 3 hours (the checks are started by a Netlify watcher; this one does not depend on it).
 
 Every script names itself honestly: `UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)`. It reads public pages only, slowly, and stops when a site asks it to slow down.
+- Build marker (30 Nov 2026): `tools/ukwr-building.py` keeps `status/building.json` on the status branch while a Claude build runs, so a second build never starts on top of it. The backup wake skips while it is on.
