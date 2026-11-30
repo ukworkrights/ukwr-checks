@@ -41,7 +41,7 @@ def api(method, path, data=None, repo=REPO):
     rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method=method,
         data=json.dumps(data).encode() if data is not None else None,
         headers={'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json',
-                 'User-Agent': 'UKWorkRightsChecker (+https://ukworkrights.co.uk/our-sources-and-checks)'})
+                 'User-Agent': 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'})
     try:
         with urllib.request.urlopen(rq, timeout=30) as r:
             body = r.read()
