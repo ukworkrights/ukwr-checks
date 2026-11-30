@@ -102,7 +102,11 @@ for u, s in pages.items():
         for m in re.finditer(r'(?i)\b(?:will|is due to|are due to|is expected to|are expected to|plans? to|is planned to|is set to)\b[^.;:(]{0,90}?\b(?:on|from|by|in force on|into effect on|into force on)\s+(\d{1,2})(?:st|nd|rd|th)? (%s) (20\d\d)' % '|'.join(MON), t):
             try: d = datetime.date(int(m.group(3)), MON.index(m.group(2).lower()) + 1, int(m.group(1)))
             except ValueError: continue
-            if d < today and not re.search(r'(?i)\b(before|until|up to|prior to|not be affected)\b', m.group(0)): add('future_passed', u, m.group(0))
+            # 30 Nov 2026: "will ... from 1 April 2026 until 31 March 2027" (or "to 11.59pm on ...") is a period still running, not a passed future date
+            e = re.match(r'(?i)\s*(?:until|to|and ending on|ending on)\s+(?:(?:midnight|noon|\d{1,2}(?:[.:]\d{2})?\s*[ap]\.?m\.?)\s+on\s+)?(\d{1,2})(?:st|nd|rd|th)? (%s) (20\d\d)' % '|'.join(MON), t[m.end():])
+            try: running = bool(e) and datetime.date(int(e.group(3)), MON.index(e.group(2).lower()) + 1, int(e.group(1))) >= today
+            except ValueError: running = False
+            if d < today and not running and not re.search(r'(?i)\b(before|until|up to|prior to|not be affected)\b', m.group(0)): add('future_passed', u, m.group(0))
     heads = [html.unescape(re.sub('<[^>]+>', '', h)) for h in re.findall(r'(?s)<h2[^>]*>(.*?)</h2>', s)]
     if any(re.search(r'(?i)immigration|\bvisas?\b|asylum|leave to remain|recourse to public funds', h) for h in heads) and not re.search(r'(?i)find an immigration advis|regulated immigration advi', s):
         add('no_adviser_line', u, 'a heading covers immigration and the guide has no immigration adviser line')
