@@ -24,7 +24,8 @@ jobs:
       EXPECTED_FINGERPRINT: 71edb263732d   # 29 Nov 2026: honest checker name, where the words were found (v3), PDF gap 600
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:

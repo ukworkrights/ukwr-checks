@@ -29,7 +29,8 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
       SINCE_HOURS: ${{ github.event.inputs.since_hours }}
     steps:
       - uses: actions/checkout@v4

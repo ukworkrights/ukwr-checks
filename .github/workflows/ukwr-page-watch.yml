@@ -24,7 +24,8 @@ jobs:
       EXPECTED_FINGERPRINT: 339e5476d78e   # 30 Nov 2026: v4 whole-box compare
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
