@@ -78,6 +78,13 @@ def build(status_dir, cfg, now=None):
         if r['_at'] < start or r['_at'] > now + datetime.timedelta(minutes=5): continue
         if r.get('kind') not in ('task', 'chat'): continue
         rows.append(r)
+    # One run, one row: the daily update logs other tasks' last runs afterwards (with --started); a task that logged itself wins.
+    seen = {}
+    for r in rows:
+        k = (r.get('who'), r.get('started')) if r.get('started') else None
+        if not k: continue
+        if k not in seen or (r.get('measured') and not seen[k].get('measured')): seen[k] = r
+    rows = [r for r in rows if not r.get('started') or seen.get((r.get('who'), r.get('started'))) is r]
     readings = jsonl(os.path.join(status_dir, 'usage', 'readings.jsonl'))
 
     # Estimate units for runs that could only give minutes: median units per minute of measured runs (same task first).

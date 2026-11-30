@@ -48,10 +48,11 @@ clash['n'] = 2
 ok(U.main(['x', 'log', '--who', 'UKWR daily update', '--kind', 'task', '--minutes', '6.5']) == 0, 'minutes-only run logged after clashes')
 lines = store['usage/usage.jsonl'][0].splitlines()
 ok(len(lines) == 2 and json.loads(lines[1])['measured'] is False and json.loads(lines[1])['minutes'] == 6.5, 'second line appended, first kept')
+ok(U.main(['x', 'log', '--who', 'UKWR law watch', '--kind', 'task', '--minutes', '13.5', '--started', '2026-12-07T10:40:28Z', '--at', '2026-12-07T10:54:01Z']) == 0 and json.loads(store['usage/usage.jsonl'][0].splitlines()[-1])['at'] == '2026-12-07T10:54:01Z', 'a run logged afterwards keeps its own time')
 ok(U.main(['x', 'log', '--who', 'chat', '--kind', 'setup', '--minutes', '3']) == 1, 'kind setup refused (upkeep only)')
 ok(U.main(['x', 'log', '--who', 'chat', '--kind', 'chat']) == 1, 'no usage and no minutes refused')
 ok(U.main(['x', 'log', '--who', 'chat', '--kind', 'chat', '--minutes', '3', '--build', '811']) == 1, 'bad build refused')
-ok(len(store['usage/usage.jsonl'][0].splitlines()) == 2, 'refused runs wrote nothing')
+ok(len(store['usage/usage.jsonl'][0].splitlines()) == 3, 'refused runs wrote nothing')
 ok(U.main(['x', 'reading', '--weekly', '24', '--plan', 'Ultra', '--quiet', 'yes']) == 0, 'reading saved')
 ok(json.loads(store['usage/readings.jsonl'][0])['quiet'] is True, 'quiet flag')
 ok(U.main(['x', 'reading', '--weekly', '140']) == 1, 'percent over 100 refused')
@@ -89,6 +90,15 @@ rows = [r('2026-11-30T20:00:00Z', 'set-up chat', 9999999, 60, 'chat'),          
 open(os.path.join(d, 'usage', 'usage.jsonl'), 'w').write('\n'.join(json.dumps(x) for x in rows) + '\nbroken line\n')
 open(os.path.join(d, 'status', 'runs.jsonl'), 'w').write('\n'.join(json.dumps({'job': 'site-up', 'ran_at': t}) for t in
     ['2026-12-03T10:00:00+00:00', '2026-12-03T10:30:00+00:00', '2026-12-02T09:00:00+00:00', '2026-11-29T09:00:00+00:00']) + '\n')
+rows += [dict(r('2026-12-03T07:30:00Z', 'UKWR daily update', None, 20), started='2026-12-03T07:10:00Z'),
+         dict(r('2026-12-03T07:31:00Z', 'UKWR daily update', None, 20), started='2026-12-03T07:10:00Z'),   # same run logged twice
+         dict(r('2026-12-02T13:40:00Z', 'UKWR inbox', None, 5), started='2026-12-02T13:35:00Z'),
+         dict(r('2026-12-02T13:41:00Z', 'UKWR inbox', 90000, 5), started='2026-12-02T13:35:00Z')]           # measured row wins
+open(os.path.join(d, 'usage', 'usage.jsonl'), 'w').write('\n'.join(json.dumps(x) for x in rows) + '\n')
+out, gh = B.build(d, cfg, now)
+ok(out['loggedRunsTotal'] == 9 and out['daily'][1]['units'] == 300000 + 90000 + 90000, 'the same run counted once, measured row kept (%s, %s)' % (out['loggedRunsTotal'], out['daily'][1]['units']))
+rows = rows[:-4]
+open(os.path.join(d, 'usage', 'usage.jsonl'), 'w').write('\n'.join(json.dumps(x) for x in rows) + '\nbroken line\n')
 out, gh = B.build(d, cfg, now)
 ok(out['loggedRunsTotal'] == 7, 'set-up run before 1 Dec left out (%s)' % out['loggedRunsTotal'])
 dmap = {x['label']: x for x in out['daily']}

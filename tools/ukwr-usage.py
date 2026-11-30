@@ -7,7 +7,9 @@ Upkeep only (D2): every UKWR scheduled task and auto task, plus chats doing upke
 preview). Never new features or set-up work. The record starts 1 Dec 2026 (D4); the bars leave out anything earlier.
 
   python3 tools/ukwr-usage.py log --who WHO --kind task|chat [--what TEXT] [--build vNNN] [--json USAGE_JSON]
-                                  [--minutes M] [--started ISO]
+                                  [--minutes M] [--started ISO] [--at ISO]
+        --at = when the run finished, for a run logged afterwards by another task (default: now). The bars count a run
+        once: rows with the same WHO and --started are one run (a measured row wins).
         WHO = the task's name as the scheduled task list shows it ("UKWR inbox ...", "UKWR build from GitHub finding (API)"),
         or "chat" for an upkeep chat. --json = the measured usage the explain-usage skill gives the session, as it comes:
         {"requests":N,"tokens":{"input":N,"cacheWrite":N,"cacheRead":N,"output":N},...}. No skill offered? Give --minutes
@@ -136,6 +138,9 @@ def log(o):
     if not who or kind not in KINDS:
         print('log needs --who WHO and --kind task or chat'); return 1
     row = {'at': iso(now()), 'who': who[:80], 'kind': kind}
+    if o.get('at'):        # a run logged afterwards (the daily update logs other cloud tasks' last runs): when it finished
+        try: row['at'] = iso(parse(o['at']))
+        except ValueError: print('--at must be a date and time like 2026-12-01T07:26:36Z'); return 1
     if o.get('what'): row['what'] = o['what'][:120]
     if o.get('build'):
         if not re.fullmatch(r'v\d{3,4}', o['build']): print('--build must look like v811'); return 1
