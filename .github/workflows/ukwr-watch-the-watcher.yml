@@ -6,6 +6,8 @@
 # It replaces the daily Chat backup task. For page watch, GOV.UK quick check and quote check: if the open alert issue's newest
 # findings mark is 6+ hours old and Claude has not commented "Claude looked at findings mark <mark>", it wakes the API task again,
 # at most once per mark per day (record: status branch status/backup-wake.json). The task stops in a minute if a preview exists.
+# 30 Nov 2026 (owner's yes, review leftover 2): the same backup for law box check and site pages, waking task C "UKWR site and law
+# findings (API)" (secrets ROUTINE_C_URL/TOKEN). Marks from a baseline run ("Baseline run:" line) are left alone, as notify does.
 name: UKWR watch the watcher
 
 on:
@@ -25,6 +27,8 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
       ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
+      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
     steps:
       - name: Is Site up still running?
         run: |
@@ -66,10 +70,15 @@ jobs:
                   data=json.dumps(data).encode() if data is not None else None,
                   headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
               with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
-          fire_url = os.environ.get('ROUTINE_FIRE_URL', '').strip(); fire_tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
-          if not (fire_tok and fire_url.startswith('https://api.anthropic.com/v1/claude_code/routines/')):
-              print('backup: no ROUTINE_FIRE secrets, nothing to do'); raise SystemExit(0)
-          PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check'}
+          def secret(u, t):
+              u = os.environ.get(u, '').strip(); t = os.environ.get(t, '').strip()
+              return (u, t) if t and u.startswith('https://api.anthropic.com/v1/claude_code/routines/') else None
+          TASK_A = secret('ROUTINE_FIRE_URL', 'ROUTINE_FIRE_TOKEN'); TASK_C = secret('ROUTINE_C_URL', 'ROUTINE_C_TOKEN')
+          PREFIX = {}
+          if TASK_A: PREFIX.update({'page-watch': ('Page watch', TASK_A), 'govuk-quick': ('GOV.UK quick check', TASK_A), 'quote-check': ('Quote check', TASK_A)})
+          if TASK_C: PREFIX.update({'law-box-check': ('Law box check', TASK_C), 'site-pages': ('Site pages', TASK_C)})
+          if not PREFIX:
+              print('backup: no ROUTINE secrets, nothing to do'); raise SystemExit(0)
           def ts(x): return datetime.datetime.fromisoformat(x.replace('Z', '+00:00'))
           try:
               f = gh('/contents/status/backup-wake.json?ref=status'); sha = f['sha']; seen = json.loads(base64.b64decode(f['content']))
@@ -78,11 +87,18 @@ jobs:
           seen = {k: v for k, v in seen.items() if v >= (now - datetime.timedelta(days=14)).strftime('%Y-%m-%d')}
           issues = [i for i in gh('/issues?state=open&per_page=50') if not i.get('pull_request')]
           woke = []
-          for job, pre in PREFIX.items():
+          for job, (pre, (fire_url, fire_tok)) in PREFIX.items():
               iss = next((i for i in issues if (i.get('title') or '').startswith(pre)), None)
               if not iss: continue
+              if job in ('law-box-check', 'site-pages'):
+                  try:
+                      with urllib.request.urlopen('https://raw.githubusercontent.com/%s/status/status/%s.json' % (repo, job), timeout=30) as r: last = json.load(r)
+                      if last.get('result') == 'baseline' or (last.get('counts') or {}).get('baseline'):
+                          print('backup: %s is still on its baseline, nobody woken' % job); continue
+                  except Exception as e:
+                      print('backup: %s status row not read (%s), going on' % (job, str(e)[:60]))
               texts = [(iss['created_at'], iss.get('body') or '')] + [(c['created_at'], c.get('body') or '') for c in gh('/issues/%d/comments?per_page=100' % iss['number'])]
-              marks = [(t, m) for t, b in texts for m in re.findall(r'Findings mark: ([0-9a-f]{10})', b) if not b.startswith('Claude looked') and 'have not been read for 14 days' not in b and 'have not been checked since' not in b]
+              marks = [(t, m) for t, b in texts for m in re.findall(r'Findings mark: ([0-9a-f]{10})', b) if not b.startswith('Claude looked') and 'have not been read for 14 days' not in b and 'have not been checked since' not in b and 'Baseline run:' not in b]
               if not marks: continue
               at, mark = marks[-1]
               hours = (now - ts(at)).total_seconds() / 3600

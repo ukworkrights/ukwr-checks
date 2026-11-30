@@ -104,6 +104,10 @@ if isinstance(lst, list) and lst and isinstance(lst[0], dict):
 else:
     sig_src = [row.get('result', ''), row.get('why', ''), json.dumps(c, sort_keys=True)]
 sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()[:10]
+# 30 Nov 2026 (owner's yes, review leftover 2): a law box check or site pages run that wakes nobody (baseline) says so, so the
+# backup wake in watch the watcher leaves it alone.
+if job in ('law-box-check', 'site-pages') and c.get('baseline'):
+    body += '\n\nBaseline run: no Claude task is woken for these.'
 body += '\n\nFindings mark: ' + sig
 def gh(path, data=None):
     rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method='POST' if data is not None else 'GET',
