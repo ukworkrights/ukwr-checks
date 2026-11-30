@@ -47,8 +47,49 @@ def api(method, path, data=None, repo=REPO):
             body = r.read()
             return r.status, (json.loads(body) if body else None)
     except urllib.error.HTTPError as e:
+        if e.code in (401, 403) and repo == REPO and path.startswith('/contents/'): return git_contents(method, path, data)
         try: return e.code, json.loads(e.read() or b'null')
         except Exception: return e.code, None
+    except Exception:
+        if repo == REPO and path.startswith('/contents/'): return git_contents(method, path, data)
+        return 0, None
+
+def git_contents(method, path, data=None):
+    """30 Nov 2026: cloud sessions (chats and scheduled tasks) are refused the contents API (403), so the marker fell back to
+    nothing. Same answers as the API, done with a shallow clone of the status branch: GET 200/404, PUT 201 (422 when the
+    file is there and no sha was given, 409 when the push is refused), DELETE 200 (409 when refused)."""
+    import tempfile, shutil
+    rel = path.split('?')[0].replace('/contents/', '', 1)
+    d = tempfile.mkdtemp(prefix='ukwr-marker-')
+    try:
+        r = subprocess.run(['git', 'clone', '-q', '--depth', '1', '--branch', 'status', '--single-branch',
+                            'https://github.com/%s.git' % REPO, d], capture_output=True, text=True, timeout=180)
+        if r.returncode: return 0, None
+        f = os.path.join(d, rel)
+        # the API's "sha" for a file is its git blob id, so compare blob ids (a read through the API then a write through git works)
+        head = subprocess.run(['git', '-C', d, 'rev-parse', 'HEAD:' + rel], capture_output=True, text=True).stdout.strip() if os.path.exists(f) else ''
+        if method == 'GET':
+            if not os.path.exists(f): return 404, None
+            return 200, {'content': base64.b64encode(open(f, 'rb').read()).decode(), 'sha': head}
+        g = ['git', '-C', d, '-c', 'user.name=UKWR', '-c', 'user.email=ukworkrights@gmail.com']
+        if method == 'PUT':
+            if os.path.exists(f) and not data.get('sha'): return 422, None
+            if data.get('sha') and data['sha'] != head: return 409, None
+            os.makedirs(os.path.dirname(f), exist_ok=True)
+            open(f, 'wb').write(base64.b64decode(data['content']))
+            subprocess.run(g + ['add', rel], check=True, capture_output=True, timeout=30)
+        elif method == 'DELETE':
+            if not os.path.exists(f): return 404, None
+            if data.get('sha') and data['sha'] != head: return 409, None
+            subprocess.run(g + ['rm', '-q', rel], check=True, capture_output=True, timeout=30)
+        else: return 400, None
+        subprocess.run(g + ['commit', '-q', '-m', data.get('message', 'build marker')], check=True, capture_output=True, timeout=30)
+        r = subprocess.run(g + ['push', '-q', 'origin', 'HEAD:status'], capture_output=True, text=True, timeout=180)
+        return (201 if method == 'PUT' else 200) if r.returncode == 0 else 409, {}
+    except Exception:
+        return 0, None
+    finally:
+        shutil.rmtree(d, ignore_errors=True)
 
 def now(): return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
 def iso(d): return d.isoformat().replace('+00:00', 'Z')
