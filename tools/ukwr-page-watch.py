@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
-"""UKWR page watch v2 (28 Nov 2026; v1 27 Nov 2026). Spots any change on the official pages the guides quote.
+"""UKWR page watch v4 (30 Nov 2026: compares whole boxes; v3 28 Nov, v1 27 Nov 2026). Spots any change on the official pages the guides quote.
 Usage: ukwr-page-watch.py PAGES_DIR|live OUT_DIR [PREVIOUS_FINGERPRINTS.json.gz] [--list]
 Reads guide-*.html ("live" = download the guides named in the live sitemap first) and collects every source link on a
 quote box (q-src lines), except legislation.gov.uk (the weekly law watch reads the laws). For each official page it saves
 a fingerprint: a short hash of every paragraph of the page's main text (GOV.UK: the content API text and its
 public_updated_at date). Compared with the previous fingerprints it lists, per page: paragraphs added (with their text),
-paragraphs removed (count), and which of our quote boxes are no longer on the page.
+paragraphs removed (count), and which of our quote boxes are no longer on the page, word for word.
+v4 (30 Nov 2026): a box is checked whole, every piece (list items, lines, parts either side of "..." or of our own " and "
+joins), not only its longest piece's first 60 letters (v3 named 3 of the 8 changed boxes on the housing protocol, 30 Nov).
+A box whose words are all still there is also named when a new paragraph on the page holds its words plus more (6.4 on
+30 Nov: "proceedings." became "proceedings (but also see paragraph 1.6).").
+Footnote numbers and list letters between words are allowed, as in the quote check. A piece only counts as gone if it was on
+the page at the last run, so a piece that never matched here (the quote check owns those) cannot raise a false alert.
 Writes OUT_DIR/fingerprints.json.gz (keep it for next week) and OUT_DIR/report.json. Prints counts only.
 --list: only collect and print the source pages (no fetching)."""
 import re,sys,os,glob,html,json,gzip,hashlib,subprocess,time,unicodedata,concurrent.futures as cf
@@ -40,6 +46,46 @@ def get(url):
         if code in('200','202','403','404','410'): break
         time.sleep(4*(a+1))
     return code,body
+def pieces(bqh):
+    """v4: the box's pieces, split exactly as the quote check splits them: (norm, readable) pairs of 20+ letters."""
+    raw=re.sub(r'(?is)<summary\b[^>]*>.*?</summary>',' ',html.unescape(bqh))
+    raw=re.sub(r'(?i)(?:["\u201d]|</(?:ul|ol|table|p|div)>)\s*and\s*(?:["\u201c]|(?=<(?:ul|ol|table|p|div)\b))|</?(?:li|p|ul|ol|table|div|h[1-6]|dt|dd|t[dhr]|thead|tbody|caption|details)\b[^>]*>|<br\s*/?>','\x00',raw)
+    rp=[' '.join(x.split()) for x in re.split(r'\x00|\.\.\.|\u2026',re.sub(r'(?s)<[^>]+>',' ',raw))]
+    return [(norm(x),x) for x in rp if len(norm(x))>=20]
+# near() and MARK copied word for word from ukwr-guidance-quote-check.py (29 Nov 2026), so both checks agree
+MARK=re.compile(r'(?:footnote)?\d{1,3}|[a-z]|[ivx]{1,4}')
+def near(f,t,pdf):
+    """The words are all there in order; the page only has footnote numbers or list letters between them
+    (or, in a PDF, short page headers and footers)."""
+    G=600 if pdf else 12   # 29 Nov 2026 (owner W24): was 3,000, which let sentences a page apart count as one quote
+    def longest(r,lo_i,hi_i):
+        lo,hi=0,len(r)
+        while lo<hi:
+            mid=(lo+hi+1)//2
+            if t.find(r[:mid],lo_i,(hi_i+mid) if hi_i is not None else len(t))>=0: lo=mid
+            else: hi=mid-1
+        return lo
+    p=longest(f,0,None)
+    if p<(8 if pdf else 15): return False
+    a=min(p,25); i=t.find(f[:a]); tries=0
+    while i>=0 and tries<30:
+        tries+=1; cur=i+a; rest=f[a:]; good=True; breaks=0
+        while rest:
+            n=0; m=min(len(rest),len(t)-cur)          # first carry straight on from where we are
+            while n<m and rest[n]==t[cur+n]: n+=1
+            cur+=n; rest=rest[n:]
+            if not rest: break
+            k=longest(rest,cur,cur+G)                 # then allow one short gap
+            if k<min(15,len(rest)): good=False; break
+            j=t.find(rest[:k],cur,cur+G+k); gap=t[cur:j]
+            if not gap or (not pdf and not MARK.fullmatch(gap)): good=False; break
+            cur=j+k; rest=rest[k:]; breaks+=1
+            if breaks>3+len(f)//60: good=False; break
+        if good: return True
+        i=t.find(f[:a],i+1)
+    return False
+def hp(x): return hashlib.sha1(x.encode()).hexdigest()[:10]
+def found(x,t,pdf): return x in t or near(x,t,pdf)
 # 1. the guides
 if P=='live':
     P=O+'/pages'; os.makedirs(P,exist_ok=True)
@@ -64,8 +110,9 @@ for f in sorted(glob.glob(P+'/guide-*.html')):
         if not urls or any(k in urls[0] for k in SKIP): continue
         u=html.unescape(urls[0]).split('#')[0]
         bq=re.search(r'<blockquote class="q-text">(.*?)</blockquote>',m.group(1),re.S)
-        first=' '.join(html.unescape(strip(bq.group(1))).split()[:12]) if bq else ''
-        src.setdefault(u,[]).append([g,first,max((norm(x) for x in re.split(r'\.\.\.|\u2026',html.unescape(strip(bq.group(1))))),key=len)[:120] if bq else ''])   # v3: key = longest piece between our ... marks
+        if not bq: continue
+        first=' '.join(html.unescape(strip(bq.group(1))).split()[:12])
+        src.setdefault(u,[]).append([g,first,pieces(bq.group(1))])   # v4: every piece of the box, as the quote check splits it
 print('source pages',len(src),'quote boxes',sum(len(v) for v in src.values()),'guides',len({b[0] for v in src.values() for b in v}))
 if LIST: sys.exit(0)
 # 3. fingerprints
@@ -99,7 +146,7 @@ def fp(u):
             else: text=strip(b.decode('utf-8','ignore'))
         ps=paras(text)
         if len(ps)<3: return u,{'status':'empty'}
-        return u,{'status':'200','updated':upd,'txt':norm(text),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps}}
+        return u,{'status':'200','updated':upd,'txt':norm(text),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps},'full':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:norm(p) for p in ps}}
     except Exception as e: return u,{'status':'error'}
 urls=sorted(src)
 with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp,urls))
@@ -112,7 +159,13 @@ for u in slow:
 if slow: print('second try one at a time',len(slow),'read now',sum(1 for u in slow if now[u]['status']=='200'))
 old={}
 if PREV and os.path.exists(PREV): old=json.load(gzip.open(PREV,'rt',encoding='utf-8'))
-store={u:{'status':v['status'],'updated':v.get('updated',''),'h':sorted(v.get('paras',{})),'v':3} for u,v in now.items()}
+# v4: which box pieces are on each page today (saved, so the next run only reports pieces that were here and went)
+okn={}
+for u,v in now.items():
+    if v['status']!='200': continue
+    pdf=u.lower().endswith('.pdf')
+    okn[u]={hp(x) for b in src[u] for x,_ in b[2] if found(x,v['txt'],pdf)}
+store={u:{'status':v['status'],'updated':v.get('updated',''),'h':sorted(v.get('paras',{})),'ok':sorted(okn.get(u,())),'v':4} for u,v in now.items()}
 # keep last week's fingerprint for a page that could not be read this time, so a later run still compares
 for u,v in old.items():
     if u in store and store[u]['status']!='200' and v.get('status')=='200': store[u]=dict(v,kept=True)
@@ -123,12 +176,22 @@ for u in urls:
     if v['status'] in('404','410'): gone.append({'url':u,'status':v['status'],'boxes':src[u]}); continue
     if v['status']!='200': unread.append({'url':u,'status':v['status'],'boxes':len(src[u])}); continue
     if not o or o.get('status')!='200': new_pages.append(u); continue
-    if o.get('v')!=3: continue   # v3: saved by an older script (other PDF reading); this run is its new baseline
+    if o.get('v') not in(3,4): continue   # saved by a script before v3 (other PDF reading); this run is its new baseline
     oh=set(o['h']); nh=set(v['paras'])
     if oh==nh: continue
     added=[v['paras'][h] for h in v['paras'] if h not in oh]; removed=len(oh-nh)
     pagetxt=v['txt']   # v3: the whole page (v2 joined paragraphs cut to 600 characters)
-    lost=[[g,first] for g,first,key in src[u] if key and key[:60] not in pagetxt]
+    addn=[v['full'][h] for h in v['full'] if h not in oh]
+    was=set(o['ok']) if 'ok' in o else None   # v4 store: pieces on the page last run; v3 store: not known
+    lost=[]
+    for g,first,ps in src[u]:
+        if was is None:   # first run after v4: the v3 rule for one day (pieces this page reads can't match on one GOV.UK page)
+            key=max((x for x,_ in ps),key=len,default='')[:120]; miss=[r for x,r in ps if x.startswith(key)] if key and key[:60] not in pagetxt else []
+        else: miss=[r for x,r in ps if hp(x) not in okn[u] and hp(x) in was]
+        if miss: lost.append([g,first,len(miss),len(ps),miss[0][:200]])   # guide, box start, pieces gone, of, first piece gone
+        else:   # v4: every word still there, but the paragraph holding it has new words (the box may no longer be the whole passage)
+            grown=[r for x,r in ps if any(x in f and len(f)>len(x) for f in addn)]
+            if grown: lost.append([g,first,0,len(ps),'still on the page, but its paragraph has new words: '+grown[0][:160]])
     changed.append({'url':u,'updated':v['updated'],'updated_before':o.get('updated',''),'added':added[:40],'added_count':len(added),'removed_count':removed,'boxes_no_longer_on_page':lost,'guides':sorted({b[0] for b in src[u]})})
 rep={'baseline':not old,'pages':len(urls),'read':sum(1 for v in now.values() if v['status']=='200'),'changed':changed,'gone':gone,'unread':unread,'new_pages':new_pages}
 json.dump(rep,open(O+'/report.json','w'),ensure_ascii=False,indent=1)

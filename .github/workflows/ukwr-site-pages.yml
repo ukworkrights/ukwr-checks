@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      EXPECTED_FINGERPRINT: c955b934485b   # 29 Nov 2026: first version
+      EXPECTED_FINGERPRINT: cda24ea38eeb   # 30 Nov 2026: running periods (until/to a later date) skipped
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
