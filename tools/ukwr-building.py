@@ -66,7 +66,8 @@ def git_contents(method, path, data=None):
                             'https://github.com/%s.git' % REPO, d], capture_output=True, text=True, timeout=180)
         if r.returncode: return 0, None
         f = os.path.join(d, rel)
-        head = subprocess.run(['git', '-C', d, 'rev-parse', 'HEAD'], capture_output=True, text=True).stdout.strip()
+        # the API's "sha" for a file is its git blob id, so compare blob ids (a read through the API then a write through git works)
+        head = subprocess.run(['git', '-C', d, 'rev-parse', 'HEAD:' + rel], capture_output=True, text=True).stdout.strip() if os.path.exists(f) else ''
         if method == 'GET':
             if not os.path.exists(f): return 404, None
             return 200, {'content': base64.b64encode(open(f, 'rb').read()).decode(), 'sha': head}
