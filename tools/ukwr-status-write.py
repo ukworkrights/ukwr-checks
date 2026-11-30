@@ -27,6 +27,59 @@ today = now.strftime('%Y-%m-%d')
 rep_path = os.path.join(out, 'report.json')
 rep = json.load(open(rep_path, encoding='utf-8')) if os.path.exists(rep_path) else None
 
+# 30 Nov 2026 (owner's yes, the gap fix): the GOV.UK quick check (hourly) and the page watch (daily) only look at what
+# changed since their last run, so a finding used to vanish at the next run, before the build task had seen it. Now an
+# unfixed finding is CARRIED: it stays in this run's report (marked "carried") until the check's alert issue is closed
+# (dealt with, or closed by the merged preview) or it is 3 days old. The findings mark in ukwr-notify.py stays the same for
+# carried findings, so nobody is woken twice for the same change.
+CARRY = {'govuk-quick': 'GOV.UK quick check', 'page-watch': 'Page watch'}
+def _items(j, r):
+    if j == 'govuk-quick':
+        b = r.get('box_check') or {}
+        return [('changed', x) for x in (b.get('changed') or [])] + [('gone', x) for x in (b.get('gone') or [])]
+    return [('changed', x) for x in (r.get('changed') or []) if x.get('boxes_no_longer_on_page')] + [('gone', x) for x in (r.get('gone') or [])]
+def _key(kind, x):
+    return kind + '|' + str(x.get('url', '')) + '|' + str(x.get('ours', x.get('first', '')))[:80] + '|' + json.dumps(x.get('boxes_no_longer_on_page', ''), ensure_ascii=False)[:80]
+def _alert_open(prefix):
+    tok = os.environ.get('GITHUB_TOKEN', ''); repo = os.environ.get('GITHUB_REPOSITORY', '')
+    if not tok or not repo: return True          # cannot tell: keep (the 3-day limit still applies)
+    try:
+        import urllib.request
+        rq = urllib.request.Request('https://api.github.com/repos/%s/issues?state=open&per_page=50' % repo,
+                                    headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'User-Agent': 'UKWorkRightsChecker'})
+        with urllib.request.urlopen(rq, timeout=20) as f:
+            return any((i.get('title') or '').startswith(prefix) and not i.get('pull_request') for i in json.load(f))
+    except Exception:
+        return True
+carried_n = 0
+if job in CARRY and rep is not None and rc == 0 and not rep.get('baseline'):
+    cp_ = os.path.join(st, job, 'open-findings.json')
+    try: prev = json.load(open(cp_, encoding='utf-8')).get('items', [])
+    except Exception: prev = []
+    cur = {_key(k, x): (k, x) for k, x in _items(job, rep)}
+    keep = []
+    if prev and _alert_open(CARRY[job]):
+        for p in prev:
+            age = (now - datetime.datetime.fromisoformat(p['first_seen'])).total_seconds() / 3600
+            if p['key'] not in cur and age < 72:
+                keep.append(p)
+    if job == 'govuk-quick':
+        if keep and not isinstance(rep.get('box_check'), dict): rep['box_check'] = {'checked': 0, 'ok': 0, 'changed': [], 'gone': [], 'unread': []}
+        for p in keep:
+            rep['box_check'].setdefault(p['kind'], []).append(dict(p['item'], carried=p['first_seen']))
+            rep['changed'].append({'url': p['item'].get('url', ''), 'carried': p['first_seen']})
+    else:
+        for p in keep:
+            rep.setdefault(p['kind'], []).append(dict(p['item'], carried=p['first_seen']))
+    carried_n = len(keep)
+    rep['carried'] = carried_n
+    old_first = {p['key']: p['first_seen'] for p in prev}
+    items = [{'key': k, 'kind': kx, 'item': x, 'first_seen': old_first.get(k, now.isoformat()), 'run_url': run_url} for k, (kx, x) in cur.items()]
+    items += keep
+    os.makedirs(os.path.join(st, job), exist_ok=True)
+    json.dump({'updated': now.isoformat(), 'items': items}, open(cp_, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(rep, open(rep_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
 counts = {}; result = 'ok'; why = ''
 if rep is None or rc != 0:
     result = 'failed'; why = 'script exit code %d, report %s' % (rc, 'missing' if rep is None else 'written')
@@ -146,6 +199,7 @@ elif job == 'quote-check':
     if 'not_on_linked_page' in rep and result != 'check looks broken':
         json.dump({'runs': prev_lists + 1}, open(cp, 'w', encoding='utf-8'))
 
+if job in CARRY and rep is not None: counts['carried'] = carried_n
 row = {'job': job, 'ran_at': now.isoformat(), 'ran_at_london': london, 'result': result, 'why': why,
        'counts': counts, 'run_url': run_url, 'script_fingerprint': fpr,
        'due_again_by': (now + datetime.timedelta(days=due_days + min(1.0, due_days))).isoformat(),   # grace: one cycle, at most a day
