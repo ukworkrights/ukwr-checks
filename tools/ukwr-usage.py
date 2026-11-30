@@ -79,9 +79,39 @@ def measured(js):
     req = j.get('requests')
     return tok, (int(req) if isinstance(req, (int, float)) else None), units
 
+def git_append(path, line, msg):
+    """Fallback for cloud sessions, where the contents API is refused (403): a shallow clone of the status branch, one
+    commit, push (the status saves squash the branch later). Retries when the branch moved on."""
+    import tempfile, shutil
+    url = 'https://github.com/%s.git' % REPO
+    for n in range(3):
+        d = tempfile.mkdtemp(prefix='ukwr-usage-')
+        try:
+            r = subprocess.run(['git', 'clone', '-q', '--depth', '1', '--branch', 'status', '--single-branch', url, d],
+                               capture_output=True, text=True, timeout=180)
+            if r.returncode: return False, 'git clone failed'
+            f = os.path.join(d, path); os.makedirs(os.path.dirname(f), exist_ok=True)
+            old = open(f, encoding='utf-8').read() if os.path.exists(f) else ''
+            if old and not old.endswith('\n'): old += '\n'
+            open(f, 'w', encoding='utf-8').write(old + line)
+            g = ['git', '-C', d, '-c', 'user.name=UKWR', '-c', 'user.email=ukworkrights@gmail.com']
+            subprocess.run(g + ['add', path], check=True, capture_output=True, timeout=30)
+            subprocess.run(g + ['commit', '-q', '-m', msg], check=True, capture_output=True, timeout=30)
+            r = subprocess.run(g + ['push', '-q', 'origin', 'HEAD:status'], capture_output=True, text=True, timeout=180)
+            if r.returncode == 0: return True, 'saved (git)'
+        except Exception as e:
+            if n == 2: return False, 'git save failed (%s)' % type(e).__name__
+        finally:
+            shutil.rmtree(d, ignore_errors=True)
+        time.sleep(3 * (n + 1))
+    return False, 'git push refused 3 times'
+
 def append(path, row, msg):
-    """Add one line to a file on the status branch. Retries when someone else wrote in between."""
+    """Add one line to a file on the status branch. Retries when someone else wrote in between. Falls back to git when the
+    contents API is refused (cloud sessions)."""
     line = json.dumps(row, separators=(',', ':')) + '\n'
+    st, _ = api('GET', '/contents/%s?ref=status' % path)
+    if st in (0, 401, 403): return GIT_APPEND(path, line, msg)
     for n in range(4):
         st, j = api('GET', '/contents/%s?ref=status' % path)
         if st == 200 and j:
@@ -93,9 +123,12 @@ def append(path, row, msg):
         if sha: data['sha'] = sha
         st, _ = api('PUT', '/contents/' + path, data)
         if st in (200, 201): return True, 'saved'
+        if st in (0, 401, 403): return GIT_APPEND(path, line, msg)      # reads allowed, writes refused (cloud)
         if st not in (409, 422): return False, 'not saved (%s)' % st
         time.sleep(2 * (n + 1))
     return False, 'not saved (kept clashing)'
+
+GIT_APPEND = git_append      # tests replace this
 
 def log(o):
     who = (o.get('who') or '').strip()

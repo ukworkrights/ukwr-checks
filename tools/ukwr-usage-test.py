@@ -55,6 +55,14 @@ ok(len(store['usage/usage.jsonl'][0].splitlines()) == 2, 'refused runs wrote not
 ok(U.main(['x', 'reading', '--weekly', '24', '--plan', 'Ultra', '--quiet', 'yes']) == 0, 'reading saved')
 ok(json.loads(store['usage/readings.jsonl'][0])['quiet'] is True, 'quiet flag')
 ok(U.main(['x', 'reading', '--weekly', '140']) == 1, 'percent over 100 refused')
+gitcalls = []
+U.GIT_APPEND = lambda path, line, msg: (gitcalls.append((path, line)) or True, 'saved (git)')
+U.api = lambda *a, **k: (403, None)
+ok(U.main(['x', 'log', '--who', 'UKWR inbox', '--kind', 'task', '--minutes', '2']) == 0 and gitcalls and gitcalls[0][0] == 'usage/usage.jsonl', 'contents API refused (cloud): saved through git')
+ok(json.loads(gitcalls[0][1])['minutes'] == 2.0 and gitcalls[0][1].endswith('\n'), 'git line is one JSON line')
+gitcalls.clear()
+U.api = lambda m, p, d=None: (200, {'content': '', 'sha': 'x'}) if m == 'GET' else (403, None)
+ok(U.main(['x', 'log', '--who', 'UKWR inbox', '--kind', 'task', '--minutes', '3']) == 0 and len(gitcalls) == 1, 'read allowed but write refused: saved through git')
 U.api = lambda *a, **k: (500, None)
 ok(U.main(['x', 'log', '--who', 'UKWR inbox', '--kind', 'task', '--minutes', '2']) == 1, 'GitHub down: exit 1, no loop')
 
