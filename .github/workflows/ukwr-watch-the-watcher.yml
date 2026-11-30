@@ -80,6 +80,15 @@ jobs:
           if not PREFIX:
               print('backup: no ROUTINE secrets, nothing to do'); raise SystemExit(0)
           def ts(x): return datetime.datetime.fromisoformat(x.replace('Z', '+00:00'))
+          # 30 Nov 2026 (owner D3): while a Claude build has a fresh marker on (status/building.json, under 3 hours old), nobody
+          # is woken: that build takes the next free number when it finishes, and this backup looks again in 6 hours.
+          try:
+              bm = json.loads(base64.b64decode(gh('/contents/status/building.json?ref=status')['content']))
+              if (now - ts(bm['started'])).total_seconds() < 3 * 3600:
+                  print('backup: a build is running (%s by %s, started %s), nobody woken' % (bm.get('build'), bm.get('by'), bm.get('started'))); raise SystemExit(0)
+              print('backup: build marker is stale (%s by %s), going on' % (bm.get('build'), bm.get('by')))
+          except SystemExit: raise
+          except Exception: pass   # no marker
           try:
               f = gh('/contents/status/backup-wake.json?ref=status'); sha = f['sha']; seen = json.loads(base64.b64decode(f['content']))
           except Exception:
