@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      EXPECTED_FINGERPRINT: 75502aef859f   # 29 Nov 2026: honest checker name
+      EXPECTED_FINGERPRINT: 72446c73c59d   # 30 Nov 2026: v4 whole boxes (was 75502aef859f, 29 Nov honest checker name)
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       UKWR_WAKE_TOKEN: ${{ secrets.UKWR_WAKE_TOKEN }}

@@ -41,6 +41,8 @@ jobs:
         run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - name: Page watch, list of sources only
         run: python3 tools/ukwr-page-watch.py live /tmp/pw --list | tail -n 2
+      - name: Page watch whole-box test on 15 source pages (v4, 30 Nov 2026)
+        run: python3 tools/ukwr-page-watch.py /tmp/pw/pages /tmp/pwb --boxtest=15 | tail -n 1
       - name: Quote check on 25 source pages
         run: |
           python3 tools/ukwr-guidance-quote-check.py /tmp/pw/pages /tmp/qc 25 | tail -n 1
