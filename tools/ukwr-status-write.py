@@ -93,7 +93,7 @@ if job in WAIT_JOBS and rep is not None and rc == 0 and not rep.get('baseline'):
     wp = os.path.join(st, 'waiting', 'waiting.json')
     try: wl = json.load(open(wp, encoding='utf-8')).get('items', [])
     except Exception: wl = []
-    cutoff = (now - datetime.timedelta(days=30)).isoformat()
+    cutoff = (now - datetime.timedelta(days=90)).isoformat()   # 90 days: a long absence must not drop a waiting change
     wl = [e for e in wl if str(e.get('added', '')) >= cutoff]
     import re as _re
     def _n(t): return _re.sub(r'\s+', ' ', _re.sub(r'[\u2018\u2019\u201c\u201d"\']', '', str(t or ''))).strip().lower()
