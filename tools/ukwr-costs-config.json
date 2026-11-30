@@ -1,0 +1,18 @@
+{
+  "_about": "UKWR running cost bars (30 Nov 2026). Monthly bills in GBP and the settings tools/ukwr-usage-bars.py uses. Change a bill here (one line) when it changes. The Claude plan is shared with the owner's other projects, so the bars count only the share of it that site upkeep uses (once readings let us measure that share).",
+  "start": "2026-12-01T00:00:00Z",
+  "tz": "Europe/London",
+  "weeklyReset": {"weekday": "Sunday", "time": "07:59"},
+  "claudePlans": [
+    {"name": "Ultra", "gbpPerMonth": 180, "from": "2026-11-01", "until": "2026-12-17"},
+    {"name": "Max", "gbpPerMonth": 90, "from": "2026-12-18"}
+  ],
+  "bills": [
+    {"name": "Netlify", "gbpPerMonth": 15, "kind": "estimate", "note": "$20 a month (Pro)"},
+    {"name": "Domains (123-reg)", "gbpPerMonth": 2.81, "kind": "given", "note": "3 domains, yearly bills spread per month"},
+    {"name": "Cloudflare", "gbpPerMonth": 0, "kind": "given"},
+    {"name": "GitHub", "gbpPerMonth": 0, "kind": "given", "note": "public checks repo: free minutes"}
+  ],
+  "netlifyCreditsPerDeploy": 15,
+  "deployWho": "after publish"
+}

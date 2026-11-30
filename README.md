@@ -17,3 +17,4 @@ issue is opened when something changed. Nothing in this repository can edit, bui
 
 Every script names itself honestly: `UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)`. It reads public pages only, slowly, and stops when a site asks it to slow down.
 - Build marker (30 Nov 2026): `tools/ukwr-building.py` keeps `status/building.json` on the status branch while a Claude build runs, so a second build never starts on top of it. The backup wake skips while it is on.
+- Running cost bars (30 Nov 2026): every Claude upkeep run adds one line to `usage/usage.jsonl` on the status branch (`tools/ukwr-usage.py log`, with the run's measured usage). Every hour `tools/ukwr-usage-bars.py` turns them into hourly, daily, weekly and monthly bars (`usage/bars.json`) for the admin app, with the bills in `tools/ukwr-costs-config.json`. Upkeep only, from 1 Dec 2026.

@@ -1,0 +1,31 @@
+# UKWR running cost bars (30 Nov 2026, owner's answers D1-D4). Every hour: turns the running cost log (usage/usage.jsonl on
+# the status branch, one line per Claude upkeep run) into hourly, daily, weekly and monthly bars for the admin app
+# (usage/bars.json). Free: public repo, no Claude, no other site. Writes only usage/bars.json and usage/gh-hours.json.
+name: UKWR running cost bars
+
+on:
+  schedule:
+    - cron: '23 * * * *'   # every hour at :23
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ukwr-usage-bars
+  cancel-in-progress: false
+
+jobs:
+  bars:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st
+      - name: Make the bars and save them
+        run: python3 tools/ukwr-usage-bars.py /tmp/st /tmp/bars --save

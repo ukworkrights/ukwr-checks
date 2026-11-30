@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""UKWR running cost log (30 Nov 2026, owner's answers D1-D4 in UKWR-DECISIONS-MADE-running-cost-bars-30Nov2026.txt).
+Every piece of site upkeep that uses Claude writes one line here when it finishes, so the admin app can show what running
+the site costs as hourly, daily, weekly and monthly bars (tools/ukwr-usage-bars.py makes the bars, free, every hour).
+
+Upkeep only (D2): every UKWR scheduled task and auto task, plus chats doing upkeep (a fix, a law change, checking a
+preview). Never new features or set-up work. The record starts 1 Dec 2026 (D4); the bars leave out anything earlier.
+
+  python3 tools/ukwr-usage.py log --who WHO --kind task|chat [--what TEXT] [--build vNNN] [--json USAGE_JSON]
+                                  [--minutes M] [--started ISO]
+        WHO = the task's name as the scheduled task list shows it ("UKWR inbox ...", "UKWR build from GitHub finding (API)"),
+        or "chat" for an upkeep chat. --json = the measured usage the explain-usage skill gives the session, as it comes:
+        {"requests":N,"tokens":{"input":N,"cacheWrite":N,"cacheRead":N,"output":N},...}. No skill offered? Give --minutes
+        (how long the run took) and the bars estimate its usage from measured runs.
+        Exit 0 = saved. Exit 1 = not saved (the line is printed: carry on, never retry in a loop).
+  python3 tools/ukwr-usage.py reading --weekly P [--five-hour P] [--plan NAME] [--quiet yes] [--at ISO] [--note TEXT]
+        A Settings, Usage screenshot (the % bars). Two readings marked --quiet yes either side of a spell where only logged
+        runs used Claude let the bars turn usage units into "% of your weekly limit" (and 5-hour on Max).
+  python3 tools/ukwr-usage.py units --json USAGE_JSON
+        Print the usage units for a measured run (no saving).
+
+Usage units weigh the token counts the way usage is charged: input 1x, cache writes 2x, cache reads 0.1x, output 5x.
+Writes usage/usage.jsonl and usage/readings.jsonl on the "status" branch of this public repo (one line added per call).
+Needs GH_TOKEN or GITHUB_TOKEN (push access to this repo), or a logged-in gh. Never touches main."""
+import sys, os, json, base64, datetime, subprocess, time, re, urllib.request, urllib.error
+
+REPO = 'ukworkrights/ukwr-checks'
+LOG = 'usage/usage.jsonl'
+READINGS = 'usage/readings.jsonl'
+KINDS = ('task', 'chat')
+WEIGHTS = {'input': 1.0, 'cacheWrite': 2.0, 'cacheRead': 0.1, 'output': 5.0}
+
+def token():
+    t = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
+    if t: return t
+    try: return subprocess.run(['gh', 'auth', 'token'], capture_output=True, text=True, timeout=20).stdout.strip()
+    except Exception: return ''
+
+def api(method, path, data=None):
+    """GitHub REST call. Returns (status, json or None). Tests replace this function."""
+    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (REPO, path), method=method,
+        data=json.dumps(data).encode() if data is not None else None,
+        headers={'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json',
+                 'User-Agent': 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'})
+    try:
+        with urllib.request.urlopen(rq, timeout=30) as r:
+            body = r.read()
+            return r.status, (json.loads(body) if body else None)
+    except urllib.error.HTTPError as e:
+        try: return e.code, json.loads(e.read() or b'null')
+        except Exception: return e.code, None
+    except Exception:
+        return 0, None
+
+def now(): return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+def iso(d): return d.isoformat().replace('+00:00', 'Z')
+def parse(s): return datetime.datetime.fromisoformat(str(s).replace('Z', '+00:00'))
+
+def opts(argv):
+    o = {}; i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a.startswith('--') and i + 1 < len(argv): o[a[2:]] = argv[i + 1]; i += 2
+        else: raise SystemExit('unknown argument: ' + a)
+    return o
+
+def measured(js):
+    """Usage JSON from the explain-usage skill -> (tokens dict, requests, units). Raises ValueError if it is not that."""
+    j = json.loads(js) if isinstance(js, str) else js
+    t = j.get('tokens') if isinstance(j, dict) else None
+    if not isinstance(t, dict): raise ValueError('no "tokens" in the usage JSON')
+    tok = {}
+    for k in WEIGHTS:
+        v = t.get(k, 0)
+        if not isinstance(v, (int, float)) or v < 0: raise ValueError('bad token count for ' + k)
+        tok[k] = int(v)
+    if not any(tok.values()): raise ValueError('all token counts are 0')
+    units = round(sum(tok[k] * w for k, w in WEIGHTS.items()))
+    req = j.get('requests')
+    return tok, (int(req) if isinstance(req, (int, float)) else None), units
+
+def append(path, row, msg):
+    """Add one line to a file on the status branch. Retries when someone else wrote in between."""
+    line = json.dumps(row, separators=(',', ':')) + '\n'
+    for n in range(4):
+        st, j = api('GET', '/contents/%s?ref=status' % path)
+        if st == 200 and j:
+            old, sha = base64.b64decode(j['content']).decode('utf-8'), j['sha']
+            if old and not old.endswith('\n'): old += '\n'
+        elif st == 404: old, sha = '', None
+        else: return False, 'could not read %s (%s)' % (path, st)
+        data = {'message': msg, 'branch': 'status', 'content': base64.b64encode((old + line).encode()).decode()}
+        if sha: data['sha'] = sha
+        st, _ = api('PUT', '/contents/' + path, data)
+        if st in (200, 201): return True, 'saved'
+        if st not in (409, 422): return False, 'not saved (%s)' % st
+        time.sleep(2 * (n + 1))
+    return False, 'not saved (kept clashing)'
+
+def log(o):
+    who = (o.get('who') or '').strip()
+    kind = o.get('kind', '')
+    if not who or kind not in KINDS:
+        print('log needs --who WHO and --kind task or chat'); return 1
+    row = {'at': iso(now()), 'who': who[:80], 'kind': kind}
+    if o.get('what'): row['what'] = o['what'][:120]
+    if o.get('build'):
+        if not re.fullmatch(r'v\d{3,4}', o['build']): print('--build must look like v811'); return 1
+        row['build'] = o['build']
+    if o.get('started'):
+        try: row['started'] = iso(parse(o['started']))
+        except ValueError: print('--started must be a date and time like 2026-12-01T07:24:00Z'); return 1
+    if o.get('json'):
+        try: tok, req, units = measured(o['json'])
+        except (ValueError, json.JSONDecodeError) as e: print('usage JSON not understood:', e); return 1
+        row.update({'measured': True, 'tokens': tok, 'units': units})
+        if req is not None: row['requests'] = req
+    if o.get('minutes'):
+        try: m = float(o['minutes'])
+        except ValueError: print('--minutes must be a number'); return 1
+        if not 0 <= m <= 24 * 60: print('--minutes out of range'); return 1
+        row['minutes'] = round(m, 1)
+    elif row.get('started'):
+        row['minutes'] = round((parse(row['at']) - parse(row['started'])).total_seconds() / 60, 1)
+    if 'units' not in row:
+        if 'minutes' not in row: print('log needs --json (measured usage) or --minutes'); return 1
+        row['measured'] = False
+    ok, why = append(LOG, row, 'usage: %s' % row['who'])
+    print(('logged: ' if ok else 'NOT LOGGED (%s): ' % why) + json.dumps(row, separators=(',', ':')))
+    return 0 if ok else 1
+
+def reading(o):
+    row = {'at': iso(now())}
+    if o.get('at'):
+        try: row['at'] = iso(parse(o['at']))
+        except ValueError: print('--at must be a date and time'); return 1
+    try:
+        row['weekly'] = float(o['weekly'])
+        if o.get('five-hour'): row['fiveHour'] = float(o['five-hour'])
+    except (KeyError, ValueError): print('reading needs --weekly P (a number)'); return 1
+    if not 0 <= row['weekly'] <= 100 or not 0 <= row.get('fiveHour', 0) <= 100: print('percent out of range'); return 1
+    if o.get('plan'): row['plan'] = o['plan'][:20]
+    row['quiet'] = (o.get('quiet', 'no').lower() in ('yes', 'y', 'true', '1'))
+    if o.get('note'): row['note'] = o['note'][:160]
+    ok, why = append(READINGS, row, 'usage reading %s%%' % row['weekly'])
+    print(('saved: ' if ok else 'NOT SAVED (%s): ' % why) + json.dumps(row, separators=(',', ':')))
+    return 0 if ok else 1
+
+def units(o):
+    try: tok, req, u = measured(o.get('json', ''))
+    except (ValueError, json.JSONDecodeError) as e: print('usage JSON not understood:', e); return 1
+    print(u); return 0
+
+def main(argv):
+    if len(argv) < 2 or argv[1] not in ('log', 'reading', 'units'): print(__doc__); return 1
+    return {'log': log, 'reading': reading, 'units': units}[argv[1]](opts(argv[2:]))
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv))
