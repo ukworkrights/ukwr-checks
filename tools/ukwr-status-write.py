@@ -80,19 +80,92 @@ if job in CARRY and rep is not None and rc == 0 and not rep.get('baseline'):
     json.dump({'updated': now.isoformat(), 'items': items}, open(cp_, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     json.dump(rep, open(rep_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
+# 30 Nov 2026 (owner's yes): the WAITING LIST. Claude tasks add every change they have built into the waiting preview to
+# waiting/waiting.json on this branch (ukwr-auto-publish 3c). Until the owner merges it, the live site still has the old words,
+# so these checks would keep finding the same change. A finding on that list is moved to rep['waiting'] (shown as "built,
+# waiting for you to publish"): it is not a finding, wakes nobody and opens no issue. Entries the owner turned down (closed
+# the preview without merging) are moved to rep['turned_down'] the same way. EXCEPT: when the GOV.UK quick check or the page
+# watch sees the page change AGAIN after the change was built (a fresh, not carried, finding), it stays a finding, so the
+# waiting preview gets the newest words. Entries older than 30 days are dropped.
+WAIT_JOBS = ('govuk-quick', 'quote-check', 'page-watch')
+waiting_n = 0; turned_n = 0; waiting_builds = []
+if job in WAIT_JOBS and rep is not None and rc == 0 and not rep.get('baseline'):
+    wp = os.path.join(st, 'waiting', 'waiting.json')
+    try: wl = json.load(open(wp, encoding='utf-8')).get('items', [])
+    except Exception: wl = []
+    cutoff = (now - datetime.timedelta(days=30)).isoformat()
+    wl = [e for e in wl if str(e.get('added', '')) >= cutoff]
+    import re as _re
+    def _n(t): return _re.sub(r'\s+', ' ', _re.sub(r'[\u2018\u2019\u201c\u201d"\']', '', str(t or ''))).strip().lower()
+    def _u(u): return str(u or '').split('#')[0].rstrip('/').lower()
+    def _same_start(a, b):
+        a, b = _n(a), _n(b); L = min(40, len(a), len(b))
+        return L >= 15 and a[:L] == b[:L]
+    def _box_match(url, guide, first):
+        for e in wl:
+            if _u(e.get('url')) == _u(url) and (not e.get('guide') or e.get('guide') == guide) and \
+               e.get('first') and _same_start(first, e.get('first')):
+                return e
+        return None
+    def _gone_match(url):
+        return next((e for e in wl if _u(e.get('url')) == _u(url) and e.get('kind') in ('gone', 'link')), None)
+    def _which(x, kind):
+        if job == 'page-watch' and kind == 'changed':
+            hits = [_box_match(x.get('url'), lb[0], lb[1]) for lb in x.get('boxes_no_longer_on_page') or []]
+            return hits[0] if hits and all(hits) else None
+        if kind == 'gone':
+            return _gone_match(x.get('url'))
+        return _box_match(x.get('url'), x.get('guide'), x.get('first'))
+    def _split(lst, kind):
+        keep_, moved = [], []
+        for x in lst or []:
+            e = _which(x, kind)
+            fresh_again = job in ('govuk-quick', 'page-watch') and not x.get('carried')
+            if e and not fresh_again:
+                moved.append(dict(x, waiting_pr=e.get('pr'), waiting_build=e.get('build'), waiting_status=e.get('status', 'waiting')))
+            else:
+                if e: x = dict(x, changed_again_since_built=e.get('build'))
+                keep_.append(x)
+        return keep_, moved
+    moved_all = []
+    if job == 'govuk-quick':
+        bc_ = rep.get('box_check') or {}
+        if isinstance(bc_, dict) and not bc_.get('error'):
+            for k in ('changed', 'gone'):
+                bc_[k], mv = _split(bc_.get(k), k); moved_all += mv
+    elif job == 'quote-check':
+        for k in ('changed', 'gone'):
+            rep[k], mv = _split(rep.get(k), k); moved_all += mv
+    else:
+        lost = [x for x in rep.get('changed') or [] if x.get('boxes_no_longer_on_page')]
+        other = [x for x in rep.get('changed') or [] if not x.get('boxes_no_longer_on_page')]
+        lost, mv = _split(lost, 'changed'); moved_all += mv
+        for x in mv: x['boxes_no_longer_on_page_waiting'] = x.pop('boxes_no_longer_on_page')
+        rep['changed'] = lost + other + mv
+        rep['gone'], mv = _split(rep.get('gone'), 'gone'); moved_all += mv
+    rep['waiting'] = [x for x in moved_all if x.get('waiting_status') != 'turned-down']
+    rep['turned_down'] = [x for x in moved_all if x.get('waiting_status') == 'turned-down']
+    waiting_n = len(rep['waiting']); turned_n = len(rep['turned_down'])
+    waiting_builds = sorted({str(x.get('waiting_build')) for x in rep['waiting'] if x.get('waiting_build')})
+    if job == 'govuk-quick' and not ((rep.get('box_check') or {}).get('changed') or (rep.get('box_check') or {}).get('gone')) and moved_all:
+        rep['changed'] = [c for c in rep.get('changed') or [] if not c.get('carried')]   # nothing left to report for carried pages
+    os.makedirs(os.path.dirname(wp), exist_ok=True)
+    json.dump({'updated': now.isoformat(), 'items': wl}, open(wp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(rep, open(rep_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
 counts = {}; result = 'ok'; why = ''
 if rep is None or rc != 0:
     result = 'failed'; why = 'script exit code %d, report %s' % (rc, 'missing' if rep is None else 'written')
 elif job == 'page-watch':
     counts = {'pages': rep['pages'], 'read': rep['read'], 'changed': len(rep['changed']),
-              'with_lost_boxes': sum(1 for c in rep['changed'] if c['boxes_no_longer_on_page']),
+              'with_lost_boxes': sum(1 for c in rep['changed'] if c.get('boxes_no_longer_on_page')),
               'gone': len(rep['gone']), 'unread': len(rep['unread']), 'new_pages': len(rep['new_pages']),
               'baseline': rep['baseline']}
     if rep['read'] < 3500 or len(rep['changed']) > 400:
         result = 'check looks broken'; why = 'read under 3,500 or more than 400 changed (same floor as the Claude task)'
     elif rep['baseline']:
         result = 'baseline'
-    elif any(c['boxes_no_longer_on_page'] for c in rep['changed']) or rep['gone']:
+    elif any(c.get('boxes_no_longer_on_page') for c in rep['changed']) or rep['gone']:
         # 28 Nov 2026 (owner: only trigger work when a page has really changed for us): a finding only when one of OUR quoted
         # boxes is no longer on its page, or a page has gone. Other edits (dates, menus, new paragraphs) stay in the report
         # for Claude's weekly look and the side-by-side, without a buzz.
@@ -200,6 +273,10 @@ elif job == 'quote-check':
         json.dump({'runs': prev_lists + 1}, open(cp, 'w', encoding='utf-8'))
 
 if job in CARRY and rep is not None: counts['carried'] = carried_n
+if job in WAIT_JOBS and rep is not None:
+    counts['waiting'] = waiting_n; counts['turned_down'] = turned_n
+    if waiting_n and result in ('ok',):
+        why = (why + ' ' if why else '') + '%d built, waiting for you to publish (%s).' % (waiting_n, ', '.join(waiting_builds) or 'preview')
 row = {'job': job, 'ran_at': now.isoformat(), 'ran_at_london': london, 'result': result, 'why': why,
        'counts': counts, 'run_url': run_url, 'script_fingerprint': fpr,
        'due_again_by': (now + datetime.timedelta(days=due_days + min(1.0, due_days))).isoformat(),   # grace: one cycle, at most a day
