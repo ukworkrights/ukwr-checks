@@ -22,6 +22,9 @@ def remote():
     if os.environ.get('UKWR_WAITING_REMOTE'): return os.environ['UKWR_WAITING_REMOTE']   # tests only
     tok = os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
     return 'https://x-access-token:%s@github.com/%s.git' % (tok, REPO) if tok else 'https://github.com/%s.git' % REPO
+def _pr(e):
+    try: return int(str(e.get('pr') or 0).lstrip('#'))
+    except ValueError: return 0
 def git(*a, cwd=None):
     return subprocess.run(['git', *a], cwd=cwd, capture_output=True, text=True)
 
@@ -34,6 +37,8 @@ def main():
     if cmd == 'add':
         new = json.load(open(sys.argv[2], encoding='utf-8'))
         for e in new:
+            try: e['pr'] = int(str(e.get('pr', '')).lstrip('#').strip())
+            except ValueError: e['pr'] = 0
             if not e.get('url') or e.get('kind') not in ('changed', 'gone', 'link') or not e.get('pr'):
                 print('STOP: each item needs url, kind (changed/gone/link) and pr:', json.dumps(e)[:200]); return 1
             if e['kind'] == 'changed' and len((e.get('first') or '').strip()) < 15:
@@ -41,7 +46,7 @@ def main():
             e.update(added=e.get('added') or now, status='waiting')
     pr = None
     if cmd in ('live', 'turned-down'):
-        pr = int(sys.argv[2])
+        pr = int(str(sys.argv[2]).lstrip('#'))
     for attempt in (1, 2, 3):
         d = tempfile.mkdtemp()
         r = git('clone', '-q', '--depth', '1', '--branch', 'status', '--single-branch', remote(), d)
@@ -63,12 +68,12 @@ def main():
                 else: items.append(e)
             msg = 'waiting list: %d added (PR %s)' % (len(new), ','.join(sorted({str(e['pr']) for e in new})))
         elif cmd == 'live':
-            items = [e for e in items if int(e.get('pr') or 0) != pr]
+            items = [e for e in items if _pr(e) != pr]
             msg = 'waiting list: %d removed, PR %d is live' % (before - len(items), pr)
         else:
             n = 0
             for e in items:
-                if int(e.get('pr') or 0) == pr: e['status'] = 'turned-down'; e['turned_down_at'] = now; n += 1
+                if _pr(e) == pr: e['status'] = 'turned-down'; e['turned_down_at'] = now; n += 1
             msg = 'waiting list: %d marked turned down (PR %d closed without merging)' % (n, pr)
         os.makedirs(os.path.dirname(wp), exist_ok=True)
         json.dump({'updated': now, 'items': items}, open(wp, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

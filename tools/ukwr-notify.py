@@ -99,7 +99,8 @@ elif job == 'page-watch':
 else:
     lst = (r.get('new') or r.get('broken') or r.get('pagesBad') or r.get('issues') or [])
 if isinstance(lst, list) and lst and isinstance(lst[0], dict):
-    sig_src = sorted(str(x.get('url', x.get('page', ''))) + str(x.get('ours', x.get('key', x.get('detail', ''))))[:60] for x in lst)
+    sig_src = sorted(str(x.get('url', x.get('page', ''))) + str(x.get('ours', x.get('key', x.get('detail', ''))))[:60]
+                     + ('|again:' + str(x['changed_again_since_built']) if x.get('changed_again_since_built') else '') for x in lst)   # 30 Nov 2026: a page that changed again after its fix was built is a NEW mark, so Claude is woken
 else:
     sig_src = [row.get('result', ''), row.get('why', ''), json.dumps(c, sort_keys=True)]
 sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()[:10]

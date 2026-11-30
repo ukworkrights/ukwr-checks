@@ -82,7 +82,7 @@ jobs:
               iss = next((i for i in issues if (i.get('title') or '').startswith(pre)), None)
               if not iss: continue
               texts = [(iss['created_at'], iss.get('body') or '')] + [(c['created_at'], c.get('body') or '') for c in gh('/issues/%d/comments?per_page=100' % iss['number'])]
-              marks = [(t, m) for t, b in texts for m in re.findall(r'Findings mark: ([0-9a-f]{10})', b) if not b.startswith('Claude looked')]
+              marks = [(t, m) for t, b in texts for m in re.findall(r'Findings mark: ([0-9a-f]{10})', b) if not b.startswith('Claude looked') and 'have not been read for 14 days' not in b and 'have not been checked since' not in b]
               if not marks: continue
               at, mark = marks[-1]
               hours = (now - ts(at)).total_seconds() / 3600
