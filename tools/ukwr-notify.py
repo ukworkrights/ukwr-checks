@@ -129,13 +129,19 @@ try:
 except Exception as e:
     print('notify: could not open the issue', e)
 
-# 28 Nov 2026 (owner's yes, step 4): wake the Claude task "UKWR build from GitHub finding" so it verifies the finding and
-# opens a preview pull request (it never merges). Needs the repo secret UKWR_WAKE_TOKEN, which the owner made himself.
-# One try only: the endpoint has no idempotency key, so a retry could start two sessions.
-tok = os.environ.get('UKWR_WAKE_TOKEN', '').strip()
+# 28 Nov 2026 (owner's yes, step 4): wake the Claude task that verifies the finding and opens a preview pull request (it never
+# merges). 30 Nov 2026: the Chat task "UKWR build from GitHub finding" cannot take an API trigger, so the owner made a Claude
+# Code task "UKWR build from GitHub finding (API)" with one, and put its link and token in the repo secrets ROUTINE_FIRE_URL and
+# ROUTINE_FIRE_TOKEN himself. Only NEW findings get here (same findings mark as the open issue stops above), so one change
+# wakes Claude once. One try only: the endpoint has no idempotency key, so a retry could start two sessions.
+tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
+fire_url = os.environ.get('ROUTINE_FIRE_URL', '').strip()
+if not fire_url.startswith('https://api.anthropic.com/v1/claude_code/routines/'):
+    tok = ''
 if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
-    wake = urllib.request.Request('https://api.anthropic.com/v1/claude_code/routines/trig_01GdcTTVAA1e3iDnXAkK9hfW/fire', method='POST',
-        data=json.dumps({'text': '%s found something: %s. Run: %s' % (PREFIX, title, row.get('run_url', ''))}).encode(),
+    wake = urllib.request.Request(fire_url, method='POST',
+        data=json.dumps({'text': '%s found something: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
+            PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig)}).encode(),
         headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
     try:
         with urllib.request.urlopen(wake, timeout=30) as r:
@@ -143,4 +149,23 @@ if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('resu
     except Exception as e:
         print('notify: could not wake Claude', str(e)[:120])
 elif job in ('page-watch', 'govuk-quick', 'quote-check'):
-    print('notify: no UKWR_WAKE_TOKEN secret yet, Claude not woken')
+    print('notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken')
+
+# 30 Nov 2026 (owner's yes): the law box check and the site pages check wake their own Claude Code task "UKWR site and law
+# findings (API)" (secrets ROUTINE_C_URL, ROUTINE_C_TOKEN). It fixes dead links as a preview and puts every decision in one
+# wording file issue; it never builds a law box change. Same rules: new findings only, one try.
+tok_c = os.environ.get('ROUTINE_C_TOKEN', '').strip()
+url_c = os.environ.get('ROUTINE_C_URL', '').strip()
+if job in ('law-box-check', 'site-pages'):
+    if tok_c and url_c.startswith('https://api.anthropic.com/v1/claude_code/routines/') and row.get('result') == 'findings' and not c.get('baseline'):
+        wake_c = urllib.request.Request(url_c, method='POST',
+            data=json.dumps({'text': '%s found something new: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
+                PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig)}).encode(),
+            headers={'Authorization': 'Bearer ' + tok_c, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
+        try:
+            with urllib.request.urlopen(wake_c, timeout=30) as r:
+                print('notify: site and law task woken', json.load(r).get('claude_code_session_url', ''))
+        except Exception as e:
+            print('notify: could not wake the site and law task', str(e)[:120])
+    else:
+        print('notify: site and law task not woken (no secrets, baseline run or no findings)')
