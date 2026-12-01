@@ -10,7 +10,10 @@ On every sitemap page:
 On every guide:
   box_no_source  a quote box with no linked source line
   no_licence     no licence line;   no_disclaimer   no disclaimer
-  future_passed  a quote that still says "will ... on <date>" when the date has passed
+  future_passed  a quote that still says "will ... on <date>" when the date has passed (2 Dec 2026: not when the same sentence
+                 says "made before <date>" first; that is a standing rule about which rules apply)
+  junk_title     a box title that is a page button or menu label ("Share this page", "Sign in", "Downloads", "Part of" ...),
+                 picked up from the official page instead of a heading (2 Dec 2026, owner: fix these and stop them coming back)
   no_adviser_line  a heading about immigration, visas or asylum and no "Find an immigration adviser" line
   differ_order   an "Official sources differ" block (marked <div class="q-sources-differ">) not in the order law, dated newest first, undated
   nation_mix     (count only, never an alert) an all-UK guide with boxes from two nations' bodies under one heading
@@ -19,6 +22,9 @@ Once (live only):
   robots         robots.txt names a page (a Disallow line ending .html): it tells anyone reading it where the page is
   redirects      a sitemap address or an internal link that answers 301, 302 or 308 instead of 200
   help_dead      a link in a note line that answers 404 or 410 on this run AND the run before
+Reviewed findings (2 Dec 2026, owner): tools/ukwr-site-pages-ok.json lists findings that were looked at and need no change
+(the official page still has those exact words). They are left out of "open" and "new" and listed under "reviewed". The key
+holds the flagged words, so if the box's words change, it is a new finding again.
 A finding is NEW the first day it is seen; the run only counts as "findings" when there is a new one.
 Writes OUT_DIR/report.json and OUT_DIR/state.json (kept on the status branch as site-pages/state.json)."""
 import sys, os, re, json, html, glob, time, datetime, subprocess, urllib.parse, concurrent.futures as cf
@@ -73,6 +79,11 @@ def body_nation(label):
     return ''
 def dkey(b):
     k = b.get('kind'); return (0, '') if k == 'law' else ((1, b.get('date', '')) if k == 'dated' else (2, ''))
+# 2 Dec 2026: page buttons and menu labels that are never a heading for the words under them
+JUNK = re.compile(r'(?i)^(share this page|share|print this page|print|sign in|sign out|log in|downloads?|part of|more in this topic|in this section|on this page|contents|skip to main content|back to top|menu|search|cookies|related content|related links|explore the topic|is this page useful\??|was this page useful\??|report a problem with this page|help us improve gov\.uk|follow us|subscribe|print entire guide|open all|close all|show all sections|hide all sections)$')
+OK = {}
+try: OK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ukwr-site-pages-ok.json'), encoding='utf-8')).get('reviewed', {})
+except Exception: pass
 nation_mix = 0; differ_blocks = 0; help_links = {}; internal = {}
 for u, s in pages.items():
     name = u.rsplit('/', 1)[1]
@@ -106,7 +117,13 @@ for u, s in pages.items():
             e = re.match(r'(?i)\s*(?:until|to|and ending on|ending on)\s+(?:(?:midnight|noon|\d{1,2}(?:[.:]\d{2})?\s*[ap]\.?m\.?)\s+on\s+)?(\d{1,2})(?:st|nd|rd|th)? (%s) (20\d\d)' % '|'.join(MON), t[m.end():])
             try: running = bool(e) and datetime.date(int(e.group(3)), MON.index(e.group(2).lower()) + 1, int(e.group(1))) >= today
             except ValueError: running = False
-            if d < today and not running and not re.search(r'(?i)\b(before|until|up to|prior to|not be affected)\b', m.group(0)): add('future_passed', u, m.group(0))
+            # 2 Dec 2026: "... made before 8 April 2026 will be decided in accordance with the rules in force from 7 April 2026" is a
+            # standing rule about which rules apply, not an event still to come: skip when the same sentence says "before" first
+            lead = re.split(r'[.;:!?]\s', t[:m.start()])[-1]
+            if d < today and not running and not re.search(r'(?i)\b(before|until|up to|prior to|not be affected)\b', m.group(0)) and not re.search(r'(?i)\bbefore\b', lead): add('future_passed', u, m.group(0))
+    for tt in re.findall(r'<p class="q-title">(.*?)</p>', s, re.S):
+        tt = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', tt)).split())
+        if JUNK.match(tt): add('junk_title', u, 'box title "%s" is a page button or menu label, not a heading' % tt)
     heads = [html.unescape(re.sub('<[^>]+>', '', h)) for h in re.findall(r'(?s)<h2[^>]*>(.*?)</h2>', s)]
     if any(re.search(r'(?i)immigration|\bvisas?\b|asylum|leave to remain|recourse to public funds', h) for h in heads) and not re.search(r'(?i)find an immigration advis|regulated immigration advi', s):
         add('no_adviser_line', u, 'a heading covers immigration and the guide has no immigration adviser line')
@@ -158,6 +175,8 @@ if SRC == 'live':
             elif c not in ('200', '206'): unread += 1
 
 found = list({f_['key']: f_ for f_ in found}.values())   # one finding per key (two boxes with the same words and link count once)
+reviewed = [dict(f_, reviewed=OK[f_['key']]) for f_ in found if f_['key'] in OK]
+found = [f_ for f_ in found if f_['key'] not in OK]
 seen = state.get('open', {}); keep = {}; new = []
 for f_ in found:
     f_['first_seen'] = seen.get(f_['key'], today.isoformat()); keep[f_['key']] = f_['first_seen']
@@ -168,6 +187,7 @@ for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
 rep = {'at': now.isoformat(), 'pages': len(pages), 'guides': sum(1 for u in pages if u.rsplit('/', 1)[1].startswith('guide-')), 'kinds': kinds,
        'nation_mix_sections': nation_mix, 'differ_blocks_marked': differ_blocks, 'help_links': len(help_links), 'help_unread': unread,
        'help_dead_once': len(dead_now), 'internal_links': len(internal), 'redirects': redirects,
-       'open': len(keep), 'new_count': len(new), 'new': new[:300], 'found': found[:1500], 'baseline': not state}
+       'open': len(keep), 'new_count': len(new), 'new': new[:300], 'found': found[:1500], 'baseline': not state,
+       'reviewed_count': len(reviewed), 'reviewed': reviewed[:300]}
 json.dump(rep, open(O + '/report.json', 'w'), ensure_ascii=False, indent=1)
-print('site pages: pages', len(pages), 'new', len(new), 'open', len(keep), kinds, 'nation mix sections', nation_mix, 'help links', len(help_links), 'not read', unread, 'dead once', len(dead_now))
+print('site pages: pages', len(pages), 'new', len(new), 'open', len(keep), 'reviewed', len(reviewed), kinds, 'nation mix sections', nation_mix, 'help links', len(help_links), 'not read', unread, 'dead once', len(dead_now))
