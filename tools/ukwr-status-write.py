@@ -5,7 +5,7 @@ Never touches main. Never publishes anything. Prints one line.
 
 Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
 
-JOB          page-watch | quote-check | govuk-quick | coming-up | site-up | site-links | site-seo | law-box-check | site-pages
+JOB          page-watch | quote-check | govuk-quick | coming-up | site-up | site-links | site-seo | law-box-check | site-pages | whole-passage
 OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
 STATUS_DIR   a checkout of the status branch
 EXIT_CODE    the check script's exit code
@@ -227,6 +227,28 @@ elif job == 'site-pages':
     if rep['pages'] < 100: result = 'check looks broken'; why = 'fewer than 100 pages read'
     elif rep['baseline']: result = 'baseline'
     elif rep['new_count']: result = 'findings'
+elif job == 'whole-passage':
+    # 1 Dec 2026 (owner's yes): weekly scan of every guide box for official words left out. NEW = a finding whose key was not
+    # in last week's report. Long lists (owner's exception) are counted but never new. First run on the status branch = baseline.
+    prev_p = os.path.join(st, 'whole-passage', 'report-latest.json')
+    baseline = not os.path.exists(prev_p)
+    prev = {}
+    if not baseline:
+        try: prev = json.load(open(prev_p, encoding='utf-8'))
+        except Exception: prev = {}
+    prev_keys = {x.get('key') for x in (prev.get('list') or []) + (prev.get('paragraph') or [])}
+    cur = [dict(x, kind='list') for x in rep.get('list', []) if not x.get('long_list')] + [dict(x, kind='paragraph') for x in rep.get('paragraph', [])]
+    new = [] if baseline else [x for x in cur if x.get('key') not in prev_keys]
+    rep['new'] = new; rep['baseline'] = baseline
+    json.dump(rep, open(rep_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    counts = {'headings': rep.get('headings', 0), 'complete': rep.get('complete', 0),
+              'lists': sum(1 for x in rep.get('list', []) if not x.get('long_list')),
+              'long_lists': sum(1 for x in rep.get('list', []) if x.get('long_list')),
+              'paragraphs': len(rep.get('paragraph', [])), 'unread': rep.get('unread', 0),
+              'changed': len(new), 'baseline': baseline}
+    if counts['headings'] < 5000: result = 'check looks broken'; why = 'fewer than 5,000 guide headings checked'
+    elif baseline: result = 'baseline'
+    elif new: result = 'findings'
 elif job == 'quote-check':
     counts = {'boxes': rep['boxes'], 'source_pages': rep['urls'], 'checked': rep['checked'], 'ok': rep['ok'],
               'changed': len(rep['changed']), 'changed_pages': len({c['url'] for c in rep['changed']}),

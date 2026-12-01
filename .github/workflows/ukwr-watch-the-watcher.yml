@@ -75,7 +75,7 @@ jobs:
               return (u, t) if t and u.startswith('https://api.anthropic.com/v1/claude_code/routines/') else None
           TASK_A = secret('ROUTINE_FIRE_URL', 'ROUTINE_FIRE_TOKEN'); TASK_C = secret('ROUTINE_C_URL', 'ROUTINE_C_TOKEN')
           PREFIX = {}
-          if TASK_A: PREFIX.update({'page-watch': ('Page watch', TASK_A), 'govuk-quick': ('GOV.UK quick check', TASK_A), 'quote-check': ('Quote check', TASK_A)})
+          if TASK_A: PREFIX.update({'page-watch': ('Page watch', TASK_A), 'govuk-quick': ('GOV.UK quick check', TASK_A), 'quote-check': ('Quote check', TASK_A), 'whole-passage': ('Whole passage check', TASK_A)})
           if TASK_C: PREFIX.update({'law-box-check': ('Law box check', TASK_C), 'site-pages': ('Site pages', TASK_C)})
           if not PREFIX:
               print('backup: no ROUTINE secrets, nothing to do'); raise SystemExit(0)
