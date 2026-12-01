@@ -37,6 +37,10 @@ elif job == 'law-box-check':
     title = 'Law box check %s: %d new things to look at' % (day, c.get('changed', 0))
     lines = ['%d law boxes on %d links. Read tonight: %d. New: %d. Open in all: %d. By kind tonight: %s.' % (c.get('boxes', 0), c.get('links', 0), c.get('checked_tonight', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {}))),
              'Every one of these is a question for the owner (a wording file), never an automatic change.']
+elif job == 'whole-passage':
+    title = 'Whole passage check %s: %d boxes leave out official words' % (day, c.get('changed', 0))
+    lines = ['%d new this week. In all: %d lists with items left out, %d paragraphs only partly quoted (long lists, the kept exception, not counted: %d). %d of %d guide headings complete.'
+             % (c.get('changed', 0), c.get('lists', 0), c.get('paragraphs', 0), c.get('long_lists', 0), c.get('complete', 0), c.get('headings', 0))]
 elif job == 'site-pages':
     title = 'Site pages %s: %d new faults on our own pages' % (day, c.get('changed', 0))
     lines = ['%d pages read. New: %d. Open in all: %d. By kind: %s.' % (c.get('pages', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {})))]
@@ -83,7 +87,7 @@ body = '\n\n'.join(lines + [
 # Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
 # as a comment (GitHub tells the owner) and the wake step below runs.
 PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links',
-          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages'}.get(job, job)
+          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check'}.get(job, job)
 try: r
 except NameError: r = {}
 try:
@@ -106,7 +110,7 @@ else:
 sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()[:10]
 # 30 Nov 2026 (owner's yes, review leftover 2): a law box check or site pages run that wakes nobody (baseline) says so, so the
 # backup wake in watch the watcher leaves it alone.
-if job in ('law-box-check', 'site-pages') and c.get('baseline'):
+if job in ('law-box-check', 'site-pages', 'whole-passage') and c.get('baseline'):
     body += '\n\nBaseline run: no Claude task is woken for these.'
 body += '\n\nFindings mark: ' + sig
 def gh(path, data=None):
@@ -143,7 +147,7 @@ tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
 fire_url = os.environ.get('ROUTINE_FIRE_URL', '').strip()
 if not fire_url.startswith('https://api.anthropic.com/v1/claude_code/routines/'):
     tok = ''
-if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
+if tok and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
     wake = urllib.request.Request(fire_url, method='POST',
         data=json.dumps({'text': '%s found something: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
             PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig)}).encode(),
@@ -153,7 +157,7 @@ if tok and job in ('page-watch', 'govuk-quick', 'quote-check') and row.get('resu
             print('notify: Claude woken', json.load(r).get('claude_code_session_url', ''))
     except Exception as e:
         print('notify: could not wake Claude', str(e)[:120])
-elif job in ('page-watch', 'govuk-quick', 'quote-check'):
+elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage'):
     print('notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken')
 
 # 30 Nov 2026 (owner's yes): the law box check and the site pages check wake their own Claude Code task "UKWR site and law
