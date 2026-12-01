@@ -130,5 +130,22 @@ out2, _ = B.build(d, cfg, datetime.datetime(2026, 12, 20, 12, tzinfo=UTC))
 ok(out2['plan']['name'] == 'Max' and out2['calibration'] is None and out2['daily'][-1]['weeklyPercent'] is None, 'Max needs its own readings')
 ok(B.last_reset(cfg, datetime.datetime(2026, 12, 6, 7, 0, tzinfo=UTC), B.ZoneInfo('Europe/London')).day == 29, 'weekly reset before Sun 07:59 is the week before')
 
+# runs that did not log (1 Dec 2026): a check with findings wakes a task; the daily update runs every morning
+DU = cfg['dailyUpdate']['who']; A = 'UKWR build from GitHub finding (API)'; C = 'UKWR site and law findings (API)'
+u = [r('2026-12-01T07:27:00Z', DU, None, 3), dict(r('2026-12-03T07:40:00Z', DU, None, 3), started='2026-12-03T07:24:10Z'),
+     r('2026-12-02T00:05:00Z', A, None, 2)]
+open(os.path.join(d, 'usage', 'usage.jsonl'), 'w').write('\n'.join(json.dumps(x) for x in u) + '\n')
+open(os.path.join(d, 'usage', 'readings.jsonl'), 'w').write('')
+g = [{'job': 'quote-check', 'ran_at': '2026-12-02T00:02:00+00:00', 'result': 'findings'},     # A logged at 00:05: fine
+     {'job': 'page-watch', 'ran_at': '2026-12-02T18:00:00+00:00', 'result': 'findings'},      # A never logged: flagged
+     {'job': 'site-pages', 'ran_at': '2026-12-03T10:00:00+00:00', 'result': 'findings'},      # inside the 3 hour grace: not yet
+     {'job': 'law-box-check', 'ran_at': '2026-12-01T02:00:00+00:00', 'result': 'findings'},   # C never logged: flagged
+     {'job': 'site-up', 'ran_at': '2026-12-02T09:00:00+00:00', 'result': 'findings'},         # wakes nothing
+     {'job': 'govuk-quick', 'ran_at': '2026-12-02T09:00:00+00:00', 'result': 'ok'}]           # nothing found
+open(os.path.join(d, 'status', 'runs.jsonl'), 'w').write('\n'.join(json.dumps(x) for x in g) + '\n')
+out, _ = B.build(d, cfg, now)
+un = [(x['who'], x['expectedAt']) for x in out['unlogged']]
+ok(un == [(C, '2026-12-01T02:00:00Z'), (DU, '2026-12-02T07:24:00Z'), (A, '2026-12-02T18:00:00Z')], 'runs that did not log: C, the 2 Dec daily update and A (%s)' % un)
+
 print('ukwr-usage test: %d passed, %d failed' % (P, F))
 sys.exit(1 if F else 0)
