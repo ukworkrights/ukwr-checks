@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/pay-paye-tax/tell-hmrc-no-payment-due",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' PAYE",
+"blocks": [
+[
+"h",
+null,
+"Tell HMRC no payment is due"
+],
+[
+"p",
+null,
+"You must tell HM Revenue and Customs ( HMRC ) if you have not paid any employees for at least one tax month."
+],
+[
+"p",
+null,
+"You can tell HMRC by filling in an Employer Payment Summary ( EPS ) ."
+],
+[
+"p",
+null,
+"You must send it by the 19th of the month following the tax month when no employees were paid."
+],
+[
+"p",
+null,
+"If you do not send an EPS , HMRC will send you a notice estimating how much you owe. You may have to pay a penalty."
+],
+[
+"h",
+null,
+"Telling HMRC in advance"
+],
+[
+"p",
+null,
+"You can tell HMRC that you will not be paying any employees for between one month and 12 months by filling in an EPS ."
+],
+[
+"p",
+null,
+"Find out what to include in an EPS when reporting payroll information to HMRC ."
+],
+[
+"p",
+null,
+"Contractors in the Construction Industry Scheme ( CIS ) who have no payments to make need to tell HMRC through a CIS return and a EPS . CIS contractors with payments to make only need to file a CIS return."
+]
+],
+"sha": "88beef32ba5b"
+}

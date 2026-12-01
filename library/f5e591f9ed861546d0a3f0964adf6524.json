@@ -1,0 +1,75 @@
+{
+"url": "https://www.gov.uk/vehicle-tax-direct-debit/payment-fails",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Vehicle tax Direct Debit payments",
+"blocks": [
+[
+"h",
+null,
+"If a Direct Debit payment fails"
+],
+[
+"p",
+null,
+"The Direct Debit account holder will get an email from DVLA if a payment fails because there is not enough money in the account."
+],
+[
+"p",
+null,
+"DVLA will try to take the payment again within 4 working days. If that also fails, you’ll get an email telling you that:"
+],
+[
+"li",
+1,
+"the Direct Debit has failed twice and has been permanently cancelled"
+],
+[
+"li",
+1,
+"your vehicle is no longer taxed"
+],
+[
+"h",
+null,
+"What to do if your Direct Debit is cancelled"
+],
+[
+"p",
+null,
+"You’ll have to tax your vehicle using your vehicle log book (V5C). You’ll need to either:"
+],
+[
+"li",
+2,
+"make sure there’s enough money in your account and set up a new Direct Debit"
+],
+[
+"li",
+2,
+"use a new payment method, for example, a debit card or Direct Debit from another account with enough money in it"
+],
+[
+"p",
+null,
+"It’s illegal to drive your vehicle until you’ve taxed it."
+],
+[
+"h",
+null,
+"If you do not do anything"
+],
+[
+"p",
+null,
+"You’ll be fined £80 if you do not tax your vehicle or tell DVLA that it’s off the road . You’ll also have to pay for the time it was not taxed."
+],
+[
+"p",
+null,
+"If you do not pay your fine on time your vehicle could be clamped or crushed, or your details passed to a debt collection agency."
+]
+],
+"sha": "c37781bf98a1"
+}

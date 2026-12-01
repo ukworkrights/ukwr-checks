@@ -1,0 +1,325 @@
+{
+"url": "https://www.gov.uk/how-child-maintenance-is-worked-out",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "How the Child Maintenance Service works out child maintenance",
+"blocks": [
+[
+"h",
+null,
+"How child maintenance is worked out"
+],
+[
+"p",
+null,
+"The Child Maintenance Service usually follows 6 steps to work out the weekly amount of child maintenance."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"The child maintenance calculator shows you what the government is likely to work out for you."
+],
+[
+"h",
+null,
+"Step 1 - working out income"
+],
+[
+"p",
+null,
+"The Child Maintenance Service will find out the paying parent’s yearly gross income from information supplied by HM Revenue and Customs ( HMRC )."
+],
+[
+"p",
+null,
+"They’ll also check if the paying parent is getting benefits (student grants and loans do not count as income)."
+],
+[
+"p",
+null,
+"The ‘paying parent’ does not have main day-to-day care of the child. The ‘receiving parent’ has main day-to-day care of the child."
+],
+[
+"h",
+null,
+"Step 2 - looking at things that affect income"
+],
+[
+"p",
+null,
+"The Child Maintenance Service will check for things that could change the gross income amount (for example, pension payments or other children they support)."
+],
+[
+"p",
+null,
+"You can also ask for extra income, assets or expenses to be taken into account ."
+],
+[
+"p",
+null,
+"They’ll convert the yearly gross income into a weekly figure."
+],
+[
+"h",
+null,
+"Step 3 - child maintenance rates"
+],
+[
+"p",
+null,
+"One of 5 rates will be applied, based on the gross weekly income of the paying parent."
+],
+[
+"p",
+null,
+"Gross weekly income"
+],
+[
+"p",
+null,
+"Rate"
+],
+[
+"p",
+null,
+"Weekly amount"
+],
+[
+"p",
+null,
+"Unknown or not provided"
+],
+[
+"p",
+null,
+"Default"
+],
+[
+"p",
+null,
+"£38 for 1 child, £51 for 2 children, £64 for 3 or more children"
+],
+[
+"p",
+null,
+"Below £7"
+],
+[
+"p",
+null,
+"Nil"
+],
+[
+"p",
+null,
+"£0"
+],
+[
+"p",
+null,
+"£7 to £100, or if the paying parent gets benefits"
+],
+[
+"p",
+null,
+"Flat"
+],
+[
+"p",
+null,
+"£7"
+],
+[
+"p",
+null,
+"£100.01 to £199.99"
+],
+[
+"p",
+null,
+"Reduced"
+],
+[
+"p",
+null,
+"Calculated using a formula"
+],
+[
+"p",
+null,
+"£200 to £3,000"
+],
+[
+"p",
+null,
+"Basic"
+],
+[
+"p",
+null,
+"Calculated using a formula"
+],
+[
+"p",
+null,
+"If the paying parent’s gross weekly income is more than £3,000, the receiving parent can apply to the courts for extra child maintenance."
+],
+[
+"h",
+null,
+"Step 4 - other children"
+],
+[
+"p",
+null,
+"The Child Maintenance Service will take into account the number of children the paying parent has to pay child maintenance for. This includes any other children living with them and any arrangements that have been made directly for other children."
+],
+[
+"h",
+null,
+"Step 5 - weekly amount of child maintenance"
+],
+[
+"p",
+null,
+"Using information from the first 4 steps, the Child Maintenance Service decides the weekly child maintenance amount."
+],
+[
+"h",
+null,
+"Step 6 - shared care"
+],
+[
+"p",
+null,
+"Shared care is when a paying parent’s child stays overnight with them."
+],
+[
+"p",
+null,
+"The number of shared care nights is based on a court order or any agreement reached between the parents."
+],
+[
+"p",
+null,
+"The Child Maintenance Service could reduce the weekly amount of child maintenance if:"
+],
+[
+"li",
+1,
+"the paying parent is paying the flat, reduced or basic rate of child maintenance"
+],
+[
+"li",
+1,
+"the parents agree that the child will stay overnight for 52 nights a year or more"
+],
+[
+"p",
+null,
+"Shared care can also include nights spent in local authority overnight care. Read the child maintenance factsheet for more details."
+],
+[
+"h",
+null,
+"For flat rates of child maintenance"
+],
+[
+"p",
+null,
+"If the paying parent gets benefits and it’s agreed that the child stays overnight for 52 nights or more a year, they do not pay child maintenance for:"
+],
+[
+"li",
+2,
+"the child that stays overnight"
+],
+[
+"li",
+2,
+"any other children who live in the same household as that child"
+],
+[
+"p",
+null,
+"If the paying parent does not get benefits, overnight stays will not affect the amount of child maintenance paid."
+],
+[
+"h",
+null,
+"For reduced and basic rates of child maintenance"
+],
+[
+"p",
+null,
+"The number of agreed overnight stays affects how much the child maintenance payments will be reduced by."
+],
+[
+"p",
+null,
+"If the parents agree to at least 52 nights a year but cannot agree on the exact number of nights above this, the Child Maintenance Service will assume that shared care is only happening for 52 nights a year."
+],
+[
+"p",
+null,
+"The child maintenance payments cannot go below £7 a week."
+],
+[
+"p",
+null,
+"Number of agreed overnight stays each year"
+],
+[
+"p",
+null,
+"Reduction to child maintenance for each child"
+],
+[
+"p",
+null,
+"52 to 103 nights"
+],
+[
+"p",
+null,
+"14.29%"
+],
+[
+"p",
+null,
+"104 to 155 nights"
+],
+[
+"p",
+null,
+"28.57%"
+],
+[
+"p",
+null,
+"156 to 174 nights"
+],
+[
+"p",
+null,
+"42.86%"
+],
+[
+"p",
+null,
+"175 nights or more"
+],
+[
+"p",
+null,
+"50%, plus an extra £7 a week reduction"
+]
+],
+"sha": "be711d97633d"
+}

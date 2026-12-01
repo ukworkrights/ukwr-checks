@@ -1,0 +1,150 @@
+{
+"url": "https://www.gov.uk/running-payroll/reporting-to-hmrc-eps",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Reporting to HMRC: EPS"
+],
+[
+"p",
+null,
+"Use your payroll software to send an Employer Payment Summary ( EPS ) as well as a Full Payment Submission ( FPS ) if you:"
+],
+[
+"li",
+1,
+"reclaim statutory maternity, paternity, adoption, neonatal care, parental bereavement or shared parental payments - even if you got an advance payment from HM Revenue and Customs ( HMRC ) to cover them"
+],
+[
+"li",
+1,
+"claim the Employment Allowance - do this once each tax year"
+],
+[
+"li",
+1,
+"can reclaim Construction Industry Scheme ( CIS ) deductions as a limited company"
+],
+[
+"li",
+1,
+"pay the Apprenticeship Levy if you, or employers you’re connected to, have an annual pay bill of more than £3 million"
+],
+[
+"p",
+null,
+"Send an EPS instead of an FPS if you’ve not paid any employees in a tax month."
+],
+[
+"h",
+null,
+"EPS deadlines"
+],
+[
+"p",
+null,
+"Send an EPS by the 19th of the following tax month for HMRC to apply any reduction (for example statutory pay) on what you’ll owe from your FPS ."
+],
+[
+"p",
+null,
+"The tax month starts on the 6th."
+],
+[
+"h",
+null,
+"Sending an EPS"
+],
+[
+"p",
+null,
+"To complete and send the EPS , follow your payroll software’s instructions. Find out what to put in each field by reading guidance on what to report in an EPS ."
+],
+[
+"p",
+null,
+"Use HMRC ’s Basic PAYE Tools if your software cannot send EPS reports."
+],
+[
+"h",
+null,
+"After you’ve sent your EPS"
+],
+[
+"p",
+null,
+"Once you’ve sent your EPS , you can:"
+],
+[
+"li",
+2,
+"view what you’ve claimed and the balance of what you owe on your HMRC online account within 2 days (or by the 14th if you sent the EPS before the 11th)"
+],
+[
+"li",
+2,
+"pay HMRC by the 22nd (or the 19th if paying by post)"
+],
+[
+"h",
+null,
+"If you made a mistake in your EPS"
+],
+[
+"p",
+null,
+"If you find any errors in your EPS , send a corrected EPS as soon as possible."
+],
+[
+"h",
+null,
+"If you do not pay any employees in a tax month"
+],
+[
+"p",
+null,
+"Do not send an FPS . Send an EPS by the 19th after the tax month you did not pay any employees. The tax month starts on the 6th."
+],
+[
+"p",
+null,
+"Read HMRC ’s guidance on what to put in your EPS if you’ve not paid anyone during a tax month ."
+],
+[
+"p",
+null,
+"If you do not send an EPS , HMRC may:"
+],
+[
+"li",
+3,
+"send you a notice through PAYE Online"
+],
+[
+"li",
+3,
+"estimate how much you should pay"
+],
+[
+"li",
+3,
+"charge you a penalty"
+],
+[
+"h",
+null,
+"If you do not pay anyone for a longer period"
+],
+[
+"p",
+null,
+"You can tell HMRC in advance that you will not be paying any employees for between one month and 12 months. To do this, enter dates in the ‘Period of inactivity’ fields in your EPS ."
+]
+],
+"sha": "be5134bd99b8"
+}

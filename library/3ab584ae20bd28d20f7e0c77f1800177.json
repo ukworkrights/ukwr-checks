@@ -1,0 +1,65 @@
+{
+"url": "https://www.gov.uk/employee-reaches-state-pension-age",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "What to do when an employee reaches State Pension age",
+"blocks": [
+[
+"p",
+null,
+"You need to update your payroll records when one of your employees reaches State Pension age so they stop paying National Insurance."
+],
+[
+"h",
+null,
+"Reporting and paying"
+],
+[
+"p",
+null,
+"Change their National Insurance category letter to ‘C’ in your payroll software - this means you’ll stop deducting National Insurance from their pay. You still need to pay employer’s contributions for them."
+],
+[
+"p",
+null,
+"Carry on reporting year-to-date information under the old category letter until the end of the tax year."
+],
+[
+"p",
+null,
+"If you’re paying a company pension to an employee who’s retiring, you need to report specific things to HM Revenue and Customs ( HMRC ) in your Full Payment Submission ( FPS )."
+],
+[
+"h",
+null,
+"Getting proof"
+],
+[
+"p",
+null,
+"Your employee needs to show you one of the following to prove they’ve reached State Pension age:"
+],
+[
+"li",
+1,
+"birth certificate"
+],
+[
+"li",
+1,
+"passport"
+],
+[
+"li",
+1,
+"a certificate of age exception (CA4140), if they’ve already got one"
+],
+[
+"p",
+null,
+"CA4140 certificates are no longer being issued."
+]
+],
+"sha": "aa4128e4aa48"
+}

@@ -1,0 +1,80 @@
+{
+"url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11170",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk hmrc_manual_section",
+"title": "Check Employment Status For Tax: CEST Output",
+"blocks": [
+[
+"p",
+null,
+"You will able to review the answers before you get to the results page on CEST. Please note that CEST does not have a ‘save and return’ function. If you close CEST without finishing the questions, you will need to start from the beginning."
+],
+[
+"p",
+null,
+"In most cases, CEST will provide you with a result. HMRC will stand by the result provided the information is accurate and it is used in accordance with our guidance."
+],
+[
+"p",
+null,
+"Where there are subsequent material changes to contractual or working arrangements, the information originally provided may no longer be accurate and HMRC will not stand by the original outcome. HMRC would recommend that you complete CEST again to consider the new arrangements."
+],
+[
+"p",
+null,
+"HMRC will not stand by results achieved through contrived arrangements that have been deliberately created or designed to get a particular outcome. We would see this as deliberate non-compliance, and you risk financial penalties."
+],
+[
+"p",
+null,
+"CEST will provide one of six outcomes. This will depend on the route you have taken. You will be given a reason as to why CEST reached its determination."
+],
+[
+"p",
+null,
+"Potential outcomes:"
+],
+[
+"li",
+1,
+"Off-payroll working rules (IR35) do not apply"
+],
+[
+"li",
+1,
+"Off-payroll working rules (IR35) apply"
+],
+[
+"li",
+1,
+"Unable to make a determination (for whether the off-payroll working rules apply)"
+],
+[
+"li",
+1,
+"Self-employed for tax purposes for this work"
+],
+[
+"li",
+1,
+"Employed for tax purposes for this work"
+],
+[
+"li",
+1,
+"Unable to make a determination (for employed or self-employed for tax purposes)"
+],
+[
+"p",
+null,
+"Where CEST is not able to make a determination, further guidance and information will be provided. You can contact the HMRC helpline on 0300 123 2326 .You can also seek further guidance from suitably qualified tax advisors if you choose to."
+],
+[
+"p",
+null,
+"You can download or print a copy of the result which will show the answers provided to each question, along with the reasoning in reaching that result. CEST does not keep a permanent record of any entries made and neither does it store individual results. HMRC would recommend that you retain a copy."
+]
+],
+"sha": "0f689a0a5530"
+}

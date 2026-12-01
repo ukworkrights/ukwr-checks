@@ -1,0 +1,300 @@
+{
+"url": "https://www.gov.uk/pay-penalty-companies-house",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk simple_smart_answer",
+"title": "Pay a penalty to Companies House",
+"blocks": [
+[
+"p",
+null,
+"If you’ve received a penalty from Companies House you can:"
+],
+[
+"li",
+1,
+"pay online"
+],
+[
+"li",
+1,
+"pay by bank transfer or cheque"
+],
+[
+"li",
+1,
+"appeal a penalty"
+],
+[
+"h",
+null,
+"Pay online"
+],
+[
+"p",
+null,
+"To use this service, you’ll need:"
+],
+[
+"li",
+2,
+"the information on your penalty notice (this was sent to you in the post)"
+],
+[
+"li",
+2,
+"a credit or debit card"
+],
+[
+"p",
+null,
+"You must pay the full amount."
+],
+[
+"p",
+null,
+"It takes around 5 minutes to pay. You’ll get a receipt emailed to you after you’ve paid."
+],
+[
+"p",
+null,
+"You’ll need to sign in to use this service. If you do not already have sign in details, you’ll be able to create them."
+],
+[
+"p",
+null,
+"Start now"
+],
+[
+"h",
+null,
+"If you’ve lost your penalty notice"
+],
+[
+"p",
+null,
+"You can email Companies House with the subject line ‘Lost penalty notice’."
+],
+[
+"p",
+null,
+"Companies House enquiries@companieshouse.gov.uk"
+],
+[
+"h",
+null,
+"Appeal a penalty"
+],
+[
+"p",
+null,
+"How you appeal depends on the penalty you’ve received."
+],
+[
+"h",
+null,
+"If you have a late filing penalty"
+],
+[
+"p",
+null,
+"If your penalty is for filing your accounts late, you can appeal through Companies House . You must prove the circumstances were out of your control, for example a fire destroyed your records a few days before your accounts were due."
+],
+[
+"h",
+null,
+"If you have any other penalty"
+],
+[
+"p",
+null,
+"You need to make an appeal through the courts."
+],
+[
+"p",
+null,
+"You have 28 days from when the penalty was issued to make an appeal. If you submit an appeal to the courts, you need to tell Companies House by email or in writing within 7 days of submitting the appeal."
+],
+[
+"p",
+null,
+"You can get advice about making an appeal through the courts from Advicenow . If you need legal advice, you can find a legal adviser ."
+],
+[
+"h",
+null,
+"Pay by bank transfer or cheque"
+],
+[
+"p",
+null,
+"You’ll need the penalty reference that’s on your penalty notice. It will start with the letter A, P or U."
+],
+[
+"p",
+null,
+"You can only pay by cheque if you have a penalty for filing your accounts late."
+],
+[
+"p",
+null,
+"You have a penalty for filing your accounts late."
+],
+[
+"p",
+null,
+"You can pay for this penalty by bank transfer or cheque."
+],
+[
+"p",
+null,
+"If you’ve paid by Bacs before, your bank may automatically use the same bank account and it might not be correct. Check you’re paying to the correct bank account for your penalty reference."
+],
+[
+"h",
+null,
+"Pay by Bacs"
+],
+[
+"p",
+null,
+"Account name - Companies House Sort code - 60 70 80 Account number - 10031154 Payment reference - you must use your penalty reference"
+],
+[
+"h",
+null,
+"If you’re paying from an overseas account"
+],
+[
+"p",
+null,
+"Account name - Companies House Account number ( IBAN ) - GB79NWBK60708010031154 Swift code - NW BK GB 2L Payment reference - you must use your penalty reference"
+],
+[
+"h",
+null,
+"Pay by cheque"
+],
+[
+"p",
+null,
+"You can pay by cheque through the post. Make the cheque payable to ‘Companies House only’ and send it along with the slip on the penalty notice (‘remittance advice’) to Companies House."
+],
+[
+"p",
+null,
+"Companies House PO Box 710 Crown Way CF14 3UZ"
+],
+[
+"p",
+null,
+"Write the company name and number on the back of the cheque. The company number is on your penalty notice."
+],
+[
+"h",
+null,
+"What happens next"
+],
+[
+"p",
+null,
+"Your payment may take up to 4 working days to process."
+],
+[
+"p",
+null,
+"If you have any questions, you can contact Companies House ."
+],
+[
+"p",
+null,
+"Your penalty notice will explain why you have a penalty."
+],
+[
+"p",
+null,
+"If you’ve paid by Bacs before, your bank may automatically use the same bank account and it might not be correct. Check you’re paying to the correct bank account for your penalty reference."
+],
+[
+"h",
+null,
+"Pay by Bacs"
+],
+[
+"p",
+null,
+"Account name - Companies House Sort code - 60 70 80 Account number - 10033599 Payment reference - you must use your penalty reference"
+],
+[
+"h",
+null,
+"If you’re paying from an overseas account"
+],
+[
+"p",
+null,
+"Account number ( IBAN ) - GB24NWBK60708010033599 Swift code - NW BK GB 2L Payment reference - you must use your penalty reference"
+],
+[
+"h",
+null,
+"What happens next"
+],
+[
+"p",
+null,
+"Your payment may take up to 4 working days to process."
+],
+[
+"p",
+null,
+"If you have any questions, you can contact Companies House ."
+],
+[
+"p",
+null,
+"You have an overseas entity penalty."
+],
+[
+"p",
+null,
+"If you’ve paid by Bacs before, your bank may automatically use the same bank account and it might not be correct. Check you’re paying to the correct bank account for your penalty reference."
+],
+[
+"h",
+null,
+"Pay by Bacs"
+],
+[
+"p",
+null,
+"Account name - Companies House Sort code - 60 70 80 Account number - 10033599 Payment reference - you must use your penalty reference"
+],
+[
+"h",
+null,
+"If you’re paying from an overseas account"
+],
+[
+"p",
+null,
+"Account number ( IBAN ) - GB24NWBK60708010033599 Swift code - NW BK GB 2L Payment reference - you must use your penalty reference"
+],
+[
+"h",
+null,
+"What happens next"
+],
+[
+"p",
+null,
+"Your payment may take up to 4 working days to process."
+],
+[
+"p",
+null,
+"If you have any questions, you can contact Companies House ."
+]
+],
+"sha": "7bb9a525a1ed"
+}

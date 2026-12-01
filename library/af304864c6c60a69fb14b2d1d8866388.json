@@ -1,0 +1,180 @@
+{
+"url": "https://www.gov.uk/make-court-claim-for-money/interest",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Make a court claim for money",
+"blocks": [
+[
+"h",
+null,
+"Interest on money claims"
+],
+[
+"p",
+null,
+"You may be able to claim interest on the money you’re owed."
+],
+[
+"p",
+null,
+"The amount of interest you can claim is based on how long you’ve been owed money. Interest can continue to build up until your claim is paid, settled or decided by the court."
+],
+[
+"p",
+null,
+"If you want to claim interest, you must include it in your claim."
+],
+[
+"h",
+null,
+"If you’re claiming interest"
+],
+[
+"p",
+null,
+"The person or business you’re claiming money from (the ‘defendant’) can agree to pay the interest:"
+],
+[
+"li",
+1,
+"when they pay the claim"
+],
+[
+"li",
+1,
+"as part of a settlement agreement (for example, through mediation )"
+],
+[
+"p",
+null,
+"If you and the defendant cannot agree, the court will decide whether interest should be awarded. The court’s decision depends on things like:"
+],
+[
+"li",
+2,
+"the type of claim"
+],
+[
+"li",
+2,
+"any contract between you and the defendant"
+],
+[
+"li",
+2,
+"the length of time you’ve been owed money"
+],
+[
+"h",
+null,
+"Check if you need to work out the interest"
+],
+[
+"p",
+null,
+"If you’re making a claim online , interest will be calculated for you."
+],
+[
+"p",
+null,
+"You’ll usually need to work out the interest yourself if you’re making a claim by post."
+],
+[
+"h",
+null,
+"If you do not know the claim amount"
+],
+[
+"p",
+null,
+"You must make a claim by post if you do not know the exact amount - you cannot make a claim online."
+],
+[
+"p",
+null,
+"You’ll need to estimate the amount you’re claiming or leave the ‘amount claimed’ blank."
+],
+[
+"p",
+null,
+"The court will decide how much you’re owed and any interest that applies to your claim."
+],
+[
+"h",
+null,
+"If you’re claiming different interest rates"
+],
+[
+"p",
+null,
+"The online service can only calculate interest at one rate."
+],
+[
+"p",
+null,
+"If you’re claiming different interest rates for different periods, you’ll need to work out the interest yourself and make your claim by post."
+],
+[
+"h",
+null,
+"If you need to calculate the interest"
+],
+[
+"p",
+null,
+"The rate is usually 8%."
+],
+[
+"p",
+null,
+"If you’re a business making a claim against another business, there’s a different way to charge interest on a late commercial payment ."
+],
+[
+"p",
+null,
+"To calculate the rate:"
+],
+[
+"li",
+3,
+"Work out the yearly interest: take the amount you’re claiming and multiply it by 0.08 (which is 8%)."
+],
+[
+"li",
+3,
+"Work out the daily interest: divide your yearly interest from step 1 by 365 (the number of days in a year)."
+],
+[
+"li",
+3,
+"Work out the total amount of interest: multiply the daily interest from step 2 by the number of days the debt has been overdue."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If you were owed £1,000:"
+],
+[
+"li",
+4,
+"the annual interest would be £80 (1000 x 0.08 = 80)"
+],
+[
+"li",
+4,
+"you’d divide £80 by 365 to get the daily interest: about 22p a day (80 / 365 = 0.22)"
+],
+[
+"li",
+4,
+"after 50 days this would be £11 (50 x 0.22 = 11)"
+]
+],
+"sha": "969f21aeaf9e"
+}

@@ -1,0 +1,35 @@
+{
+"url": "https://www.gov.uk/paye-settlement-agreements/tell-hmrc-what-you-owe",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "PAYE Settlement Agreements",
+"blocks": [
+[
+"h",
+null,
+"Telling HMRC the value of items in your PSA"
+],
+[
+"p",
+null,
+"You need to tell HMRC the value of the benefits or expenses included in your PAYE Settlement Agreement ( PSA ) every tax year - even if the value is £0 because you did not provide any benefits or expenses to employees."
+],
+[
+"p",
+null,
+"Find out how to tell HMRC the value of items in your PSA ."
+],
+[
+"p",
+null,
+"If you do not tell HMRC the value of the items in your PSA, HMRC will calculate the amount you owe. You’ll be charged more if this happens."
+],
+[
+"p",
+null,
+"You’ll need to report anything that cannot be included in your PSA separately using form P11D . You do not need to send a P11D if you’re paying employees’ expenses and benefits through your payroll."
+]
+],
+"sha": "241f275dcd80"
+}

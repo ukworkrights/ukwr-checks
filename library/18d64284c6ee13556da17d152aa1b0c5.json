@@ -1,0 +1,60 @@
+{
+"url": "https://www.hse.gov.uk/riddor/when-do-i-report.htm",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "When do I need to report an incident? - HSE",
+"blocks": [
+[
+"h",
+null,
+"When do I need to report an incident?"
+],
+[
+"p",
+null,
+"For most types of incident, including:"
+],
+[
+"li",
+1,
+"accidents resulting in the death of any person"
+],
+[
+"li",
+1,
+"accidents resulting in specified injuries to workers"
+],
+[
+"li",
+1,
+"non-fatal accidents requiring hospital treatment to non-workers"
+],
+[
+"li",
+1,
+"dangerous occurrences"
+],
+[
+"p",
+null,
+"the responsible person must notify the enforcing authority without delay, in accordance with the reporting procedure (Schedule 1). This is most easily done by reporting online . Alternatively, for fatal accidents or accidents resulting in specified injuries to workers only , you can phone 0345 300 9923."
+],
+[
+"p",
+null,
+"NB: A report must be received within 10 days of the incident."
+],
+[
+"p",
+null,
+"For accidents resulting in the over-seven-day incapacitation of a worker, you must notify the enforcing authority within 15 days of the incident, using the appropriate online form."
+],
+[
+"p",
+null,
+"Cases of occupational disease , including those associated with exposure to carcinogens, mutagens or biological agents , as soon as the responsible person receives a diagnosis, using the appropriate online form ."
+]
+],
+"sha": "39a774cbd1bc"
+}

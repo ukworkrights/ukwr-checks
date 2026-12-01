@@ -1,0 +1,65 @@
+{
+"url": "https://www.gov.uk/apply-council-tax-reduction",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk local_transaction",
+"title": "Apply for Council Tax Reduction",
+"blocks": [
+[
+"p",
+null,
+"Apply to your local council for Council Tax Reduction (sometimes called Council Tax Support)."
+],
+[
+"p",
+null,
+"You’ll get a discount on your bill if you’re eligible."
+],
+[
+"p",
+null,
+"There’s a different scheme in Northern Ireland ."
+],
+[
+"p",
+null,
+"You could be eligible if you’re on a low income or claim benefits. Your bill could be reduced by up to 100%."
+],
+[
+"p",
+null,
+"You can apply if you own your home, rent, are unemployed or working."
+],
+[
+"p",
+null,
+"What you get depends on:"
+],
+[
+"li",
+1,
+"where you live - each council runs its own scheme"
+],
+[
+"li",
+1,
+"your circumstances (for example income, number of children, benefits, residency status)"
+],
+[
+"li",
+1,
+"your household income - this includes savings, pensions and your partner’s income"
+],
+[
+"li",
+1,
+"if your children live with you"
+],
+[
+"li",
+1,
+"if other adults live with you"
+]
+],
+"sha": "3ca6c13c0de8"
+}

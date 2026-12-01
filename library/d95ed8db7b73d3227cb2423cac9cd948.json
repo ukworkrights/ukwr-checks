@@ -1,0 +1,85 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-third-party-awards/what-to-report-and-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: third-party awards",
+"blocks": [
+[
+"h",
+null,
+"What to report and pay"
+],
+[
+"p",
+null,
+"What you have to report and pay depends on what kind of third-party award your employee receives, and whether you arrange the award."
+],
+[
+"h",
+null,
+"Cash and cash-exchangeable goods"
+],
+[
+"p",
+null,
+"The third party must deduct PAYE tax from the award and pay it to HMRC ."
+],
+[
+"p",
+null,
+"You must deduct Class 1 National Insurance on the combined value of the award and the PAYE tax paid on it by the third party."
+],
+[
+"h",
+null,
+"Non-cash goods"
+],
+[
+"h",
+null,
+"If the third party arranges the award"
+],
+[
+"p",
+null,
+"They must:"
+],
+[
+"li",
+1,
+"account for the tax due on the award - this should be done by entering a Taxed Award Scheme (see the technical guidance at the end of this guide)"
+],
+[
+"li",
+1,
+"pay any Class 1A National Insurance due on the value of the award and on the tax paid on it"
+],
+[
+"p",
+null,
+"In some instances Class 1 National Insurance will be due instead, for example if your employee’s personal bills are paid on their behalf. In this case you will need to deduct and pay them."
+],
+[
+"h",
+null,
+"If you arrange the award"
+],
+[
+"p",
+null,
+"In this case:"
+],
+[
+"li",
+2,
+"the tax due on the award must still be paid by the third party"
+],
+[
+"li",
+2,
+"you must pay any Class 1A National Insurance that’s due"
+]
+],
+"sha": "a05bc618a92a"
+}

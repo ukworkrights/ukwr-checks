@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/parental-leave/delaying-leave",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Unpaid parental leave",
+"blocks": [
+[
+"h",
+null,
+"Delaying leave"
+],
+[
+"p",
+null,
+"Leave cannot be postponed (delayed) if:"
+],
+[
+"li",
+1,
+"the employer does not have a ‘significant reason’, for example it would cause serious disruption to the business"
+],
+[
+"li",
+1,
+"it’s being taken by the father or partner immediately after the birth or adoption of a child"
+],
+[
+"li",
+1,
+"it means an employee would no longer qualify for parental leave, for example postponing it until after the child’s 18th birthday"
+],
+[
+"p",
+null,
+"If it’s postponed, the employer:"
+],
+[
+"li",
+2,
+"must write explaining why within 7 days of the original request"
+],
+[
+"li",
+2,
+"must suggest a new start date - this must be within 6 months of the requested start date"
+],
+[
+"li",
+2,
+"cannot change the amount of leave being requested"
+]
+],
+"sha": "0ee37e030e0c"
+}

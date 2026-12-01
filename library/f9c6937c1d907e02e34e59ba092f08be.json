@@ -1,0 +1,130 @@
+{
+"url": "https://www.gov.uk/tax-codes/emergency-tax-codes",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax codes",
+"blocks": [
+[
+"h",
+null,
+"Emergency tax codes"
+],
+[
+"p",
+null,
+"You’re on an emergency tax code if your tax code ends in:"
+],
+[
+"li",
+1,
+"W1 - used when you’re paid weekly, for example 1257L W1"
+],
+[
+"li",
+1,
+"M1 - used when you’re paid monthly, for example S875L M1"
+],
+[
+"li",
+1,
+"X - used when your pay dates vary, for example C663L X"
+],
+[
+"p",
+null,
+"You could also see ‘NONCUM’ on your payslip, depending on your employer’s payroll software."
+],
+[
+"p",
+null,
+"If your tax code does not end in W1, M1, X or NONCUM, you’re not on an emergency tax code. You can check what your tax code means ."
+],
+[
+"h",
+null,
+"What an emergency tax code means"
+],
+[
+"p",
+null,
+"Usually, your tax is worked out based on your total income so far in that tax year."
+],
+[
+"p",
+null,
+"If you’re on an emergency tax code your tax is worked out based on what you’re paid in that week or month only. You get taxed as if you’re paid that amount every week or month of the year."
+],
+[
+"p",
+null,
+"This could mean you pay the wrong amount of tax."
+],
+[
+"h",
+null,
+"If you’ve started a new job"
+],
+[
+"p",
+null,
+"When you’re paid for the first time, your new employer tells HM Revenue and Customs ( HMRC ) that you’ve started working for them."
+],
+[
+"p",
+null,
+"If your new employer does not have your previous income and tax details, you’ll be paid using an emergency tax code. This is usually temporary."
+],
+[
+"p",
+null,
+"If you’ve got a P45 from your previous job , give it to your new employer. This gives them your details and can help take you off the emergency tax code. If your previous employer did not give you a P45, ask them for one."
+],
+[
+"p",
+null,
+"HMRC will usually update your tax code when they get all your details from your new and previous employers. They’ll send the tax code to you and your new employer. This can take up to 35 days from when you start your job."
+],
+[
+"p",
+null,
+"If you have not paid enough tax, you’ll stay on the emergency tax code until you’ve paid the correct tax for the year."
+],
+[
+"p",
+null,
+"If you’ve paid too much tax, you can get a tax refund ."
+],
+[
+"h",
+null,
+"If you started a job more than 35 days ago"
+],
+[
+"p",
+null,
+"If you think your tax code is still wrong, find out how to update your tax code ."
+],
+[
+"h",
+null,
+"If you’ve started getting company benefits or the State Pension"
+],
+[
+"p",
+null,
+"You might be put on an emergency tax code if you start getting company benefits or the State Pension. This is normal and helps you pay the right amount of tax for that tax year."
+],
+[
+"p",
+null,
+"Check your tax code online to make sure it includes the company benefit or State Pension. If they’re not included, update your details in the tax code online service or by contacting HMRC ."
+],
+[
+"p",
+null,
+"You’ll have an emergency tax code until the end of the tax year. In the new tax year, you’ll be put on a non-emergency tax code."
+]
+],
+"sha": "552e351d8bbe"
+}

@@ -1,0 +1,140 @@
+{
+"url": "https://www.gov.uk/new-employee/check-status",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tell HMRC about a new employee",
+"blocks": [
+[
+"h",
+null,
+"Check you need to pay someone through PAYE"
+],
+[
+"p",
+null,
+"You usually have to pay your employees through PAYE if they earn £129 or more a week (£559 a month or £6,708 a year)."
+],
+[
+"p",
+null,
+"You do not need to pay self-employed workers through PAYE ."
+],
+[
+"h",
+null,
+"Working out if someone is an employee or self-employed"
+],
+[
+"p",
+null,
+"As a general rule, someone is:"
+],
+[
+"li",
+1,
+"employed if they work for you and do not have any of the risks associated with running a business"
+],
+[
+"li",
+1,
+"self-employed if they run their own business and are responsible for its success or failure"
+],
+[
+"p",
+null,
+"You must check each worker’s employment status to make sure they’re not self-employed. If you get it wrong you may have to pay extra tax, National Insurance, interest and a penalty."
+],
+[
+"h",
+null,
+"Temporary or agency workers"
+],
+[
+"p",
+null,
+"You need to operate PAYE on temporary workers that you pay directly, as long as they’re classed as an employee."
+],
+[
+"p",
+null,
+"You do not need to operate PAYE if a worker is paid by an agency, unless the agency is based abroad and does not have either:"
+],
+[
+"li",
+2,
+"a trading address in the UK"
+],
+[
+"li",
+2,
+"a representative in the UK"
+],
+[
+"p",
+null,
+"There are special rules for harvest workers or shoot beaters employed for less than 2 weeks."
+],
+[
+"h",
+null,
+"Employees you only pay once"
+],
+[
+"p",
+null,
+"You operate PAYE differently for employees you only pay once."
+],
+[
+"p",
+null,
+"Set up a payroll record with their full name and address. If you give them a payroll ID, make sure it’s unique."
+],
+[
+"p",
+null,
+"When you send your Full Payment Submission ( FPS ):"
+],
+[
+"li",
+3,
+"use tax code ‘0T’ on a ‘Week 1’ or ‘Month 1’ basis"
+],
+[
+"li",
+3,
+"put ‘IO’ in the ‘Pay frequency’ field"
+],
+[
+"li",
+3,
+"do not put a start or leaving date"
+],
+[
+"p",
+null,
+"Give your employee a statement showing their pay before and after deductions, and the payment date, for example a payslip or a letter. Do not give them a P45."
+],
+[
+"h",
+null,
+"Volunteers"
+],
+[
+"p",
+null,
+"You do not need to operate PAYE on volunteers if they only get expenses that are not subject to tax or National Insurance - check if their expenses are affected ."
+],
+[
+"h",
+null,
+"Students"
+],
+[
+"p",
+null,
+"Operate PAYE on students in the same way as you do for other employees."
+]
+],
+"sha": "6b8000f716c7"
+}

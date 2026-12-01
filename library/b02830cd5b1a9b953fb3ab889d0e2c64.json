@@ -1,0 +1,485 @@
+{
+"url": "https://www.gov.uk/speed-limits",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Speed limits",
+"blocks": [
+[
+"p",
+null,
+"You must not drive faster than the speed limit for the type of road and your type of vehicle. The speed limit is the absolute maximum - it does not mean it’s safe to drive at this speed in all conditions."
+],
+[
+"h",
+null,
+"National speed limits"
+],
+[
+"p",
+null,
+"The following speed limits apply to all single and dual carriageways with street lights, unless there are signs showing otherwise:"
+],
+[
+"li",
+1,
+"30 miles per hour (48km/h) in England, Scotland or Northern Ireland"
+],
+[
+"li",
+1,
+"20 miles per hour (32km/h) in Wales"
+],
+[
+"h",
+null,
+"Speed limits in built-up areas"
+],
+[
+"p",
+null,
+"Built-up areas mph ( km/h ) in England, Scotland and Northern Ireland"
+],
+[
+"p",
+null,
+"Built-up areas mph ( km/h ) in Wales"
+],
+[
+"p",
+null,
+"Cars, motorcycles, car-derived vans and dual-purpose vehicles"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Cars, motorcycles, car-derived vans and dual-purpose vehicles when towing caravans or trailers"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Motorhomes or motor caravans (not more than 3.05 tonnes maximum unladen weight)"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Motorhomes or motor caravans (more than 3.05 tonnes maximum unladen weight)"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Buses, coaches and minibuses (not more than 12 metres overall length)"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Buses, coaches and minibuses (more than 12 metres overall length)"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Goods vehicles (not more than 7.5 tonnes maximum laden weight)"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Goods vehicles (more than 7.5 tonnes maximum laden weight) in England and Wales"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"p",
+null,
+"Goods vehicles (more than 7.5 tonnes maximum laden weight) in Scotland"
+],
+[
+"p",
+null,
+"30 (48)"
+],
+[
+"p",
+null,
+"20 (32)"
+],
+[
+"h",
+null,
+"Speed limits on single and dual carriageways and motorways"
+],
+[
+"p",
+null,
+"Single carriageways mph ( km/h )"
+],
+[
+"p",
+null,
+"Dual carriageways mph ( km/h )"
+],
+[
+"p",
+null,
+"Motorways mph ( km/h )"
+],
+[
+"p",
+null,
+"Cars, motorcycles, car-derived vans and dual-purpose vehicles"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"70 (112)"
+],
+[
+"p",
+null,
+"70 (112)"
+],
+[
+"p",
+null,
+"Cars, motorcycles, car-derived vans and dual-purpose vehicles when towing caravans or trailers"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"Motorhomes or motor caravans (not more than 3.05 tonnes maximum unladen weight)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"70 (112)"
+],
+[
+"p",
+null,
+"70 (112)"
+],
+[
+"p",
+null,
+"Motorhomes or motor caravans (more than 3.05 tonnes maximum unladen weight)"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"70 (112)"
+],
+[
+"p",
+null,
+"Buses, coaches and minibuses (not more than 12 metres overall length)"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"70 (112)"
+],
+[
+"p",
+null,
+"Buses, coaches and minibuses (more than 12 metres overall length)"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"Goods vehicles (not more than 7.5 tonnes maximum laden weight)"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"70 (112) 60 (96) if articulated or towing a trailer"
+],
+[
+"p",
+null,
+"Goods vehicles (more than 7.5 tonnes maximum laden weight) in England and Wales"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"p",
+null,
+"Goods vehicles (more than 7.5 tonnes maximum laden weight) in Scotland"
+],
+[
+"p",
+null,
+"40 (64)"
+],
+[
+"p",
+null,
+"50 (80)"
+],
+[
+"p",
+null,
+"60 (96)"
+],
+[
+"h",
+null,
+"Vans, car-derived vans and dual-purpose vehicles"
+],
+[
+"p",
+null,
+"Most vans:"
+],
+[
+"li",
+2,
+"have a lower speed limit than cars"
+],
+[
+"li",
+2,
+"must follow the speed limits for goods vehicles of the same weight"
+],
+[
+"p",
+null,
+"Vehicles weighing no more than 2 tonnes laden (loaded) may qualify as a ‘car-derived van’. Vehicles weighing no more than 2.04 tonnes unladen may qualify as a ‘dual-purpose vehicle’. These vehicles have the same speed limits as cars. Find out more about ‘car-derived vans’ and ‘dual-purpose vehicles’ ."
+],
+[
+"h",
+null,
+"Motorhomes"
+],
+[
+"p",
+null,
+"Motorhomes or motor caravans are classed as goods vehicles if they:"
+],
+[
+"li",
+3,
+"carry goods for exhibition and sale"
+],
+[
+"li",
+3,
+"are used as a workshop"
+],
+[
+"li",
+3,
+"are used for storage"
+],
+[
+"h",
+null,
+"Locally set speed limits"
+],
+[
+"p",
+null,
+"Local councils can set their own speed limits in certain areas, and these must be clearly signed."
+],
+[
+"p",
+null,
+"For example:"
+],
+[
+"li",
+4,
+"20mph zone in a built-up area near a school"
+],
+[
+"li",
+4,
+"50mph (rather than 60mph) limit on a stretch of road with sharp bends"
+],
+[
+"h",
+null,
+"Speed limiters"
+],
+[
+"p",
+null,
+"A speed limiter must be fitted on:"
+],
+[
+"li",
+5,
+"vehicles with more than 8 passenger seats, for example, buses, minibuses, coaches, stretch limousines"
+],
+[
+"li",
+5,
+"goods vehicles with a maximum laden weight of more than 3.5 tonnes"
+],
+[
+"p",
+null,
+"Speed limiters are designed to reduce collisions. They limit the maximum speed of a vehicle by restricting the fuel supply to the engine. Having a speed limiter may mean that your vehicle cannot reach the speed limit."
+]
+],
+"sha": "646b16328b9b"
+}

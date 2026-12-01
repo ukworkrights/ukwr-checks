@@ -1,0 +1,85 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-trivial-benefits",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Tax on trivial benefits",
+"blocks": [
+[
+"p",
+null,
+"You do not have to pay tax on a benefit for your employee if all of the following apply:"
+],
+[
+"li",
+1,
+"it cost you £50 or less to provide"
+],
+[
+"li",
+1,
+"it’s not cash or a cash voucher"
+],
+[
+"li",
+1,
+"it’s not a reward for their work or performance"
+],
+[
+"li",
+1,
+"it’s not in the terms of their contract"
+],
+[
+"p",
+null,
+"This is known as a ‘trivial benefit’. You do not need to pay tax or National Insurance or let HM Revenue and Customs ( HMRC ) know."
+],
+[
+"p",
+null,
+"You have to pay tax on any benefits that do not meet all these criteria."
+],
+[
+"p",
+null,
+"If you’re not sure whether a benefit counts as a trivial benefit call the employer helpline ."
+],
+[
+"h",
+null,
+"Salary sacrifice arrangements"
+],
+[
+"p",
+null,
+"If you provide trivial benefits as part of a salary sacrifice arrangement they’ll not be exempt. You’ll need to report on form P11D whichever amount is higher:"
+],
+[
+"li",
+2,
+"the salary given up"
+],
+[
+"li",
+2,
+"how much you paid for the trivial benefits"
+],
+[
+"h",
+null,
+"Directors of ‘close’ companies"
+],
+[
+"p",
+null,
+"You cannot receive trivial benefits worth more than £300 in a tax year if you’re the director of a ‘close’ company."
+],
+[
+"p",
+null,
+"A close company is a limited company that’s run by 5 or fewer shareholders."
+]
+],
+"sha": "2f5d87f9c36f"
+}

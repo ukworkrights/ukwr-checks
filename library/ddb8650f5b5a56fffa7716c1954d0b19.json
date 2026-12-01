@@ -1,0 +1,130 @@
+{
+"url": "https://www.gov.uk/tax-codes/if-youve-paid-too-much-or-too-little-tax",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax codes",
+"blocks": [
+[
+"h",
+null,
+"If you've paid too much or too little tax"
+],
+[
+"p",
+null,
+"If you’re on the wrong tax code, you may pay too much or too little tax. You can get a refund or pay the tax you owe once HM Revenue and Customs (HMRC) has your income details for the tax year."
+],
+[
+"p",
+null,
+"If you want a refund for anything other than a job or pension, check how to claim a tax refund ."
+],
+[
+"h",
+null,
+"If you’ve paid too much tax"
+],
+[
+"p",
+null,
+"When HMRC update your tax code , they check if they have all of your income details for the tax year."
+],
+[
+"p",
+null,
+"If they do, they’ll work out the difference between how much tax you’ve paid and how much you should have paid."
+],
+[
+"p",
+null,
+"They’ll ask your employer or pension provider to refund the difference in your pay. This will usually happen when they use your new tax code."
+],
+[
+"p",
+null,
+"When your employer or pension provider gets your new tax code, if you’re paid:"
+],
+[
+"li",
+1,
+"monthly - they should use it on your next pay or the following pay"
+],
+[
+"li",
+1,
+"weekly - they should use it on your third pay"
+],
+[
+"h",
+null,
+"If HMRC do not have your details"
+],
+[
+"p",
+null,
+"You cannot get a refund until HMRC get your income details from your employer, pension provider or benefits office."
+],
+[
+"p",
+null,
+"If you’ve changed jobs, give the P45 from your previous job to your new employer. If your previous employer did not give you a P45, ask them for one. This can give HMRC the details they need."
+],
+[
+"p",
+null,
+"After the end of the tax year, HMRC get income details from employers, pension providers and the benefits office. HMRC will then:"
+],
+[
+"li",
+2,
+"check how much tax you’ve paid"
+],
+[
+"li",
+2,
+"send you a letter if you’ve not paid the right amount"
+],
+[
+"li",
+2,
+"let you know how to get your refund, if you’ve paid too much"
+],
+[
+"li",
+2,
+"update your tax code, if needed"
+],
+[
+"h",
+null,
+"If you have not paid enough tax"
+],
+[
+"p",
+null,
+"HMRC will:"
+],
+[
+"li",
+3,
+"estimate how much tax you owe, when your tax code is updated"
+],
+[
+"li",
+3,
+"adjust your tax code to collect the tax over one or more tax years, if possible"
+],
+[
+"li",
+3,
+"check your tax after the end of the tax year and send you a letter if you’ve not paid the right amount"
+],
+[
+"p",
+null,
+"You’ll have an emergency tax code until the end of the tax year. In the new tax year, you’ll be put on a non-emergency tax code."
+]
+],
+"sha": "e2f008b719a8"
+}

@@ -1,0 +1,35 @@
+{
+"url": "https://www.gov.uk/expenses-benefits-income-tax-paid-directors-behalf/whats-exempt",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: income tax paid on directors' behalf",
+"blocks": [
+[
+"h",
+null,
+"What's exempt"
+],
+[
+"p",
+null,
+"You might not have to report or pay anything to HM Revenue and Customs ( HMRC ) if the director does not have a ‘material interest’ in your company, and either of the following applies:"
+],
+[
+"li",
+1,
+"they’re a full-time working director"
+],
+[
+"li",
+1,
+"your company is a charity or not-for-profit organisation"
+],
+[
+"p",
+null,
+"In broad terms, a director has a material interest in a company if they (alone or together with associates) own or can control more than 5% of its ordinary share capital. This is explained in more detail in the technical guidance ."
+]
+],
+"sha": "25a75ecd495e"
+}

@@ -1,0 +1,150 @@
+{
+"url": "https://www.gov.uk/reduced-rate-election-payroll",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Payroll for female employees who pay less National Insurance",
+"blocks": [
+[
+"p",
+null,
+"If a female employee gives you a ‘certificate of election’ form, she may be able to pay less National Insurance."
+],
+[
+"p",
+null,
+"Until 1977, married women born before 6 April 1961 could choose to pay less National Insurance. If your employee opted in before the scheme ended, she can keep paying a reduced rate."
+],
+[
+"h",
+null,
+"Checking your employee’s entitlement"
+],
+[
+"p",
+null,
+"You can accept one of the following forms:"
+],
+[
+"li",
+1,
+"CA4139"
+],
+[
+"li",
+1,
+"CF383"
+],
+[
+"li",
+1,
+"CF380A - if your employee has worked for you continuously since 5 April 1980"
+],
+[
+"p",
+null,
+"If your employee does not have her certificate, she should apply for one by sending HM Revenue and Customs ( HMRC ) a completed CF9 form (if she’s married) or CF9A form (for widows) ."
+],
+[
+"h",
+null,
+"National Insurance category letters"
+],
+[
+"p",
+null,
+"If your employee is entitled to pay less National Insurance, you’ll need to put the right National Insurance category letter in her payroll record."
+],
+[
+"p",
+null,
+"Use ‘B’, or:"
+],
+[
+"li",
+2,
+"‘E’ if you’re claiming National Insurance relief for Investment Zones"
+],
+[
+"li",
+2,
+"‘I’ if you’re claiming National Insurance relief for Freeports"
+],
+[
+"li",
+2,
+"‘T’ if she’s a mariner on a foreign-going vessel"
+],
+[
+"p",
+null,
+"Check which National Insurance category letter you must use if your employee is not entitled to pay less National Insurance."
+],
+[
+"p",
+null,
+"If you use the wrong category letter, your payroll submission may fail."
+],
+[
+"h",
+null,
+"If your employee stops paying less National Insurance"
+],
+[
+"p",
+null,
+"Your employee should tell you if she gives up or loses the right to pay less National Insurance."
+],
+[
+"p",
+null,
+"If your employee’s husband dies, she may still keep her right to pay reduced contributions for a certain time. She should call the National Insurance helpline ."
+],
+[
+"h",
+null,
+"What you and your employee need to do"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+3,
+"return the certificate of election to your employee after completing part 2"
+],
+[
+"li",
+3,
+"change their National Insurance category letter in your payroll software"
+],
+[
+"li",
+3,
+"include the details in your next Full Payment Submission ( FPS ) - show year-to-date totals for both category letters if your employee changed rate in the middle of a tax year"
+],
+[
+"p",
+null,
+"Your employee must:"
+],
+[
+"li",
+4,
+"complete part 1 of the certificate of election and return it to the National Insurance Contributions and Employer Office"
+],
+[
+"li",
+4,
+"complete and send either a completed CF9 form (if she’s married) or CF9A form (for widows)"
+],
+[
+"p",
+null,
+"National Insurance contributions and Employers Office HM Revenue and Customs BX9 1AN"
+]
+],
+"sha": "ef0c4542709b"
+}

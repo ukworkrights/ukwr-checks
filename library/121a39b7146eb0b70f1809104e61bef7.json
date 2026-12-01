@@ -1,0 +1,750 @@
+{
+"url": "https://www.scotcourts.gov.uk/coming-to-court/jurors/juror-expenses",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Juror expenses | Scottish Courts and Tribunals Service",
+"blocks": [
+[
+"h",
+null,
+"Juror expenses"
+],
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"You are not paid for jury service, but you are allowed to claim expenses. A maximum amount can be claimed and these rates are decided by Scottish Ministers. The maximum amounts which can be claimed are shown below. A juror cannot be paid more than these maximum amounts."
+],
+[
+"p",
+null,
+"This guide explains what types of expenses are available, how much you can claim, and how you can submit your claim. Please read this guide carefully prior to attending court."
+],
+[
+"h",
+null,
+"How to claim expenses"
+],
+[
+"p",
+null,
+"Juror expenses can be claimed online through our Digital Expenses Payment System (DEPS). This self-service service enables expenses to be processed promptly and paid directly into your nominated bank account. Claims can be submitted using a mobile phone, tablet, or computer via https://deps.scotcourts.gov.uk/ . Please read the guidance below carefully before submitting your claim."
+],
+[
+"p",
+null,
+"If you need assistance completing your claim or have any questions, please contact the Central Digital Expenses Team by email at expenses@scotcourts.gov.uk or by telephone on 0808 196 9138."
+],
+[
+"p",
+null,
+"The Digital Expenses Payment System has been developed by SCTS to allow jurors to submit expense claims online quickly and easily. Once submitted, we aim to check and verify claims within 5 working days."
+],
+[
+"p",
+null,
+"Apply now"
+],
+[
+"h",
+null,
+"What can I claim?"
+],
+[
+"p",
+null,
+"You may be able to claim six kinds of expenses:"
+],
+[
+"li",
+1,
+"Travel"
+],
+[
+"li",
+1,
+"Subsistence"
+],
+[
+"li",
+1,
+"Loss of earnings or benefits"
+],
+[
+"li",
+1,
+"Childminding"
+],
+[
+"li",
+1,
+"Adult carer allowance"
+],
+[
+"li",
+1,
+"Other expenses"
+],
+[
+"p",
+null,
+"You may be entitled to claim for any other unusual expenses, however this must be pre-approved by the clerk of court before attending court. Please discuss when attending the court or call the number on the citation to ask before incurring any costs not mentioned below."
+],
+[
+"h",
+null,
+"What conditions apply and what are the maximum amounts that can be claimed?"
+],
+[
+"p",
+null,
+"Travel"
+],
+[
+"p",
+null,
+"This expense is for the cost of travelling from your home to court. Please note: you may not claim travelling expenses from any address other than your own unless you have permission from the court in advance. The amount you can claim depends on whether you used public or private transport (please see the table below for details)."
+],
+[
+"p",
+null,
+"Public transport"
+],
+[
+"p",
+null,
+"You must include your tickets/receipt of purchase along with your claim form as evidence of your journey. Please note that if you are travelling by rail, you will only be able to claim a standard class fare."
+],
+[
+"p",
+null,
+"Own transport"
+],
+[
+"p",
+null,
+"If you have travelled by motor car or motorcycle, you will normally only be able to claim the public transport rate of payment, unless the clerk of court accepts that you used your own transport because there was no alternative public transport. In this case the essential rate may be payable. The rates are given in the table below. Please note: parking costs will normally only be paid where public transport is unavailable or unsuitable for your personal needs."
+],
+[
+"p",
+null,
+"Taxi"
+],
+[
+"p",
+null,
+"If you consider that you need to use a taxi, you must agree this with the clerk of court before you attend for jury service. The clerk of court will need to agree that no other kind of transport is available to you or that a journey using public transport would take an unreasonable time. If travel by taxi is approved, you must include a receipt showing the fare which you paid."
+],
+[
+"h",
+null,
+"Travel"
+],
+[
+"p",
+null,
+"You are not eligible to claim parking for attending court."
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"Public (Bus, Tram, Train)"
+],
+[
+"p",
+null,
+"The cost of the ticket"
+],
+[
+"p",
+null,
+"Motor car/ motorcycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"31.4p per mile"
+],
+[
+"p",
+null,
+"Bicycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"9.6p per mile"
+],
+[
+"p",
+null,
+"Motorcycle"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"33p per mile"
+],
+[
+"p",
+null,
+"Motor car"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"47.1p per mile"
+],
+[
+"p",
+null,
+"Taxi"
+],
+[
+"p",
+null,
+"To be approved by clerk"
+],
+[
+"p",
+null,
+"Fare paid"
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Public (Bus, Tram, Train)"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"The cost of the ticket"
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Motor car/ motorcycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"31.4p per mile"
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Bicycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"9.6p per mile"
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Motorcycle"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"33p per mile"
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Motor car"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"47.1p per mile"
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Taxi"
+],
+[
+"p",
+null,
+"To be approved by clerk"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"Fare paid"
+],
+[
+"h",
+null,
+"Subsistence"
+],
+[
+"p",
+null,
+"This allowance is for the extra expense of meals and other out of pocket expense you pay while attending court (please see the table below). You cannot claim this allowance if the court has provided, or offered to provide, your meals or refreshments. Must be pre-approved by the court."
+],
+[
+"p",
+null,
+"Hours away from home/business"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"10 hours or less"
+],
+[
+"p",
+null,
+"£5.71"
+],
+[
+"p",
+null,
+"Over 10 hours"
+],
+[
+"p",
+null,
+"£12.17"
+],
+[
+"p",
+null,
+"Hours away from home/business"
+],
+[
+"p",
+null,
+"10 hours or less"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"£5.71"
+],
+[
+"p",
+null,
+"Hours away from home/business"
+],
+[
+"p",
+null,
+"Over 10 hours"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"£12.17"
+],
+[
+"h",
+null,
+"Loss of earnings"
+],
+[
+"p",
+null,
+"For the period you serve as a juror, you are entitled to claim if:"
+],
+[
+"p",
+null,
+"Your employer does not pay you; or"
+],
+[
+"p",
+null,
+"You suffer financial loss – for example, you are self-employed and suffer loss of earnings or have to pay someone to substitute for you while you are away, however we will not be able to pay you for both loss of earnings and for someone to substitute for you."
+],
+[
+"p",
+null,
+"You can claim the actual amount you have lost on the basis of net earnings (after tax and National Insurance have been deducted). If you are on a zero hours contract, you may be able to claim for loss of earnings. Your employer would be required to confirm the shifts/hours of work that you have been/would have been offered during your jury service."
+],
+[
+"p",
+null,
+"If you are self-employed, HMRC rules mean that this will be based on your gross earnings and you will be responsible for declaring the money you get along with your business’ other income."
+],
+[
+"p",
+null,
+"The amounts you can claim are subject to the following limits:"
+],
+[
+"p",
+null,
+"Amount of lost earnings"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"4 hours or less at court"
+],
+[
+"p",
+null,
+"£32.47"
+],
+[
+"p",
+null,
+"More than 4 hours (for the period from day 1 up to and including day 5)"
+],
+[
+"p",
+null,
+"£64.95"
+],
+[
+"p",
+null,
+"Whole day rate (for the period from day 6 up to day 100)"
+],
+[
+"p",
+null,
+"£129.91"
+],
+[
+"p",
+null,
+"Whole day rate (for each day following 100 days)"
+],
+[
+"p",
+null,
+"£230"
+],
+[
+"p",
+null,
+"Amount of lost earnings"
+],
+[
+"p",
+null,
+"4 hours or less at court"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"£32.47"
+],
+[
+"p",
+null,
+"Amount of lost earnings"
+],
+[
+"p",
+null,
+"More than 4 hours (for the period from day 1 up to and including day 5)"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"£64.95"
+],
+[
+"p",
+null,
+"Amount of lost earnings"
+],
+[
+"p",
+null,
+"Whole day rate (for the period from day 6 up to day 100)"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"£129.91"
+],
+[
+"p",
+null,
+"Amount of lost earnings"
+],
+[
+"p",
+null,
+"Whole day rate (for each day following 100 days)"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"£230"
+],
+[
+"p",
+null,
+"To claim loss of earnings, you and your employer should complete the Certificate of Loss of Earnings available below."
+],
+[
+"p",
+null,
+"If you are self-employed, you will need to provide evidence of your earnings, such as an HMRC self-assessment tax return or certified accounts for the previous year to support your claim."
+],
+[
+"h",
+null,
+"Loss of benefit"
+],
+[
+"p",
+null,
+"You may be able to apply for loss of benefit if your benefit is withdrawn during your period of jury service. You should contact your local benefits office to advise them of the requirement for you to attend for jury service. If they tell you that they are going to withdraw your benefit during your period of jury service, you should ask the benefits office to complete a Certificate of Loss of Benefit which should be submitted alongside your claim. Without this certificate being completed and produced, payment cannot be made."
+],
+[
+"h",
+null,
+"Childminding/dependant adult carer expenses"
+],
+[
+"p",
+null,
+"These expenses are for the extra expenses of employing a childminder or a carer for a dependant adult. If you normally employ a childminder or carer we will only pay the allowance if court attendance means you have to employ them for longer than usual. Please make sure that you and your childminder/carer fill in the Childminding / Adult Carer Certificate and submit it with your claim. The Scottish Courts and Tribunals Service set the childminding/carer allowance. If you are claiming for a registered carer for a dependant adult, or for a registered childminder, a maximum of £6 per hour can be claimed. If your childminder/carer is not registered, we will only be able to pay £1 per hour per child/adult. Without this certificate being completed and produced, payment cannot be made."
+],
+[
+"h",
+null,
+"Other expenses"
+],
+[
+"p",
+null,
+"You may be entitled to claim for any other unusual expenses. Please make sure that you attach evidence to verify them and discuss this with the court to get it pre-approved before attending."
+],
+[
+"h",
+null,
+"Before you apply"
+],
+[
+"p",
+null,
+"The guide to applying for expenses for jury service offers guidance on how to submit a successful claim."
+],
+[
+"p",
+null,
+"Please note that if you are claiming any of the following expenses the additional certificates must also be included with your submission:"
+],
+[
+"li",
+2,
+"If you are claiming loss of earnings – Include \" Certificate for Loss of Earnings ”"
+],
+[
+"li",
+2,
+"If you are claiming loss of benefit – Include “ Certificate for Loss of Benefit ”"
+],
+[
+"li",
+2,
+"If you are claiming Childminding or Adult Carer expenses – “ Include Childminding / Adult Carer Certificate “"
+],
+[
+"p",
+null,
+"Please also remember to upload any receipts/tickets for any other expenses you are claiming e.g. travel/other expenses."
+],
+[
+"p",
+null,
+"If you fail to include any certificates or receipts this may delay your claim being processed and your claim may not be paid if they cannot be produced."
+],
+[
+"p",
+null,
+"The certificates and receipts can be uploaded as one of the following file types:"
+],
+[
+"li",
+3,
+"PNGs"
+],
+[
+"li",
+3,
+"PDFs"
+],
+[
+"li",
+3,
+"JPEGs"
+],
+[
+"p",
+null,
+"If a file does not upload it may be due to the file type being incorrect or the file size being too large."
+],
+[
+"p",
+null,
+"Apply now"
+]
+],
+"sha": "2dcfe729b2e0"
+}

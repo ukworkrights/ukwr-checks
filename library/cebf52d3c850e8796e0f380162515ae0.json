@@ -1,0 +1,105 @@
+{
+"url": "https://www.gov.uk/new-employee/late-p45",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tell HMRC about a new employee",
+"blocks": [
+[
+"h",
+null,
+"Late P45 or starter checklist"
+],
+[
+"p",
+null,
+"You may need to update your payroll records if your employee gives you a P45 or starter checklist after you’ve registered them with HM Revenue and Customs ( HMRC )."
+],
+[
+"p",
+null,
+"You only need a starter checklist from your employee to work out their tax code if either:"
+],
+[
+"li",
+1,
+"they do not have a P45"
+],
+[
+"li",
+1,
+"they left their last job before 6 April 2025"
+],
+[
+"h",
+null,
+"If HMRC has sent you a tax code"
+],
+[
+"p",
+null,
+"Use the tax code that HMRC has sent you if your employee gives you a P45 or starter checklist after you’ve first paid them. Deduct any student loan repayments from the date your employee started with you."
+],
+[
+"h",
+null,
+"If HMRC has not sent you a code"
+],
+[
+"h",
+null,
+"Late P45"
+],
+[
+"p",
+null,
+"Use your employee’s P45 to work out their tax code and update their details in your payroll software."
+],
+[
+"p",
+null,
+"If your employee left their last job after 5 April 2025, you should also update both of the following fields in your payroll software:"
+],
+[
+"li",
+2,
+"‘Total pay to date’"
+],
+[
+"li",
+2,
+"‘Total tax to date’"
+],
+[
+"p",
+null,
+"Do this for the first week you included this information. If your software finds errors, update the fields with the correct figures."
+],
+[
+"h",
+null,
+"Late starter checklist"
+],
+[
+"p",
+null,
+"Use your employee’s starter checklist to update the starter declaration in your payroll records."
+],
+[
+"p",
+null,
+"Keep using the tax code you used in your first Full Payment Submission ( FPS ) until HMRC sends you a new one."
+],
+[
+"h",
+null,
+"When you next pay your employee"
+],
+[
+"p",
+null,
+"Do not enter another start date on the FPS , even if you have not reported a start date before."
+]
+],
+"sha": "b324525073e6"
+}

@@ -1,0 +1,110 @@
+{
+"url": "https://www.gov.uk/pay-dvla-fine",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk transaction",
+"title": "Pay a DVLA fine",
+"blocks": [
+[
+"p",
+null,
+"Use this service to pay:"
+],
+[
+"li",
+1,
+"a fine for not insuring your vehicle"
+],
+[
+"li",
+1,
+"a fine for not taxing your vehicle or declaring that it’s off the road (a SORN )"
+],
+[
+"li",
+1,
+"the tax you owe for when you did not tax your vehicle"
+],
+[
+"p",
+null,
+"Your DVLA penalty letter will tell you how much you have to pay and when you must pay it by."
+],
+[
+"p",
+null,
+"If you do not pay your fine on time your vehicle could be clamped or crushed, or your details passed to a debt collection agency."
+],
+[
+"p",
+null,
+"You must make sure you’ve insured and taxed the vehicle, made a SORN or told DVLA you no longer have the vehicle after you’ve paid the fine."
+],
+[
+"p",
+null,
+"This page is also available in Welsh ( Cymraeg )."
+],
+[
+"p",
+null,
+"You need:"
+],
+[
+"li",
+2,
+"the vehicle’s registration number"
+],
+[
+"li",
+2,
+"the penalty letter you received from DVLA"
+],
+[
+"li",
+2,
+"a debit or credit card to pay the fine"
+],
+[
+"h",
+null,
+"Other ways to pay"
+],
+[
+"h",
+null,
+"By phone"
+],
+[
+"p",
+null,
+"Telephone: 0300 790 6808 24 hours, 7 days a week Find out about call charges"
+],
+[
+"p",
+null,
+"If you need help, you can speak to an advisor from Monday to Friday, 9am to 5pm."
+],
+[
+"h",
+null,
+"By post"
+],
+[
+"p",
+null,
+"Send a cheque or postal order payable to DVLA . Write the registration number of the vehicle on the back of it."
+],
+[
+"p",
+null,
+"Damaged or altered cheques will not be accepted."
+],
+[
+"p",
+null,
+"DVLA Enforcement Centre D12 Longview Road Morriston Swansea SA99 1AH"
+]
+],
+"sha": "3908563bfa54"
+}

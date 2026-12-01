@@ -1,0 +1,145 @@
+{
+"url": "https://www.gov.uk/claim-employment-allowance/how-to-claim",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Employment Allowance",
+"blocks": [
+[
+"h",
+null,
+"How to claim"
+],
+[
+"p",
+null,
+"How you claim depends on whether you use your own payroll software or HMRC ’s Basic PAYE tools ."
+],
+[
+"h",
+null,
+"If you use your own software"
+],
+[
+"p",
+null,
+"To claim through your payroll software , put ‘Yes’ in the ‘Employment Allowance indicator’ field next time you send an Employment Payment Summary ( EPS ) to HM Revenue and Customs ( HMRC )."
+],
+[
+"p",
+null,
+"If your payroll software does not have an Employment Payment Summary field, you can use HMRC ’s Basic PAYE Tools ."
+],
+[
+"h",
+null,
+"If you’re claiming for a previous year"
+],
+[
+"p",
+null,
+"If the de minimis state aid rules apply to your business, you must select the business sectors that apply to you. You must do this even if you do not make a profit."
+],
+[
+"p",
+null,
+"Most businesses will need to select the ‘Industrial/other’ category, for example a hair salon or restaurant."
+],
+[
+"p",
+null,
+"If this is not true for you, select ‘No’ in response to ‘Do state aid rules apply?’"
+],
+[
+"h",
+null,
+"If you use HMRC ’s Basic PAYE Tools"
+],
+[
+"h",
+null,
+"If you’re claiming for the current tax year"
+],
+[
+"li",
+1,
+"Select the correct name in the ‘Employer’ menu on the home page."
+],
+[
+"li",
+1,
+"Select ‘Employment Allowance’."
+],
+[
+"li",
+1,
+"Check the eligibility criteria."
+],
+[
+"li",
+1,
+"Send your EPS as normal."
+],
+[
+"h",
+null,
+"If you’re claiming for a previous tax year"
+],
+[
+"li",
+2,
+"Select the correct name in the ‘Employer’ menu on the home page."
+],
+[
+"li",
+2,
+"Select ‘Employment Allowance’."
+],
+[
+"li",
+2,
+"Check the eligibility criteria."
+],
+[
+"li",
+2,
+"Answer ‘Yes’ to the question ‘Do state aid rules apply?’ if de minimis state aid rules apply to you. Then select the business sectors that apply to you. Otherwise, answer ‘No’."
+],
+[
+"li",
+2,
+"Send your EPS as normal."
+],
+[
+"h",
+null,
+"Stopping your claim"
+],
+[
+"p",
+null,
+"If you stop being eligible, select ‘No’ in the ‘Employment Allowance indicator’ field in your next EPS ."
+],
+[
+"p",
+null,
+"Do not select ‘No’ just because:"
+],
+[
+"li",
+3,
+"you’ve reached the £10,500 limit before the end of the tax year - this does not make you ineligible"
+],
+[
+"li",
+3,
+"you’re no longer employing anyone - this allowance will stop at the end of the tax year"
+],
+[
+"p",
+null,
+"If you stop your claim before the end of the tax year (5 April), any allowance you’ve been given that year will be removed. You’ll have to pay any employers’ (secondary) Class 1 National Insurance due as a result."
+]
+],
+"sha": "d5a50261cda6"
+}

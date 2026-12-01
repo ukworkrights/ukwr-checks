@@ -1,0 +1,90 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-personal-bills/what-to-report-and-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: personal bills",
+"blocks": [
+[
+"h",
+null,
+"What to report and pay"
+],
+[
+"p",
+null,
+"What you need to report and pay depends on who arranges for the supply of goods or services and who pays the supplier."
+],
+[
+"h",
+null,
+"You arrange the goods or services and pay the supplier directly"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+1,
+"report the cost on form P11D"
+],
+[
+"li",
+1,
+"pay Class 1A National Insurance on the value of the benefit"
+],
+[
+"h",
+null,
+"Your employee arranges the goods or services, but you pay the supplier directly"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+2,
+"report the cost on form P11D"
+],
+[
+"li",
+2,
+"add the full cost to the employee’s earnings and deduct Class 1 National Insurance (but not PAYE tax) through payroll"
+],
+[
+"h",
+null,
+"Your employee arranges and pays the supplier, but you reimburse them"
+],
+[
+"p",
+null,
+"The amount you reimburse counts as earnings, so:"
+],
+[
+"li",
+3,
+"add it to your employee’s other earnings"
+],
+[
+"li",
+3,
+"deduct and pay PAYE tax and Class 1 National Insurance through payroll"
+],
+[
+"h",
+null,
+"Salary sacrifice arrangements"
+],
+[
+"p",
+null,
+"If the cost of employees’ personal bills is less than the amount of salary given up, report the salary amount instead."
+]
+],
+"sha": "e9908b2f5aa5"
+}

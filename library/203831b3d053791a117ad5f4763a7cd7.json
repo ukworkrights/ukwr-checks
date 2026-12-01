@@ -1,0 +1,665 @@
+{
+"url": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Work out your employee's Statutory Sick Pay manually",
+"blocks": [
+[
+"p",
+null,
+"Check that your employee is eligible for Statutory Sick Pay ( SSP ) before reading this guide."
+],
+[
+"p",
+null,
+"You can usually use the Statutory Sick Pay ( SSP ) calculator to work out how much SSP to pay to your employees. This guide explains how to manually work out how much SSP to pay when you cannot use the calculator (for example, if there has been more than one Period of Incapacity for Work ( PIW ))."
+],
+[
+"p",
+null,
+"You will need to know what the following terms mean to use this guide."
+],
+[
+"h",
+null,
+"Period of Incapacity for Work ( PIW )"
+],
+[
+"p",
+null,
+"A PIW is a period of sickness lasting at least one full day."
+],
+[
+"p",
+null,
+"All days of sickness count towards the total number of days in a PIW , including:"
+],
+[
+"li",
+1,
+"bank holidays"
+],
+[
+"li",
+1,
+"weekends"
+],
+[
+"li",
+1,
+"non-working days"
+],
+[
+"p",
+null,
+"SSP is paid from the first full working day in a PIW ."
+],
+[
+"h",
+null,
+"Qualifying days"
+],
+[
+"p",
+null,
+"You only need to pay SSP for qualifying days. These are the days that your employee normally works (their contracted working days). You can decide not to use contracted working days, for example, if your employee works a different pattern each week."
+],
+[
+"p",
+null,
+"If you cannot agree the qualifying days with your employee, they are worked out as follows:"
+],
+[
+"li",
+2,
+"if you and your employee agree which days they are required to work under their contract, those days are the qualifying days"
+],
+[
+"li",
+2,
+"if you both agree that there are no working days in any week, Wednesday becomes the qualifying day"
+],
+[
+"li",
+2,
+"if you cannot agree which days are working days in a particular week, every day is a qualifying day except days you both agree no employees would be required to work"
+],
+[
+"h",
+null,
+"Linking Periods of Incapacity for Work"
+],
+[
+"p",
+null,
+"If the gap between PIWs is 8 weeks (56 days) or less, you should link them and treat them as one PIW ."
+],
+[
+"p",
+null,
+"Decide on the entitlement to SSP by applying the qualifying conditions to the first day on the first PIW . Do not use the start of any later linked PIW ."
+],
+[
+"p",
+null,
+"For example, an employee’s SSP rate is calculated at the start of the first PIW . The rate stays the same during a linked period, even if their earnings change, as long as the gap between PIWs is 56 days or less."
+],
+[
+"h",
+null,
+"Working out the average weekly earnings"
+],
+[
+"p",
+null,
+"Average weekly earnings must include all earnings on which Class 1 National Insurance contributions are due, or would be due if the employee’s earnings were high enough."
+],
+[
+"p",
+null,
+"SSP is paid at 80% of average weekly earnings or the flat rate of £123.25, whichever is lower."
+],
+[
+"p",
+null,
+"The amount of SSP paid depends on your employee’s average weekly earnings in a relevant period."
+],
+[
+"p",
+null,
+"All earnings paid in the relevant period are divided by the number of days, weeks or months in that relevant period."
+],
+[
+"h",
+null,
+"The relevant period"
+],
+[
+"p",
+null,
+"The end of the relevant period is the last normal payday before the first complete day of sickness."
+],
+[
+"p",
+null,
+"The start of the relevant period is the day after the last normal payday. It must be at least 8 weeks before the end of the relevant period."
+],
+[
+"h",
+null,
+"Example for an employee who is weekly paid"
+],
+[
+"p",
+null,
+"If the first full day of sickness for the employee was 11 June 2026 and their payday is every Friday, the last payday before the first day of sickness was 5 June 2026."
+],
+[
+"p",
+null,
+"This means the payday at least 8 weeks before 5 June 2026 is 10 April 2026."
+],
+[
+"p",
+null,
+"The relevant period is 11 April 2026 to 5 June 2026."
+],
+[
+"li",
+3,
+"Add up all the earnings paid during the relevant period."
+],
+[
+"li",
+3,
+"Divide the total by 8 (the number of weeks in the relevant period)."
+],
+[
+"p",
+null,
+"Do not round the figure up or down to whole pence."
+],
+[
+"h",
+null,
+"Example for an employee who is monthly paid"
+],
+[
+"p",
+null,
+"If the first full day of sickness for the employee was 13 July 2026 and their payday is on the last day of the month, the last payday before the first day of sickness was 30 June 2026."
+],
+[
+"p",
+null,
+"This means the payday at least 8 weeks before 30 June 2026 is 30 April 2026."
+],
+[
+"p",
+null,
+"The relevant period is 1 May 2026 to 30 June 2026."
+],
+[
+"li",
+4,
+"Add up all the earnings paid during the relevant period."
+],
+[
+"li",
+4,
+"Divide the total by 2 (the number of months in the relevant period)."
+],
+[
+"li",
+4,
+"Multiply by 12 (the number of months in the year)."
+],
+[
+"li",
+4,
+"Divide by 52 (the number of weeks in the year)."
+],
+[
+"p",
+null,
+"Do not round the figure up or down to whole pence."
+],
+[
+"h",
+null,
+"New employees who have not had 8 weeks earnings yet"
+],
+[
+"p",
+null,
+"Employees may not have worked for you for long enough for the normal average weekly earnings rules to apply, or have worked for you before in a previous contract which does not link with the current contract."
+],
+[
+"p",
+null,
+"An employee’s average weekly earnings is worked out differently when the last normal payday before the PIW is known and either:"
+],
+[
+"li",
+5,
+"there are no previous paydays covering at least 8 weeks pay"
+],
+[
+"li",
+5,
+"the new employee falls sick before they have their first payday"
+],
+[
+"p",
+null,
+"The relevant period becomes the period represented by all the earnings paid under the contract, before the first day of sick absence."
+],
+[
+"h",
+null,
+"The employee has received an exact number of weeks pay"
+],
+[
+"p",
+null,
+"Work out the average weekly earnings by dividing the total earnings before the first day of sickness by the number of weeks in the relevant period."
+],
+[
+"p",
+null,
+"If an employee received 5 weeks earnings, work out the average weekly earnings by dividing the total of the 5 weeks earnings by 5."
+],
+[
+"h",
+null,
+"The employee has not received an exact number of weeks pay"
+],
+[
+"p",
+null,
+"Work out the average weekly earnings by dividing the earnings before the first day of sickness by the number of days in the relevant period."
+],
+[
+"p",
+null,
+"If an employee received 2 weeks and 3 days earnings (17 days), divide the earnings by 17 (days) and multiply by 7, regardless of the number of days a week the employee is expected to work."
+],
+[
+"p",
+null,
+"When the PIW is before any earnings have been paid, use the employee’s contractual earnings to work out how much SSP they should receive based on the rate of pay for their job."
+],
+[
+"h",
+null,
+"The employee has not been paid any wages throughout the relevant period"
+],
+[
+"p",
+null,
+"You must use your employee’s normal earnings as stated in their contract if they are not paid any wages that they are entitled to in the relevant period."
+],
+[
+"p",
+null,
+"Not paying wages does not mean you are not liable to pay SSP ."
+],
+[
+"h",
+null,
+"Multiple or changed pay frequency in the relevant period"
+],
+[
+"p",
+null,
+"An employee can have weekly and monthly paydays, or change from weekly to monthly paid within the relevant period."
+],
+[
+"li",
+6,
+"Work out the unrounded average weekly earnings in each pay pattern separately."
+],
+[
+"li",
+6,
+"Add all of the average weekly earnings together."
+],
+[
+"li",
+6,
+"Divide the total by the number of pay patterns in the relevant period."
+],
+[
+"p",
+null,
+"This will give you the average weekly earnings for the whole of the relevant period."
+],
+[
+"h",
+null,
+"Mistimed payments"
+],
+[
+"p",
+null,
+"This only applies to regular payments of earnings not made on an employee’s normal due date, for example due to a bank holiday."
+],
+[
+"p",
+null,
+"A mistimed payment happens when the date of the actual payment of earnings is made earlier or later than the normal contractual payday, such as an annual holiday."
+],
+[
+"p",
+null,
+"Do not confuse it with a payroll error, when a mistake made in the payroll means there is a shortfall of pay when working out the average weekly earnings."
+],
+[
+"p",
+null,
+"Divide the total earnings by the number of weeks wages that you have paid, rather than the number of weeks in the relevant period."
+],
+[
+"h",
+null,
+"Example for mistimed payments"
+],
+[
+"p",
+null,
+"A weekly paid employee takes 2 weeks paid holiday. You pay them 3 weeks wages on the last payday before they take their leave. Six weeks after their holiday, the employee has a sickness absence."
+],
+[
+"p",
+null,
+"The 8 week relevant period represents only 6 weeks wages. This is because the week before the relevant period you paid them their weekly pay plus another 2 weeks’ pay in advance of their holidays, which you would have normally made the payment in the relevant period."
+],
+[
+"p",
+null,
+"Divide the total earnings you actually paid your employee in the relevant period by the number of weeks wages you paid, which is 6."
+],
+[
+"h",
+null,
+"Overpaid or underpaid earnings during the relevant period"
+],
+[
+"p",
+null,
+"Average weekly earnings are always based on all earnings actually paid to the employee within the relevant period, regardless of any over or underpaid wages in that period."
+],
+[
+"p",
+null,
+"When over or under payments of wages happen within the relevant period, treat them in the same way as all other earnings paid in that period for working out average weekly earnings."
+],
+[
+"p",
+null,
+"You should use the agreed earnings to work out an employee’s average weekly earnings if both:"
+],
+[
+"li",
+7,
+"the wrong earnings have been paid and there is a disadvantage for you or your employee"
+],
+[
+"li",
+7,
+"there is written evidence of an agreement between you and your employee of what the actual earnings that should have been paid were"
+],
+[
+"p",
+null,
+"When there is no evidence of an agreement, you should work out the average weekly earnings using the earnings actually paid."
+],
+[
+"h",
+null,
+"Non-contractual benefits"
+],
+[
+"p",
+null,
+"Some schemes for childcare support that you provide and make available to your employees may be exempt from PAYE tax and Class 1 National Insurance contributions, for example childcare vouchers."
+],
+[
+"p",
+null,
+"You must not deduct the value of childcare vouchers provided during a period of sickness from SSP ."
+],
+[
+"p",
+null,
+"When an employee agrees to accept childcare vouchers as part of salary sacrifice, their SSP entitlement will be assessed on their gross earnings on which National Insurance contributions are payable."
+],
+[
+"h",
+null,
+"Salary sacrifice"
+],
+[
+"p",
+null,
+"If you provide benefits under a salary sacrifice scheme, work out the employee’s average weekly earnings using the amount of earnings actually paid to your employee during the relevant period, minus the salary sacrifice."
+],
+[
+"h",
+null,
+"Working out Statutory Sick Pay"
+],
+[
+"p",
+null,
+"This guidance applies from 6 April 2026. Find out how to deal with continuous absences that began before 6 April 2026 ."
+],
+[
+"p",
+null,
+"When you have worked out the average weekly earnings, calculate how much SSP is due and pay it on the same day that you would normally pay wages and for the same period."
+],
+[
+"p",
+null,
+"A full week for SSP purposes begins on a Sunday and ends at midnight on the following Saturday."
+],
+[
+"p",
+null,
+"From 6 April 2026 to 5 April 2027, the weekly SSP rate is either:"
+],
+[
+"li",
+8,
+"80% of the employees average weekly earnings"
+],
+[
+"li",
+8,
+"£123.25"
+],
+[
+"p",
+null,
+"You must pay whichever amount is lower."
+],
+[
+"p",
+null,
+"If your employee works the same qualifying days each week, pay the relevant weekly rate of SSP for each full week they are off sick."
+],
+[
+"p",
+null,
+"If the sickness period is less than a full week, pay SSP using a daily rate."
+],
+[
+"p",
+null,
+"To work out the daily rate:"
+],
+[
+"li",
+9,
+"Divide the weekly SSP rate by the number of qualifying days in that week."
+],
+[
+"li",
+9,
+"Multiply the result by the number of qualifying days the employee is sick."
+],
+[
+"p",
+null,
+"Find out more about rates and thresholds for employers 2026 to 2027 to use from 6 April 2026 for SSP , including:"
+],
+[
+"li",
+10,
+"unrounded daily rates"
+],
+[
+"li",
+10,
+"rates to use to work out SSP for different numbers of qualifying days in a week"
+],
+[
+"h",
+null,
+"Examples of calculating SSP"
+],
+[
+"p",
+null,
+"The following examples show how to:"
+],
+[
+"li",
+11,
+"work out if you need to use the standard rate or 80% of the employee’s average weekly earnings"
+],
+[
+"li",
+11,
+"how to calculate the daily rate"
+],
+[
+"li",
+11,
+"calculate the amount of SSP due"
+],
+[
+"h",
+null,
+"Example 1"
+],
+[
+"p",
+null,
+"Average weekly earnings are £185. 80% of £185 is £148, so the standard rate of £123.25 is lower. The correct rate to pay is £123.25 a week."
+],
+[
+"p",
+null,
+"If the employee works 5 qualifying days in a week, divide £123.25 by 5 to calculate the daily rate of £24.65."
+],
+[
+"p",
+null,
+"If the employee is sick for 3 qualifying days, £24.65 x 3 is £73.95."
+],
+[
+"p",
+null,
+"You must pay £73.95 SSP for that week."
+],
+[
+"h",
+null,
+"Example 2"
+],
+[
+"p",
+null,
+"Average weekly earnings are £185. 80% of £185 is £148, so the standard rate of £123.25 is lower. The correct rate to pay is £123.25 a week."
+],
+[
+"p",
+null,
+"If the employee works 6 qualifying days in a week, divide £123.25 by 6 to calculate the daily rate of £20.54."
+],
+[
+"p",
+null,
+"If the employee is sick for 4 qualifying days, £20.54 x 4 is £82.16."
+],
+[
+"p",
+null,
+"You must pay £82.16 SSP for that week."
+],
+[
+"h",
+null,
+"Example 3"
+],
+[
+"p",
+null,
+"Average weekly earnings are £145. 80% of £145 is £116, so the standard rate of £123.25 a week is higher. The correct rate to pay is £116 a week."
+],
+[
+"p",
+null,
+"If the employee works 4 qualifying days in a week, divide £116 by 4 to calculate the daily rate of £29."
+],
+[
+"p",
+null,
+"If the employee is sick for 2 qualifying days, £29 x 2 is £58."
+],
+[
+"p",
+null,
+"You must pay £58 SSP for that week."
+],
+[
+"h",
+null,
+"Example 4"
+],
+[
+"p",
+null,
+"Average weekly earnings are £145. 80% of £145 is £116, so the standard rate of £123.25 a week is higher. The correct rate to pay is £116 a week."
+],
+[
+"p",
+null,
+"If the employee works 5 qualifying days in a week, divide £116 by 5 to calculate the daily rate of £23.20."
+],
+[
+"p",
+null,
+"If the employee is sick for 3 qualifying days, £23.20 x 3 is £69.60."
+],
+[
+"p",
+null,
+"You must pay £69.60 SSP for that week."
+],
+[
+"h",
+null,
+"Get help and advice"
+],
+[
+"p",
+null,
+"Contact the HMRC Employer helpline if you have any questions about working out SSP ."
+]
+],
+"sha": "de642b311f39"
+}

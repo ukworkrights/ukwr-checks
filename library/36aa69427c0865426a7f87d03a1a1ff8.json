@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/apply-to-bankrupt-someone/prove-youre-owed-5000-or-more",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Apply to bankrupt someone who owes you money",
+"blocks": [
+[
+"h",
+null,
+"Prove you're owed £5,000 or more"
+],
+[
+"p",
+null,
+"To make someone bankrupt you must be owed one of the following:"
+],
+[
+"li",
+1,
+"at least £5,000"
+],
+[
+"li",
+1,
+"a share of debts that total at least £5,000"
+],
+[
+"p",
+null,
+"You must provide evidence to the court that you’re owed this money. There are 2 ways to do this."
+],
+[
+"p",
+null,
+"If you’ve issued a statutory demand (a request for payment) to the debtor, confirm that you did this by filling in a certificate of service (form N215) ."
+],
+[
+"p",
+null,
+"Alternatively, get a sheriff’s or bailiff’s statement showing:"
+],
+[
+"li",
+2,
+"you got a court judgment for the money"
+],
+[
+"li",
+2,
+"the sheriff or bailiff could not recover enough assets to pay the debt"
+]
+],
+"sha": "ffca95e51546"
+}

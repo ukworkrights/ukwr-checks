@@ -1,0 +1,720 @@
+{
+"url": "https://www.gov.uk/government/publications/rdr3-statutory-residence-test-srt/guidance-note-for-statutory-residence-test-srt-rdr3",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk html_publication",
+"title": "RDR3: Statutory Residence Test (SRT) notes",
+"blocks": [
+[
+"h",
+null,
+"1. Statutory Residence Test ( SRT )"
+],
+[
+"p",
+null,
+"The SRT came into effect on 6 April 2013. You can read further information on the full test in the Residence and FIG regime manual, RFIG20000 onwards."
+],
+[
+"p",
+null,
+"The test allows you to work out your residence status for a tax year. Each tax year is looked at separately, so you may be resident in the UK in one year but not the next, or vice versa."
+],
+[
+"p",
+null,
+"The SRT takes into account:"
+],
+[
+"li",
+1,
+"the amount of time you spend and, where relevant, work in the UK"
+],
+[
+"li",
+1,
+"the connections you have with the UK"
+],
+[
+"p",
+null,
+"It is split into the following parts:"
+],
+[
+"li",
+2,
+"automatic overseas tests"
+],
+[
+"li",
+2,
+"automatic UK tests"
+],
+[
+"li",
+2,
+"sufficient ties test"
+],
+[
+"li",
+2,
+"application of the SRT to deceased persons"
+],
+[
+"li",
+2,
+"split years"
+],
+[
+"p",
+null,
+"If you’ve been in the UK for 183 or more days you’ll be a UK resident. There is no need to consider any other tests."
+],
+[
+"p",
+null,
+"You’ll be resident in the UK for a tax year and at all times in that tax year if:"
+],
+[
+"li",
+3,
+"you do not meet any of the automatic overseas tests"
+],
+[
+"li",
+3,
+"you meet one of the automatic UK tests or the sufficient ties test"
+],
+[
+"p",
+null,
+"Take the following steps to find out your residence status under the SRT :"
+],
+[
+"li",
+4,
+"If you’ve been in the UK for less than 183 days in the tax year go to step 2."
+],
+[
+"li",
+4,
+"If you meet any of the automatic overseas tests you will not be resident in the UK for that tax year. If you do not meet any of these tests go to step 3."
+],
+[
+"li",
+4,
+"If you meet any of the automatic UK tests or the sufficient ties test, you will be UK resident for that tax year. If you do not meet any of these tests you will not be UK resident for that tax year."
+],
+[
+"p",
+null,
+"Your UK day count may be:"
+],
+[
+"li",
+5,
+"reduced to take into account days spent in the UK due to exceptional circumstances — read RFIG22210 onwards"
+],
+[
+"li",
+5,
+"increased due to the deeming rule — read RFIG20720 onwards"
+],
+[
+"p",
+null,
+"You’ll not be considered resident in the UK for the whole tax year if you do not meet any of the following:"
+],
+[
+"li",
+6,
+"the automatic overseas tests"
+],
+[
+"li",
+6,
+"the automatic UK tests"
+],
+[
+"li",
+6,
+"the sufficient ties test"
+],
+[
+"h",
+null,
+"2. Automatic overseas tests"
+],
+[
+"p",
+null,
+"There are 3 tests to consider."
+],
+[
+"h",
+null,
+"2.1 First automatic overseas test"
+],
+[
+"p",
+null,
+"You’ll be non-UK resident for the tax year if you were resident in the UK for one or more of the 3 tax years before the current tax year, and you spend fewer than 16 days in the UK in the tax year."
+],
+[
+"h",
+null,
+"2.2 Second automatic overseas test"
+],
+[
+"p",
+null,
+"You’ll be non-UK resident for the tax year if you were resident in the UK for none of the 3 tax years before the current tax year, and spend fewer than 46 days in the UK in the tax year."
+],
+[
+"h",
+null,
+"2.3 Third automatic overseas test"
+],
+[
+"p",
+null,
+"You’ll be non-UK resident for the tax year if you work full-time overseas over the tax year and:"
+],
+[
+"li",
+7,
+"you spend fewer than 91 days in the UK in the tax year"
+],
+[
+"li",
+7,
+"the number of days on which you work for more than 3 hours in the UK is less than 31"
+],
+[
+"li",
+7,
+"there is no significant break from your overseas work"
+],
+[
+"p",
+null,
+"A significant break is when at least 31 days go by and not one of those days is a day where you:"
+],
+[
+"li",
+8,
+"work for more than 3 hours overseas"
+],
+[
+"li",
+8,
+"would have worked for more than 3 hours overseas, but you did not do so because you were on annual leave, sick leave or parenting leave"
+],
+[
+"p",
+null,
+"If you have a significant break from overseas work you’ll not qualify for full-time work overseas."
+],
+[
+"p",
+null,
+"The test:"
+],
+[
+"li",
+9,
+"can apply to both employees and the self-employed"
+],
+[
+"li",
+9,
+"does not apply to voluntary workers or workers with a job on board a vehicle, aircraft or ship"
+],
+[
+"p",
+null,
+"You can read the full details on the automatic overseas tests at RFIG20100 ."
+],
+[
+"h",
+null,
+"3. Automatic UK tests"
+],
+[
+"p",
+null,
+"There are 3 tests to consider."
+],
+[
+"h",
+null,
+"3.1 First automatic UK test"
+],
+[
+"p",
+null,
+"You’ll be UK resident for the tax year if you spend 183 days or more in the UK in the tax year."
+],
+[
+"h",
+null,
+"3.2 Second automatic UK test"
+],
+[
+"p",
+null,
+"You’ll be UK resident for the tax year if you have, or have had, a home in the UK for all or part of the year and the following all apply:"
+],
+[
+"li",
+10,
+"there is or was at least one period of 91 consecutive days when you had a home in the UK"
+],
+[
+"li",
+10,
+"at least 30 of these 91 days fall in the tax year when you have a home in the UK and you’ve been present in that home for at least 30 days at any time during the year"
+],
+[
+"li",
+10,
+"at that time you had no overseas home, or if you had an overseas home, you were present in it for fewer than 30 days in the tax year"
+],
+[
+"p",
+null,
+"If you have more than one home in the UK you should consider each of those homes separately to see if you meet the test. You need only meet this test in relation to one of your UK homes."
+],
+[
+"h",
+null,
+"3.3 Third automatic UK test"
+],
+[
+"p",
+null,
+"You’ll be UK resident for the tax year if all the following apply:"
+],
+[
+"li",
+11,
+"you work full-time in the UK for any period of 365 days, which falls in the tax year"
+],
+[
+"li",
+11,
+"more than 75% of the total number of days in the 365 day period when you do more than 3 hours work are days when you do more than 3 hours work in the UK"
+],
+[
+"li",
+11,
+"at least one day which has to be both in the 365 day period and the tax year is a day on which you do more than 3 hours work in the UK"
+],
+[
+"p",
+null,
+"You can read the full details on the automatic UK tests at RFIG20300 ."
+],
+[
+"h",
+null,
+"4. Sufficient ties test"
+],
+[
+"p",
+null,
+"Use the sufficient ties test to work out your UK residence status for the tax year if you do not meet any of the:"
+],
+[
+"li",
+12,
+"automatic overseas tests"
+],
+[
+"li",
+12,
+"automatic UK tests"
+],
+[
+"p",
+null,
+"You’ll need to consider your connections to the UK, known as ‘ties’, to work out if your ties, taken together with the number of days you spend in the UK, will make you resident in the UK for that particular tax year."
+],
+[
+"p",
+null,
+"If you were not UK resident in any of the 3 tax years before the one you are considering, you’ll need to check if you have any of the following:"
+],
+[
+"li",
+13,
+"a family tie"
+],
+[
+"li",
+13,
+"an accommodation tie"
+],
+[
+"li",
+13,
+"a work tie"
+],
+[
+"li",
+13,
+"a 90 day tie"
+],
+[
+"p",
+null,
+"If you were resident in the UK in one or more of the 3 tax years before the one you are considering, you’ll also have to check whether you have a country tie."
+],
+[
+"p",
+null,
+"Each of the ties has its own set of conditions or qualifying criteria attached to them. You can read the full details on the sufficient ties test at RFIG20500 ."
+],
+[
+"p",
+null,
+"The more UK ties you have, the fewer days you can spend here before you become UK resident. The following tables show this."
+],
+[
+"h",
+null,
+"Table A: UK ties needed if you were UK resident for one or more of the 3 tax years before the tax year under consideration"
+],
+[
+"p",
+null,
+"Days spent in the UK in the tax year under consideration"
+],
+[
+"p",
+null,
+"UK ties needed"
+],
+[
+"p",
+null,
+"16 to 45"
+],
+[
+"p",
+null,
+"At least 4"
+],
+[
+"p",
+null,
+"46 to 90"
+],
+[
+"p",
+null,
+"At least 3"
+],
+[
+"p",
+null,
+"91 to 120"
+],
+[
+"p",
+null,
+"At least 2"
+],
+[
+"p",
+null,
+"Over 120"
+],
+[
+"p",
+null,
+"At least 1"
+],
+[
+"h",
+null,
+"Table B: UK ties needed if you were UK resident in none of the 3 tax years before the tax year under consideration"
+],
+[
+"p",
+null,
+"Days spent in the UK in the tax year under consideration"
+],
+[
+"p",
+null,
+"UK ties needed"
+],
+[
+"p",
+null,
+"46 to 90"
+],
+[
+"p",
+null,
+"All 4"
+],
+[
+"p",
+null,
+"91 to 120"
+],
+[
+"p",
+null,
+"At least 3"
+],
+[
+"p",
+null,
+"Over 120"
+],
+[
+"p",
+null,
+"At least 2"
+],
+[
+"h",
+null,
+"5. Application of the SRT to deceased persons"
+],
+[
+"p",
+null,
+"The first automatic overseas test cannot apply to a deceased person, but the other automatic overseas tests can apply."
+],
+[
+"p",
+null,
+"There are 2 further automatic overseas test that only apply to deceased persons. They are the:"
+],
+[
+"li",
+14,
+"fourth automatic overseas test"
+],
+[
+"li",
+14,
+"fifth automatic overseas test"
+],
+[
+"p",
+null,
+"Each has a set of conditions that must be met for that test to apply."
+],
+[
+"p",
+null,
+"All the automatic UK tests can apply to a deceased person. There is also one further automatic UK test — the fourth test. This applies only to a deceased person. This test has its own set of conditions which must be met for that test to apply."
+],
+[
+"p",
+null,
+"The UK ties test may need to be considered in respect of a deceased person. For a deceased person who has been resident for one or more of the previous 3 tax years, the number of days shown in ‘Table A’ must be reduced proportionately."
+],
+[
+"p",
+null,
+"For a deceased person who was not resident in any of the 3 previous tax years, the number of days shown in ‘Table B’ must also be reduced proportionately."
+],
+[
+"p",
+null,
+"You can read the full details on the application of the SRT to deceased persons at RFIG20900 ."
+],
+[
+"h",
+null,
+"6. Split years"
+],
+[
+"p",
+null,
+"You’ll be resident in the UK for the whole of a tax year, but that year may be split into a UK and an overseas part."
+],
+[
+"p",
+null,
+"If, in a year in which you are UK resident, there is an actual or deemed departure from the UK, then you will need to consider whether any of the split year cases 1 to 3 apply."
+],
+[
+"p",
+null,
+"If, in a year in which you are UK resident, there is an actual or deemed arrival in the UK then you will need to consider whether any of the split year cases 4 to 8 apply."
+],
+[
+"p",
+null,
+"You must consider all cases of split year that might apply to you. Each has its own set of conditions, and you need to meet all those conditions for the case to apply. If more than one case applies to you the priority ordering rules show which case of split year will apply and what date the year will be split from. You can read the full details on split year treatment at RFIG21000 ."
+],
+[
+"h",
+null,
+"7. Temporary non-residence"
+],
+[
+"p",
+null,
+"If you return to the UK after a period of temporary non-residence, you may need to pay tax in the year you return on certain income and gains you received, or remitted to the UK, during that period."
+],
+[
+"h",
+null,
+"7.1 Who is temporarily non-resident"
+],
+[
+"p",
+null,
+"You will be regarded as temporarily non-resident if:"
+],
+[
+"li",
+15,
+"following a residence period when you had sole UK residence, you have one or more residence periods when you do not have sole UK residence"
+],
+[
+"li",
+15,
+"in 4 or more of the 7 tax years immediately preceding the year of your departure, either:"
+],
+[
+"li",
+16,
+"you had sole UK residence for the tax year"
+],
+[
+"li",
+16,
+"the year was a split year that included a residence period for which you had sole UK residence"
+],
+[
+"li",
+15,
+"your period of non-residence lasts 5 years or less"
+],
+[
+"p",
+null,
+"If your period of non-residence is more than 5 years, these special tax rules do not apply. The period must be longer than 5 years, that is 5 years plus one day. For example, if you leave on 4 May 2015 and return on 4 May 2020, the rules do not apply."
+],
+[
+"h",
+null,
+"7.2 Meaning of residence period and sole UK residence"
+],
+[
+"p",
+null,
+"In relation to whether you are temporarily non-resident, a residence period is either:"
+],
+[
+"li",
+17,
+"a full tax year"
+],
+[
+"li",
+17,
+"the overseas part of a split year"
+],
+[
+"li",
+17,
+"the UK part of a split year"
+],
+[
+"p",
+null,
+"You have sole UK residence for an entire year if you are resident in the UK for that year and at no time in that year are you treaty non-resident."
+],
+[
+"p",
+null,
+"For a split year, you have sole UK residence for the UK part of the year, if at no time in that part of the year are you treaty non-resident."
+],
+[
+"h",
+null,
+"7.3 Start and end dates for the period of temporary non-residence"
+],
+[
+"p",
+null,
+"Your period of temporary non-residence starts from the date immediately following the last residence period in which you had sole UK residence."
+],
+[
+"p",
+null,
+"Your period of temporary non-residence ends on the day before the start of the next residence period for which you again have sole UK residence."
+],
+[
+"p",
+null,
+"The period of temporary non-residence will only start or end partway through a tax year where split year treatment applies."
+],
+[
+"h",
+null,
+"7.4 What income and gains are within the scope of the temporary non-residence rules"
+],
+[
+"p",
+null,
+"The rules may apply to certain income or gains received (or remitted to the UK) during your period of non-residence. These include, but are not limited to:"
+],
+[
+"li",
+18,
+"certain pension payments, lump sums and certain other charges"
+],
+[
+"li",
+18,
+"income taxable under the disguised remuneration rules"
+],
+[
+"li",
+18,
+"remitted foreign income (for remittance basis users)"
+],
+[
+"li",
+18,
+"distributions from closely controlled companies"
+],
+[
+"li",
+18,
+"loans to participators written off or released"
+],
+[
+"li",
+18,
+"chargeable event gains"
+],
+[
+"li",
+18,
+"offshore income gains"
+],
+[
+"li",
+18,
+"capital gains"
+],
+[
+"p",
+null,
+"You can read the full details on temporary non-residence at RFIG21500 ."
+]
+],
+"sha": "e5003faea99e"
+}

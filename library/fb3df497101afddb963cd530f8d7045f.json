@@ -1,0 +1,225 @@
+{
+"url": "https://www.gov.uk/applying-for-probate/before-you-apply",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Applying for probate",
+"blocks": [
+[
+"h",
+null,
+"Before you apply"
+],
+[
+"p",
+null,
+"Before applying for probate you’ll need to complete the following steps."
+],
+[
+"li",
+1,
+"Check that probate is needed and that you can apply."
+],
+[
+"li",
+1,
+"Estimate the estate’s value for Inheritance Tax . Even if there’s no tax to pay, you’ll need the value as part of your probate application."
+],
+[
+"li",
+1,
+"Find out whether you need to report the full details of the estate to HM Revenue and Customs ( HMRC ) . If you do not have to send full details or pay Inheritance Tax, it is called an ‘excepted estate’."
+],
+[
+"li",
+1,
+"If Inheritance Tax is due , start making payments. HMRC will then send you a unique code, which you need before applying. You can apply for probate straight away if it’s an excepted estate."
+],
+[
+"h",
+null,
+"If more than one person is applying"
+],
+[
+"p",
+null,
+"The group of applicants choose one person to be the lead applicant. They will manage the probate application for all the applicants."
+],
+[
+"p",
+null,
+"Each applicant must give the lead applicant their email address and mobile phone number. Everyone applying must have access to the internet."
+],
+[
+"p",
+null,
+"Once the lead applicant signs the legal declaration, the other applicants will get:"
+],
+[
+"li",
+2,
+"an email with a link to the legal declaration"
+],
+[
+"li",
+2,
+"a text message with the access code to sign the declaration"
+],
+[
+"p",
+null,
+"The lead applicant cannot continue with the probate application until everyone signs the legal declaration."
+],
+[
+"p",
+null,
+"The Courts and Tribunals Service can only discuss the application details with the applicants named in it."
+],
+[
+"h",
+null,
+"Valuing an ‘excepted estate’ for probate"
+],
+[
+"p",
+null,
+"You’ll need to report estimates of the estate’s value as part of your probate application."
+],
+[
+"p",
+null,
+"Use the online Inheritance Tax (IHT) checker to estimate the estate’s value . This will give you 3 of the 5 values you’ll need for your probate application:"
+],
+[
+"li",
+3,
+"gross estate value for IHT (total value of the estate when the person died)"
+],
+[
+"li",
+3,
+"net estate value for IHT (value of the estate minus any debts, costs and other allowable expenses such as household bills and mortgages)"
+],
+[
+"li",
+3,
+"net qualifying estate value for IHT (net estate value minus any exemptions for a spouse, civil partner, or charity)"
+],
+[
+"p",
+null,
+"You can use these values to work out the other 2 you’ll need:"
+],
+[
+"li",
+4,
+"gross value for probate (total value of the estate minus certain assets and gifts)"
+],
+[
+"li",
+4,
+"net value for probate (probate value minus debts and costs)"
+],
+[
+"h",
+null,
+"How to work out the gross value for probate"
+],
+[
+"p",
+null,
+"Take the gross estate value for IHT and then subtract the value of all of the following:"
+],
+[
+"li",
+5,
+"assets that were owned with someone else (‘joint assets’) and that are being passed to the surviving owner"
+],
+[
+"li",
+5,
+"gifts that were made in the 7 years before they died"
+],
+[
+"li",
+5,
+"assets that were owned abroad (for example, overseas property or money in foreign bank accounts)"
+],
+[
+"li",
+5,
+"assets held in a trust"
+],
+[
+"h",
+null,
+"How to work out the net value for probate"
+],
+[
+"p",
+null,
+"Subtract the value of any debts the person who died owed and the cost of the funeral from the gross value for probate."
+],
+[
+"p",
+null,
+"Do not include debts that were owed jointly with someone else, for example, a mortgage on a joint property."
+],
+[
+"h",
+null,
+"Get help"
+],
+[
+"p",
+null,
+"If you’re not sure whether to include something in the valuation, you can read the guidance on what counts as a gift ."
+],
+[
+"h",
+null,
+"If you need to report the full details of the estate to HMRC"
+],
+[
+"p",
+null,
+"Fill in and send form IHT400 . You’ll need to do this within 12 months of the person dying and before applying for probate. ‘Full details’ means the estate’s assets and debts, any gifts made, and any reliefs and exemptions. These will provide you with the total value of the estate. Sometimes, full details are needed even if no Inheritance Tax is due."
+],
+[
+"h",
+null,
+"If Inheritance tax is due"
+],
+[
+"p",
+null,
+"If Inheritance Tax is owed on the estate, you normally have to pay some before probate is granted. If you pay it out of your own bank account, you can claim the tax back from the estate."
+],
+[
+"h",
+null,
+"What you’ll need to apply"
+],
+[
+"p",
+null,
+"You’ll need a copy of the death certificate if either of the following apply:"
+],
+[
+"li",
+6,
+"the death occurred outside of England or Wales"
+],
+[
+"li",
+6,
+"you have an interim death certificate from the coroner"
+],
+[
+"p",
+null,
+"You’ll also need the original will, if there is one."
+]
+],
+"sha": "8f5b8e7838e4"
+}

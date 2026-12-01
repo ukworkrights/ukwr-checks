@@ -1,0 +1,45 @@
+{
+"url": "https://www.gov.uk/employee-tax-codes/changes",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Understanding your employees' tax codes",
+"blocks": [
+[
+"h",
+null,
+"Changes during the tax year"
+],
+[
+"p",
+null,
+"Usually someone’s tax code changes if their tax-free income (Personal Allowance) goes up or down. For example if they start or stop receiving a taxable benefit like a company car."
+],
+[
+"li",
+1,
+"HM Revenue and Customs ( HMRC ) will send you an email alert if one of your employees’ tax codes changes."
+],
+[
+"li",
+1,
+"Access the new tax code in PAYE Online (in ‘tax code notices’), the PAYE Desktop Viewer application, or in your payroll software (if it has this feature). Check if your employee’s previous pay and tax are included with the new tax code. If they are, note these figures."
+],
+[
+"li",
+1,
+"As soon as possible, and before you next pay your employee, update their payroll record with their new tax code. Add their previous pay and tax, if you received these figures with the new tax code."
+],
+[
+"p",
+null,
+"A tax code notice is sometimes called a P6 form."
+],
+[
+"p",
+null,
+"If you receive an employee’s new tax code too late to use in the tax year, you should use it in the new tax year ."
+]
+],
+"sha": "4c73cbdfd890"
+}

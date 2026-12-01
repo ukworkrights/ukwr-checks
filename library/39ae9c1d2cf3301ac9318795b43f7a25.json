@@ -1,0 +1,60 @@
+{
+"url": "https://www.gov.uk/new-employee",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tell HMRC about a new employee",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"You must tell HM Revenue and Customs ( HMRC ) when you take on a new employee and be registered as an employer ."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"Before you pay your new starter follow these steps."
+],
+[
+"li",
+1,
+"Check you need to pay them through PAYE ."
+],
+[
+"li",
+1,
+"Get employee information to work out their tax code - if you do not have their P45, use HMRC ’s ‘starter checklist’ (which replaced the P46)."
+],
+[
+"li",
+1,
+"Find out if they need to repay a student loan ."
+],
+[
+"li",
+1,
+"Use these details to set up your new employee in your payroll software."
+],
+[
+"li",
+1,
+"Register your employee with HMRC using a Full Payment Submission ( FPS )."
+],
+[
+"p",
+null,
+"You must also follow the same steps as when you employ someone , for example checking if they can work in the UK."
+]
+],
+"sha": "dbedb8f7a115"
+}

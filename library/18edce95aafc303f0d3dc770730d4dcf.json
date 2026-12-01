@@ -1,0 +1,160 @@
+{
+"url": "https://www.gov.uk/pay-paye-tax/direct-debit",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' PAYE",
+"blocks": [
+[
+"h",
+null,
+"Pay by Direct Debit"
+],
+[
+"p",
+null,
+"You can set up a Direct Debit through your HM Revenue and Customs ( HMRC ) online account to pay your bill automatically."
+],
+[
+"p",
+null,
+"HMRC will automatically collect the payment from your bank account based on the amount in your return (also called a Full Payment Submission ( FPS ) ). You’ll only need to set the Direct Debit up once."
+],
+[
+"p",
+null,
+"Set it up at least 4 working days before your payment due date."
+],
+[
+"p",
+null,
+"If you’ve not used your Direct Debit for 2 years or more, check with your bank that it’s still set up."
+],
+[
+"p",
+null,
+"Set up a Direct Debit"
+],
+[
+"h",
+null,
+"Before you start"
+],
+[
+"p",
+null,
+"You’ll need to use your 13-character accounts office reference number as the payment reference. You can find this:"
+],
+[
+"li",
+1,
+"in your HMRC online account if you’ve enrolled for PAYE online"
+],
+[
+"li",
+1,
+"on the letter HMRC sent you when you registered as an employer (or sent to your accountant or tax adviser if they registered on your behalf)"
+],
+[
+"p",
+null,
+"You need to add extra numbers to your 13-character accounts office reference number each time you make:"
+],
+[
+"li",
+2,
+"an early payment (before the 6th of the tax month or quarter the payment is due)"
+],
+[
+"li",
+2,
+"a late payment (on or after the 5th of the tax month after the payment was due)"
+],
+[
+"p",
+null,
+"Do not put any spaces between the reference number digits when paying your bill."
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"When the payment will be taken"
+],
+[
+"p",
+null,
+"HMRC will usually take the payment either:"
+],
+[
+"li",
+3,
+"shortly after the 22nd of the month"
+],
+[
+"li",
+3,
+"4 working days after you file the return (if you file it after the 19th of the month)"
+],
+[
+"p",
+null,
+"HMRC will tell you the date and amount no later than 3 working days before the payment is collected. The payments will show on your bank statement as ‘ HMRC SDDS’."
+],
+[
+"p",
+null,
+"If you pay quarterly, you should continue to submit a monthly return. HMRC will collect the total payment every 3 months."
+],
+[
+"h",
+null,
+"When you cannot pay by Direct Debit"
+],
+[
+"p",
+null,
+"You must pay in a different way if you are:"
+],
+[
+"li",
+4,
+"making payments of more than £20 million"
+],
+[
+"li",
+4,
+"using an overseas bank account to pay your PAYE bill"
+],
+[
+"li",
+4,
+"exempt from submitting your PAYE returns online"
+],
+[
+"li",
+4,
+"an insolvency practitioner"
+],
+[
+"li",
+4,
+"a Construction Industry Scheme (CIS) contractor who is not enrolled for PAYE online"
+],
+[
+"p",
+null,
+"You cannot set up a Direct Debit to automatically take payments for a PAYE penalty or PAYE Settlement Agreements ."
+]
+],
+"sha": "d185000fd248"
+}

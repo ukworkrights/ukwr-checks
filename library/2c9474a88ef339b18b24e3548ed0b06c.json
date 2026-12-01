@@ -1,0 +1,145 @@
+{
+"url": "https://www.hse.gov.uk/temperature/workplace-temperature-checklist.htm",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Workplace temperature checklist - HSE",
+"blocks": [
+[
+"h",
+null,
+"Workplace temperature checklist"
+],
+[
+"p",
+null,
+"This checklist will help you carry out a basic risk assessment of workplace temperatures."
+],
+[
+"p",
+null,
+"If you answer ‘yes’ to at least two of these questions you should assess the risks and find out how you can protect your workers."
+],
+[
+"h",
+null,
+"What your workers think"
+],
+[
+"li",
+1,
+"Have your workers complained about temperatures in your workplace?"
+],
+[
+"h",
+null,
+"Air temperature"
+],
+[
+"li",
+2,
+"Does the air feel warm or hot?"
+],
+[
+"li",
+2,
+"Does the workplace temperature change during a normal working day?"
+],
+[
+"li",
+2,
+"Does the workplace temperature change a lot during hot or cold weather?"
+],
+[
+"h",
+null,
+"Radiant temperature"
+],
+[
+"li",
+3,
+"Is there a heat source in the environment, for example machinery?"
+],
+[
+"li",
+3,
+"Is there any equipment that produces steam?"
+],
+[
+"li",
+3,
+"Is work being done outdoors?"
+],
+[
+"h",
+null,
+"Humidity"
+],
+[
+"li",
+4,
+"Are your workers wearing personal protective equipment that allows air to flow through?"
+],
+[
+"li",
+4,
+"Do your workers complain that the air is too dry?"
+],
+[
+"li",
+4,
+"Do your workers complain that the air is humid?"
+],
+[
+"h",
+null,
+"Air movement"
+],
+[
+"li",
+5,
+"Is cold or warm air blowing directly into the workspace?"
+],
+[
+"li",
+5,
+"Are employees complaining of draughts?"
+],
+[
+"h",
+null,
+"Workers’ metabolic rate"
+],
+[
+"li",
+6,
+"Is work rate moderate to intensive in warm or hot conditions?"
+],
+[
+"li",
+6,
+"Are workers mainly seated in cool or cold environments?"
+],
+[
+"h",
+null,
+"Personal protective equipment (PPE)"
+],
+[
+"li",
+7,
+"Is PPE being worn that protects against harmful toxins, chemicals, asbestos, flames, extreme heat etc?"
+],
+[
+"li",
+7,
+"Can workers make changes to their clothing in response to high or low temperatures?"
+],
+[
+"li",
+7,
+"Is respiratory protection being worn?"
+]
+],
+"sha": "cead958771f2"
+}

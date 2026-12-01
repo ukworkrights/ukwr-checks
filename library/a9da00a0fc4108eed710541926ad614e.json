@@ -1,0 +1,85 @@
+{
+"url": "https://www.gov.uk/payroll-annual-reporting/update-employee-records",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Payroll: annual reporting and tasks",
+"blocks": [
+[
+"h",
+null,
+"Update employee payroll records"
+],
+[
+"p",
+null,
+"For each employee working for you on 6 April, you’ll need to:"
+],
+[
+"li",
+1,
+"prepare a payroll record"
+],
+[
+"li",
+1,
+"identify the correct tax code to use in the new tax year"
+],
+[
+"li",
+1,
+"enter their tax code in your payroll software"
+],
+[
+"p",
+null,
+"You should include in your payroll:"
+],
+[
+"li",
+2,
+"all employees you pay in the tax year, no matter how much you pay them"
+],
+[
+"li",
+2,
+"any employee who has worked for you in the current tax year (since 6 April) even if they’ve already left"
+],
+[
+"h",
+null,
+"Using the right tax code"
+],
+[
+"p",
+null,
+"HM Revenue and Customs ( HMRC ) will send you a:"
+],
+[
+"li",
+3,
+"P9T form for any employees who need a new tax code"
+],
+[
+"li",
+3,
+"P9X form with general changes for employees whose tax code ends with an ‘L’, ‘M’ or ‘N’"
+],
+[
+"p",
+null,
+"If you get a lot of tax code notices, it may be faster to use HMRC ’s PAYE Desktop Viewer ."
+],
+[
+"h",
+null,
+"New employees"
+],
+[
+"p",
+null,
+"Use the information new employees give you (usually their P45) to work out their tax code ."
+]
+],
+"sha": "a22e00c47b6c"
+}

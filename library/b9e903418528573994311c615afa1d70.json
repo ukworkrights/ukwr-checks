@@ -1,0 +1,385 @@
+{
+"url": "https://www.gov.uk/pay-paye-tax/reference-numbers-early-late-payments",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' PAYE",
+"blocks": [
+[
+"h",
+null,
+"Reference numbers for early and late payments"
+],
+[
+"p",
+null,
+"You need to add 4 extra numbers to your 13-character accounts office reference number if you’re making an early or late payment:"
+],
+[
+"li",
+1,
+"by Direct Debit"
+],
+[
+"li",
+1,
+"by making an online or telephone bank transfer"
+],
+[
+"li",
+1,
+"by cheque through the post"
+],
+[
+"p",
+null,
+"You need to update the reference number each time you make an early or late payment."
+],
+[
+"p",
+null,
+"If you’re paying through the online service , it will work out the numbers for you."
+],
+[
+"p",
+null,
+"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"How to work out the extra numbers"
+],
+[
+"p",
+null,
+"Each month and quarter of the tax year is given a number. The 4 numbers you add to your 13-character accounts office reference number depend on whether you pay:"
+],
+[
+"li",
+2,
+"monthly"
+],
+[
+"li",
+2,
+"quarterly"
+],
+[
+"li",
+2,
+"annually"
+],
+[
+"p",
+null,
+"This table shows the numbers you need to use for each month of the tax year."
+],
+[
+"p",
+null,
+"Tax year month"
+],
+[
+"p",
+null,
+"Reference number"
+],
+[
+"p",
+null,
+"6 April to 5 May"
+],
+[
+"p",
+null,
+"01"
+],
+[
+"p",
+null,
+"6 May to 5 June"
+],
+[
+"p",
+null,
+"02"
+],
+[
+"p",
+null,
+"6 June to 5 July"
+],
+[
+"p",
+null,
+"03"
+],
+[
+"p",
+null,
+"6 July to 5 August"
+],
+[
+"p",
+null,
+"04"
+],
+[
+"p",
+null,
+"6 August to 5 September"
+],
+[
+"p",
+null,
+"05"
+],
+[
+"p",
+null,
+"6 September to 5 October"
+],
+[
+"p",
+null,
+"06"
+],
+[
+"p",
+null,
+"6 October to 5 November"
+],
+[
+"p",
+null,
+"07"
+],
+[
+"p",
+null,
+"6 November to 5 December"
+],
+[
+"p",
+null,
+"08"
+],
+[
+"p",
+null,
+"6 December to 5 January"
+],
+[
+"p",
+null,
+"09"
+],
+[
+"p",
+null,
+"6 January to 5 February"
+],
+[
+"p",
+null,
+"10"
+],
+[
+"p",
+null,
+"6 February to 5 March"
+],
+[
+"p",
+null,
+"11"
+],
+[
+"p",
+null,
+"6 March to 5 April"
+],
+[
+"p",
+null,
+"12"
+],
+[
+"p",
+null,
+"This table shows the numbers you need to use for each quarter of the tax year."
+],
+[
+"p",
+null,
+"Tax year quarter"
+],
+[
+"p",
+null,
+"Reference number"
+],
+[
+"p",
+null,
+"6 April to 5 July"
+],
+[
+"p",
+null,
+"03"
+],
+[
+"p",
+null,
+"6 July to 5 October"
+],
+[
+"p",
+null,
+"06"
+],
+[
+"p",
+null,
+"6 October to 5 January"
+],
+[
+"p",
+null,
+"09"
+],
+[
+"p",
+null,
+"6 January to 5 April"
+],
+[
+"p",
+null,
+"12"
+],
+[
+"h",
+null,
+"If you pay monthly"
+],
+[
+"p",
+null,
+"The 4 numbers you need to add to the end of your 13-character accounts office reference number are:"
+],
+[
+"li",
+3,
+"the last 2 numbers of the tax year your payment is for"
+],
+[
+"li",
+3,
+"the number of the month of the tax year your payment is for"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If you’re making a payment for the month of 6 May to 5 June 2024, the 4 numbers you need to add to the end of your accounts office reference number are 2502. This is worked out as follows:"
+],
+[
+"li",
+4,
+"the tax year you’re paying for ends in 2025 = 25"
+],
+[
+"li",
+4,
+"the month you’re paying for (6 May to 5 June 2024) is the second month of the 2024 to 2025 tax year = 02"
+],
+[
+"h",
+null,
+"If you pay quarterly"
+],
+[
+"p",
+null,
+"The 4 numbers you need to add to the end of your 13-character accounts office reference number are:"
+],
+[
+"li",
+5,
+"the last 2 numbers of the tax year your payment is for"
+],
+[
+"li",
+5,
+"the number of the month of the tax year that the quarter ends on"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If you’re making a payment for the quarter covering 6 April to 5 July 2024, the 4 numbers you need to add to the end of your accounts office reference number are 2503. This is worked out as follows:"
+],
+[
+"li",
+6,
+"the tax year you’re paying for ends in 2025 = 25"
+],
+[
+"li",
+6,
+"the quarter you’re paying for (6 April to 5 July 2024) ends on the third month of the tax year = 03"
+],
+[
+"h",
+null,
+"If you pay annually"
+],
+[
+"p",
+null,
+"The 4 numbers you need to add to the end of your 13-character accounts office reference number are:"
+],
+[
+"li",
+7,
+"the last 2 numbers of the tax year your payment is for"
+],
+[
+"li",
+7,
+"the month of the tax year you paid your employees"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If you paid your employees on 8 October 2023, the 4 numbers you need to add are 2407. This is worked out as follows:"
+],
+[
+"li",
+8,
+"the tax year you’re paying for ends in 2024 = 24"
+],
+[
+"li",
+8,
+"the month you paid your employees (6 October to 5 November) is the seventh month of the tax year = 07"
+]
+],
+"sha": "97754704421a"
+}

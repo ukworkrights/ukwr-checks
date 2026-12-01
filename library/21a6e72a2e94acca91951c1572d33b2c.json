@@ -1,0 +1,45 @@
+{
+"url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm11010",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk hmrc_manual_section",
+"title": "Check Employment Status For Tax: Results from CEST",
+"blocks": [
+[
+"h",
+null,
+"Results from CEST"
+],
+[
+"p",
+null,
+"Will HMRC stand by the results of CEST?"
+],
+[
+"p",
+null,
+"HMRC will stand by the determination produced by the tool provided the information is accurate and it is used in accordance with our guidance."
+],
+[
+"p",
+null,
+"Where there are subsequent material changes to contractual or working arrangements, the information originally provided may no longer be accurate and HMRC will not stand by the original determination. HMRC would recommend that you complete CEST again to consider the new arrangements."
+],
+[
+"p",
+null,
+"HMRC will not stand by results achieved through contrived arrangements that have been deliberately created or designed to get a particular outcome. We would see this as deliberate non-compliance, and you risk financial penalties."
+],
+[
+"p",
+null,
+"Does HMRC keep records of when you use CEST?"
+],
+[
+"p",
+null,
+"CEST is anonymous, it does not keep a permanent record of any entries made and neither does it store individual results."
+]
+],
+"sha": "1f85b51ae4b3"
+}

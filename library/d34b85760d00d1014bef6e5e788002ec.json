@@ -1,0 +1,90 @@
+{
+"url": "https://www.gov.uk/contact-police",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Contact the police",
+"blocks": [
+[
+"p",
+null,
+"Contact the police by calling 999 to report emergencies or by calling 101 for non-emergencies."
+],
+[
+"h",
+null,
+"Reporting an emergency"
+],
+[
+"p",
+null,
+"Call 999 if you are reporting a crime that is in progress or if someone is in immediate danger."
+],
+[
+"h",
+null,
+"Reporting non-emergencies"
+],
+[
+"p",
+null,
+"You can call 101 to:"
+],
+[
+"li",
+1,
+"report something that’s not an emergency"
+],
+[
+"li",
+1,
+"give information"
+],
+[
+"li",
+1,
+"make an enquiry"
+],
+[
+"p",
+null,
+"You can also:"
+],
+[
+"li",
+2,
+"report online in England and Wales"
+],
+[
+"li",
+2,
+"report online in Scotland"
+],
+[
+"li",
+2,
+"report online in Northern Ireland"
+],
+[
+"h",
+null,
+"Reporting terrorist activity"
+],
+[
+"p",
+null,
+"Call 999 or the police anti-terrorist hotline on 0800 789 321 to report an immediate terrorist threat."
+],
+[
+"p",
+null,
+"You can also report a possible terrorist threat online ."
+],
+[
+"p",
+null,
+"Calls to 999, 101 or 0800 numbers are free ."
+]
+],
+"sha": "d4a60fd8b369"
+}

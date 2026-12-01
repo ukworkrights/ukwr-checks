@@ -1,0 +1,75 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-vouchers/what-to-report-and-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: vouchers",
+"blocks": [
+[
+"h",
+null,
+"What to report and pay"
+],
+[
+"p",
+null,
+"What you have to report and pay to HMRC depends on whether the vouchers are exchangeable for cash."
+],
+[
+"h",
+null,
+"Vouchers exchangeable for cash"
+],
+[
+"p",
+null,
+"These vouchers count as earnings, so you’ll need to:"
+],
+[
+"li",
+1,
+"add their value to the employee’s other earnings"
+],
+[
+"li",
+1,
+"deduct and pay PAYE tax and Class 1 National Insurance through payroll"
+],
+[
+"h",
+null,
+"Vouchers exchangeable for goods and services only (non-cash vouchers)"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+2,
+"report the value on form P11D"
+],
+[
+"li",
+2,
+"add the cost of the vouchers to the employee’s earnings when deducting Class 1 National Insurance (but not PAYE tax) through payroll"
+],
+[
+"h",
+null,
+"Exceptions"
+],
+[
+"p",
+null,
+"There are some non-cash vouchers that you do not need to deduct Class 1 National Insurance on. See a list of exempt vouchers."
+],
+[
+"p",
+null,
+"You’ll still need to report these vouchers using the same reporting method as other non-cash vouchers."
+]
+],
+"sha": "71935b228ab9"
+}

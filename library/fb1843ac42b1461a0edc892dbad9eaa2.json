@@ -1,0 +1,100 @@
+{
+"url": "https://www.gov.uk/running-payroll/reporting-employee-changes",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Reporting employee changes"
+],
+[
+"p",
+null,
+"You need to report more information on a Full Payment Submission ( FPS ) if:"
+],
+[
+"li",
+1,
+"it includes a new employee"
+],
+[
+"li",
+1,
+"an employee leaves"
+],
+[
+"li",
+1,
+"you start paying someone a workplace pension"
+],
+[
+"li",
+1,
+"it’s the last report of the tax year"
+],
+[
+"li",
+1,
+"an employee changes their address"
+],
+[
+"p",
+null,
+"You may also need to tell HM Revenue and Customs ( HMRC ) if an employee:"
+],
+[
+"li",
+2,
+"becomes a director"
+],
+[
+"li",
+2,
+"reaches State Pension age"
+],
+[
+"li",
+2,
+"goes to work abroad"
+],
+[
+"li",
+2,
+"goes on jury service"
+],
+[
+"li",
+2,
+"has died"
+],
+[
+"li",
+2,
+"turns 16"
+],
+[
+"li",
+2,
+"is called up as a reservist"
+],
+[
+"li",
+2,
+"changes gender"
+],
+[
+"h",
+null,
+"Employee takes a leave of absence"
+],
+[
+"p",
+null,
+"Once your employee has started their leave of absence, put ‘Yes’ in the ‘Irregular payment pattern indicator’ in all FPS reports you send to HMRC until the employee returns."
+]
+],
+"sha": "c13a4f96a015"
+}

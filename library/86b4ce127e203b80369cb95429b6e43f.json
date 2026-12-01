@@ -1,0 +1,585 @@
+{
+"url": "https://www.mygov.scot/carer-support-payment/if-you-work",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "If you work - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To get Carer Support Payment, your ‘take home pay’ cannot be more than £204 a week. This is about the same as £884 a month, or £10,608 a year."
+],
+[
+"p",
+null,
+"This 'earnings limit' normally goes up in April each year."
+],
+[
+"p",
+null,
+"We'll explain how Social Security Scotland defines take home pay later on in this page. In summary, it's what's left over after you've paid tax, National Insurance and certain expenses."
+],
+[
+"p",
+null,
+"Social Security Scotland will look at your earnings and expenses to make sure your take home pay is not more than £204 a week. They’ll do this when you apply for Carer Support Payment."
+],
+[
+"p",
+null,
+"They’ll also tell you how often they’ll review your earnings if any of the following apply:"
+],
+[
+"li",
+1,
+"your earnings change"
+],
+[
+"li",
+1,
+"you have expenses that take you above or below the earnings limit"
+],
+[
+"li",
+1,
+"you’re self-employed"
+],
+[
+"p",
+null,
+"It’s OK if your take home pay is sometimes more than £204 a week. Social Security Scotland can work out how much your average take home pay is. They can do this in different ways to reflect your circumstances. Refer to the following examples."
+],
+[
+"h",
+null,
+"Averaging your take home pay"
+],
+[
+"p",
+null,
+"If your earnings vary up and down, Social Security Scotland can average them in different ways."
+],
+[
+"h",
+null,
+"They'll look for a pattern to your earnings"
+],
+[
+"p",
+null,
+"For example, if you’re paid a different amount each week and that pattern repeats itself:"
+],
+[
+"li",
+2,
+"Week 1 - £155"
+],
+[
+"li",
+2,
+"Week 2 - £130"
+],
+[
+"li",
+2,
+"Week 3 - £105"
+],
+[
+"p",
+null,
+"Social Security Scotland may average your earnings as:"
+],
+[
+"li",
+3,
+"155 + 130 + 105 = £390"
+],
+[
+"li",
+3,
+"390 / 3 = £130"
+],
+[
+"h",
+null,
+"If there's no pattern to your earnings"
+],
+[
+"p",
+null,
+"For example, if you’re paid different amounts every month for 3 months:"
+],
+[
+"li",
+4,
+"April - £500"
+],
+[
+"li",
+4,
+"May - £700"
+],
+[
+"li",
+4,
+"June - £750"
+],
+[
+"p",
+null,
+"Social Security Scotland may average your earnings over 13 weeks:"
+],
+[
+"li",
+5,
+"500 + 700 + 750 = £1,950"
+],
+[
+"li",
+5,
+"1,950 / 13 = £150"
+],
+[
+"p",
+null,
+"They'll choose a period of time that gives them the best picture of what you normally earn."
+],
+[
+"h",
+null,
+"Payments that do not count as earnings"
+],
+[
+"h",
+null,
+"These payments do not count as earnings"
+],
+[
+"p",
+null,
+"For example:"
+],
+[
+"li",
+6,
+"payments from other benefits"
+],
+[
+"li",
+6,
+"payments from pensions"
+],
+[
+"li",
+6,
+"student support payments"
+],
+[
+"li",
+6,
+"fostering fees (also called 'skills payments')"
+],
+[
+"li",
+6,
+"fostering allowances meant to pay for the cost of caring for the foster child"
+],
+[
+"li",
+6,
+"contributions towards your living or housing costs from someone you live with who is not a tenant or boarder"
+],
+[
+"li",
+6,
+"the first £20 a week of any payments you get from someone boarding in your home"
+],
+[
+"li",
+6,
+"50% of any other payments you get from someone boarding in your home, including rent payments and contributions towards bills"
+],
+[
+"li",
+6,
+"income tax refunds"
+],
+[
+"li",
+6,
+"redundancy payments"
+],
+[
+"h",
+null,
+"Additional earnings"
+],
+[
+"p",
+null,
+"If you get additional earnings, Social Security Scotland will count these."
+],
+[
+"p",
+null,
+"Additional earnings are income that does not usually show on a payslip or accounts every month."
+],
+[
+"h",
+null,
+"Examples of additional earnings"
+],
+[
+"p",
+null,
+"For example:"
+],
+[
+"li",
+7,
+"tips, commissions or bonuses"
+],
+[
+"li",
+7,
+"earnings from cash jobs"
+],
+[
+"li",
+7,
+"retainers"
+],
+[
+"li",
+7,
+"expenses that are not directly for your work but your employer or your own business pays back to you, for example children’s school fees"
+],
+[
+"li",
+7,
+"earnings from working while based abroad, if these can be brought back into the UK"
+],
+[
+"li",
+7,
+"payment you get instead of working a notice period when you finish work (sometimes called 'payment in lieu of notice')"
+],
+[
+"li",
+7,
+"holiday pay you get within 4 weeks of finishing a job"
+],
+[
+"li",
+7,
+"payment you get instead of finishing an employment contract (sometimes called 'payment in lieu of remuneration')"
+],
+[
+"li",
+7,
+"payment you get while on leave for sickness, maternity, paternity, adoption, or a baby in neonatal care"
+],
+[
+"li",
+7,
+"company shares"
+],
+[
+"h",
+null,
+"Expenses"
+],
+[
+"p",
+null,
+"If you tell Social Security Scotland about expenses you pay, they might be able to take these off your earnings."
+],
+[
+"h",
+null,
+"Expenses you can take off your earnings"
+],
+[
+"p",
+null,
+"Expenses they can take off your earnings include:"
+],
+[
+"li",
+8,
+"50% of any money you pay into a pension (occupational, private or both)"
+],
+[
+"li",
+8,
+"childcare fees you pay so you can work (up to 50% of your take home pay)"
+],
+[
+"li",
+8,
+"caring fees you pay so you can work (up to 50% of your take home pay). Caring fees must be for the person you get Carer Support Payment for"
+],
+[
+"li",
+8,
+"necessary costs directly related to your job that your employer or your business does not pay you back for. For example, work travel, work clothes or phone calls. Travel to your usual place of work does not count as an expense"
+],
+[
+"li",
+8,
+"self-employment business expenses, for example, heating, lighting or cleaning"
+],
+[
+"h",
+null,
+"Take home pay"
+],
+[
+"p",
+null,
+"To work out your take home pay, Social Security Scotland adds up:"
+],
+[
+"li",
+9,
+"your salary if you're an employee"
+],
+[
+"li",
+9,
+"any income from self-employment"
+],
+[
+"li",
+9,
+"any additional earnings you get, such as tips or bonuses"
+],
+[
+"p",
+null,
+"From that total, Social Security Scotland takes off:"
+],
+[
+"li",
+10,
+"tax and National Insurance you pay"
+],
+[
+"li",
+10,
+"relevant expenses you tell them about, such as caring fees you pay so you can work"
+],
+[
+"li",
+10,
+"50% of any money you pay into your pension"
+],
+[
+"p",
+null,
+"That calculation is what Social Security Scotland calls your take home pay."
+],
+[
+"p",
+null,
+"Some income does not count towards your take home pay. For example, money you get from:"
+],
+[
+"li",
+11,
+"other benefits"
+],
+[
+"li",
+11,
+"pensions"
+],
+[
+"li",
+11,
+"Income Tax refunds"
+],
+[
+"li",
+11,
+"student support payments"
+],
+[
+"li",
+11,
+"fostering fees or allowances"
+],
+[
+"h",
+null,
+"Supporting information"
+],
+[
+"p",
+null,
+"When you apply for Carer Support Payment, Social Security Scotland might ask you to send supporting information about your earnings and expenses. This is to make sure they work out your take home pay correctly. They can help you work out what supporting information you may be able to provide."
+],
+[
+"h",
+null,
+"If you're an employee"
+],
+[
+"h",
+null,
+"When you apply"
+],
+[
+"p",
+null,
+"You will not usually need to send supporting information showing how much you normally earn. Social Security Scotland usually get this information from HM Revenue & Customs (HMRC)."
+],
+[
+"p",
+null,
+"If you have additional earnings, Social Security Scotland might ask you for supporting information about those."
+],
+[
+"p",
+null,
+"If you pay expenses that Social Security Scotland could take off your earnings when they work out your take home pay, they’ll ask you for supporting information about those expenses."
+],
+[
+"h",
+null,
+"If you have an earnings review"
+],
+[
+"p",
+null,
+"You may need to send supporting information again if Social Security Scotland reviews your earnings or expenses when you’re getting Carer Support Payment."
+],
+[
+"h",
+null,
+"If you're self-employed"
+],
+[
+"h",
+null,
+"When you apply"
+],
+[
+"p",
+null,
+"If you’ve been trading for more than 12 months and your recent earnings have not significantly changed, Social Security Scotland will ask you to send them your most recent Self Assessment tax return or accounts."
+],
+[
+"p",
+null,
+"If you’ve been trading for less than 12 months, or your earnings have changed significantly within the last 12 months, Social Security Scotland will ask you to send them your monthly income and expenses."
+],
+[
+"p",
+null,
+"You’ll also need to send details of any expenses you would like Social Security Scotland to take off your earnings when they work out your take home pay. You’ll need to provide supporting information about some of those expenses."
+],
+[
+"h",
+null,
+"When you have an earnings review"
+],
+[
+"p",
+null,
+"You’ll need to send supporting information again when Social Security Scotland reviews your earnings and expenses at agreed intervals when you’re getting Carer Support Payment. Social Security Scotland need to review your earnings because they cannot get your earnings information from HMRC."
+],
+[
+"h",
+null,
+"If your employment or earnings change"
+],
+[
+"p",
+null,
+"You need to tell Social Security Scotland about any of these changes:"
+],
+[
+"li",
+12,
+"starting or leaving a job as an employee"
+],
+[
+"li",
+12,
+"starting or leaving a self-employed role"
+],
+[
+"li",
+12,
+"changes to the details of your business, if you’re self-employed"
+],
+[
+"li",
+12,
+"changes to how much you earn"
+],
+[
+"li",
+12,
+"changes to any additional earnings you have, like tips or bonuses"
+],
+[
+"li",
+12,
+"changes to relevant expenses you pay, like caring fees or money you pay into a pension"
+],
+[
+"p",
+null,
+"Learn more about the types of changes Social Security Scotland needs to know about ."
+],
+[
+"h",
+null,
+"Paying tax on Carer Support Payment"
+],
+[
+"p",
+null,
+"HMRC counts Carer Support Payment and Scottish Carer Supplement as income. If your income goes above the personal tax allowance, you may need to pay tax on them."
+],
+[
+"p",
+null,
+"Read about the personal tax allowance at GOV.UK ."
+],
+[
+"p",
+null,
+"Contact HMRC at Income Tax: general enquires at GOV.UK ."
+],
+[
+"h",
+null,
+"Working and studying as a carer"
+],
+[
+"p",
+null,
+"Find out about your rights in work from Carers UK ."
+],
+[
+"p",
+null,
+"Working or studying alongside caring can affect your entitlement to benefits. For money advice:"
+],
+[
+"li",
+13,
+"go to Citizens Advice Scotland"
+],
+[
+"li",
+13,
+"call the Money Talk Team free on 0800 028 1456"
+]
+],
+"sha": "6fe123814ad3"
+}

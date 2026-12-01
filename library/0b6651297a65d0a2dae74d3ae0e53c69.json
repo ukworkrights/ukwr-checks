@@ -1,0 +1,1195 @@
+{
+"url": "https://www.gov.uk/guidance/inheritance-tax-residence-nil-rate-band",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Work out and apply the residence nil rate band for Inheritance Tax",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"If someone dies and their estate is worth more than the basic Inheritance Tax threshold, their estate may qualify for the residence nil rate band ( RNRB ) before any Inheritance Tax is due."
+],
+[
+"h",
+null,
+"Residence nil rate band thresholds and interest rates"
+],
+[
+"p",
+null,
+"Find out the residence nil rate band thresholds ."
+],
+[
+"p",
+null,
+"The threshold increases every year in line with inflation, based on the Consumer Price Index."
+],
+[
+"h",
+null,
+"How to work out and apply the residence nil rate band"
+],
+[
+"p",
+null,
+"Use this calculator to work out:"
+],
+[
+"li",
+1,
+"how much residence nil rate band the estate may get"
+],
+[
+"li",
+1,
+"the residence nil rate band if a person downsized or sold their home"
+],
+[
+"li",
+1,
+"any unused residence nil rate band for transfer to the estate"
+],
+[
+"p",
+null,
+"To use this calculator, you’ll need to have:"
+],
+[
+"li",
+2,
+"an IHT400 account form with the value of what’s in the estate already worked out"
+],
+[
+"li",
+2,
+"an IHT435 form if you have already started filling one in"
+],
+[
+"li",
+2,
+"a completed IHT436 form if you are transferring any unused additional threshold from another estate"
+],
+[
+"p",
+null,
+"Start now"
+],
+[
+"h",
+null,
+"Apply the residence nil rate band"
+],
+[
+"p",
+null,
+"Add the residence nil rate band to the basic Inheritance Tax threshold if the person and their estate meet the qualifying conditions."
+],
+[
+"p",
+null,
+"This higher threshold does not mean that the home is exempt from Inheritance Tax but that can be the result in some cases."
+],
+[
+"p",
+null,
+"Additional residence nil rate band may also be available from a late spouse or civil partner’s estate."
+],
+[
+"li",
+3,
+"Add any transferred residence nil rate band that may be available from a late spouse or civil partner’s estate to the amount of the allowance due for an estate, to get a combined residence nil rate band."
+],
+[
+"li",
+3,
+"Take off the combined residence nil rate band from the value of the estate."
+],
+[
+"li",
+3,
+"Take off the basic Inheritance Tax threshold and any additional transferred unused basic threshold from the rest of the value of the estate."
+],
+[
+"p",
+null,
+"Usually, the order you apply the residence nil rate band and basic Inheritance Tax threshold will make no difference. However, in some cases it will affect the amount of any unused additional or basic Inheritance Tax threshold available to transfer to a spouse or civil partner’s estate."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A man dies in the tax year 2020 to 2021 and leaves to his children:"
+],
+[
+"li",
+4,
+"a home worth £300,000"
+],
+[
+"li",
+4,
+"other assets worth £190,000"
+],
+[
+"p",
+null,
+"The maximum available residence nil rate band in the tax year 2020 to 2021 is £175,000."
+],
+[
+"p",
+null,
+"residence nil rate band for the estate"
+],
+[
+"p",
+null,
+"£175,000 (the lower of £300,000 and £175,000)"
+],
+[
+"p",
+null,
+"basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"£325,000"
+],
+[
+"p",
+null,
+"estate value"
+],
+[
+"p",
+null,
+"£490,000"
+],
+[
+"p",
+null,
+"less residence nil rate band"
+],
+[
+"p",
+null,
+"- £175,000"
+],
+[
+"p",
+null,
+"remaining value"
+],
+[
+"p",
+null,
+"£315,000"
+],
+[
+"p",
+null,
+"less basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"- £315,000"
+],
+[
+"p",
+null,
+"amount that Inheritance Tax is due on"
+],
+[
+"p",
+null,
+"£0"
+],
+[
+"p",
+null,
+"The full residence nil rate band has been used up, but the unused £10,000 out of the basic Inheritance Tax threshold of £325,000 would be available to transfer to the man’s wife."
+],
+[
+"h",
+null,
+"What happens if a home is worth less than the maximum residence nil rate band"
+],
+[
+"p",
+null,
+"The home inherited by direct descendants does not have to be worth more than the basic or transferred basic threshold, to get the residence nil rate band."
+],
+[
+"p",
+null,
+"You apply the residence nil rate band to the whole taxable estate, not just to the value of the home, so the whole estate shares the benefit of the tax-free residence allowance."
+],
+[
+"p",
+null,
+"If the home is worth less than the maximum available residence nil rate band, you cannot set the unused amount against the other assets in the estate. But, the unused amount would be available to transfer to their spouse or civil partner’s estate when they die and leave a home to their direct descendants."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A woman dies in the tax year 2020 to 2021 leaving:"
+],
+[
+"li",
+5,
+"a flat worth £100,000, and other assets of £400,000 to her son"
+],
+[
+"li",
+5,
+"the rest of her assets of £500,000 to her husband, which are exempt from Inheritance Tax"
+],
+[
+"p",
+null,
+"The maximum available residence nil rate band in the tax year 2020 to 2021 is £175,000."
+],
+[
+"p",
+null,
+"residence nil rate band for the estate"
+],
+[
+"p",
+null,
+"£100,000 (the lower of £100,000 and £175,000)"
+],
+[
+"p",
+null,
+"basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"£325,000"
+],
+[
+"p",
+null,
+"estate value"
+],
+[
+"p",
+null,
+"£500,000 (the £500,000 left to the husband is exempt)"
+],
+[
+"p",
+null,
+"less residence nil rate band"
+],
+[
+"p",
+null,
+"- £100,000"
+],
+[
+"p",
+null,
+"remaining value"
+],
+[
+"p",
+null,
+"£400,000"
+],
+[
+"p",
+null,
+"less basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"- £325,000"
+],
+[
+"p",
+null,
+"amount that Inheritance Tax is due on"
+],
+[
+"p",
+null,
+"£75,000"
+],
+[
+"p",
+null,
+"The maximum possible residence nil rate band for this estate was £175,000, but the flat left to the son is only worth £100,000. So only £100,000 of the tax-free residence allowance applies."
+],
+[
+"p",
+null,
+"The remaining residence nil rate band of £75,000 is available to transfer to the husband’s estate. There’s no unused basic Inheritance Tax threshold to transfer."
+],
+[
+"h",
+null,
+"Gifts and lifetime transfers"
+],
+[
+"p",
+null,
+"Unlike the basic Inheritance Tax threshold, the residence nil rate band does not apply to gifts and lifetime transfers, such as:"
+],
+[
+"li",
+6,
+"transfers into trusts"
+],
+[
+"li",
+6,
+"the value of any gifts made in the 7 years before the person that died gave them away (which are then taxable)"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A woman dies in tax year 2020 to 2021 and leaves to her daughter:"
+],
+[
+"li",
+7,
+"a house worth £200,000"
+],
+[
+"li",
+7,
+"other assets worth £250,000"
+],
+[
+"p",
+null,
+"During the 7 years before she died she gave assets worth £100,000 to her nephew."
+],
+[
+"p",
+null,
+"The maximum available residence nil rate band in tax year 2020 to 2021 is £175,000."
+],
+[
+"p",
+null,
+"residence nil rate band for the estate"
+],
+[
+"p",
+null,
+"£175,000 (the lower of £200,000 and £175,000)"
+],
+[
+"p",
+null,
+"basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"£325,000"
+],
+[
+"p",
+null,
+"Set the basic Inheritance Tax threshold of £325,000 against the value of the lifetime gifts of £100,000:"
+],
+[
+"p",
+null,
+"taxable lifetime gifts add up to"
+],
+[
+"p",
+null,
+"£100,000"
+],
+[
+"p",
+null,
+"less basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"- £100,000"
+],
+[
+"p",
+null,
+"amount that Inheritance Tax is due on"
+],
+[
+"p",
+null,
+"£0"
+],
+[
+"p",
+null,
+"This leaves £225,000 of the basic Inheritance Tax threshold to use against the estate."
+],
+[
+"p",
+null,
+"estate value"
+],
+[
+"p",
+null,
+"£450,000"
+],
+[
+"p",
+null,
+"less residence nil rate band"
+],
+[
+"p",
+null,
+"- £175,000"
+],
+[
+"p",
+null,
+"remaining value"
+],
+[
+"p",
+null,
+"£275,000"
+],
+[
+"p",
+null,
+"less remaining basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"- £225,000"
+],
+[
+"p",
+null,
+"amount that Inheritance Tax is due on"
+],
+[
+"p",
+null,
+"£50,000"
+],
+[
+"p",
+null,
+"The basic Inheritance Tax threshold applies to any lifetime transfers and any gifts made in the 7 years before someone dies. But the residence nil rate band does not. So the basic Inheritance Tax threshold could be completely used up by those transfers and gifts. But any residence nil rate band would still be available to reduce the tax on the estate."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A man dies in tax year 2020 to 2021 leaving to his granddaughter:"
+],
+[
+"li",
+8,
+"a house worth £500,000"
+],
+[
+"li",
+8,
+"other assets worth £250,000"
+],
+[
+"p",
+null,
+"He made gifts of £700,000 to his other grandchildren and nephew during the 7 years before he died."
+],
+[
+"p",
+null,
+"The maximum available residence nil rate band in 2020 to 2021 is £175,000."
+],
+[
+"p",
+null,
+"residence nil rate band for the estate"
+],
+[
+"p",
+null,
+"£175,000 (the lower of £500,000 and £175,000)"
+],
+[
+"p",
+null,
+"basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"£325,000"
+],
+[
+"p",
+null,
+"Take away the basic Inheritance Tax threshold of £325,000 from the lifetime gifts of £700,000:"
+],
+[
+"p",
+null,
+"lifetime gifts"
+],
+[
+"p",
+null,
+"£700,000"
+],
+[
+"p",
+null,
+"less basic Inheritance Tax threshold"
+],
+[
+"p",
+null,
+"- £325,000"
+],
+[
+"p",
+null,
+"value of gifts that Inheritance Tax is due on"
+],
+[
+"p",
+null,
+"£375,000"
+],
+[
+"p",
+null,
+"The lifetime gifts use up the basic Inheritance Tax threshold. So you pay Inheritance Tax on £375,000 worth of the gifts."
+],
+[
+"p",
+null,
+"But the residence nil rate band is still available to take off from the estate value:"
+],
+[
+"p",
+null,
+"estate value"
+],
+[
+"p",
+null,
+"£750,000"
+],
+[
+"p",
+null,
+"less residence nil rate band"
+],
+[
+"p",
+null,
+"- £175,000"
+],
+[
+"p",
+null,
+"estate value that Inheritance Tax is due on"
+],
+[
+"p",
+null,
+"£575,000"
+],
+[
+"p",
+null,
+"For married couples and civil partners, you look at the position for each person’s estate separately when each dies. This would include each person’s share of the home if it’s owned jointly."
+],
+[
+"h",
+null,
+"Who is a direct descendent"
+],
+[
+"p",
+null,
+"For residence nil rate band purposes the direct descendant is:"
+],
+[
+"li",
+9,
+"a child, grandchild or other lineal descendant"
+],
+[
+"li",
+9,
+"a spouse or civil partner of a lineal descendant (including their widow, widower or surviving civil partner)"
+],
+[
+"p",
+null,
+"This also includes:"
+],
+[
+"li",
+10,
+"a child who is, or was at any time, their step-child"
+],
+[
+"li",
+10,
+"their adopted child"
+],
+[
+"li",
+10,
+"a child fostered at any time by them"
+],
+[
+"li",
+10,
+"a child where they’re appointed as a guardian or special guardian when the child is under 18"
+],
+[
+"p",
+null,
+"The person who inherits the home does not have to be under 18. A person’s step-child is only someone whose parent is, or was, the spouse or civil partner of that person."
+],
+[
+"p",
+null,
+"Direct descendants do not include nephews, nieces, siblings and other relatives who are not included in the list above."
+],
+[
+"p",
+null,
+"One or more direct descendants of the person that’s died can inherit a home , or a share of it."
+],
+[
+"p",
+null,
+"For a home left to people who are a mixture of direct descendants, other relatives or other people, you must share the value of the home in proportion to the share of the property each direct descendant inherits."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A woman dies in tax year 2020 to 2021. Her estate includes a home worth £500,000."
+],
+[
+"p",
+null,
+"In her will she leaves half of the property to her step-son and half to her nephew."
+],
+[
+"p",
+null,
+"You work out the residence nil rate band based on the value of the property left to the step-son (£250,000). But the actual residence nil rate band for the estate is restricted to £175,000. This is the lower of the maximum residence nil rate band for tax year 2020 to 2021 (£175,000) and value of the half share of the home (£250,000)."
+],
+[
+"h",
+null,
+"How the direct descendants inherit the home"
+],
+[
+"p",
+null,
+"For homes that qualify for the residence nil rate band , there are rules about how the direct descendants inherit a home."
+],
+[
+"p",
+null,
+"The home must be left to them:"
+],
+[
+"li",
+11,
+"in the will of the person that’s died"
+],
+[
+"li",
+11,
+"under the rules of intestacy"
+],
+[
+"li",
+11,
+"by some other legal means"
+],
+[
+"p",
+null,
+"The home does not have to be specifically mentioned in the person’s will. It can be inherited as part of what’s left of the estate (the residue) after taking specific legacies into account."
+],
+[
+"p",
+null,
+"The residue of the estate is what’s left after payment of:"
+],
+[
+"li",
+12,
+"debts such as mortgages and loans"
+],
+[
+"li",
+12,
+"funeral expenses"
+],
+[
+"li",
+12,
+"executor’s fees"
+],
+[
+"li",
+12,
+"taxes"
+],
+[
+"li",
+12,
+"other expenses from administering the estate"
+],
+[
+"li",
+12,
+"any specific gifts or legacies in the will"
+],
+[
+"p",
+null,
+"Where the home forms part of the residue and the residue has passed on to a number of different people, HMRC treat each of them as inheriting a proportion of the home."
+],
+[
+"p",
+null,
+"For the residence nil rate band, inheriting the home only counts if the direct descendants become entitled to the home when the person dies."
+],
+[
+"p",
+null,
+"For example, if the will has a condition that the grandchildren have to reach a certain age before they can inherit the home, the property is held in a trust , so the residence nil rate band will not apply. This is because the grandchildren do not inherit the home at the time that their grandparent dies."
+],
+[
+"p",
+null,
+"If the home is held in a trust before a person dies and it stays in trust when they die, the home will only qualify for the residence nil rate band if it becomes part of the direct descendant’s estate after the person dies."
+],
+[
+"p",
+null,
+"The actual home does not have to end up in the hands of the direct descendants. An estate could still be eligible for the residence nil rate band if the estate’s personal representative sells the home as part of the administration of the estate and passes the sale proceeds to the direct descendants."
+],
+[
+"p",
+null,
+"In the same way, once the direct descendants have inherited the home, there are no restrictions on what they can do with it. An estate will still qualify for the residence nil rate band, even if the direct descendants decide to sell the home after they’ve inherited it."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A woman died in tax year 2019 to 2020 leaving her house worth £500,000 to her 3 grandchildren as part of the residue of her estate. The maximum available residence nil rate band in tax year 2019 to 2020 is £150,000."
+],
+[
+"p",
+null,
+"The 3 grandchildren do not want to keep the property jointly. The estate’s personal representative sells the property and distributes the sale proceeds between the 3 grandchildren."
+],
+[
+"p",
+null,
+"As the home passes to the grandchildren under the terms of Jocelyn’s will, the residence nil rate band of £150,000 will be available."
+],
+[
+"p",
+null,
+"The direct descendants can also inherit the home if it’s left to them as a result of amending the will by a deed of variation . The deed of variation replaces the terms of a will, so the outcome of the deed is considered, rather than the wording of the will."
+],
+[
+"h",
+null,
+"What happens if the home is in a trust"
+],
+[
+"p",
+null,
+"A home, or a share of one could be either:"
+],
+[
+"li",
+13,
+"held in a trust before a person dies"
+],
+[
+"li",
+13,
+"transferred to a trust when they die"
+],
+[
+"p",
+null,
+"The availability of the residence nil rate band will depend on the type of trust ."
+],
+[
+"p",
+null,
+"This is because the type of trust will affect whether HMRC treats:"
+],
+[
+"li",
+14,
+"the home as part of a person’s estate for Inheritance Tax purposes"
+],
+[
+"li",
+14,
+"that person’s direct descendants as inheriting the home"
+],
+[
+"h",
+null,
+"How residence nil rate band tapers for estates over £2 million"
+],
+[
+"p",
+null,
+"The residence nil rate band will gradually reduce, or taper away, for an estate worth more than £2 million, even if a home is left to direct descendants."
+],
+[
+"p",
+null,
+"The residence nil rate band will reduce by £1 for every £2 that the estate is worth more than the £2 million taper threshold."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A man dies in the tax year 2018 to 2019 leaving an estate worth £2,100,000 to his children. This includes a home worth £450,000."
+],
+[
+"p",
+null,
+"The maximum residence nil rate band in the tax year 2018 to 2019 is £125,000."
+],
+[
+"p",
+null,
+"The estate is worth more than the taper threshold of £2 million by £100,000."
+],
+[
+"p",
+null,
+"The residence nil rate band tapers away by £1 for each £2 that the estate is more than the taper threshold. So the residence nil rate band reduces by £50,000:"
+],
+[
+"p",
+null,
+"residence nil rate band"
+],
+[
+"p",
+null,
+"£125,000 (lower of £450,000 and £125,000)"
+],
+[
+"p",
+null,
+"less amount of taper"
+],
+[
+"p",
+null,
+"- £50,000"
+],
+[
+"p",
+null,
+"net residence nil rate band for the estate"
+],
+[
+"p",
+null,
+"£75,000"
+],
+[
+"p",
+null,
+"If his estate was worth £2,250,000 or more, the residence nil rate band of £125,000 would taper away completely."
+],
+[
+"p",
+null,
+"The value of the estate for taper purposes is the total of all the assets in the estate less any debts or liabilities. When you work out how much the estate is worth, do not take off any:"
+],
+[
+"li",
+15,
+"exemptions such as spouse exemption"
+],
+[
+"li",
+15,
+"reliefs such as agricultural or business property relief"
+],
+[
+"p",
+null,
+"Ignore assets that are specifically excluded from Inheritance Tax."
+],
+[
+"h",
+null,
+"How tapering can reduce the residence nil rate band available for transfer"
+],
+[
+"p",
+null,
+"Tapering can also reduce the amount of residence nil rate band available to transfer to a surviving spouse or civil partner, even if no residence nil rate band is used when the first of the couple dies."
+],
+[
+"p",
+null,
+"You calculate the amount of transferred residence nil rate band that the survivor’s estate can claim using the percentage of residence nil rate band that was not used when the first of the couple died."
+],
+[
+"p",
+null,
+"If the estate of the first of the couple to die is worth more than £2 million, tapering will reduce the amount of the unused residence nil rate band in that estate. This in turn reduces the amount of residence nil rate band that is transferable to the surviving spouse or civil partner’s estate."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A man dies in the tax year 2018 to 2019 leaving an estate worth £2,100,000."
+],
+[
+"p",
+null,
+"He leaves:"
+],
+[
+"li",
+16,
+"a £450,000 home to his wife"
+],
+[
+"li",
+16,
+"everything else to his children"
+],
+[
+"p",
+null,
+"The maximum residence nil rate band in the tax year 2018 to 2019 is £125,000. But as his children do not inherit the home, his estate cannot use any residence nil rate band."
+],
+[
+"p",
+null,
+"Without the effect of tapering, he would have unused residence nil rate band of £125,000."
+],
+[
+"p",
+null,
+"But his estate is worth more than the taper threshold of £2 million by £100,000."
+],
+[
+"p",
+null,
+"The residence nil rate band available to his estate tapers by £1 for each £2 over the taper threshold. So the residence nil rate band reduces by £50,000."
+],
+[
+"p",
+null,
+"If he had left his home to his children, the residence nil rate band would have been £75,000 (£125,000 less £50,000). So the amount of his unused residence nil rate band is £75,000."
+],
+[
+"p",
+null,
+"The percentage of unused residence nil rate band in his estate is:"
+],
+[
+"p",
+null,
+"unused residence nil rate band"
+],
+[
+"p",
+null,
+"£75,000"
+],
+[
+"p",
+null,
+"divided by maximum residence nil rate band in the tax year 2018 to 2019"
+],
+[
+"p",
+null,
+"÷ £125,000"
+],
+[
+"p",
+null,
+"percentage of unused residence nil rate band"
+],
+[
+"p",
+null,
+"60%"
+],
+[
+"p",
+null,
+"The man’s wife dies in tax year 2020 to 2021, when the maximum residence nil rate band is £175,000."
+],
+[
+"p",
+null,
+"She has an estate worth £1.8 million, including her home worth £500,000. She leaves all of this to her children."
+],
+[
+"p",
+null,
+"The amount of residence nil rate band available to transfer to her estate is:"
+],
+[
+"p",
+null,
+"maximum residence nil rate band in tax year 2020 to 2021"
+],
+[
+"p",
+null,
+"£175,000"
+],
+[
+"p",
+null,
+"multiplied by the unused percentage"
+],
+[
+"p",
+null,
+"x 60%"
+],
+[
+"p",
+null,
+"residence nil rate band to transfer"
+],
+[
+"p",
+null,
+"£105,000"
+],
+[
+"p",
+null,
+"So her estate qualifies for £175,000 residence nil rate band based on her estate, plus a further £105,000 transferred residence nil rate band from her husband’s estate, to give a total residence allowance of £280,000."
+],
+[
+"h",
+null,
+"When professional advice may help"
+],
+[
+"p",
+null,
+"HMRC cannot:"
+],
+[
+"li",
+17,
+"give tax planning advice"
+],
+[
+"li",
+17,
+"comment on what someone should do to take advantage of the residence nil rate band"
+],
+[
+"li",
+17,
+"explain what someone’s entitlement to the residence nil rate band or tax position will be in the future"
+],
+[
+"p",
+null,
+"In some less straightforward situations you may want to get professional advice about:"
+],
+[
+"li",
+18,
+"how to work out the residence nil rate band"
+],
+[
+"li",
+18,
+"the effect of the residence nil rate band on the Inheritance Tax liability"
+],
+[
+"li",
+18,
+"what action you need to take to make sure that an estate qualifies for the residence nil rate band"
+],
+[
+"p",
+null,
+"Help HMRC to improve this guidance"
+]
+],
+"sha": "4963dfd3f692"
+}

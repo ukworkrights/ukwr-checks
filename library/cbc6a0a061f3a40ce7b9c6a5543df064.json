@@ -1,0 +1,405 @@
+{
+"url": "https://www.scotcourts.gov.uk/taking-action/simple-procedure/civil-online/",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Civil Online | Scottish Courts and Tribunals Service",
+"blocks": [
+[
+"h",
+null,
+"Civil Online"
+],
+[
+"h",
+null,
+"Important"
+],
+[
+"p",
+null,
+"Following an Opinion of the Sheriff Appeal Court Cabot Financial (UK) Ltd against Jordan Walls , from 21 May 2025 all claimants in Simple Procedure claims must lodge an account of expenses claimed, with the court, before a case will be decided. A pro forma is available here for this purpose for claimants who are not legally represented. For example this must be lodged with an Application for a Decision or a Time to Pay Notice. The court may order submission of the pro forma in other circumstances."
+],
+[
+"p",
+null,
+"Failure to lodge the pro forma at the appropriate time may result in any submitted applications being rejected."
+],
+[
+"p",
+null,
+"The Court will consider awarding some or all of what was asked for in the claim form, together with any expenses claimed in the pro forma."
+],
+[
+"p",
+null,
+"The above should be read along with the Simple Procedure Rules 2016."
+],
+[
+"h",
+null,
+"Civil Online can be used to"
+],
+[
+"li",
+1,
+"Submit a simple procedure claim"
+],
+[
+"li",
+1,
+"Respond to a simple procedure claim raised against you"
+],
+[
+"li",
+1,
+"Submit applications and other documents in a simple procedure claim"
+],
+[
+"li",
+1,
+"Track the progress of a claim and access case documents"
+],
+[
+"h",
+null,
+"If you are a legal professional, you can also use Civil Online to"
+],
+[
+"li",
+2,
+"Submit documents in an ordinary cause action"
+],
+[
+"li",
+2,
+"Submit caveats"
+],
+[
+"li",
+2,
+"Make bulk submissions of simple procedure claims directly from your own case management, using the Civil Online API"
+],
+[
+"p",
+null,
+"Start now"
+],
+[
+"h",
+null,
+"Civil Online FAQs"
+],
+[
+"p",
+null,
+"If your question is not covered below, contact your local Sheriff Court."
+],
+[
+"p",
+null,
+"There are full user guides for members of the public and solicitors including Sheriff Court Civil Online and case tracker updates guidance for legal professionals ."
+],
+[
+"p",
+null,
+"If you are a member of the public, the Public User Guide has details of how to register ."
+],
+[
+"p",
+null,
+"If you are a legal professional, the Solicitor User Guide has details of how to register . You will need your company ID."
+],
+[
+"p",
+null,
+"If you require assistance completing the forms, you should contact your local Sheriff Court ."
+],
+[
+"p",
+null,
+"Court staff cannot give legal advice but the Law Society of Scotland can provide contact details for solicitors in your area who can advise you."
+],
+[
+"p",
+null,
+"If you do not have all the information you need to complete your submission, the system will save a draft that you can continue to work on later. There is a user guide that explains draft submissions ."
+],
+[
+"p",
+null,
+"A full breakdown of costs can be found on the Sheriff Court Fees page."
+],
+[
+"p",
+null,
+"You may be entitled to an exemption . If you are, you must upload your completed fee exemption form and supporting document during the submission process."
+],
+[
+"p",
+null,
+"Log-in to Civil Online and follow the on-screen instructions."
+],
+[
+"p",
+null,
+"There are user guides for members of the public and solicitors that explain the steps for raising a new claim."
+],
+[
+"p",
+null,
+"Before you start, you should have:"
+],
+[
+"li",
+3,
+"Details for the person(s) or organisation(s) making the claim (the claimant)"
+],
+[
+"li",
+3,
+"Details for the person(s) or organisation(s) you are making the claim against (the respondent)"
+],
+[
+"li",
+3,
+"Details of the dispute you want to resolve"
+],
+[
+"li",
+3,
+"Any supporting documents that you want to upload"
+],
+[
+"li",
+3,
+"If you are acting as a lay representative, your completed lay representative form"
+],
+[
+"li",
+3,
+"Your credit or debit card to pay the court fee; or"
+],
+[
+"li",
+3,
+"A completed fee exemption form (see Am I exempt from court fees? )"
+],
+[
+"p",
+null,
+"Claims should be submitted online. If you feel you cannot do this, you must seek approval from the sheriff for the claim to proceed in paper form. You should complete the claim form on paper and send this to the court with the appropriate fee and a note detailing:"
+],
+[
+"li",
+4,
+"the names and addresses of the parties; and"
+],
+[
+"li",
+4,
+"the reasons why the form cannot be submitted online."
+],
+[
+"p",
+null,
+"The sheriff will consider the circumstances set out in the note. Where approval is not given and the claimant wishes to proceed with the claim, it must be submitted online."
+],
+[
+"p",
+null,
+"You can download a completed PDF copy of your claim form when you have submitted it to the court. This can be saved and printed at any stage, for example to use for service on the respondent."
+],
+[
+"p",
+null,
+"Log-in to Civil Online and follow the on-screen instructions."
+],
+[
+"p",
+null,
+"When you respond to a claim as a member of the public, there are user guides that explain how to:"
+],
+[
+"li",
+5,
+"admit the claim and settle"
+],
+[
+"li",
+5,
+"dispute the claim"
+],
+[
+"li",
+5,
+"apply for time to pay ."
+],
+[
+"p",
+null,
+"A separate user guide covers lodging a response as a solicitor ."
+],
+[
+"p",
+null,
+"Before you start, you will need:"
+],
+[
+"li",
+6,
+"The case reference and the name of the claimant (you will find both on the claim form you have received)"
+],
+[
+"li",
+6,
+"Any supporting documents that you want to upload"
+],
+[
+"li",
+6,
+"If you are applying for time to pay, your completed Form 5A Time to Pay Application"
+],
+[
+"li",
+6,
+"If you are acting as a lay representative, your completed lay representation form"
+],
+[
+"p",
+null,
+"There is a user guide that explains how to track your case ."
+],
+[
+"p",
+null,
+"You can be contacted via the SCTS's online portal , which stores all the correspondence for your claim in one, secure and easy-to-access place. This allows you to track the progress of your case and submit documents easily."
+],
+[
+"p",
+null,
+"Alternatively, you can ask to be contacted by post or email."
+],
+[
+"p",
+null,
+"When you complete and submit your claim, a submission ID will be displayed on the confirmation screen - it will look like this: sid456-23."
+],
+[
+"p",
+null,
+"When the claim is registered, a case reference will be issued and will appear on case documents - it will look like this: ABE-SG123-23. (The prefix identifies the court – the example is for Aberdeen.)"
+],
+[
+"p",
+null,
+"Please quote either of these when contacting the court."
+],
+[
+"p",
+null,
+"If you have a legal or lay representative they will also be able to use Civil Online to access the case on your behalf. They will first need to register for access."
+],
+[
+"p",
+null,
+"Contact the court dealing with your case, quoting the case reference."
+],
+[
+"p",
+null,
+"There is a user guide that explains user administration for solicitors ."
+],
+[
+"p",
+null,
+"If your branch/firm is not registered for Civil Online please contact civilonlinelab@scotcourts.gov.uk to arrange access."
+],
+[
+"p",
+null,
+"If your branch/firm has previously been set-up with access for Civil Online and you do not know the Company ID please ask a colleague in the first instance, if this is not possible please contact the Civil Lab on the email above."
+],
+[
+"p",
+null,
+"If you have access to more than one branch just pick one of the Company IDs for the purpose of signing-up."
+],
+[
+"p",
+null,
+"If you have been instructed following a change of agency and wish to use Civil Online, you must make a request in writing for the representative details to be updated and send this to the appropriate Sheriff Clerk, quoting the case reference."
+],
+[
+"p",
+null,
+"Solicitors may use the Civil Online API to transfer Simple Procedure claims directly to the court from their own case management systems."
+],
+[
+"p",
+null,
+"If you are interested in setting up your firm to use the API, email civilonlinelab@scotcourts.gov.uk"
+],
+[
+"p",
+null,
+"When you submit an Initial Writ, we use a secure, internal AI system to support the processing of your form. The AI helps by automatically extracting key details—such as names, addresses, and case references—and entering them into our case management system."
+],
+[
+"p",
+null,
+"This improves the accuracy and speed of data entry and helps us manage cases more efficiently, reducing delays and manual handling."
+],
+[
+"p",
+null,
+"Importantly, the AI does not make any decisions about your case. It simply assists with interpreting and structuring the information. Everything processed by the AI is reviewed and verified by a member of our staff, who remains fully responsible for ensuring the accuracy and appropriate use of your information."
+],
+[
+"p",
+null,
+"The AI system is used exclusively within the Scottish Courts and Tribunals Service. It is not connected to any public-facing AI service, and your data is never shared externally or used to train AI models. All information is handled securely and in line with UK Government standards for data protection."
+],
+[
+"h",
+null,
+"Rules and forms"
+],
+[
+"li",
+7,
+"Simple procedure rules for claims initiated prior to 31 May 2023"
+],
+[
+"li",
+7,
+"Simple procedure rules for claims initiated on or after 31 May 2023"
+],
+[
+"li",
+7,
+"Simple Procedure Forms"
+],
+[
+"h",
+null,
+"See also"
+],
+[
+"li",
+8,
+"Guide to Simple Procedure"
+],
+[
+"li",
+8,
+"Lay Representation in Civil Cases"
+],
+[
+"li",
+8,
+"Help with your claim"
+]
+],
+"sha": "d46802881392"
+}

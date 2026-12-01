@@ -1,0 +1,205 @@
+{
+"url": "https://www.gov.uk/running-payroll/reporting-to-hmrc",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Reporting to HMRC: FPS"
+],
+[
+"p",
+null,
+"Use your payroll software to send a Full Payment Submission ( FPS ) to tell HM Revenue and Customs ( HMRC ) about payments to your employees and what deductions to their pay you’ve made."
+],
+[
+"p",
+null,
+"Include everyone you pay, even if they get less than £96 a week."
+],
+[
+"h",
+null,
+"When to send your FPS"
+],
+[
+"p",
+null,
+"Send the FPS on or before your employees’ payday, even if you pay HMRC quarterly instead of monthly."
+],
+[
+"p",
+null,
+"You must enter the usual date that you pay your employees, even if you pay them earlier or later. For example, if you pay your employees early because your usual payday falls on a Bank Holiday, you should still enter your regular payday."
+],
+[
+"h",
+null,
+"Early reporting"
+],
+[
+"p",
+null,
+"You can send an FPS before your regular payday, for example if your payroll staff are going on holiday."
+],
+[
+"p",
+null,
+"Do not report too early - you’ll need to send a corrected FPS to update HMRC if information changes, for example an employee leaves or changes tax code."
+],
+[
+"p",
+null,
+"You cannot send reports for the new tax year before March."
+],
+[
+"h",
+null,
+"Late reporting"
+],
+[
+"p",
+null,
+"There are some exceptions when you can send an FPS after payday ."
+],
+[
+"h",
+null,
+"Completing and sending an FPS"
+],
+[
+"p",
+null,
+"You’ll need to enter your PAYE reference and Accounts Office reference in your software. HMRC will have sent this to you after you registered as an employer."
+],
+[
+"p",
+null,
+"To complete and send the FPS , follow your payroll software’s instructions."
+],
+[
+"p",
+null,
+"HMRC has guidance on what to put in each field on an FPS , including:"
+],
+[
+"li",
+1,
+"employer information"
+],
+[
+"li",
+1,
+"employee information - only include employees you’ve paid"
+],
+[
+"li",
+1,
+"pay and deductions"
+],
+[
+"li",
+1,
+"National Insurance information"
+],
+[
+"p",
+null,
+"You can split your FPS into batches if it’s easier for you, for example one for employees and one for directors."
+],
+[
+"p",
+null,
+"There are special rules for calculating deductions if your employee has more than one job with you ."
+],
+[
+"h",
+null,
+"After you’ve sent your FPS"
+],
+[
+"p",
+null,
+"In the next tax month (which starts on the 6th), you can:"
+],
+[
+"li",
+2,
+"view how much tax and National Insurance you owe in your HMRC online account from the 10th"
+],
+[
+"li",
+2,
+"claim any reduction on what you’ll owe HMRC (for example statutory pay) by sending an Employer Payment Summary ( EPS ) by the 19th"
+],
+[
+"li",
+2,
+"pay HMRC the balance by the 22nd (or the 19th if paying by post)"
+],
+[
+"p",
+null,
+"If you need to make an extra payment to your employee, you can send an FPS after payday , in addition to the one you’ve already sent. The extra FPS needs to be sent before your next regular report (if your software has this feature)."
+],
+[
+"h",
+null,
+"If you made a mistake in your FPS"
+],
+[
+"p",
+null,
+"If you find any errors in your FPS , send a corrected FPS as soon as possible."
+],
+[
+"h",
+null,
+"Reporting extra information"
+],
+[
+"p",
+null,
+"You need to report more information on an FPS if:"
+],
+[
+"li",
+3,
+"it includes a new employee"
+],
+[
+"li",
+3,
+"an employee leaves"
+],
+[
+"li",
+3,
+"it’s the last report of tax year"
+],
+[
+"li",
+3,
+"you start paying someone a workplace pension"
+],
+[
+"p",
+null,
+"HMRC has guidance on what to put in each field on an FPS ."
+],
+[
+"p",
+null,
+"You may also need to report extra information about certain employee changes , for example they take a leave of absence or become a director."
+],
+[
+"p",
+null,
+"There are special rules if you’re only reporting National Insurance , for example you’re an overseas employer that does not need to pay UK tax."
+]
+],
+"sha": "b6d92f2d0c15"
+}

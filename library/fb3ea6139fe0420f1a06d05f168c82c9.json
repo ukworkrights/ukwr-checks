@@ -1,0 +1,365 @@
+{
+"url": "https://www.acas.org.uk/checking-sick-pay/statutory-sick-pay-ssp",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Statutory sick pay - Sick pay - Acas",
+"blocks": [
+[
+"li",
+1,
+"Sick pay entitlement"
+],
+[
+"li",
+1,
+"Statutory sick pay"
+],
+[
+"li",
+1,
+"Sick pay and holiday pay"
+],
+[
+"li",
+1,
+"If sick pay runs out"
+],
+[
+"p",
+null,
+"By law, employers must pay statutory sick pay (SSP) to workers who meet the eligibility criteria."
+],
+[
+"p",
+null,
+"Statutory sick pay is the minimum amount employers must pay. Some employers might pay more. If they do, this must be written in the contract or workplace policy."
+],
+[
+"h",
+null,
+"Eligibility criteria"
+],
+[
+"p",
+null,
+"A worker is eligible for statutory sick pay if they:"
+],
+[
+"li",
+2,
+"have done some work for their employer"
+],
+[
+"li",
+2,
+"have told their employer they're sick within any deadline the employer has set or within 7 days"
+],
+[
+"li",
+2,
+"are classed as employed for tax purposes"
+],
+[
+"p",
+null,
+"Those classed as employed for tax purposes include anyone who has their tax paid automatically through PAYE. For example, employees and agency workers."
+],
+[
+"p",
+null,
+"Workers who pay their own tax through self assessment are not eligible to receive statutory sick pay."
+],
+[
+"p",
+null,
+"Check employment status for tax on GOV.UK"
+],
+[
+"h",
+null,
+"When statutory sick pay is paid"
+],
+[
+"p",
+null,
+"If a worker is eligible, they are entitled to statutory sick pay from the first day of sickness absence. Statutory sick pay is paid for the days they would have worked."
+],
+[
+"p",
+null,
+"The days they would have worked are called 'qualifying days'."
+],
+[
+"p",
+null,
+"If the worker does not have a regular pattern of work, the employer should agree with them which days count as qualifying days."
+],
+[
+"p",
+null,
+"If there is no agreement, qualifying days will be any days the worker is required to work. A day could count as a qualifying day if the worker was required to work but off sick."
+],
+[
+"h",
+null,
+"Example of qualifying days for workers with regular hours"
+],
+[
+"p",
+null,
+"A worker who works Monday to Friday is sick before work on Thursday. They return to work on Tuesday. As they do not work weekends, their qualifying days are Thursday, Friday and Monday."
+],
+[
+"p",
+null,
+"The employer must pay statutory sick pay for Thursday, Friday and Monday."
+],
+[
+"h",
+null,
+"Example of qualifying days for workers with irregular hours"
+],
+[
+"p",
+null,
+"A worker's contract requires them to work 3 days a week between Friday and Tuesday. They do not have a regular pattern of work, so they could work any 3 days in this period. It's agreed their qualifying days are Friday, Saturday and Sunday."
+],
+[
+"p",
+null,
+"The employer must pay statutory sick pay if the worker is off sick on these days."
+],
+[
+"h",
+null,
+"Example of qualifying days when there is no agreement"
+],
+[
+"p",
+null,
+"A worker is required to work 3 days a week between Monday and Friday. They do not have a regular working pattern, so they could work any 3 days in this period."
+],
+[
+"p",
+null,
+"They have not agreed on qualifying days with their employer. The worker could be required to work any day between Monday and Friday. This means that all days in this period could count as qualifying days."
+],
+[
+"p",
+null,
+"The employer must pay statutory sick pay for any days the worker is off sick between Monday and Friday."
+],
+[
+"h",
+null,
+"Changes to sick pay eligibility from 6 April 2026"
+],
+[
+"p",
+null,
+"The eligibility criteria for statutory sick pay changed on 6 April 2026."
+],
+[
+"p",
+null,
+"Workers no longer need to:"
+],
+[
+"li",
+3,
+"earn a minimum amount to be eligible – known as the lower earnings limit"
+],
+[
+"li",
+3,
+"be off sick for at least 4 days in a row – known as 'waiting days'"
+],
+[
+"p",
+null,
+"Workers must still meet all of the other criteria to be entitled to statutory sick pay."
+],
+[
+"h",
+null,
+"How much statutory sick pay is"
+],
+[
+"p",
+null,
+"Statutory sick pay is either:"
+],
+[
+"li",
+4,
+"£123.25 per week"
+],
+[
+"li",
+4,
+"80% of the worker's average weekly earnings"
+],
+[
+"p",
+null,
+"Eligible workers are entitled to whichever rate is lower. It is paid from the first full day of sickness absence, for up to 28 weeks."
+],
+[
+"p",
+null,
+"Average weekly earnings are calculated based on the 8 weeks before the sickness absence. Payments are rounded up to the nearest penny."
+],
+[
+"h",
+null,
+"Calculating sick pay for linked periods of sickness"
+],
+[
+"p",
+null,
+"Being off sick for the same reason more than once might be a 'linked period of sickness'."
+],
+[
+"p",
+null,
+"In a linked period of sickness, the initial period's average weekly earnings will be used for subsequent calculations."
+],
+[
+"p",
+null,
+"To be linked, the periods of sickness must be 8 weeks apart or less."
+],
+[
+"h",
+null,
+"Fit notes"
+],
+[
+"p",
+null,
+"An employer might ask a worker for a fit note before they'll pay statutory sick pay."
+],
+[
+"p",
+null,
+"A fit note is sometimes called a 'sick note'. It is a statement from a registered healthcare professional giving their medical opinion on a person's fitness for work."
+],
+[
+"p",
+null,
+"A worker must get a fit note if:"
+],
+[
+"li",
+5,
+"they have been sick for more than 7 calendar days"
+],
+[
+"li",
+5,
+"their employer requests one"
+],
+[
+"p",
+null,
+"An employer should be understanding if there's a delay getting a fit note. A worker might have difficulty getting a doctor's appointment."
+],
+[
+"p",
+null,
+"Find out more about fit notes and proof of sickness"
+],
+[
+"h",
+null,
+"If someone's not eligible for statutory sick pay"
+],
+[
+"p",
+null,
+"If someone is not eligible for statutory sick pay, their employer must tell them why in writing. They can do this in either:"
+],
+[
+"li",
+6,
+"an SSP1 form"
+],
+[
+"li",
+6,
+"a letter or email"
+],
+[
+"p",
+null,
+"Find employer form SSP1: statutory sick pay on GOV.UK"
+],
+[
+"p",
+null,
+"Someone who is not entitled to statutory sick pay might be entitled to benefits or financial support to help with living costs."
+],
+[
+"p",
+null,
+"Find out about benefits and financial support on GOV.UK"
+],
+[
+"h",
+null,
+"If there's a problem with statutory sick pay"
+],
+[
+"p",
+null,
+"Contact HM Revenue and Customs (HMRC) statutory payment dispute team if you think your employer has:"
+],
+[
+"li",
+7,
+"not paid you statutory sick pay when you're eligible"
+],
+[
+"li",
+7,
+"paid you the wrong amount of statutory sick pay"
+],
+[
+"h",
+null,
+"More about statutory sick pay"
+],
+[
+"p",
+null,
+"You can find:"
+],
+[
+"li",
+8,
+"statutory sick pay information on GOV.UK"
+],
+[
+"li",
+8,
+"for employers, statutory sick pay for different employment types on GOV.UK"
+],
+[
+"li",
+9,
+"Share on LinkedIn"
+],
+[
+"li",
+9,
+"Share on X (formerly Twitter)"
+],
+[
+"li",
+9,
+"Share on Facebook"
+]
+],
+"sha": "83331c5f3f62"
+}

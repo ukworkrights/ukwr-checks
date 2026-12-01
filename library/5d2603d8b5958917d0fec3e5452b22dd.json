@@ -1,0 +1,40 @@
+{
+"url": "https://www.gov.uk/check-vehicle-tax",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk transaction",
+"title": "Check if a vehicle is taxed",
+"blocks": [
+[
+"p",
+null,
+"Find out if a vehicle has up-to-date vehicle tax or has been registered as off the road ( SORN )."
+],
+[
+"p",
+null,
+"If you’ve applied for vehicle tax or a SORN , it can take up to 2 working days for the records to update once your application has been approved."
+],
+[
+"p",
+null,
+"You’ll need the vehicle’s registration number (number plate)."
+],
+[
+"p",
+null,
+"This service is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"You can also use this service to check the current tax rates for your vehicle. You’ll need the 11-digit reference number from your vehicle log book (V5C)."
+],
+[
+"p",
+null,
+"Use ‘askMID’ to check if your vehicle is insured."
+]
+],
+"sha": "1cac09907927"
+}

@@ -1,0 +1,80 @@
+{
+"url": "https://www.gov.uk/running-payroll/paying-hmrc",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Paying HMRC"
+],
+[
+"p",
+null,
+"Every month you have to pay HM Revenue and Customs ( HMRC ):"
+],
+[
+"li",
+1,
+"the tax and National Insurance (and any other deductions ) you owe as reported on your Full Payment Submission ( FPS ) in the previous tax month"
+],
+[
+"li",
+1,
+"minus the reductions on any Employer Payment Summary ( EPS ) you sent before the 19th in the current tax month"
+],
+[
+"p",
+null,
+"Pay what you owe by the 22nd of the month (or the 19th if paying by post) - you may have to pay a penalty if you do not."
+],
+[
+"p",
+null,
+"If you usually pay less than £1,500 per month, you may be able to pay quarterly instead of monthly. Contact the payment helpline to find out."
+],
+[
+"h",
+null,
+"Viewing what you owe"
+],
+[
+"p",
+null,
+"View your HMRC online account to see the reports you’ve sent and to find out what you owe."
+],
+[
+"p",
+null,
+"There are things you can check if your PAYE bill is not what you expected ."
+],
+[
+"h",
+null,
+"How to pay"
+],
+[
+"p",
+null,
+"You can pay your PAYE bill in a number of different ways."
+],
+[
+"h",
+null,
+"Interest and penalties"
+],
+[
+"p",
+null,
+"HMRC will usually tell you if they think you’ve paid late - either in a letter or a notice through PAYE Online . You’ll be charged interest daily at the standard rate ."
+],
+[
+"p",
+null,
+"You may be charged a penalty if you do not pay on time or in full."
+]
+],
+"sha": "1e2812014767"
+}

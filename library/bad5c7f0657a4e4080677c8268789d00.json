@@ -1,0 +1,150 @@
+{
+"url": "https://www.gov.uk/new-employee/employee-information",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tell HMRC about a new employee",
+"blocks": [
+[
+"h",
+null,
+"Get employee information"
+],
+[
+"p",
+null,
+"You need to get certain information from your employee so you can set them up with the correct tax code and starter declaration on your payroll software."
+],
+[
+"p",
+null,
+"You’ll usually get most of this information from the employee’s P45, but they’ll have to fill in a ‘ starter checklist ’ (which replaced the P46 form) if they do not have a recent P45."
+],
+[
+"p",
+null,
+"You’ll need your employee’s:"
+],
+[
+"li",
+1,
+"date of birth"
+],
+[
+"li",
+1,
+"gender"
+],
+[
+"li",
+1,
+"full address"
+],
+[
+"li",
+1,
+"start date"
+],
+[
+"p",
+null,
+"From your employee’s P45, you’ll need their:"
+],
+[
+"li",
+2,
+"full name"
+],
+[
+"li",
+2,
+"leaving date from their last job"
+],
+[
+"li",
+2,
+"total pay and tax paid to date for the current tax year"
+],
+[
+"li",
+2,
+"student loan deduction status"
+],
+[
+"li",
+2,
+"National Insurance number"
+],
+[
+"li",
+2,
+"existing tax code"
+],
+[
+"p",
+null,
+"You must keep this information in your payroll records for the current year and the 3 following tax years."
+],
+[
+"h",
+null,
+"If your employee does not have a P45"
+],
+[
+"p",
+null,
+"Ask your employee to complete a ‘starter checklist’ if you do not have their P45, or if they left their last job before 6 April 2025."
+],
+[
+"h",
+null,
+"If your employee has more than one P45"
+],
+[
+"p",
+null,
+"You should use the P45 with the latest date and give the other one back to the employee."
+],
+[
+"p",
+null,
+"If they have the same leaving date, use the P45 with the highest tax free allowance (or least additional pay for a K code ) and give the other one back to the employee."
+],
+[
+"h",
+null,
+"Work out your employee’s tax code"
+],
+[
+"p",
+null,
+"When you’ve got your employee’s information, you can use this tool to:"
+],
+[
+"li",
+3,
+"work out their tax code and starter declaration"
+],
+[
+"li",
+3,
+"find out what else to do before you pay your employee for the first time"
+],
+[
+"p",
+null,
+"Work out your employee’s tax code"
+],
+[
+"h",
+null,
+"Employees you only pay once and secondments from abroad"
+],
+[
+"p",
+null,
+"There’s a different way to work out tax codes for employees who you only pay once or who are seconded from abroad ."
+]
+],
+"sha": "750607fe1e6c"
+}

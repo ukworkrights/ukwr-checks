@@ -1,0 +1,200 @@
+{
+"url": "https://www.gov.uk/running-payroll/fps-after-payday",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Sending an FPS after payday"
+],
+[
+"p",
+null,
+"If you send a late Full Payment Submission ( FPS ) without a valid reason, you may get:"
+],
+[
+"li",
+1,
+"an online penalty warning message for the first late FPS you send each month"
+],
+[
+"li",
+1,
+"charged a penalty"
+],
+[
+"h",
+null,
+"When you can send a late FPS report"
+],
+[
+"p",
+null,
+"In certain situations you can send a Full Payment Submission ( FPS ) after you pay your employee."
+],
+[
+"p",
+null,
+"Situation"
+],
+[
+"p",
+null,
+"When to report"
+],
+[
+"p",
+null,
+"Your employee does not give you a P45 and is either paid less than £96 a week or has worked with you for less than a week"
+],
+[
+"p",
+null,
+"Within 7 days of paying your employee"
+],
+[
+"p",
+null,
+"Your employees’ payday is on a non-banking day, for example weekend or bank holiday"
+],
+[
+"p",
+null,
+"On the next banking day - but enter the regular payment date in the ‘payment date’ field and select ‘Late reporting reason’ code G"
+],
+[
+"p",
+null,
+"You make an ad hoc payment outside of your regular payroll, for example you’re told after you’ve sent your FPS about a new starter or a missed overtime payment. (Payments made regularly outside your normal payroll run are not ad hoc)"
+],
+[
+"p",
+null,
+"In your next regular FPS or an additional FPS"
+],
+[
+"p",
+null,
+"You pay your employee an expense or benefit where you must pay National Insurance, but not Income Tax, through payroll. This depends on the benefit ."
+],
+[
+"p",
+null,
+"Within 14 days of the end of the tax month"
+],
+[
+"p",
+null,
+"You cannot calculate or report your employee’s pay in advance because it’s based on their work on the day, for example harvest workers paid based on how much they pick"
+],
+[
+"p",
+null,
+"Within 7 days of paying your employee"
+],
+[
+"p",
+null,
+"You make certain non-cash payments to your employee"
+],
+[
+"p",
+null,
+"As soon as possible within 14 days of the end of the tax month, or when you deduct tax and National Insurance (if earlier). For complex situations (for example when exercising share options) contact HMRC"
+],
+[
+"p",
+null,
+"You’ve not received your employer PAYE reference yet"
+],
+[
+"p",
+null,
+"As soon as possible after you receive your employer PAYE reference - select ‘Late reporting reason’ code G"
+],
+[
+"p",
+null,
+"You are paying foreign tax on your employee’s behalf and it is taking longer than usual to calculate the PAYE and National Insurance contributions on that tax"
+],
+[
+"p",
+null,
+"As soon as possible and within 1 month of paying your employee - select ‘Late reporting reason’ code G"
+],
+[
+"p",
+null,
+"Put the reason for reporting after payday on your FPS for each late submission. If you do not, or if HMRC disagrees with the reason or you do not send an FPS , they may send you an online penalty warning message and a penalty."
+],
+[
+"h",
+null,
+"Viewing late FPS reports in your HMRC online account"
+],
+[
+"p",
+null,
+"If you send an FPS in the same tax month as you paid your employees, you can view the report in your HMRC online account from the 10th of the next tax month."
+],
+[
+"p",
+null,
+"This is different if you send an FPS in the tax month after payday."
+],
+[
+"p",
+null,
+"Late FPS sent (in tax month after payday)"
+],
+[
+"p",
+null,
+"HMRC online account updated"
+],
+[
+"p",
+null,
+"Between 6th and 11th"
+],
+[
+"p",
+null,
+"By the 14th"
+],
+[
+"p",
+null,
+"Between 12th and 19th"
+],
+[
+"p",
+null,
+"Within 2 days"
+],
+[
+"p",
+null,
+"On or after the 20th - and you did not send a FPS the previous tax month"
+],
+[
+"p",
+null,
+"Within 2 days"
+],
+[
+"p",
+null,
+"On or after the 20th - and you sent a FPS the previous tax month"
+],
+[
+"p",
+null,
+"By the 10th of the next tax month"
+]
+],
+"sha": "b8533e3b06ef"
+}

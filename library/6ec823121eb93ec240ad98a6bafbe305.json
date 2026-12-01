@@ -1,0 +1,410 @@
+{
+"url": "https://www.gov.uk/payroll-errors/correcting-your-fps-or-eps",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Fix problems with running payroll",
+"blocks": [
+[
+"h",
+null,
+"You made a mistake in your FPS or EPS"
+],
+[
+"p",
+null,
+"Your PAYE bill might be wrong if you made a mistake in your Full Payment Submission ( FPS ) or Employer Payment Summary ( EPS ). You might have to correct:"
+],
+[
+"li",
+1,
+"pay or deductions"
+],
+[
+"li",
+1,
+"payment dates"
+],
+[
+"li",
+1,
+"start or leaving dates for your employee"
+],
+[
+"li",
+1,
+"employee information"
+],
+[
+"li",
+1,
+"reports sent in advance"
+],
+[
+"li",
+1,
+"National Insurance category letters"
+],
+[
+"li",
+1,
+"employee workplace postcodes if you’ve claimed National Insurance relief in UK Freeport or Investment Zone special tax sites"
+],
+[
+"li",
+1,
+"amounts in your EPS"
+],
+[
+"li",
+1,
+"the Apprenticeship Levy you owe if you, or employers you’re connected to, have an annual pay bill of more than £3 million"
+],
+[
+"p",
+null,
+"You’ll only be charged a penalty for a mistake if you did not take reasonable care or did it deliberately."
+],
+[
+"h",
+null,
+"If you’ve reported the wrong pay or deductions"
+],
+[
+"p",
+null,
+"To correct a mistake made in the current tax year, update the year-to-date figures in your next regular FPS ."
+],
+[
+"p",
+null,
+"If you’re correcting an FPS for a previous payment and the ‘payment after leaving (PAL)’ box is ticked do not enter the same amounts in the ‘pay in period’ and ‘pay in year-to-date’ fields. Doing this will create a duplicate record for your employee."
+],
+[
+"p",
+null,
+"The rules are different if you find a mistake in your final FPS of the year ."
+],
+[
+"h",
+null,
+"If the mistake was in the tax years between 6 April 2020 and 5 April 2026"
+],
+[
+"p",
+null,
+"Submit another FPS with the correct year to date figures."
+],
+[
+"h",
+null,
+"If you’re a pension administrator"
+],
+[
+"p",
+null,
+"You can correct a:"
+],
+[
+"li",
+2,
+"flexibility payment"
+],
+[
+"li",
+2,
+"death benefit payment"
+],
+[
+"li",
+2,
+"pension commencement excess lump sum payment"
+],
+[
+"li",
+2,
+"stand-alone lump sum payment"
+],
+[
+"p",
+null,
+"To do this, you must:"
+],
+[
+"li",
+3,
+"select the indicator for the type of payment you need to correct"
+],
+[
+"li",
+3,
+"update the ‘pensions drawdown taxable payment’ or ’pensions drawdown non-taxable payment’ fields (or both) with the difference between what you originally reported and the correct figures"
+],
+[
+"p",
+null,
+"If your payroll software cannot do this, contact your software provider."
+],
+[
+"h",
+null,
+"If you incorrectly reported a serious ill-health lump sum ( SIHLS ) on a regularly paid pension source"
+],
+[
+"p",
+null,
+"On the next FPS you must correct this by:"
+],
+[
+"li",
+4,
+"removing the SIHLS indicator"
+],
+[
+"li",
+4,
+"changing the payment frequency from one-off to the appropriate value"
+],
+[
+"p",
+null,
+"After you’ve submitted the FPS , write to the Pay As You Earn and Self Assessment team to ask for recovery of the record. Include the individual’s name, NINO and PID ."
+],
+[
+"p",
+null,
+"Pay As You Earn and Self Assessment HM Revenue and Customs BX9 1AS United Kingdom"
+],
+[
+"p",
+null,
+"HMRC cannot recover the record if you have not corrected and submitted the FPS ."
+],
+[
+"h",
+null,
+"If your employee has stopped working for you"
+],
+[
+"p",
+null,
+"Include them in your next FPS and correct their year-to-date figures. Include their original ‘Date of leaving’ and put the same or a later ‘Payment date’ than the one shown on their final FPS ."
+],
+[
+"h",
+null,
+"Correct the payment date in your FPS"
+],
+[
+"p",
+null,
+"You should use the date you paid your employees in your FPS ."
+],
+[
+"p",
+null,
+"Send an additional FPS with the correct payment date if you’ve sent one with the wrong payment date. Write ‘H - correction to earlier submission’ in the ‘Late reporting reason’ field."
+],
+[
+"p",
+null,
+"If you’re correcting an FPS for a previous payment and the ‘payment after leaving (PAL)’ box is ticked, do not enter the same amounts in the ‘pay in period’ and ‘pay in year-to-date’ fields. Doing this will create a duplicate record for your employee."
+],
+[
+"p",
+null,
+"You need to put 0.00 in the ‘pay in period’ field. The year-to-date entry should stay the same for the previous FPS ."
+],
+[
+"p",
+null,
+"Send your corrected FPS by the 19th of the tax month after you sent your original FPS . HMRC will apply the correction to the right month."
+],
+[
+"p",
+null,
+"If the wrong date was in different tax month, you must realign your payroll to the correct tax period ."
+],
+[
+"h",
+null,
+"Correct an employee’s start or leaving date"
+],
+[
+"p",
+null,
+"Update your payroll records with the correct date if you put the wrong start or leaving date for an employee in your FPS ."
+],
+[
+"p",
+null,
+"Do not report the amendment in your next FPS as this may create a duplicate record for the employee."
+],
+[
+"h",
+null,
+"Correct your employee’s personal information"
+],
+[
+"p",
+null,
+"Correct your next FPS if you’ve made a mistake with your employee’s personal details."
+],
+[
+"p",
+null,
+"Do not report updates to more than one of your employee’s personal details (for example their name, date of birth or gender) in the same FPS . Your payroll records may be duplicated if you do, and your PAYE bill might be wrong."
+],
+[
+"p",
+null,
+"If your employee’s details (for example their address or surname) change:"
+],
+[
+"li",
+5,
+"they must tell HMRC straight away"
+],
+[
+"li",
+5,
+"you need to update your payroll records"
+],
+[
+"h",
+null,
+"Correct FPS reports sent in advance"
+],
+[
+"p",
+null,
+"If you’ve sent FPS reports in advance that need to be corrected (for example because an employee leaves), you should:"
+],
+[
+"li",
+6,
+"send another FPS for the tax month the correction relates to, making sure you fill in all relevant fields and revising the year-to-date figures if needed"
+],
+[
+"li",
+6,
+"correct any other FPS reports you sent in advance that are affected by the change"
+],
+[
+"h",
+null,
+"Correct an employee’s National Insurance category letter"
+],
+[
+"p",
+null,
+"How you do this depends on why the category letter changed, and in which tax year."
+],
+[
+"h",
+null,
+"You’ve used the wrong category letter in the current tax year"
+],
+[
+"p",
+null,
+"Report the mistake in your next FPS ."
+],
+[
+"li",
+7,
+"Add the category letter you’ve used incorrectly."
+],
+[
+"li",
+7,
+"Put ‘0’ in all National Insurance fields for this category letter except ‘Employee’s NICs this payment’, and enter the amount you have repaid or recovered here, for example put -£300 if you’re repaying an employee’s overpayment of £300."
+],
+[
+"li",
+7,
+"Add the correct category letter, and enter the correct year-to-date National Insurance for this category letter."
+],
+[
+"li",
+7,
+"Put ‘0’ in all National Insurance fields for the incorrect category letter for the rest of the tax year - you do not need to do this if the category should never have been used."
+],
+[
+"p",
+null,
+"Some software allows you to correct this by adjusting net pay. You’ll still need to keep a record of the change."
+],
+[
+"h",
+null,
+"Your employee’s category letter changed during the tax year"
+],
+[
+"p",
+null,
+"In your next FPS :"
+],
+[
+"li",
+8,
+"Continue to report year-to-date information for the old category."
+],
+[
+"li",
+8,
+"Put ‘0’ in all ‘In this pay period’ fields for this category, and use the ‘Employee’s NICs this payment’ field to adjust any underpayment or overpayment of National Insurance."
+],
+[
+"li",
+8,
+"Add the correct category letter, and enter the correct year-to-date National Insurance for this category letter."
+],
+[
+"h",
+null,
+"You’ve used the wrong category letter in the tax years between 6 April 2020 and 5 April 2026"
+],
+[
+"p",
+null,
+"Send an additional FPS with the correct category letter and correct year-to-date National Insurance for this category letter."
+],
+[
+"h",
+null,
+"If the mistake caused an overpayment or underpayment"
+],
+[
+"p",
+null,
+"You must correct your employee’s National Insurance deductions if they paid too little or too much because they were on the wrong category letter."
+],
+[
+"h",
+null,
+"Correct an employee workplace postcode when claiming National Insurance relief in UK Freeport or Investment Zone special tax sites"
+],
+[
+"p",
+null,
+"If you’ve submitted an FPS with an incorrect employee workplace postcode, use the correct workplace postcode from your next regular FPS ."
+],
+[
+"h",
+null,
+"Correct an EPS"
+],
+[
+"p",
+null,
+"To correct a mistake in the current tax year, send an EPS with the correct year-to-date figures."
+],
+[
+"p",
+null,
+"For previous tax years, send an EPS with the correct year-to-date figures for the tax year where you made the mistake."
+]
+],
+"sha": "432eb1ad8eb4"
+}

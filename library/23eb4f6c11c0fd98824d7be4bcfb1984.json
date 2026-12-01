@@ -1,0 +1,390 @@
+{
+"url": "https://www.gov.uk/employee-tax-codes/letters",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Understanding your employees' tax codes",
+"blocks": [
+[
+"h",
+null,
+"What the letters mean"
+],
+[
+"p",
+null,
+"Letters in an employee’s tax code refer to their situation and how it affects their Personal Allowance."
+],
+[
+"p",
+null,
+"Code"
+],
+[
+"p",
+null,
+"How tax is deducted"
+],
+[
+"p",
+null,
+"When this code is usually used"
+],
+[
+"p",
+null,
+"0T"
+],
+[
+"p",
+null,
+"From all income - there is no Personal Allowance"
+],
+[
+"p",
+null,
+"When an employee has not given you a P45 or enough details to work out their tax code, or when their Personal Allowance has been used up"
+],
+[
+"p",
+null,
+"BR"
+],
+[
+"p",
+null,
+"From all income at the basic rate"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"C"
+],
+[
+"p",
+null,
+"From income in the Welsh tax bands"
+],
+[
+"p",
+null,
+"For an employee whose main home is in Wales"
+],
+[
+"p",
+null,
+"C0T"
+],
+[
+"p",
+null,
+"From all income - there is no Personal Allowance"
+],
+[
+"p",
+null,
+"When an employee whose main home is in Wales has not given you a P45 or enough details to work out their tax code, or when their Personal Allowance has been used up"
+],
+[
+"p",
+null,
+"CBR"
+],
+[
+"p",
+null,
+"From all income at the basic rate in Wales"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"CD0"
+],
+[
+"p",
+null,
+"From all income at the higher rate in Wales"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"CD1"
+],
+[
+"p",
+null,
+"From all income at the additional rate in Wales"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"D0"
+],
+[
+"p",
+null,
+"From all income at the higher rate"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"D1"
+],
+[
+"p",
+null,
+"From all income at the additional rate"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"L"
+],
+[
+"p",
+null,
+"At basic, higher and additional rates depending on the amount of taxable income"
+],
+[
+"p",
+null,
+"For an employee entitled to the standard tax-free Personal Allowance"
+],
+[
+"p",
+null,
+"M"
+],
+[
+"p",
+null,
+"At basic, higher and additional rates depending on the amount of taxable income"
+],
+[
+"p",
+null,
+"For an employee whose spouse or civil partner has transferred some of their Personal Allowance"
+],
+[
+"p",
+null,
+"N"
+],
+[
+"p",
+null,
+"At basic, higher and additional rates depending on the amount of taxable income"
+],
+[
+"p",
+null,
+"For an employee who has transferred some of their Personal Allowance to their spouse or civil partner"
+],
+[
+"p",
+null,
+"NT"
+],
+[
+"p",
+null,
+"No tax is deducted"
+],
+[
+"p",
+null,
+"Very specific cases , for example musicians who are regarded as self-employed and not subject to PAYE"
+],
+[
+"p",
+null,
+"S"
+],
+[
+"p",
+null,
+"From income in the Scottish tax bands"
+],
+[
+"p",
+null,
+"For an employee whose main home is in Scotland"
+],
+[
+"p",
+null,
+"S0T"
+],
+[
+"p",
+null,
+"From all income - there is no Personal Allowance"
+],
+[
+"p",
+null,
+"When an employee whose main home is in Scotland has not given you a P45 or enough details to work out their tax code, or when their Personal Allowance has been used up"
+],
+[
+"p",
+null,
+"SBR"
+],
+[
+"p",
+null,
+"From all income at the basic rate in Scotland"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"SD0"
+],
+[
+"p",
+null,
+"From all income at the intermediate rate in Scotland"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"SD1"
+],
+[
+"p",
+null,
+"From all income at the higher rate in Scotland"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"SD2"
+],
+[
+"p",
+null,
+"From all income at the advanced rate in Scotland"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"SD3"
+],
+[
+"p",
+null,
+"From all income at the top rate in Scotland"
+],
+[
+"p",
+null,
+"For a second job or pension"
+],
+[
+"p",
+null,
+"T"
+],
+[
+"p",
+null,
+"At basic, higher and additional rates depending on the amount of taxable income"
+],
+[
+"p",
+null,
+"When HMRC needs to review some items with the employee"
+],
+[
+"h",
+null,
+"If your employee’s tax code has ‘W1’ or ‘M1’ at the end"
+],
+[
+"p",
+null,
+"W1 (week 1) and M1 (month 1) are emergency tax codes and appear at the end of an employee’s tax code, for example ‘577L W1’ or ‘577L M1’. Calculate your employee’s tax only on what they are paid in the current pay period, not the whole year."
+],
+[
+"h",
+null,
+"Tax codes with the letter ‘K’"
+],
+[
+"p",
+null,
+"The letter K is used in an employee’s tax code when deductions due for company benefits, state pension or tax owed from previous years are greater than their Personal Allowance."
+],
+[
+"p",
+null,
+"Multiply the number in their tax code by 10 to show how much should be added to their taxable income before deductions are calculated."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"An employee with tax code K475 and a salary of £27,000 has taxable income of £31,750 (£27,000 plus £4,750)."
+],
+[
+"p",
+null,
+"The tax deduction for each pay period cannot be more than half an employee’s pre-tax pay or pension."
+]
+],
+"sha": "810a4209b73f"
+}

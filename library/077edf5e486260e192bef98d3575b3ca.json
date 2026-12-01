@@ -1,0 +1,540 @@
+{
+"url": "https://www.gov.uk/guidance/universal-credit-and-earnings",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Universal Credit and earnings",
+"blocks": [
+[
+"h",
+null,
+"How your earnings affect your payments"
+],
+[
+"p",
+null,
+"If you or your partner are working, how much Universal Credit you get will depend on how much you earn each month. These are called your ‘ assessment periods ’."
+],
+[
+"p",
+null,
+"You can check how much Universal Credit you will get each month in the statement in your online account ."
+],
+[
+"p",
+null,
+"Your Universal Credit payment will reduce as your wages go up, and increase again if you stop working or your wages go down."
+],
+[
+"p",
+null,
+"For every £1 you or your partner earns your payment goes down by 55p. This amount will be automatically deducted from your Universal Credit payment."
+],
+[
+"p",
+null,
+"See how your wages affect your payments ."
+],
+[
+"p",
+null,
+"There are different rules if you’re self-employed ."
+],
+[
+"p",
+null,
+"The amount of Universal Credit you get can be affected if you:"
+],
+[
+"li",
+1,
+"are responsible for a child or have a health condition"
+],
+[
+"li",
+1,
+"do not get paid in an assessment period"
+],
+[
+"li",
+1,
+"get paid more than once in an assessment period"
+],
+[
+"li",
+1,
+"earn a different amount each assessment period"
+],
+[
+"h",
+null,
+"If you’re responsible for a child or have a health condition"
+],
+[
+"p",
+null,
+"You can earn a certain amount before your Universal Credit is reduced if you or your partner are either:"
+],
+[
+"li",
+2,
+"responsible for a child or young person"
+],
+[
+"li",
+2,
+"living with a disability or health condition that affects your ability to work"
+],
+[
+"p",
+null,
+"This amount is called a ‘work allowance’ ."
+],
+[
+"h",
+null,
+"Statutory payments are treated as earnings"
+],
+[
+"p",
+null,
+"Any statutory pay you receive is treated as earnings, in the same way as your regular wages."
+],
+[
+"p",
+null,
+"The work allowance applies to statutory pay. This means any earnings above the work allowance from statutory pay will reduce your Universal Credit in the same way as your regular wages."
+],
+[
+"p",
+null,
+"The following statutory payments are counted as earnings:"
+],
+[
+"li",
+3,
+"Statutory Maternity Pay"
+],
+[
+"li",
+3,
+"Statutory Paternity Pay"
+],
+[
+"li",
+3,
+"Statutory Shared Parental Pay"
+],
+[
+"li",
+3,
+"Statutory Parental Bereavement Pay"
+],
+[
+"li",
+3,
+"Statutory Adoption Pay"
+],
+[
+"li",
+3,
+"Statutory Sick Pay"
+],
+[
+"li",
+3,
+"Statutory Neonatal Care Pay"
+],
+[
+"p",
+null,
+"For every £1 you or your partner receives from one of these payments above the work allowance (if applicable), your Universal Credit goes down by 55p."
+],
+[
+"h",
+null,
+"If you do not get paid or get paid more than once in an assessment period"
+],
+[
+"p",
+null,
+"Your Universal Credit can be affected if you do not get paid or get paid more than once in an assessment period. This could happen if:"
+],
+[
+"li",
+4,
+"you’re paid monthly and your monthly payday changes"
+],
+[
+"li",
+4,
+"you’re paid weekly, every 2 weeks or every 4 weeks"
+],
+[
+"h",
+null,
+"If you’re paid monthly and your payday changes"
+],
+[
+"p",
+null,
+"If you’re paid monthly and your payday changes, for example to avoid a weekend, your Universal Credit will usually be adjusted automatically so that you get your usual amount."
+],
+[
+"p",
+null,
+"If it looks like you’ll get too much or too little Universal Credit, tell us in your online account. In some circumstances Universal Credit can be adjusted so that you get your usual amount."
+],
+[
+"h",
+null,
+"If you’re paid weekly, every 2 weeks or every 4 weeks"
+],
+[
+"p",
+null,
+"Your Universal Credit may be affected if you have more paydays than usual during an assessment period."
+],
+[
+"p",
+null,
+"How often your payday is"
+],
+[
+"p",
+null,
+"The impact"
+],
+[
+"p",
+null,
+"Every 4 weeks"
+],
+[
+"p",
+null,
+"Once a year, you’ll have an assessment period with 2 paydays"
+],
+[
+"p",
+null,
+"Every 2 weeks"
+],
+[
+"p",
+null,
+"Twice a year, you’ll have an assessment period with 3 paydays"
+],
+[
+"p",
+null,
+"Every week"
+],
+[
+"p",
+null,
+"Four times a year, you’ll have an assessment period with 5 paydays"
+],
+[
+"p",
+null,
+"When you get more wages than usual in an assessment period you may get:"
+],
+[
+"li",
+5,
+"less Universal Credit for that month"
+],
+[
+"li",
+5,
+"no Universal Credit, because you’re earning enough to no longer claim it"
+],
+[
+"h",
+null,
+"If you earn a different amount each assessment period"
+],
+[
+"p",
+null,
+"For each assessment period your Universal Credit is adjusted to take your wages into account."
+],
+[
+"p",
+null,
+"If you earn less in an assessment period, your Universal Credit will usually increase."
+],
+[
+"p",
+null,
+"If you earn more, your Universal Credit will usually reduce."
+],
+[
+"p",
+null,
+"If the amount you earn in an assessment period rises above a certain amount, your Universal Credit will stop. This is because you’ve reached the limit you can earn and still be entitled to Universal Credit. The amount is based on your individual circumstances."
+],
+[
+"h",
+null,
+"If you earn £2,500 or more over your earnings limit"
+],
+[
+"p",
+null,
+"If you earn £2,500 or more over your limit then:"
+],
+[
+"li",
+6,
+"you will get no Universal Credit"
+],
+[
+"li",
+6,
+"the amount over £2,500 will be carried over and counted as earnings in the next assessment period"
+],
+[
+"li",
+6,
+"you are said to have ‘surplus earnings’"
+],
+[
+"p",
+null,
+"This could happen if you’re self-employed or get a bonus, for example."
+],
+[
+"p",
+null,
+"You will not get any Universal Credit until your earnings, including the amount that’s carried over, go under the limit and you become entitled to Universal Credit again."
+],
+[
+"p",
+null,
+"If your wages reduce enough for you to be eligible for Universal Credit within 5 months, your Universal Credit payment will be automatically restarted. If it’s after 5 months you will need to apply again."
+],
+[
+"p",
+null,
+"If you were in a couple who then separated, any surplus earnings will be divided equally between the 2 of you. Your half will be taken into account if you make a new single or joint Universal Credit claim."
+],
+[
+"h",
+null,
+"If you pay into a private pension scheme"
+],
+[
+"p",
+null,
+"Your private pension contributions can reduce the amount of income that is considered when assessing your Universal Credit award. This could mean you get a higher Universal Credit payment."
+],
+[
+"p",
+null,
+"A workplace pension run by your employer should already be taken into account, as Universal Credit is based on your net take-home pay."
+],
+[
+"h",
+null,
+"Personal pension schemes not run by your employer"
+],
+[
+"p",
+null,
+"If you pay into to a registered personal pension scheme not run by your employer, each assessment period you’ll need to:"
+],
+[
+"li",
+7,
+"tell us how much you paid in to the scheme during the monthly reporting period. This is the actual amount you paid into the scheme, not including the tax relief you received"
+],
+[
+"li",
+7,
+"provide evidence of your pension payment"
+],
+[
+"p",
+null,
+"How you tell us about personal pension contributions depends on whether you’re self-employed:"
+],
+[
+"li",
+8,
+"if you’re self-employed, tell us when you report your self-employed income and expenses using your online Universal Credit account"
+],
+[
+"li",
+8,
+"if you’re not self-employed, tell us using your journal in your online Universal Credit account"
+],
+[
+"p",
+null,
+"Sign into your Universal Credit online account ."
+],
+[
+"p",
+null,
+"If you’re not able to tell us about your personal pension contributions online, you’ll need to contact Universal Credit ."
+],
+[
+"h",
+null,
+"Earnings and your responsibilities"
+],
+[
+"p",
+null,
+"When you claim Universal Credit you agree what you need to do to:"
+],
+[
+"li",
+9,
+"prepare for and look for work"
+],
+[
+"li",
+9,
+"increase your earnings, if you’re already working"
+],
+[
+"p",
+null,
+"Details of what you must do in return for Universal Credit are in your ‘ claimant commitment ’."
+],
+[
+"h",
+null,
+"The ’Administrative Earnings Threshold’ (AET)"
+],
+[
+"p",
+null,
+"The AET is an amount you can earn that affects what you’re asked to agree to. It is the total amount you earn before deductions for:"
+],
+[
+"li",
+10,
+"Income Tax"
+],
+[
+"li",
+10,
+"National Insurance contributions"
+],
+[
+"li",
+10,
+"pension contributions eligible for tax relief (known as ‘relievable pension contributions’)"
+],
+[
+"p",
+null,
+"For individual claimants, the AET is £991 per assessment period."
+],
+[
+"p",
+null,
+"Additionally, if you’re in a couple, the combined couple’s AET is £1,597 per assessment period."
+],
+[
+"h",
+null,
+"If you earn below the AET"
+],
+[
+"p",
+null,
+"If you as an individual earn below the AET in an assessment period, you must:"
+],
+[
+"li",
+11,
+"show you’re actively looking for more, or better-paid work"
+],
+[
+"li",
+11,
+"be available for work"
+],
+[
+"p",
+null,
+"unless you’re part of a couple whose combined earnings are at, or above, the couple’s AET."
+],
+[
+"p",
+null,
+"If you’re part of a couple whose individual earnings are below the individual AET, and whose combined earnings are below the couple’s AET, both of you must:"
+],
+[
+"li",
+12,
+"show you’re actively looking for more, or better-paid work"
+],
+[
+"li",
+12,
+"be available for work"
+],
+[
+"p",
+null,
+"You will also get regular personalised support from a ‘work coach’. Your work coach can help you with job search strategies, interview skills and connecting with employers."
+],
+[
+"h",
+null,
+"If you earn above the AET"
+],
+[
+"p",
+null,
+"If you earn the individual AET or more, you will not have regular meetings with a work coach. Where possible you should still try to look for more or better-paid work as you’ll be better off overall if you earn more."
+],
+[
+"p",
+null,
+"This is also true if you’re in a couple, and your combined earnings are equal to or higher than the couple’s AET."
+],
+[
+"h",
+null,
+"The Conditionality Earnings Threshold (CET)"
+],
+[
+"p",
+null,
+"The CET is an amount that’s based on the number of hours you can reasonably be expected to work or do work-related activities. It is based on your circumstances."
+],
+[
+"p",
+null,
+"If you earn between the AET and your CET, you do not need to have regular meetings with your work coach. But you can ask to meet one if you think it would help you to search for work."
+],
+[
+"p",
+null,
+"If you earn above your CET, you will not have regular meetings with a work coach."
+],
+[
+"h",
+null,
+"Self-employed earnings"
+],
+[
+"p",
+null,
+"If you have self-employed earnings, these will not count towards the AET."
+],
+[
+"p",
+null,
+"Find out more about Universal Credit if you’re self-employed ."
+]
+],
+"sha": "f27461f904cd"
+}

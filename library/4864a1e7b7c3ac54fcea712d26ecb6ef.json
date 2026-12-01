@@ -1,0 +1,425 @@
+{
+"url": "https://www.gov.uk/government/publications/dbs-filtering-guidance/dbs-filtering-guide",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk html_publication",
+"title": "DBS filtering guide",
+"blocks": [
+[
+"p",
+null,
+"Please note, the new filtering guidance applies to certificates issued on or after 28 October 2023. The previous filtering guidance is still available for reference."
+],
+[
+"h",
+null,
+"Introduction"
+],
+[
+"p",
+null,
+"This guidance relates to the filtering rules for DBS checks. For guidance on making or asking for self-declarations of criminal records, refer to the Ministry of Justice website."
+],
+[
+"p",
+null,
+"Disclosure rules for criminal records are commonly referred to as “filtering”."
+],
+[
+"p",
+null,
+"Filtering is the term we use to describe the process that identifies which criminal records will be disclosed on a Standard or Enhanced DBS certificate (DBS check). Certain old or minor offences may not be disclosed on DBS certificates. These are known as ‘protected’ offences."
+],
+[
+"p",
+null,
+"There is a list of offences that will always be disclosed on a Standard or Enhanced DBS certificate (unless they relate to a youth caution). These are known as ‘specified offences’ and are usually of a serious violent or sexual nature, or are relevant for safeguarding children and vulnerable adults."
+],
+[
+"p",
+null,
+"All convictions resulting in a custodial sentence, whether or not suspended, will always be disclosed."
+],
+[
+"p",
+null,
+"Youth cautions (with the exception of Youth conditional cautions), warnings and reprimands will not be disclosed automatically on a Standard or Enhanced DBS certificate."
+],
+[
+"h",
+null,
+"When did the law change in relation to what is disclosed on Standard and Enhanced certificate?"
+],
+[
+"p",
+null,
+"Filtering rules were first introduced on 29 May 2013 when amendments were made to legislation that affected both what an employer can ask an individual in relation to convictions and cautions (for example a self-declaration on an application form of ‘do you have any convictions’), and what is disclosed on a Standard or Enhanced DBS certificate."
+],
+[
+"p",
+null,
+"These rules were updated on 28 November 2020 as follows:"
+],
+[
+"li",
+1,
+"warnings, reprimands and youth cautions will no longer be automatically disclosed on a DBS certificate"
+],
+[
+"li",
+1,
+"the multiple conviction rule has been removed, meaning that if an individual has more than one conviction, regardless of offence type or time passed, each conviction will be considered against the remaining rules individually, rather than all being automatically disclosed"
+],
+[
+"p",
+null,
+"An additional change was made on 28 October 2023:"
+],
+[
+"li",
+2,
+"all unspent conditional cautions and convictions (as defined by the Rehabilitation of Offenders Act) will be automatically disclosed"
+],
+[
+"p",
+null,
+"This change ensures that all records that are disclosed on a DBS Basic check will also appear on Standard and Enhanced checks. Further guidance on the potential impact of these changes can be found in the filtering scenario guidance ."
+],
+[
+"h",
+null,
+"Updating your recruitment application forms for changes to the filtering rules"
+],
+[
+"p",
+null,
+"Job application forms relating to positions that are eligible for a Standard or Enhanced DBS check will need to reflect the filtering rules so that:"
+],
+[
+"li",
+3,
+"employers ask the right questions, and"
+],
+[
+"li",
+3,
+"employees give the right (legally accurate) answer"
+],
+[
+"p",
+null,
+"We suggest that you use the following questions as a template for your own recruitment processes:"
+],
+[
+"p",
+null,
+"Do you have any unspent conditional cautions or convictions under the Rehabilitation of Offenders Act 1974? (Y/N)?"
+],
+[
+"p",
+null,
+"Do you have any adult cautions (simple or conditional) or spent convictions that are not protected as defined by the Rehabilitation of Offenders Act 1974 (Exceptions) Order 1975 (Amendment) (England and Wales) Order 2020? (Y/N)?”"
+],
+[
+"p",
+null,
+"You are also encouraged to include the paragraphs below in your standard application forms:"
+],
+[
+"p",
+null,
+"The amendments to the Rehabilitation of Offenders Act 1974 (Exceptions) Order 1975 (2013 and 2020) provides that when applying for certain jobs and activities, certain convictions and cautions are considered ‘protected’. This means that they do not need to be disclosed to employers, and if they are disclosed, employers cannot take them into account."
+],
+[
+"p",
+null,
+"Guidance about whether a conviction or caution should be disclosed can be found on the Ministry of Justice website."
+],
+[
+"h",
+null,
+"What Police National Computer (PNC) records will be disclosed automatically on a DBS Standard or Enhanced certificate?"
+],
+[
+"p",
+null,
+"Standard and Enhanced DBS certificates will include details of convictions and cautions (excluding youth cautions, reprimands and warnings) recorded on the PNC."
+],
+[
+"p",
+null,
+"PNC records relating to protected cautions and convictions will not automatically appear on the certificate."
+],
+[
+"p",
+null,
+"The rules regarding the automatic disclosure of convictions or cautions are set out in legislation. This states that a certificate must include all unspent conditional cautions and convictions and any spent records as follows:"
+],
+[
+"p",
+null,
+"Disposal"
+],
+[
+"p",
+null,
+"Age when given/sentenced"
+],
+[
+"p",
+null,
+"How long ago"
+],
+[
+"p",
+null,
+"Caution for specified offence"
+],
+[
+"p",
+null,
+"18 or over"
+],
+[
+"p",
+null,
+"Any time"
+],
+[
+"p",
+null,
+"Caution for non-specified offence"
+],
+[
+"p",
+null,
+"18 or over"
+],
+[
+"p",
+null,
+"Less than 6 years"
+],
+[
+"p",
+null,
+"Conviction for specified offence"
+],
+[
+"p",
+null,
+"Any age"
+],
+[
+"p",
+null,
+"Any time"
+],
+[
+"p",
+null,
+"Conviction resulting in custodial sentence"
+],
+[
+"p",
+null,
+"Any age"
+],
+[
+"p",
+null,
+"Any time"
+],
+[
+"p",
+null,
+"Conviction for non-specified offence"
+],
+[
+"p",
+null,
+"18 or over"
+],
+[
+"p",
+null,
+"Less than 11 years"
+],
+[
+"p",
+null,
+"Conviction for non-specified offence"
+],
+[
+"p",
+null,
+"Under 18"
+],
+[
+"p",
+null,
+"Less than 5 and half years"
+],
+[
+"p",
+null,
+"A ‘specified offence’ is one which is on the list of specified offences agreed by Parliament which will always be disclosed on a Standard or Enhanced DBS certificate, regardless of how long ago it was given. This includes where a specified offence receives a caution (but not youth cautions, reprimands or warnings)."
+],
+[
+"p",
+null,
+"The list includes a range of offences which are serious, relate to sexual or violent offending or are relevant in the context of safeguarding. The specified offences list covers those committed in England and Wales, however, the legislation also covers equivalent offences committed in other jurisdictions including overseas when they are recorded on the PNC. It is not possible to capture a definitive list of all equivalent offences under the law of all other jurisdictions."
+],
+[
+"p",
+null,
+"Where an individual is aware that they have committed an offence outside England and Wales which may be equivalent to an offence on the list they should seek independent expert or legal advice to ensure that they provide information that is truthful and accurate."
+],
+[
+"h",
+null,
+"What other types of information are disclosed on Enhanced DBS certificates?"
+],
+[
+"p",
+null,
+"In addition to records from the PNC, Enhanced certificates may also include information taken from police records that a chief officer of a police force considers relevant to the application and ought to be disclosed, or details of whether an individual is included on one or both of our two lists barring people from working with children and/or other vulnerable groups."
+],
+[
+"p",
+null,
+"The disclosure of information taken from police records is subject to statutory guidance to which the police must have regard. In considering this guidance, the police may, in principle, disclose information about offences that have been subject to filtering if they believe the information is relevant to the workforce or position applied for and ought to be disclosed."
+],
+[
+"h",
+null,
+"Can an employer ask an individual to declare details of all convictions and cautions?"
+],
+[
+"p",
+null,
+"Employers can only ask an individual to provide details of convictions and cautions that they are legally entitled to know about."
+],
+[
+"p",
+null,
+"Where a Standard or Enhanced DBS check can legally be requested, an employer can only ask an individual about convictions and cautions that are not protected i.e. should be disclosed to employers. To be legally requested, a position must be included in the Rehabilitation of Offenders Act 1974 (Exceptions) Order 1975 (as amended) and where appropriate, in the Police Act Regulations (as amended). Please refer to the DBS eligibility guidance for information on which positions this relates to."
+],
+[
+"p",
+null,
+"If an employer takes into account a conviction or caution that would not have been disclosed, they are acting unlawfully under the Rehabilitation of Offenders Act 1974."
+],
+[
+"p",
+null,
+"Employers should conduct a case-by-case analysis of any convictions and cautions disclosed and consider how, if at all, they are relevant to the position sought."
+],
+[
+"p",
+null,
+"It would be advisable for the employer to keep records of the reasons for any employment decision (and in particular rejections), including whether any convictions or cautions were taken into account and, if so, why."
+],
+[
+"h",
+null,
+"Completion of section e field 55 on the DBS application form"
+],
+[
+"p",
+null,
+"The DBS application form contains a question at section e field 55 - ‘Do you have any convictions, cautions, reprimands or final warnings which would not be filtered in line with current guidance?’"
+],
+[
+"p",
+null,
+"DBS will update this question on the application form as soon as possible to remove the reference to ‘reprimands or final warnings’. In the meantime, the response to this question should not be in relation to reprimands or warnings. It should only be in relation to convictions or cautions which are not protected i.e. those that should be disclosed."
+],
+[
+"h",
+null,
+"Positions where filtering does not apply"
+],
+[
+"p",
+null,
+"There are a small number of defined positions of utmost integrity where details of all convictions and cautions may be taken into account. Some examples are jobs or activities relating to national security, the police, judicial appointments and firearms certificates. These positions do not receive criminal record information through the DBS process. Instead, employers and organisations considering a person’s suitability are likely to have arrangements for direct access to the Police National Computer."
+],
+[
+"p",
+null,
+"If the position/occupation is covered by the Rehabilitation of Offenders Act 1974 (Exceptions) Order 1975 (as amended) but not subject to filtering, the employer is entitled to ask about, and receive information about, all spent convictions and cautions."
+],
+[
+"p",
+null,
+"The employer should, however, follow existing guidance and conduct a case-by-case analysis of any spent convictions and cautions as described above."
+],
+[
+"p",
+null,
+"If the employee fails to disclose any spent convictions or cautions when required by law to do so in respect of these positions, the employer or organisation will be able to take the convictions and cautions into account if they otherwise find out about them which may have consequences e.g. the withdrawal of a job offer."
+],
+[
+"h",
+null,
+"External guidance"
+],
+[
+"p",
+null,
+"Filtering guidance is also available from other organisations. DBS is not responsible for content on external sites."
+],
+[
+"h",
+null,
+"Nacro"
+],
+[
+"p",
+null,
+"Nacro’s Criminal Record Support Service is the UK’s dedicated, confidential, national resettlement helpline and online service."
+],
+[
+"p",
+null,
+"They provide expert advice and advocacy to people with criminal records, as well as expert advice, support and training to employers and organisations responsible for interpreting and managing this information."
+],
+[
+"p",
+null,
+"Nacro have developed sample templates of criminal record declaration forms that take account of the changes and details of the Rehabilitation of Offenders Act 1974."
+],
+[
+"p",
+null,
+"You can read more about filtering on the Nacro advice pages ."
+],
+[
+"h",
+null,
+"Unlock"
+],
+[
+"p",
+null,
+"Unlock is an independent charity, providing trusted information and advice services for people with convictions."
+],
+[
+"p",
+null,
+"They run a confidential peer-advice helpline which supports people in overcoming the effects of their criminal convictions."
+],
+[
+"p",
+null,
+"Unlock provide independent and impartial advice and support to employers and HR professionals that are receiving and/or making recruitment decisions based on criminal record information."
+],
+[
+"p",
+null,
+"Filtering and caution advice pages are also available to view on the Unlock website."
+]
+],
+"sha": "50def55a7d6e"
+}

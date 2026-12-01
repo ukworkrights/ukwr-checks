@@ -1,0 +1,285 @@
+{
+"url": "https://www.gov.uk/debt-deductions-from-employee-pay/deductions-for-nonpriority-order",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Make debt deductions from an employee's pay",
+"blocks": [
+[
+"h",
+null,
+"Deductions for a non-priority order"
+],
+[
+"p",
+null,
+"Non-priority orders are used for debts from a county court judgment ( CCJ )."
+],
+[
+"li",
+1,
+"Calculate your employee’s earnings ."
+],
+[
+"li",
+1,
+"Take off the normal deduction rate from their earnings."
+],
+[
+"li",
+1,
+"Take off an extra £1 towards your administrative costs (if you want to)."
+],
+[
+"li",
+1,
+"Pay your employee the remainder of their earnings. You must pay them at least their protected earnings rate."
+],
+[
+"li",
+1,
+"Send the deduction to the court ."
+],
+[
+"p",
+null,
+"You can still deduct the £1 if it takes your employee’s income below their protected earnings rate - but not if it takes their income below the National Minimum Wage ."
+],
+[
+"h",
+null,
+"Making a full deduction"
+],
+[
+"p",
+null,
+"Deduct the full amount from your employee’s earnings if it does not take them below their protected earnings rates."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your employee’s earnings this payday are £190. Their protected earnings rate is £150. The normal deduction is £25."
+],
+[
+"p",
+null,
+"You pay your employee £164 (£190 minus £26). You send £25 to the court and keep £1 towards your costs."
+],
+[
+"h",
+null,
+"When you cannot make a full deduction"
+],
+[
+"p",
+null,
+"Do not carry any unpaid difference over to the next payday if the full deduction would take the employee below their protected earnings rate."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your employee’s earnings this payday are £170. Their protected earnings rate is £150. The normal deduction is £25."
+],
+[
+"p",
+null,
+"You can deduct £20 this time. You pay your employee £149 (£170 minus £21). You send £20 to the court and keep £1 towards your costs."
+],
+[
+"p",
+null,
+"On the next payday, their earnings are £190. You deduct the normal amount of £25."
+],
+[
+"p",
+null,
+"You pay your employee £164 (£190 minus £26). You send £25 to the court and keep £1 towards your costs."
+],
+[
+"h",
+null,
+"When you cannot make any deduction"
+],
+[
+"p",
+null,
+"Do not carry the deduction over to the next payday if the employee’s earnings are below their protected earnings rate."
+],
+[
+"p",
+null,
+"You have to tell the Centralised Attachment of Earning Payments ( CAPS ) office you could not make a deduction. Send an email to caps@justice.gov.uk with the:"
+],
+[
+"li",
+2,
+"court case number"
+],
+[
+"li",
+2,
+"attachment of earnings order number"
+],
+[
+"li",
+2,
+"name of the employee"
+],
+[
+"li",
+2,
+"reason you could not make any deduction"
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your employee’s earnings this payday are £140. Their protected earnings rate is £150. The normal deduction is £25."
+],
+[
+"p",
+null,
+"You cannot deduct anything this time. You’re not allowed to deduct £1 for your own costs. Email the CAPS office to tell them."
+],
+[
+"p",
+null,
+"On the next payday, their earnings are £190. You deduct the normal amount of £25."
+],
+[
+"p",
+null,
+"You pay your employee £164 (£190 minus £26). You send £25 to the court and keep £1 towards your costs."
+],
+[
+"h",
+null,
+"Paying your employee for a different pay period"
+],
+[
+"p",
+null,
+"Recalculate the protected earnings rate and normal deduction rate if you pay your employee for a different period than usual."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You normally pay your employee on the last day of the month. Their protected earnings rate is £550. The normal deduction is £70."
+],
+[
+"p",
+null,
+"You include an extra pay day on 9 December."
+],
+[
+"p",
+null,
+"For the 9 days, calculate your employee’s:"
+],
+[
+"li",
+3,
+"earnings (£792.22 divided by 31 days, multiplied by 9 days = £230)"
+],
+[
+"li",
+3,
+"protected earnings (£550 divided by 31 days, multiplied by 9 days = £159.68)"
+],
+[
+"li",
+3,
+"deduction (£70 divided by 31 days, multiplied by 9 days = £20.32)"
+],
+[
+"p",
+null,
+"You pay your employee £206.68 (£230 minus £21.32). You send £20.32 to the court and keep £1 towards your costs."
+],
+[
+"h",
+null,
+"Holiday pay in advance"
+],
+[
+"p",
+null,
+"Use the same process if you’re paying your employee holiday pay in advance."
+],
+[
+"p",
+null,
+"You’ll need to work out the different rates for:"
+],
+[
+"li",
+4,
+"the month when you give pay in advance"
+],
+[
+"li",
+4,
+"the following month when you’d pay them less than normal"
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You normally pay your employee on the last day of the month. In July you include 5 weeks’ worth of pay. Their protected earnings rate is £550. The normal deduction is £70."
+],
+[
+"p",
+null,
+"For the normal month plus the extra week (38 days), calculate your employee’s:"
+],
+[
+"li",
+5,
+"earnings (£792.95 divided by 31 days, multiplied by 38 days = £972)"
+],
+[
+"li",
+5,
+"protected earnings (£550 divided by 31 days, multiplied by 38 days = £674.19)"
+],
+[
+"li",
+5,
+"deduction (£70 divided by 31 days, multiplied by 38 days = £85.81)"
+],
+[
+"p",
+null,
+"You pay your employee £885.19 (£972 minus £86.81). You send £85.81 to the court and keep £1 towards your costs."
+],
+[
+"p",
+null,
+"In August, use the same process to work out their earnings, protected earnings and deduction. You’d work it out for 24 days (31 days minus 7 days you’ve already paid them for)."
+]
+],
+"sha": "1cd5f6602bdd"
+}

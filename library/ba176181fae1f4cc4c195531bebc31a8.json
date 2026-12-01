@@ -1,0 +1,385 @@
+{
+"url": "https://www.gov.uk/tax-codes/what-your-tax-code-means",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax codes",
+"blocks": [
+[
+"h",
+null,
+"What your tax code means"
+],
+[
+"p",
+null,
+"Your tax code is made up of numbers and letters."
+],
+[
+"p",
+null,
+"1257L is the tax code currently used for most people who have one job or pension."
+],
+[
+"p",
+null,
+"HM Revenue and Customs ( HMRC ) will usually contact you to explain how they worked out your individual tax code if your tax code changes ."
+],
+[
+"h",
+null,
+"Check what your tax code means"
+],
+[
+"p",
+null,
+"Enter your tax code in the check what your tax code means tool to find out:"
+],
+[
+"li",
+1,
+"what the numbers and letters mean"
+],
+[
+"li",
+1,
+"how much tax you’ll pay"
+],
+[
+"li",
+1,
+"what you may need to do next"
+],
+[
+"h",
+null,
+"What the numbers mean"
+],
+[
+"p",
+null,
+"The numbers in your tax code tell your employer or pension provider how much tax-free income you get from them in that tax year."
+],
+[
+"p",
+null,
+"To work out your individual number, HMRC starts with your tax-free Personal Allowance and takes off any:"
+],
+[
+"li",
+2,
+"income you have not paid tax on (such as untaxed interest or part-time earnings)"
+],
+[
+"li",
+2,
+"other deductions in your tax code (such as company benefits or the High Income Child Benefit Charge )"
+],
+[
+"p",
+null,
+"They then replace the final digit with a letter."
+],
+[
+"p",
+null,
+"If you have a K in your tax code the calculation is different."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You’re entitled to the standard tax-free Personal Allowance of £12,570, but you also get medical insurance from your employer. As this is a company benefit it lowers your Personal Allowance and changes your tax code."
+],
+[
+"p",
+null,
+"The medical insurance benefit of £1,570 is taken away from your Personal Allowance, leaving you with a tax-free amount of £11,000. This would mean your tax code is 1100L."
+],
+[
+"h",
+null,
+"What the letters mean"
+],
+[
+"p",
+null,
+"Letters in your tax code refer to your situation, and how it affects your tax-free Personal Allowance and the rates of tax you pay."
+],
+[
+"p",
+null,
+"Letters"
+],
+[
+"p",
+null,
+"What they mean"
+],
+[
+"p",
+null,
+"0T"
+],
+[
+"p",
+null,
+"Your Personal Allowance has been used up, or you’ve started a new job and your employer does not have the details they need to give you a tax code"
+],
+[
+"p",
+null,
+"BR"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the basic rate (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"C"
+],
+[
+"p",
+null,
+"Your income or pension is taxed using the rates in Wales"
+],
+[
+"p",
+null,
+"C0T"
+],
+[
+"p",
+null,
+"Your Personal Allowance (Wales) has been used up, or you’ve started a new job and your employer does not have the details they need to give you a tax code"
+],
+[
+"p",
+null,
+"CBR"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the basic rate in Wales (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"CD0"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the higher rate in Wales (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"CD1"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the additional rate in Wales (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"D0"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the higher rate (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"D1"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the additional rate (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"K"
+],
+[
+"p",
+null,
+"You have income that you are not paying tax on which is more than your Personal Allowance - find out about a K in your tax code"
+],
+[
+"p",
+null,
+"L"
+],
+[
+"p",
+null,
+"You’re entitled to the standard tax-free Personal Allowance"
+],
+[
+"p",
+null,
+"M"
+],
+[
+"p",
+null,
+"Marriage Allowance : you’ve received a transfer of 10% of your partner’s Personal Allowance"
+],
+[
+"p",
+null,
+"M1"
+],
+[
+"p",
+null,
+"You’re on an emergency tax code"
+],
+[
+"p",
+null,
+"N"
+],
+[
+"p",
+null,
+"Marriage Allowance : you’ve transferred 10% of your Personal Allowance to your partner"
+],
+[
+"p",
+null,
+"NONCUM"
+],
+[
+"p",
+null,
+"You’re on an emergency tax code"
+],
+[
+"p",
+null,
+"NT"
+],
+[
+"p",
+null,
+"You’re not paying any tax on this income"
+],
+[
+"p",
+null,
+"S"
+],
+[
+"p",
+null,
+"Your income or pension is taxed using the rates in Scotland"
+],
+[
+"p",
+null,
+"S0T"
+],
+[
+"p",
+null,
+"Your Personal Allowance (Scotland) has been used up, or you’ve started a new job and your employer does not have the details they need to give you a tax code"
+],
+[
+"p",
+null,
+"SBR"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the basic rate in Scotland (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"SD0"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the intermediate rate in Scotland (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"SD1"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the higher rate in Scotland (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"SD2"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the advanced rate in Scotland (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"SD3"
+],
+[
+"p",
+null,
+"All your income from this job or pension is taxed at the top rate in Scotland (usually used if you’ve got more than one job or pension)"
+],
+[
+"p",
+null,
+"T"
+],
+[
+"p",
+null,
+"Your tax code includes other calculations to work out your Personal Allowance"
+],
+[
+"p",
+null,
+"W1"
+],
+[
+"p",
+null,
+"You’re on an emergency tax code"
+],
+[
+"p",
+null,
+"X"
+],
+[
+"p",
+null,
+"You’re on an emergency tax code"
+]
+],
+"sha": "db3173640b88"
+}

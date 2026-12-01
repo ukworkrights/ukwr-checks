@@ -1,0 +1,330 @@
+{
+"url": "https://www.gov.uk/guidance/what-happens-if-you-dont-report-payroll-information-on-time",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "What happens if you do not report payroll information on time",
+"blocks": [
+[
+"h",
+null,
+"When penalties are charged"
+],
+[
+"p",
+null,
+"You can get a penalty if:"
+],
+[
+"li",
+1,
+"your Full Payment Submission ( FPS ) was late"
+],
+[
+"li",
+1,
+"you did not send:"
+],
+[
+"li",
+2,
+"the expected number of FPSs"
+],
+[
+"li",
+2,
+"an Employer Payment Summary ( EPS ) when you did not pay any employees in a tax month"
+],
+[
+"p",
+null,
+"HMRC will not charge a penalty if:"
+],
+[
+"li",
+3,
+"your FPS is late but all reported payments on the FPS are within 3 days of your employees’ payday, however employers who regularly file after the payment date but within 3 days may be contacted or considered for a penalty"
+],
+[
+"li",
+3,
+"you’re a new employer and you sent your first FPS within 30 days of paying an employee"
+],
+[
+"li",
+3,
+"it’s your first failure in the tax year to send a report on time (this does not apply to employers who register with HMRC as an annual scheme )"
+],
+[
+"h",
+null,
+"How much you pay"
+],
+[
+"p",
+null,
+"What you pay depends on how many employees you have."
+],
+[
+"p",
+null,
+"Number of employees"
+],
+[
+"p",
+null,
+"Monthly penalty"
+],
+[
+"p",
+null,
+"1 to 9"
+],
+[
+"p",
+null,
+"£100"
+],
+[
+"p",
+null,
+"10 to 49"
+],
+[
+"p",
+null,
+"£200"
+],
+[
+"p",
+null,
+"50 to 249"
+],
+[
+"p",
+null,
+"£300"
+],
+[
+"p",
+null,
+"250 or more"
+],
+[
+"p",
+null,
+"£400"
+],
+[
+"p",
+null,
+"If you run more than one PAYE scheme, you can be charged penalties for each."
+],
+[
+"h",
+null,
+"How we estimate what you owe"
+],
+[
+"p",
+null,
+"HMRC may raise a specified charge based on an estimate of how much we think you should pay if you do not:"
+],
+[
+"li",
+4,
+"submit your FPS on time"
+],
+[
+"li",
+4,
+"tell HMRC, by sending an EPS , that you have not paid any employees"
+],
+[
+"p",
+null,
+"This is based on your previous PAYE payment and filing history. You’ll be able to see any specified charge by looking at your PAYE account online ."
+],
+[
+"p",
+null,
+"A specified charge does not replace the need for you to send your FPS or EPS . Only submitting the missing FPS or EPS for each month will:"
+],
+[
+"li",
+5,
+"replace the charges with the amount that is due for each month"
+],
+[
+"li",
+5,
+"support an appeal you make against a late filing penalty"
+],
+[
+"p",
+null,
+"If you send updated year-to-date figures in your next FPS instead, the specified charges will remain in place. However, your accounting record will be adjusted to reflect the year-to-date figures given in the later month."
+],
+[
+"h",
+null,
+"If you get a penalty"
+],
+[
+"p",
+null,
+"HMRC sends penalty notices every quarter. A notice will include:"
+],
+[
+"li",
+6,
+"what you owe"
+],
+[
+"li",
+6,
+"how to pay"
+],
+[
+"li",
+6,
+"what to do if you do not agree with HMRC’s decision to charge you"
+],
+[
+"p",
+null,
+"If you pay the penalty within 30 days of getting the notice you will not be charged interest ."
+],
+[
+"p",
+null,
+"You can appeal if you think:"
+],
+[
+"li",
+7,
+"the penalty is not due"
+],
+[
+"li",
+7,
+"the amount of the penalty is wrong"
+],
+[
+"li",
+7,
+"you had a reasonable excuse for sending your reports late"
+],
+[
+"p",
+null,
+"Reasons you can give for grounds of appeal are:"
+],
+[
+"li",
+8,
+"data on the returns was incorrect"
+],
+[
+"li",
+8,
+"death or bereavement"
+],
+[
+"li",
+8,
+"filing expectation incorrect"
+],
+[
+"li",
+8,
+"filed on time"
+],
+[
+"li",
+8,
+"fire, flood or natural disaster"
+],
+[
+"li",
+8,
+"ill health"
+],
+[
+"li",
+8,
+"IT difficulty"
+],
+[
+"li",
+8,
+"missed correction or easement"
+],
+[
+"li",
+8,
+"no longer have any employees"
+],
+[
+"li",
+8,
+"no payments to employees"
+],
+[
+"li",
+8,
+"theft or crime"
+],
+[
+"li",
+8,
+"other – only use this option if your reason for appeal does not fall into any of the categories in the online system"
+],
+[
+"p",
+null,
+"You can appeal online using HMRC’s PAYE for employers service . Once you’ve logged in, select ‘Appeal a penalty’. You’ll get an immediate acknowledgment when you submit your appeal."
+],
+[
+"p",
+null,
+"There is no print function in the online appeal facility. Take a screen print of the appeal confirmation screen for your records if you want a copy."
+],
+[
+"p",
+null,
+"You can also send your appeal in writing to:"
+],
+[
+"p",
+null,
+"National Insurance Contributions and Employers Office HM Revenue and Customs BX9 1BX"
+],
+[
+"p",
+null,
+"The notice of penalty assessment will contain a ‘unique ID’ for each penalty shown on the notice. You must include the unique ID to identify which penalty you wish to appeal against."
+],
+[
+"h",
+null,
+"Inaccurate reports"
+],
+[
+"p",
+null,
+"Where HMRC discovers careless or deliberate errors, the penalties that could apply will be based on the behaviour that led to the error and the amount of potential lost revenue for that return."
+],
+[
+"p",
+null,
+"Errors that arise despite taking reasonable care attract no penalty. Penalties for errors due to failure to take reasonable care can be reduced to zero with full and unprompted disclosure to HMRC."
+],
+[
+"p",
+null,
+"You can read the penalties for inaccuracies in returns and documents factsheet for more information."
+]
+],
+"sha": "88e8cd17ce8c"
+}

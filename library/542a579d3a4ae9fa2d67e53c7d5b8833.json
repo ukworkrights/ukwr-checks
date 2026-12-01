@@ -1,0 +1,605 @@
+{
+"url": "https://www.nidirect.gov.uk/services/apply-probate",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Apply for probate | nidirect",
+"blocks": [
+[
+"h",
+null,
+"Apply for probate"
+],
+[
+"p",
+null,
+"You can apply for probate online. Applications depend on whether the deceased left a Will and on other reasons. You must be aged 18 years of age or over to apply."
+],
+[
+"h",
+null,
+"Before you start"
+],
+[
+"p",
+null,
+"You’ll need to:"
+],
+[
+"li",
+1,
+"report the value of the estate of the person who died to HMRC"
+],
+[
+"p",
+null,
+"and"
+],
+[
+"li",
+2,
+"pay any inheritance tax due"
+],
+[
+"p",
+null,
+"Check if you need to pay inheritance tax before applying for probate."
+],
+[
+"p",
+null,
+"If it is an excepted estate you’ll need to fill in either:"
+],
+[
+"li",
+3,
+"for deaths on or before 31 December 2021 HMRC use form IHT205"
+],
+[
+"li",
+3,
+"for deaths on or after 1 January 2022 you do not need to fill in a HMRC form however you must give details of the assets you need a Grant of Representation for and extra information for Inheritance Tax on the Estate Summary Form NIPF7"
+],
+[
+"li",
+3,
+"if Inheritance Tax is due or full details are needed HMRC use form IHT400"
+],
+[
+"h",
+null,
+"What you need to apply"
+],
+[
+"p",
+null,
+"There are documents you will need to apply. The documents you need will depend on the particular circumstances of the application."
+],
+[
+"p",
+null,
+"In most cases, the following documents are needed:"
+],
+[
+"li",
+4,
+"death certificate or coroner's certificate (personal applications only)"
+],
+[
+"li",
+4,
+"if applicable, the original Will and/ or original codicil or codicil including any original lists/ maps referred to in the Will - all executors who are applying will have to initial the original Will before applying"
+],
+[
+"li",
+4,
+"Inheritance Tax Form – filled in and signed or Estate Summary Form NIPF7"
+],
+[
+"li",
+4,
+"to make a probate application without using a legal representative the lead applicant must verify their identity - more details can be found in the 'Proving your identification in probate applications' section below"
+],
+[
+"li",
+4,
+"if applying by post, your filled-in application form"
+],
+[
+"li",
+4,
+"the court fee (Court of Judicature (Non-Contentious Probate) Fees)"
+],
+[
+"p",
+null,
+"As well as these documents, you will also need to know:"
+],
+[
+"li",
+5,
+"details of the assets of the person who died – for example what name is on the title deeds of a house, or does the person who died have any assets outside of Northern Ireland"
+],
+[
+"li",
+5,
+"the marital status of the person who has died"
+],
+[
+"li",
+5,
+"if the person who has died had any Wills that were made outside of Northern Ireland"
+],
+[
+"li",
+5,
+"if all executors named in the Will wish to apply - executors may wish to renounce their power or reserve their power (if one or more of the executors have died, you will have the opportunity to tell the court of this through the application process)"
+],
+[
+"li",
+5,
+"if all executors named in the Will are mentally capable of being involved in the application Enduring Power of Attorney or Controllership"
+],
+[
+"li",
+5,
+"the names, addresses and occupation of all executors/ administrators who will be applying for probate"
+],
+[
+"li",
+5,
+"if applying online, the mobile phone number and email addresses of all executors/ administrators who are applying"
+],
+[
+"p",
+null,
+"The following documents may be needed, depending on your particular application:"
+],
+[
+"li",
+6,
+"Reserve power and/ or renounce power forms"
+],
+[
+"li",
+6,
+"certified copy of Foreign Grant and certified copy of Foreign Will"
+],
+[
+"li",
+6,
+"registered Enduring Power of Attorney"
+],
+[
+"li",
+6,
+"certified copy of Controllership Order"
+],
+[
+"li",
+6,
+"filled in Power of Attorney form"
+],
+[
+"li",
+6,
+"any court order made about the matter - for example a court order deeming a copy of a Will as an original or a court order appointing an administrator"
+],
+[
+"h",
+null,
+"Continue with or review your probate application"
+],
+[
+"p",
+null,
+"If you have started a probate application and want to finish it, or if you have sent your application and want to view it, log in to your probate account."
+],
+[
+"p",
+null,
+"Members of the legal profession should log in at this link: NIDA account login -for members of the legal profession"
+],
+[
+"h",
+null,
+"Privacy notice"
+],
+[
+"p",
+null,
+"You can find out how any personal information you send to the Probate Office when using this service will be handled by viewing its privacy notice ."
+],
+[
+"h",
+null,
+"More information"
+],
+[
+"h",
+null,
+"Apply for probate by post"
+],
+[
+"p",
+null,
+"You can also apply by post by filling in the suitable downloadable form:"
+],
+[
+"li",
+7,
+"Apply for probate if there is a Will form (NIPF1 )"
+],
+[
+"li",
+7,
+"Apply for probate if there is not a Will form (NIPF2 )"
+],
+[
+"h",
+null,
+"Help and advice"
+],
+[
+"p",
+null,
+"You can contact the NICTS Probate Office for administrative advice."
+],
+[
+"p",
+null,
+"If you need advice of a legal nature, you should get this from a qualified legal practitioner, as NICTS probate staff cannot give you this."
+],
+[
+"p",
+null,
+"If you need a solicitor, you should contact the Law Society of Northern Ireland."
+],
+[
+"h",
+null,
+"Proving your identification in probate applications"
+],
+[
+"p",
+null,
+"To make a probate application without using a legal representative, the lead applicant will have to prove their identification."
+],
+[
+"p",
+null,
+"If an application is made through the Probate Portal, the lead applicant will have to prove their identification through nidirect's Identity assurance ."
+],
+[
+"p",
+null,
+"For paper-based applications the lead applicant will have to give a certified copy of photographic ID."
+],
+[
+"p",
+null,
+"A photocopy of the ID will have to be certified - the person certifying should write the following on a photocopy of the ID:"
+],
+[
+"li",
+8,
+"I certify that this is the photographic ID of (put in the lead applicant’s name and address)"
+],
+[
+"li",
+8,
+"print your name (person certifying), sign and date the copy and state your profession - see list below"
+],
+[
+"p",
+null,
+"ID documents which are accepted include:"
+],
+[
+"li",
+9,
+"a full or provisional driving licence (photographic part)"
+],
+[
+"li",
+9,
+"a passport"
+],
+[
+"li",
+9,
+"an Electoral Identity Card"
+],
+[
+"li",
+9,
+"a Translink Senior SmartPass"
+],
+[
+"li",
+9,
+"a Translink 60+ SmartPass"
+],
+[
+"li",
+9,
+"a Translink War Disabled SmartPass"
+],
+[
+"li",
+9,
+"a Translink Blind Person’s SmartPass"
+],
+[
+"p",
+null,
+"By certifying, the person is confirming that:"
+],
+[
+"li",
+10,
+"they have known you for at least two years"
+],
+[
+"li",
+10,
+"they are be able to identify you, for example they’re a friend, neighbour or colleague (not just someone who knows you professionally)"
+],
+[
+"li",
+10,
+"they are ‘a person of good standing in their community’ or work in (or be retired from) a recognised profession"
+],
+[
+"h",
+null,
+"Recognised professions"
+],
+[
+"p",
+null,
+"Examples of recognised professions include:"
+],
+[
+"li",
+11,
+"accountant"
+],
+[
+"li",
+11,
+"airline pilot"
+],
+[
+"li",
+11,
+"articled clerk of a limited company"
+],
+[
+"li",
+11,
+"assurance agent of recognised company"
+],
+[
+"li",
+11,
+"bank or building society official"
+],
+[
+"li",
+11,
+"barrister"
+],
+[
+"li",
+11,
+"chairman or director of a limited company"
+],
+[
+"li",
+11,
+"chiropodist"
+],
+[
+"li",
+11,
+"commissioner for oaths"
+],
+[
+"li",
+11,
+"councillor, for example local or county"
+],
+[
+"li",
+11,
+"civil servant (permanent)"
+],
+[
+"li",
+11,
+"dentist"
+],
+[
+"li",
+11,
+"director, manager or personnel officer of a VAT-registered company"
+],
+[
+"li",
+11,
+"doctor/ medical practitioner/ surgeon"
+],
+[
+"li",
+11,
+"engineer with professional qualifications"
+],
+[
+"li",
+11,
+"financial services intermediary, for example a stockbroker or insurance broker"
+],
+[
+"li",
+11,
+"fire service official"
+],
+[
+"li",
+11,
+"funeral director"
+],
+[
+"li",
+11,
+"insurance agent (full-time) of a recognised company"
+],
+[
+"li",
+11,
+"journalist"
+],
+[
+"li",
+11,
+"justice of the Peace"
+],
+[
+"li",
+11,
+"legal secretary (fellow or associate member of the Institute of Legal Secretaries and PAs)"
+],
+[
+"li",
+11,
+"licensee of a public house"
+],
+[
+"li",
+11,
+"local government officer"
+],
+[
+"li",
+11,
+"manager or personnel officer of a limited company"
+],
+[
+"li",
+11,
+"member, associate or fellow of a professional body"
+],
+[
+"li",
+11,
+"Member of Parliament"
+],
+[
+"li",
+11,
+"Merchant Navy officer"
+],
+[
+"li",
+11,
+"minister of a recognised religion (including Christian Science)"
+],
+[
+"li",
+11,
+"nurse (RGN or RMN)"
+],
+[
+"li",
+11,
+"officer of the armed services"
+],
+[
+"li",
+11,
+"optician"
+],
+[
+"li",
+11,
+"paralegal (certified paralegal, qualified paralegal or associate member of the Institute of Paralegals)"
+],
+[
+"li",
+11,
+"person with honours, for example an OBE or MBE"
+],
+[
+"li",
+11,
+"pharmacist"
+],
+[
+"li",
+11,
+"photographer (professional)"
+],
+[
+"li",
+11,
+"police officer"
+],
+[
+"li",
+11,
+"Post Office official"
+],
+[
+"li",
+11,
+"president or secretary of a recognised organisation"
+],
+[
+"li",
+11,
+"Salvation Army officer"
+],
+[
+"li",
+11,
+"social worker"
+],
+[
+"li",
+11,
+"solicitor"
+],
+[
+"li",
+11,
+"surveyor"
+],
+[
+"li",
+11,
+"teacher or lecturer"
+],
+[
+"li",
+11,
+"trade union officer"
+],
+[
+"li",
+11,
+"travel agent (qualified)"
+],
+[
+"li",
+11,
+"valuer or auctioneer (fellow or associate members of the incorporated society)"
+],
+[
+"li",
+11,
+"Warrant Officers and Chief Petty Officers"
+]
+],
+"sha": "21eddb3105e5"
+}

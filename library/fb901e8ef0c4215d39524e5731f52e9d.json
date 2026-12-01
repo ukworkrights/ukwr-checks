@@ -1,0 +1,70 @@
+{
+"url": "https://www.gov.uk/pay-psa/direct-debit",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay a PAYE Settlement Agreement",
+"blocks": [
+[
+"h",
+null,
+"Direct Debit"
+],
+[
+"p",
+null,
+"Set up a Direct Debit through your business’s HM Revenue and Customs ( HMRC ) online account to make a single payment. This means you’ll need to set up a payment each time you pay HMRC through Direct Debit."
+],
+[
+"h",
+null,
+"Use your reference number"
+],
+[
+"p",
+null,
+"You’ll need your 14-character PAYE Settlement Agreement ( PSA ) reference number starting with X when you pay. You’ll find this on the payslip HMRC sent you."
+],
+[
+"p",
+null,
+"If you do not have your PSA reference number, contact the HMRC employer helpline ."
+],
+[
+"p",
+null,
+"Do not use your PAYE Accounts Office reference number."
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"How long it takes"
+],
+[
+"p",
+null,
+"Allow 5 working days to process a Direct Debit the first time you set one up. It should take 3 working days next time if you’re using the same bank details."
+],
+[
+"p",
+null,
+"If you pay PAYE or Class 1 National Insurance contributions by Direct Debit, make a separate Direct Debit payment for your PSA ."
+],
+[
+"p",
+null,
+"If you’ve not used your Direct Debit for 2 years or more, check with your bank that it’s still set up."
+]
+],
+"sha": "a29a7cc3f8af"
+}

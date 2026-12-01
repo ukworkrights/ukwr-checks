@@ -1,0 +1,75 @@
+{
+"url": "https://www.gov.uk/running-payroll/payslips",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Payslips"
+],
+[
+"p",
+null,
+"You must give your employees and your ‘workers’ a payslip on or before their payday."
+],
+[
+"h",
+null,
+"What to include"
+],
+[
+"p",
+null,
+"Payslips must show:"
+],
+[
+"li",
+1,
+"pay before any deductions (‘gross’ wages)"
+],
+[
+"li",
+1,
+"deductions to pay like tax and National Insurance"
+],
+[
+"li",
+1,
+"pay after deductions (‘net’ wages)"
+],
+[
+"li",
+1,
+"the number of hours worked, if the pay varies depending on time worked"
+],
+[
+"p",
+null,
+"Payslips can also include information like your employee’s National Insurance number and tax code, their rate of pay, and the total amount of pay and deductions so far in the tax year."
+],
+[
+"h",
+null,
+"Producing payslips"
+],
+[
+"p",
+null,
+"You may be able to produce payslips using your payroll software, if it has this feature. You can use different software if it does not."
+],
+[
+"p",
+null,
+"You can either print payslips to give to your employees, or you can send them electronically."
+],
+[
+"p",
+null,
+"Employees have certain rights relating to payslips and what they must include."
+]
+],
+"sha": "0d7d4cea0e9f"
+}

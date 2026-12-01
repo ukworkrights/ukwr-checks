@@ -1,0 +1,725 @@
+{
+"url": "https://www.justice-ni.gov.uk/articles/online-services",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Online Services | Department of Justice",
+"blocks": [
+[
+"h",
+null,
+"Online Services"
+],
+[
+"li",
+1,
+"Courts and Tribunals ,"
+],
+[
+"li",
+1,
+"Courts and Tribunals Online Services"
+],
+[
+"p",
+null,
+"Login or register for access to our public court lists, media court lists, copy orders, small claims, EJO debt register searching, public searching, ICOS accounts, EJO and ICOS case tracking services and fine payments online."
+],
+[
+"p",
+null,
+"Our online services are available 24 hours a day."
+],
+[
+"p",
+null,
+"When launching one of our online applications using Google Chrome or similar browsers you will be prompted to 'allow pop-ups.' You will need to choose 'always for this site' in order to be able to access any of the applications."
+],
+[
+"p",
+null,
+"Please be aware that if multiple users are accessing the same ICOS online account at the same time, it may cause the account to lock whilst performing searches. If this happens, users can go to their search history, and users will be able to reprint any search reports that were generated. For any searches that didn’t complete properly, users will be able to go into the search history and select the Re-search button to do the search again free of charge. Please be aware that if a search voucher is purchased and the search that has been entered by the user only produces a nil return then this voucher has been fully used and is no longer valid. The User would have to purchase a new voucher to search again."
+],
+[
+"p",
+null,
+"If you are having difficulties with any of our online services please contact: WebmasterNICTS@courtsni.gov.uk"
+],
+[
+"h",
+null,
+"Maintenance"
+],
+[
+"p",
+null,
+"To ensure the service performance of our infrastructure it is necessary that we perform routine maintenance, therefore you might experience a temporary disruption to our online services during our maintenance activities. Maintenance is currently scheduled to run between 6:00pm and 8:00pm each Monday evening. We apologise for any inconvenience that this may cause."
+],
+[
+"p",
+null,
+"When launching one of our online applications using Google Chrome or similar browsers you will be prompted to 'allow pop-ups.' You will need to choose 'always for this site' in order to be able to access any of the applications."
+],
+[
+"h",
+null,
+"Software Requirements"
+],
+[
+"p",
+null,
+"Most documents produced in the online services are in Adobe Acrobat PDF format. You need Adobe Reader installed in order to view these documents. You will also need a browser supporting the latest encryption standards. If you can log into the website successfully then this will be suitable for the online services."
+],
+[
+"h",
+null,
+"Privacy Notice"
+],
+[
+"p",
+null,
+"Please take a few minutes to read our NICTS Privacy Notice to see how your personal information is processed."
+],
+[
+"h",
+null,
+"Login"
+],
+[
+"p",
+null,
+"All of the following online services, with the exception of the Public Court Lists Online service require you to login before you can access the service."
+],
+[
+"p",
+null,
+"Register for a new account."
+],
+[
+"p",
+null,
+"Login to an existing account."
+],
+[
+"p",
+null,
+"Forgot Password"
+],
+[
+"h",
+null,
+"Security Statement"
+],
+[
+"p",
+null,
+"The Northern Ireland Courts and Tribunals Service understands how important the security and confidentiality of your information is to you. This is why all content exchanged using our online services is conducted over a secure connection to our servers and why we automatically log you out of our website after 1 hour of inactivity or 1 hour between page changes. You can read further about the technology used to protect customers on our website by clicking on this link."
+],
+[
+"p",
+null,
+"You should ensure that your password and PIN (if applicable) are not divulged to other parties. If you have any concerns about the security of your password or PIN, please contact WebmasterNICTS@courtsni.gov.uk"
+],
+[
+"p",
+null,
+"Refund Application Form (Multiple Surname Search)"
+],
+[
+"p",
+null,
+"If more than one search has been required to be completed on a married female (i.e. married and maiden name searched) or a non-English name then you may be entitled to a refund of the additional search fee."
+],
+[
+"h",
+null,
+"Non-contentious Probate Portal"
+],
+[
+"p",
+null,
+"The probate portal allows users to apply and pay for straightforward non-contentious probate online. More information on Probate can be found here: https://www.nidirect.gov.uk/articles/probate"
+],
+[
+"p",
+null,
+"To access this service, members of the public must create an account on NI Direct using a valid e-mail address – you can find out more information here - https://www.nidirect.gov.uk/articles/identity-assurance"
+],
+[
+"p",
+null,
+"Legal practitioners must create a verified account (existing verified accounts, e.g. to access the Legal Services Agency (LSA) Legal Aid Management System (LAMS) account, can be used for the probate portal) and use their ICOS account number and PIN to access the portal. If you do not know these details please contact webmasterNICTS@courtsni.gov.uk"
+],
+[
+"p",
+null,
+"Apply here: https://www.nidirect.gov.uk/services/apply-probate"
+],
+[
+"h",
+null,
+"Enter a Caveat online"
+],
+[
+"p",
+null,
+"Users can now enter caveats online. You can find more information on caveats here: https://www.nidirect.gov.uk/articles/probate"
+],
+[
+"p",
+null,
+"Access to this service is through the probate portal and the log in process is as outlined above."
+],
+[
+"p",
+null,
+"Apply here: https://www.nidirect.gov.uk/services/stopping-probate-application-caveat"
+],
+[
+"h",
+null,
+"ICOS Online Searching Modules"
+],
+[
+"p",
+null,
+"Please note that not all Orders can be obtained online and some may have to be requisitioned for example Bankruptcy, Court of Appeal, Adoption, Injunctions and Free Text orders."
+],
+[
+"p",
+null,
+"Please be aware that if multiple users are working from home accessing the same ICOS online account at the same time, it may cause the account to lock whilst performing searches. If this happens, users can go to their search history, and users will be able to reprint any search reports that were generated. For any searches that didn’t complete properly, users will be able to go into the search history and select the Re-search button to do the search again free of charge."
+],
+[
+"p",
+null,
+"Here you can perform the following searches:"
+],
+[
+"li",
+2,
+"Bankruptcy & Companies (Data held within last 10 years) Cost £33 per search"
+],
+[
+"li",
+2,
+"King's Bench & Chancery (Data held from 1 December 2004) Cost £33 per search"
+],
+[
+"li",
+2,
+"Probate records (Data held since 1 January 1986) Cost £33 per search"
+],
+[
+"li",
+2,
+"Decree Absolute (Data held since 1 January 1996) Cost £33 per search"
+],
+[
+"p",
+null,
+"Before completing a Decree Absolute search users should read the decree absolute guidance"
+],
+[
+"p",
+null,
+"Payment can be made by Visa, MasterCard or from an ICOS pre-paid account."
+],
+[
+"p",
+null,
+"Please note: there may be an issue that stops some existing customers accessing the payment screen which is out of our immediate control. To resolve this particular issue will require the customer to have a change made to their own Firewall settings: add the following URL to their Trusted sites/Firewall whitelist: https://onlineservices.justice-ni.gov.uk:444/"
+],
+[
+"li",
+3,
+"Launch ICOS Public Search Service"
+],
+[
+"h",
+null,
+"User Guides"
+],
+[
+"li",
+4,
+"Public Searching User Guides"
+],
+[
+"h",
+null,
+"EJO Case Tracking Online"
+],
+[
+"p",
+null,
+"The EJO Case Tracking Service provides information on Creditor(s), Debtor(s) and other interested parties attached to an enforcement application. Access can only be granted to the cases in which you are a party to (creditor or their solicitors)."
+],
+[
+"p",
+null,
+"If you wish to use this facility please contact us so we can activate your account to access the EJO Case Tracking facility."
+],
+[
+"li",
+5,
+"Launch EJO Case Tracking"
+],
+[
+"h",
+null,
+"User Guide"
+],
+[
+"li",
+6,
+"EJO Case Tracking Service User Guide"
+],
+[
+"h",
+null,
+"EJO Debt Register Searching"
+],
+[
+"p",
+null,
+"Important Customer Information"
+],
+[
+"p",
+null,
+"From the evening of the 24 January 2023, any search certificate produced relating to a Article 22 Possession of Land (22PL) case that is contained on the Register will no longer display the Notice of Intent (NOI) Fee or Enforcement (ENF) Fee and they will all be displayed as £0.00. This is to ensure that the EJO complies with Legislation relating to the non-recovery of the NOI and ENF fees as fees relating to 22PL cases are not recoverable by the EJO in accordance with EJO Legislation. This does not mean that any fees are not due, it reflects that they are not recoverable by the EJO. If required, you should contact the named creditor or their solicitor (if any) for information relating to this and other legal costs."
+],
+[
+"p",
+null,
+"A sample new search certificate relating to a 22PL case can be viewed by clicking the link"
+],
+[
+"p",
+null,
+"To access this service you must first Login/Register to create a new account and request access to your cases. If you are an ICOS account holder and wish to use this facility please contact us so we can activate your account to access the EJO Case Tracking facility."
+],
+[
+"p",
+null,
+"The EJO Debt Register Service will enable you to conduct a judgment search detailing any court judgments lodged for enforcement with EJO against a person or company in the last 6 years."
+],
+[
+"p",
+null,
+"The current fee for this facility is £33 per name search. You can pay by pre-paid account or pay as you go. Please see the guides below to help you through the process."
+],
+[
+"p",
+null,
+"Pre-paid Account Holders should contact the Accounts Team in the EJO for information on how to credit their pre-paid account with funds at either: FrontofHouseEJO@courtsni.gov.uk or telephone 028 9072 8910."
+],
+[
+"p",
+null,
+"Pay as you go users can purchase vouchers by a Visa or MasterCard."
+],
+[
+"p",
+null,
+"Please note: there may be an issue that stops some existing customers accessing the payment screen which is out of our immediate control. To resolve this particular issue will require the customer to have a change made to their own Firewall settings: add the following URL to their Trusted sites/Firewall whitelist: https://onlineservices.justice-ni.gov.uk:444/"
+],
+[
+"li",
+7,
+"Launch EJO Debt Register Search"
+],
+[
+"h",
+null,
+"User Guides"
+],
+[
+"li",
+8,
+"EJO Debt Register User Guide - Pay As You Go Users"
+],
+[
+"li",
+8,
+"EJO Debt Register User Guide - Account Holders"
+],
+[
+"h",
+null,
+"Small Claims Online"
+],
+[
+"p",
+null,
+"Before you begin a small claim you should be aware that if the respondent has no money to pay the amount of the claim you may not get your money. The Enforcement of Judgments Office (EJO) is part of the Northern Ireland Courts and Tribunals Service and will help you to recover the amount claimed by enforcing any decree that you are granted."
+],
+[
+"p",
+null,
+"The EJO maintains a Judgments Register to which you can search against a possible debtor for a fee. This will show whether the respondent already owes any money to other people. You can then use this information to help you decide whether or not you want to proceed to issue your small claim."
+],
+[
+"p",
+null,
+"Our 'Small Claims Guide' provides customers with a general overview of the small claims procedure. When you are ready to commence your application, you should ensure you are logged into the site and click the 'Launch Small Claims Online' button below. Payments on our site can be made by Visa debit/credit card or MasterCard debit/credit card or from an ICOS pre-paid account."
+],
+[
+"li",
+9,
+"Launch Small Claims Online"
+],
+[
+"h",
+null,
+"User Guides"
+],
+[
+"li",
+10,
+"Small Claims Guide"
+],
+[
+"li",
+10,
+"Small Claims Online User Guide"
+],
+[
+"li",
+10,
+"List of fees for the Small Claims Court"
+],
+[
+"h",
+null,
+"Dispute Resolution between landlords and tenants in the private rental sector"
+],
+[
+"p",
+null,
+"Useful Information"
+],
+[
+"h",
+null,
+"Housing Rights – Housing Mediation Service"
+],
+[
+"p",
+null,
+"The Housing Mediation Service is a free service for tenants and landlords to help them work together to come to a shared understanding of an issue, so they can reach a mutually satisfactory outcome and avoid the need to go to court."
+],
+[
+"p",
+null,
+"The Housing Mediation Service is free and available to:"
+],
+[
+"li",
+11,
+"Tenants"
+],
+[
+"li",
+11,
+"Registered landlords"
+],
+[
+"li",
+11,
+"Letting agents"
+],
+[
+"li",
+11,
+"Housing Associations operating in the sector"
+],
+[
+"p",
+null,
+"The service can help with many kinds of disputes including:"
+],
+[
+"li",
+12,
+"Property standards"
+],
+[
+"li",
+12,
+"Repairs"
+],
+[
+"li",
+12,
+"Rent/rates arrears"
+],
+[
+"li",
+12,
+"Unprotected tenancy deposits"
+],
+[
+"li",
+12,
+"Threatened evictions"
+],
+[
+"li",
+12,
+"Breach of tenancy terms"
+],
+[
+"li",
+12,
+"Noise / anti-social behaviour"
+],
+[
+"p",
+null,
+"Contact the Housing Mediation Service"
+],
+[
+"p",
+null,
+"Call 028 9024 5640"
+],
+[
+"p",
+null,
+"Email: mediation@housingrights.org.uk"
+],
+[
+"p",
+null,
+"Submit an online form"
+],
+[
+"p",
+null,
+"The Housing Mediation Service is provided by Housing Rights with funding from the Department for Communities."
+],
+[
+"h",
+null,
+"Copy Orders Online"
+],
+[
+"p",
+null,
+"Orders made on or after 1 January 2007 are available online for some business areas. The current fee for each order selected online is £15. Payment can be made by Visa debit/credit card or Mastercard debit/credit card or from an ICOS pre-paid account. Click below for more information on the Copy Orders Online Facilities."
+],
+[
+"li",
+13,
+"Launch Copy Orders Online"
+],
+[
+"h",
+null,
+"User Guide"
+],
+[
+"li",
+14,
+"Copy Orders Online User Guide"
+],
+[
+"h",
+null,
+"Public Court Lists Online"
+],
+[
+"p",
+null,
+"Public Court Lists is a free service which allows you to view the court lists for civil, criminal and family business for any court venue for the next 14 days. Court lists are refreshed daily at 10.00pm."
+],
+[
+"li",
+15,
+"Launch Public Court Lists Online"
+],
+[
+"h",
+null,
+"User Guide"
+],
+[
+"li",
+16,
+"Public Court Lists Online User Guide"
+],
+[
+"h",
+null,
+"Media Court Lists Online"
+],
+[
+"p",
+null,
+"Please note from 15 May 2023 Sightlink numbers were no longer displayed on Media Court Lists Online."
+],
+[
+"p",
+null,
+"Media Court Lists Online is an online service available to accredited journalists to get access to information on criminal courts for the next 14 days. In order to access this service, journalists must sign up and agree to a Memorandum of Understanding which sets out the arrangements by which the Northern Ireland Courts and Tribunals Service will provide media court lists to subscribers."
+],
+[
+"p",
+null,
+"Media Court Lists are updated on a daily basis at 22:00."
+],
+[
+"p",
+null,
+"Please note that details of that day’s listings will be unavailable after 22:00."
+],
+[
+"li",
+17,
+"Launch Media Court Lists Online"
+],
+[
+"h",
+null,
+"ICOS Case Tracking Online"
+],
+[
+"p",
+null,
+"This free online service allows solicitor firms, government departments and other organisations to securely access case details for civil, criminal and family cases in which they are involved."
+],
+[
+"p",
+null,
+"To use this service you need to login using the username previously assigned to you by Courts and Tribunals Service. You will also need your password and PIN."
+],
+[
+"p",
+null,
+"If you do not know these details please contact 0300 200 7812"
+],
+[
+"li",
+18,
+"Launch ICOS Case Tracking Online"
+],
+[
+"h",
+null,
+"User Guide"
+],
+[
+"li",
+19,
+"ICOS Case Tracking Online Service User Guide"
+],
+[
+"h",
+null,
+"ICOS Accounts Online"
+],
+[
+"p",
+null,
+"This online service allows you to view ICOS prepaid account balances online and print or download ICOS pre-paid account statements. You can also lodge money into your ICOS pre-paid account online using a Visa debit/credit card or a MasterCard debit/credit card."
+],
+[
+"p",
+null,
+"To use this service you need to login using the username previously assigned to you by Courts and Tribunals Service. You will also need your password and PIN. If you do not know these details please contact WebmasterNICTS@courtsni.gov.uk"
+],
+[
+"p",
+null,
+"Please note: there may be an issue that stops some existing customers accessing the payment screen which is out of our immediate control. To resolve this particular issue will require the customer to have a change made to their own Firewall settings: add the following URL to their Trusted sites/Firewall whitelist: https://onlineservices.justice-ni.gov.uk:444/"
+],
+[
+"li",
+20,
+"Launch ICOS Accounts Online"
+],
+[
+"h",
+null,
+"Fine Payments Online"
+],
+[
+"p",
+null,
+"If you have been fined on or after 22 January 2010, you can now pay your fine anytime online. The term \"fine\" is used to cover court-imposed monetary penalties, juror fines and fixed penalties which have been registered with the court."
+],
+[
+"p",
+null,
+"If your fine can be paid online, the court documentation, fine notice or letter, you have received will contain a Case Reference and an Online Account Reference. You will need both of these in order to pay your fine online."
+],
+[
+"p",
+null,
+"At present, we only accept MasterCard and Visa credit and debit cards for online payments."
+],
+[
+"p",
+null,
+"You may also pay your fine by telephone using a credit or debit card. Telephone the Customer Service Centre on 0300 200 7812 during normal office hours; or by posting a cheque or postal order payable to Northern Ireland Courts and Tribunals Service, quoting your case reference number and name, to"
+],
+[
+"p",
+null,
+"Customer Service Centre P.O. Box 256 Londonderry"
+],
+[
+"p",
+null,
+"Note that failure to pay your fine within the time allowed may result in a warrant being issued, committing you to prison or a young offenders centre. The issue of a warrant may also increase the amount you are due to pay."
+],
+[
+"li",
+21,
+"Launch Fine Payments Online"
+],
+[
+"h",
+null,
+"User Guides"
+],
+[
+"li",
+22,
+"Fine Payments Online User Guide"
+],
+[
+"li",
+22,
+"Fine Collection and Enforcement Service Means Enquiry Form"
+],
+[
+"li",
+22,
+"Further information on fine collection"
+],
+[
+"h",
+null,
+"Contact us"
+],
+[
+"p",
+null,
+"If you are having difficulties with any of our Online Services you can contact our Web Team using the following details;"
+],
+[
+"li",
+23,
+"Tel: 0300 200 7812"
+],
+[
+"li",
+23,
+"E-mail: WebmasterNICTS@courtsni.gov.uk"
+]
+],
+"sha": "b6ca2ef2496f"
+}

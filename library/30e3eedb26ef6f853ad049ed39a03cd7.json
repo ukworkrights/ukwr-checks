@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/tax-codes/k-in-your-tax-code",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax codes",
+"blocks": [
+[
+"h",
+null,
+"If you have a K in your tax code"
+],
+[
+"p",
+null,
+"Tax codes with a ‘K’ mean you have income or deductions which are higher than your tax-free Personal Allowance and are not already being taxed."
+],
+[
+"p",
+null,
+"For example, this can happen when you:"
+],
+[
+"li",
+1,
+"are paying tax you owe from a previous year through your wages or pension"
+],
+[
+"li",
+1,
+"get State Pension or taxable state benefits"
+],
+[
+"li",
+1,
+"get company benefits you need to pay tax on - such as a company car"
+],
+[
+"li",
+1,
+"get more interest on your savings than your Personal Savings Allowance"
+],
+[
+"p",
+null,
+"Your employer or pension provider uses the K tax code so that you pay tax for your other income or deductions at the employment or pension that the code is used on."
+],
+[
+"p",
+null,
+"Employers and pension providers cannot take more than half of your pre-tax wages or pension when using a K tax code."
+]
+],
+"sha": "60e64360735e"
+}

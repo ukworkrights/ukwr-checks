@@ -1,0 +1,110 @@
+{
+"url": "https://www.gov.uk/guidance/receive-income-tax-or-paye-repayments-on-behalf-of-others",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Receive Income Tax or PAYE repayments on behalf of others",
+"blocks": [
+[
+"p",
+null,
+"This guidance applies to you if you charge fees to submit Income Tax or PAYE repayment claims on behalf of others and you are nominated by them to receive the repayment. This applies to the P87, R40 and Marriage Allowance Transfer Claim print and post forms."
+],
+[
+"p",
+null,
+"You will need to register with HMRC for an agent services account and include your details in the nomination section of the relevant claim form to receive the repayment."
+],
+[
+"p",
+null,
+"The details must include your:"
+],
+[
+"li",
+1,
+"agent reference number (given to you after you’ve created an agent services account)"
+],
+[
+"li",
+1,
+"name and address (which must match your agent services account details)"
+],
+[
+"h",
+null,
+"Advanced electronic signatures"
+],
+[
+"p",
+null,
+"You must use an advanced electronic signature process to obtain the appropriate authorisation from your clients."
+],
+[
+"p",
+null,
+"This means that you must send the completed form digitally to your client for approval. The client will give their approval by using the advanced electronic signature process to sign the nomination."
+],
+[
+"p",
+null,
+"An advanced electronic signature is a specific type of digital signature that must:"
+],
+[
+"li",
+2,
+"be uniquely linked to the person signing the data in electronic form and be capable of identifying them"
+],
+[
+"li",
+2,
+"give the person signing sole control of the signature data"
+],
+[
+"li",
+2,
+"be able to detect any changes made to the signature data afterwards"
+],
+[
+"p",
+null,
+"Handwritten (wet) signatures will only be accepted by exception if your client is determined to be digitally excluded by HMRC prior to signing the nomination. Your client can do this by contacting HMRC’s Income Tax helpline . You cannot do this on your client’s behalf."
+],
+[
+"p",
+null,
+"Your client’s signature (advanced electronic signature or handwritten) must have been provided within the 6 months before sending the nomination to us. If the signature has been provided outside this period, the claim will not be processed."
+],
+[
+"p",
+null,
+"You will need to keep evidence of sign up to an advanced electronic signature service provider. The evidence must confirm your company has purchased an advanced electronic signature solution. This must be shown in one of the following:"
+],
+[
+"li",
+3,
+"a headed letter"
+],
+[
+"li",
+3,
+"a receipt"
+],
+[
+"li",
+3,
+"an email invoice"
+],
+[
+"p",
+null,
+"You must provide this evidence upon request to HMRC. Claims will not be processed until the appropriate documentation is submitted."
+],
+[
+"p",
+null,
+"HMRC may also ask you to provide evidence of specific customers’ claim authorisation using the advanced electronic signature process as part of routine compliance checks."
+]
+],
+"sha": "ddac282194b6"
+}

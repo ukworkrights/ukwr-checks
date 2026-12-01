@@ -1,0 +1,190 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-accommodation/work-out-the-value",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: accommodation",
+"blocks": [
+[
+"h",
+null,
+"Work out the value"
+],
+[
+"p",
+null,
+"To work out the value of living accommodation follow these steps:"
+],
+[
+"li",
+1,
+"Use the greater of the ‘annual value’ (as shown in the table below) or the rent you pay."
+],
+[
+"li",
+1,
+"If you provide the accommodation only part of the year use that proportion."
+],
+[
+"li",
+1,
+"Deduct any rent you get from your employee."
+],
+[
+"li",
+1,
+"If the accommodation is shared or only partly used for business use that proportion."
+],
+[
+"p",
+null,
+"The annual value to use depends on where the property is."
+],
+[
+"p",
+null,
+"Country"
+],
+[
+"p",
+null,
+"Annual value"
+],
+[
+"p",
+null,
+"England and Wales"
+],
+[
+"p",
+null,
+"1973 gross rating value"
+],
+[
+"p",
+null,
+"Northern Ireland"
+],
+[
+"p",
+null,
+"1976 gross rating value"
+],
+[
+"p",
+null,
+"Scotland"
+],
+[
+"p",
+null,
+"1985 gross rating value divided by 2.7"
+],
+[
+"p",
+null,
+"Outside the UK"
+],
+[
+"p",
+null,
+"Annual rental value on the open market"
+],
+[
+"p",
+null,
+"Use HMRC’s P11D working sheet if you need help working out the cash equivalent of accommodation benefits."
+],
+[
+"h",
+null,
+"Properties over £75,000"
+],
+[
+"p",
+null,
+"You must add an additional charge to the standard value."
+],
+[
+"p",
+null,
+"To start with you have to calculate the ‘cost of the accommodation’:"
+],
+[
+"li",
+2,
+"Add anything you spent on improvements to the original buying price."
+],
+[
+"li",
+2,
+"Deduct any reimbursements by employees from these amounts."
+],
+[
+"p",
+null,
+"If you held an interest in the property 6 years before your employee occupied it and they first occupied it after March 1983, use the value of the property at the time your employee moved in, rather than the original buying price."
+],
+[
+"p",
+null,
+"To calculate the additional charge do the following:"
+],
+[
+"li",
+3,
+"Deduct £75,000 from the cost of the accommodation."
+],
+[
+"li",
+3,
+"Multiply what’s left by the official rate of interest - if you only provide the accommodation for part of the year, use that proportion."
+],
+[
+"li",
+3,
+"Deduct any rent you get from the employee."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Buying price: £175,000 Gross rating value: £1,000 Employee rent: £1,250 Interest rate: 4%"
+],
+[
+"p",
+null,
+"The standard reportable value is £0, because the rent is more than the annual rating value."
+],
+[
+"p",
+null,
+"Additional charge is £3,750: £175,000 - £75,000 = £100,000 £100,000 x 4% = £4,000 £4,000 - £250 (left over rent from standard value) = £3,750"
+],
+[
+"p",
+null,
+"Total value to report is £3,750: Standard value (£0) + additional charge (£3,750)"
+],
+[
+"h",
+null,
+"Salary sacrifice arrangements"
+],
+[
+"p",
+null,
+"If the cost of the accommodation is less than the amount of salary given up, report the salary amount instead."
+],
+[
+"p",
+null,
+"Calculate the cost of the accommodation in the same way as normal, but do not deduct any rent or payment you get from the employee."
+]
+],
+"sha": "cf90ce288863"
+}

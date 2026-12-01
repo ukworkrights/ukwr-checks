@@ -1,0 +1,175 @@
+{
+"url": "https://www.gov.uk/payroll-annual-reporting/send-your-final-payroll-report",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Payroll: annual reporting and tasks",
+"blocks": [
+[
+"h",
+null,
+"Send your final payroll report"
+],
+[
+"p",
+null,
+"Send your final Full Payment Submission ( FPS ) on or before your employees’ last payday of the tax year (which ends on 5 April)."
+],
+[
+"p",
+null,
+"Put ‘Yes’ in the ‘Final submission for year’ field (if available) in your payroll software."
+],
+[
+"p",
+null,
+"If you run more than one payroll under the same PAYE scheme reference (for example for employees you pay weekly and monthly), include the end-of-year information in your last report."
+],
+[
+"h",
+null,
+"When to send an Employer Payment Summary ( EPS )"
+],
+[
+"p",
+null,
+"You should send your final report in an EPS instead of an FPS if any of the following apply:"
+],
+[
+"li",
+1,
+"you forgot to put ‘Yes’ in the ‘Final submission for year’ field in your last FPS"
+],
+[
+"li",
+1,
+"your software does not have a ‘Final Submission for year’ field on the FPS"
+],
+[
+"li",
+1,
+"you did not pay anyone in the final pay period of the tax year"
+],
+[
+"li",
+1,
+"you sent your final FPS early and you did not pay anyone for one or more full tax months in the last tax year"
+],
+[
+"h",
+null,
+"If you’re late sending your final report"
+],
+[
+"p",
+null,
+"From 20 April you can send an FPS to correct your 2025 to 2026 tax year payroll data by giving the year-to-date figures."
+],
+[
+"h",
+null,
+"‘Week 53’ payments"
+],
+[
+"p",
+null,
+"If you pay your employees weekly, fortnightly or every 4 weeks, you might need to make a ‘week 53’ payment in your final FPS of the year."
+],
+[
+"p",
+null,
+"Your payroll software will work out ‘week 53’ payments for you."
+],
+[
+"p",
+null,
+"In the ‘Tax week number’ field of your FPS , put:"
+],
+[
+"li",
+2,
+"‘53’ if you pay your employees weekly"
+],
+[
+"li",
+2,
+"‘54’ if you pay them fortnightly"
+],
+[
+"li",
+2,
+"‘56’ if you pay them every 4 weeks"
+],
+[
+"p",
+null,
+"HMRC will send a P800 form to any employees who owe tax following a ‘week 53’ payment."
+],
+[
+"h",
+null,
+"If you make a mistake"
+],
+[
+"p",
+null,
+"If you find a mistake in your final FPS of the year, what you need to do depends on the type of mistake and when you find it."
+],
+[
+"p",
+null,
+"When"
+],
+[
+"p",
+null,
+"What to do"
+],
+[
+"p",
+null,
+"Wrong payments or deductions"
+],
+[
+"p",
+null,
+"By 19 April"
+],
+[
+"p",
+null,
+"Send an additional FPS with corrected year-to-date figures, and enter ‘0’ in ‘Pay in this period’"
+],
+[
+"p",
+null,
+"Wrong payments or deductions"
+],
+[
+"p",
+null,
+"After 19 April"
+],
+[
+"p",
+null,
+"Send an FPS showing the correct year-to-date amounts."
+],
+[
+"p",
+null,
+"Wrong payment date"
+],
+[
+"p",
+null,
+"By 5 April"
+],
+[
+"p",
+null,
+"Send an additional FPS with the correct payment date - put ‘0’ in ‘Pay in this period’ and give the year-to-date figures"
+]
+],
+"sha": "91b31bf8cdbd"
+}

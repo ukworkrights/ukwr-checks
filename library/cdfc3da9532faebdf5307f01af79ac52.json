@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/employee-reservist/payroll-reporting",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Rights and responsibilities for reservists and employers ",
+"blocks": [
+[
+"h",
+null,
+"Payroll reporting for employers"
+],
+[
+"p",
+null,
+"You’ll need to make some changes in your payroll software if your reservist is mobilised ."
+],
+[
+"h",
+null,
+"If their service will be less than 12 months"
+],
+[
+"p",
+null,
+"Once they have started their service:"
+],
+[
+"li",
+1,
+"put ‘Yes’ in the ‘Irregular payment pattern indicator’ in the next Full Payment Submission ( FPS ) you send to HM Revenue and Customs ( HMRC )"
+],
+[
+"li",
+1,
+"change their tax code to ‘BR M1’ if they’re paid monthly, or ‘BR W1’ if it’s weekly"
+],
+[
+"h",
+null,
+"If their service will be more than 12 months"
+],
+[
+"p",
+null,
+"Put a leaving date in your FPS and give them a P45 form . When they’re back from service, give them a new payroll ID."
+],
+[
+"p",
+null,
+"Do not put a leaving date in your FPS or give them a P45 if their service was due to be less than 12 months but lasted longer."
+]
+],
+"sha": "2dc91b05f07e"
+}

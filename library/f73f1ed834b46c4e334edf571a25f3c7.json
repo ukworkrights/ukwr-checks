@@ -1,0 +1,450 @@
+{
+"url": "https://www.gov.uk/tax-free-childcare/check-if-youre-eligible",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax-Free Childcare",
+"blocks": [
+[
+"h",
+null,
+"Check if you're eligible"
+],
+[
+"p",
+null,
+"Whether you can get Tax-Free Childcare depends on:"
+],
+[
+"li",
+1,
+"your child’s age and circumstances"
+],
+[
+"li",
+1,
+"if you’re working"
+],
+[
+"li",
+1,
+"your income (and your partner’s income, if you have one)"
+],
+[
+"li",
+1,
+"your immigration status"
+],
+[
+"p",
+null,
+"You cannot claim if any of the following are true:"
+],
+[
+"li",
+2,
+"your child does not usually live with you"
+],
+[
+"li",
+2,
+"you foster the child you’re applying for"
+],
+[
+"li",
+2,
+"you or your partner’s expected adjusted net income (including any foreign income ) is over £100,000 for the current tax year"
+],
+[
+"li",
+2,
+"you or your partner get a childcare bursary or grant"
+],
+[
+"p",
+null,
+"If you claim either Universal Credit or childcare vouchers, you cannot get Tax-Free Childcare at the same time. Find out what to do before claiming Tax-Free Childcare ."
+],
+[
+"h",
+null,
+"Your child’s age and circumstances"
+],
+[
+"p",
+null,
+"Your child is eligible until the September after they turn 11."
+],
+[
+"h",
+null,
+"If your child is disabled"
+],
+[
+"p",
+null,
+"They’re eligible until the September after they turn 16."
+],
+[
+"p",
+null,
+"They must be certified as blind or severely sight-impaired or get any of the following:"
+],
+[
+"li",
+3,
+"Disability Living Allowance"
+],
+[
+"li",
+3,
+"Personal Independence Payment"
+],
+[
+"li",
+3,
+"Armed Forces Independence Payment"
+],
+[
+"li",
+3,
+"Child Disability Payment (Scotland only)"
+],
+[
+"li",
+3,
+"Adult Disability Payment (Scotland only)"
+],
+[
+"h",
+null,
+"If you’re working or on leave"
+],
+[
+"p",
+null,
+"You can usually get Tax-Free Childcare if you (and your partner, if you have one) are:"
+],
+[
+"li",
+4,
+"in work - you can be employed or self-employed"
+],
+[
+"li",
+4,
+"on sick leave or annual leave"
+],
+[
+"p",
+null,
+"You can also usually get Tax-Free Childcare if you’re on:"
+],
+[
+"li",
+5,
+"maternity leave"
+],
+[
+"li",
+5,
+"paternity leave"
+],
+[
+"li",
+5,
+"shared parental leave"
+],
+[
+"li",
+5,
+"adoption leave"
+],
+[
+"li",
+5,
+"statutory neonatal care pay"
+],
+[
+"li",
+5,
+"bereaved partner’s paternity leave"
+],
+[
+"p",
+null,
+"Check when you need to apply ."
+],
+[
+"h",
+null,
+"If you’re not working at the moment"
+],
+[
+"p",
+null,
+"You may still be eligible if your partner is working and you’re eligible for any of the following:"
+],
+[
+"li",
+6,
+"Incapacity Benefit"
+],
+[
+"li",
+6,
+"Severe Disablement Allowance"
+],
+[
+"li",
+6,
+"Carer’s Allowance or (in Scotland only) Carer Support Payment"
+],
+[
+"li",
+6,
+"contribution-based Employment and Support Allowance"
+],
+[
+"li",
+6,
+"National Insurance credits"
+],
+[
+"p",
+null,
+"If you get any equivalent European Economic Area ( EEA ) or Swiss benefits you may still be eligible."
+],
+[
+"h",
+null,
+"If you’re starting or re-starting work"
+],
+[
+"p",
+null,
+"You can usually get Tax-Free Childcare. Check when you need to apply ."
+],
+[
+"h",
+null,
+"Your income"
+],
+[
+"p",
+null,
+"You (and your partner, if you have one) must each expect, over the next 3 months, to earn at least:"
+],
+[
+"li",
+7,
+"£2,643.68 before tax if you’re aged 21 or over (the same as £203.36 per week)"
+],
+[
+"li",
+7,
+"£2,256.80 before tax if you’re aged 18 to 20 (the same as £173.60 per week)"
+],
+[
+"li",
+7,
+"£1,664 before tax if you’re under 18 or an apprentice (the same as £128 per week)"
+],
+[
+"p",
+null,
+"This is the National Minimum Wage or Living Wage for 16 hours a week on average."
+],
+[
+"p",
+null,
+"You can use an average of how much you expect to earn over the current tax year if:"
+],
+[
+"li",
+8,
+"you work throughout the year but do not get paid regularly"
+],
+[
+"li",
+8,
+"you’re self-employed and do not expect to earn enough in the next 3 months"
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You’re eligible if you’re 21 or over and do not have a regular income but earn £10,574.72 a year. This is the same as earning £2,643.68 every 3 months on average."
+],
+[
+"h",
+null,
+"If you’re self-employed"
+],
+[
+"p",
+null,
+"If you started your business less than 12 months ago, it does not matter how little you earn. You can still be eligible for Tax-Free Childcare."
+],
+[
+"h",
+null,
+"If you have more than one job"
+],
+[
+"p",
+null,
+"You can use your total earnings to work out if you meet the threshold. This includes:"
+],
+[
+"li",
+9,
+"earnings from any employment"
+],
+[
+"li",
+9,
+"earnings from any self-employment"
+],
+[
+"h",
+null,
+"If you’re both employed and self-employed"
+],
+[
+"p",
+null,
+"You can use just your self-employed income if this would make you eligible."
+],
+[
+"p",
+null,
+"For example, if you expect your average self-employed earnings over the tax year to be more than you’ll get over the next 3 months as an employee."
+],
+[
+"h",
+null,
+"Income that does not count towards your minimum earnings"
+],
+[
+"p",
+null,
+"Some types of income will not count towards the minimum amount you must earn to be eligible. These include:"
+],
+[
+"li",
+10,
+"dividends"
+],
+[
+"li",
+10,
+"interest"
+],
+[
+"li",
+10,
+"income from investing in property"
+],
+[
+"li",
+10,
+"income from a pension"
+],
+[
+"h",
+null,
+"Your immigration status"
+],
+[
+"p",
+null,
+"You must have a National Insurance number and at least one of the following:"
+],
+[
+"li",
+11,
+"British or Irish citizenship"
+],
+[
+"li",
+11,
+"settled or pre-settled status , or you have applied and you’re waiting for a decision"
+],
+[
+"li",
+11,
+"permission to access public funds - your eVisa or UK residence card will tell you if you cannot do this"
+],
+[
+"h",
+null,
+"If you have a partner"
+],
+[
+"p",
+null,
+"Your partner must have a National Insurance number too."
+],
+[
+"h",
+null,
+"If you’re living in an EU country, Switzerland, Norway, Iceland or Liechtenstein"
+],
+[
+"p",
+null,
+"You (or your partner if you have one) might still be eligible for Tax-Free Childcare if:"
+],
+[
+"li",
+12,
+"your work is in the UK"
+],
+[
+"li",
+12,
+"the work started before 1 January 2021"
+],
+[
+"li",
+12,
+"you’ve worked in the UK at least once every 12 months since you started working here"
+],
+[
+"p",
+null,
+"This is known as being a ‘frontier worker’ . You must show your Frontier Worker permit to the Childcare Service when you apply for Tax-Free Childcare."
+],
+[
+"h",
+null,
+"If you’re not eligible for Tax-Free Childcare"
+],
+[
+"p",
+null,
+"If you live in England, you may be able to get other help towards childcare costs."
+],
+[
+"p",
+null,
+"If your child is 3 or 4 years old, you can get 15 hours of free childcare a week for 38 weeks of the year ."
+],
+[
+"p",
+null,
+"If you or your child get certain benefits or support, you may be eligible for 15 hours of free childcare a week through Early Learning for 2 year olds ."
+],
+[
+"p",
+null,
+"If you have a foster child, you may be able to get Free Childcare for Working Parents ."
+]
+],
+"sha": "6c0e6d3f2ef0"
+}

@@ -1,0 +1,170 @@
+{
+"url": "https://www.gov.uk/employee-directors",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "National Insurance for company directors",
+"blocks": [
+[
+"p",
+null,
+"Directors are classed as employees and pay National Insurance on annual income from salary and bonuses over £12,570."
+],
+[
+"p",
+null,
+"Contributions are worked out from their annual earnings rather than from what they earn in each pay period."
+],
+[
+"p",
+null,
+"There are different rules for tax on dividends ."
+],
+[
+"p",
+null,
+"Companies also pay employer’s National Insurance on directors’ salaries. This applies even if you’re the director of your own company running payroll and the only employee."
+],
+[
+"h",
+null,
+"If you’re running payroll"
+],
+[
+"p",
+null,
+"Use payroll software to work out the National Insurance due."
+],
+[
+"p",
+null,
+"There are 2 different ways of doing this. You may be able to change your method during the tax year depending on your payroll software."
+],
+[
+"h",
+null,
+"Standard annual earnings period method"
+],
+[
+"p",
+null,
+"This method is common for directors who are paid irregularly."
+],
+[
+"li",
+1,
+"Each time you pay a director, work out their National Insurance for their total pay over the tax year so far, including bonuses."
+],
+[
+"li",
+1,
+"To work out what contributions they now owe, take off the total employee National Insurance they’ve paid so far this year."
+],
+[
+"h",
+null,
+"Alternative method"
+],
+[
+"p",
+null,
+"This method is common for directors who are paid regularly."
+],
+[
+"li",
+2,
+"Each time you pay a director, work out their National Insurance only on their pay for that period, including bonuses."
+],
+[
+"li",
+2,
+"At the end of the tax year, use payroll software to work out whether more employee National Insurance is due and deduct it from their last payment."
+],
+[
+"h",
+null,
+"What to report to HMRC"
+],
+[
+"p",
+null,
+"Report directors’ pay and deductions in your Full Payment Submission ( FPS )."
+],
+[
+"p",
+null,
+"Put one of the following into the ‘Director’s NIC calculation method’ field on your FPS :"
+],
+[
+"li",
+3,
+"‘AN’ if you’re using the ‘standard annual earnings period method’"
+],
+[
+"li",
+3,
+"‘AL’ for the ‘alternative method’"
+],
+[
+"p",
+null,
+"Fill in the ‘Week of director’s appointment’ field."
+],
+[
+"h",
+null,
+"When to pay"
+],
+[
+"p",
+null,
+"Contributions are calculated on annual earnings but they’re still paid to HMRC after you run your usual payroll (for example, weekly, monthly or quarterly)."
+],
+[
+"h",
+null,
+"Category letter changes"
+],
+[
+"p",
+null,
+"The director might be due a National Insurance refund if their category letter changes (for example, because they reach State Pension age)."
+],
+[
+"p",
+null,
+"Use your payroll software to recalculate their National Insurance, either at the time of the change or the end of the tax year."
+],
+[
+"h",
+null,
+"When an employee stops being a director"
+],
+[
+"p",
+null,
+"After you’ve paid the employee for the last time, tell HMRC by deleting the ‘Director’s NIC calculation method’ entry in the FPS ."
+],
+[
+"p",
+null,
+"Work out any National Insurance due using payroll software. Deduct any National Insurance the director owes from their last payment."
+],
+[
+"h",
+null,
+"If the director is still your employee"
+],
+[
+"p",
+null,
+"Calculate their National Insurance based on their earnings for the whole of the tax year, as if they were still a director."
+],
+[
+"p",
+null,
+"From the next tax year, calculate their National Insurance as an employee based on each pay period."
+]
+],
+"sha": "50cb87e75ac4"
+}

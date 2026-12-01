@@ -1,0 +1,75 @@
+{
+"url": "https://www.gov.uk/get-paye-forms-p45-p60",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Getting P45, P60 and other forms: employer guide",
+"blocks": [
+[
+"p",
+null,
+"You must give all employees a P60 at the end of each tax year, and a P45 when they stop working for you. Use your payroll software to produce them, unless your software cannot do this or you’re exempt from filing online."
+],
+[
+"p",
+null,
+"There’s a separate guide about P45, P60 and P11D forms if you’re a worker ."
+],
+[
+"p",
+null,
+"If you need more information about producing P60 or P45 forms, check your payroll software provider’s website or contact them."
+],
+[
+"p",
+null,
+"You can use HM Revenue and Customs’ ( HMRC ) Basic PAYE Tools if your payroll software cannot produce P60 or P45 forms."
+],
+[
+"h",
+null,
+"If you’re exempt from filing your payroll online"
+],
+[
+"p",
+null,
+"You can contact HMRC to order forms if you’re exempt from filing online."
+],
+[
+"p",
+null,
+"You can apply to become exempt if you’re a care and support employer or there are exceptional circumstances. Find out more about which employers are exempt from online payroll reporting and how to apply ."
+],
+[
+"h",
+null,
+"Get other PAYE forms"
+],
+[
+"p",
+null,
+"You can get other PAYE forms including:"
+],
+[
+"li",
+1,
+"HMRC ’s starter checklist if you have a new employee without a recent P45 - the P46 form is no longer in use"
+],
+[
+"li",
+1,
+"the P46(Car) form if you start or stop providing a car to an employee for private use"
+],
+[
+"p",
+null,
+"If you need to report expenses or benefits, you must fill in and send an online P11D form . You cannot print and post this form."
+],
+[
+"p",
+null,
+"Browse the list of PAYE forms ."
+]
+],
+"sha": "f097a7f1e331"
+}

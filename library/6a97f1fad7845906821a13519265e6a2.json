@@ -1,0 +1,185 @@
+{
+"url": "https://www.gov.uk/paying-national-insurance-contributions-for-time-abroad/make-an-online-or-telephone-bank-transfer",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Paying voluntary National Insurance contributions if you’ve worked or lived abroad",
+"blocks": [
+[
+"h",
+null,
+"Make an online or telephone bank transfer"
+],
+[
+"p",
+null,
+"You can make a bank transfer using Faster Payments, CHAPS or Bacs:"
+],
+[
+"li",
+1,
+"from your online bank account"
+],
+[
+"li",
+1,
+"by phoning your bank"
+],
+[
+"p",
+null,
+"You must apply to pay National Insurance contributions and wait for an acceptance letter from HMRC before making a payment. The letter will include your 18-digit payment reference number."
+],
+[
+"h",
+null,
+"Paying from a UK bank account"
+],
+[
+"p",
+null,
+"Make your payment to the following HM Revenue and Customs ( HMRC ) bank account:"
+],
+[
+"li",
+2,
+"sort code - 08 32 20"
+],
+[
+"li",
+2,
+"account number - 12001004"
+],
+[
+"li",
+2,
+"account name - HMRC NIC Receipts"
+],
+[
+"h",
+null,
+"Payment reference number"
+],
+[
+"p",
+null,
+"Use your 18-digit payment reference number when making your payment. You’ll find it on your HMRC acceptance letter."
+],
+[
+"p",
+null,
+"For Class 2 when making international payments, your number will begin with 11."
+],
+[
+"p",
+null,
+"For Class 3 when making international payments, your number will begin with 60."
+],
+[
+"p",
+null,
+"If you use the wrong reference number, your payment may be delayed or used to pay a different tax bill that you owe."
+],
+[
+"h",
+null,
+"How long it takes"
+],
+[
+"p",
+null,
+"Payments by Faster Payments (online or telephone banking) usually reach HMRC on the same or next day, including weekends and bank holidays."
+],
+[
+"p",
+null,
+"CHAPS payments usually reach HMRC the same working day if you pay within your bank’s processing times."
+],
+[
+"p",
+null,
+"Bacs payments usually take 3 working days."
+],
+[
+"h",
+null,
+"Overseas payments"
+],
+[
+"p",
+null,
+"Use the following details if you’re paying from an overseas account:"
+],
+[
+"li",
+3,
+"Business Identifier Code (BIC) - BARCGB22"
+],
+[
+"li",
+3,
+"account number (IBAN) - GB49 BARC 2020 4830 9447 93"
+],
+[
+"li",
+3,
+"account name - HMRC NIC Receipts"
+],
+[
+"h",
+null,
+"Overseas payment reference"
+],
+[
+"p",
+null,
+"Use your National Insurance number followed by ‘IC’, your surname then your initial (the first letter of your first name). If your bank limits you to a certain number of characters, you should use your National Insurance number followed by ‘IC’ and as much of your surname as possible."
+],
+[
+"p",
+null,
+"Examples"
+],
+[
+"p",
+null,
+"If your National Insurance number is QQ123456A and your name is Anne Jones, you’d write the reference as QQ123456AICJONESA."
+],
+[
+"p",
+null,
+"If your National Insurance number is QQ123456A and your name is John Douglas-Hamilton, you’d write the reference as QQ123456AICDOUGLAS-HAMILTONJ."
+],
+[
+"p",
+null,
+"If you use the wrong reference number, your payment may be delayed or used to pay a different tax bill that you owe."
+],
+[
+"h",
+null,
+"Banking address"
+],
+[
+"p",
+null,
+"HMRC ’s banking address is:"
+],
+[
+"p",
+null,
+"Barclays Bank PLC 1 Churchill Place London United Kingdom E14 5HP"
+],
+[
+"h",
+null,
+"After you’ve paid"
+],
+[
+"p",
+null,
+"Your National Insurance record and personal tax account will be updated after HMRC gets the payment. This can take up to 8 weeks."
+]
+],
+"sha": "805f2de90d6d"
+}

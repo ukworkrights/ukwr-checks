@@ -1,0 +1,110 @@
+{
+"url": "https://www.gov.uk/stop-employing-staff",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Stop being an employer",
+"blocks": [
+[
+"p",
+null,
+"You need to tell HM Revenue and Customs ( HMRC ) straight away if your business stops employing people."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"h",
+null,
+"Closing your PAYE scheme"
+],
+[
+"p",
+null,
+"You need to submit a final payroll return - either a Full Payment Submission ( FPS ) or Employer Payment Summary ( EPS ) . You should:"
+],
+[
+"li",
+1,
+"deduct and pay any outstanding tax and National Insurance to HMRC within 17 days (or 14 if you’re paying by cheque)"
+],
+[
+"li",
+1,
+"select the ‘Final submission because scheme ceased’ box"
+],
+[
+"li",
+1,
+"put the date you closed your PAYE scheme in the ‘Date scheme ceased’ box - you cannot put a date in the future"
+],
+[
+"p",
+null,
+"You also need to:"
+],
+[
+"li",
+2,
+"send your expenses and benefits returns"
+],
+[
+"li",
+2,
+"enter a leaving date on each employee’s payroll record"
+],
+[
+"li",
+2,
+"give your employees a P45 on their last day - most payroll software can produce a P45 for you or you can order them from HMRC"
+],
+[
+"p",
+null,
+"If you start employing anyone in the same or next tax year, you should reopen your PAYE scheme by sending an FPS with your PAYE reference."
+],
+[
+"h",
+null,
+"If you have Employment Related Securities ( ERS ) schemes"
+],
+[
+"p",
+null,
+"If you close your PAYE scheme you must also tell HMRC that you’re closing any ERS schemes ."
+],
+[
+"h",
+null,
+"If you temporarily stop employing staff"
+],
+[
+"p",
+null,
+"Your PAYE scheme continues to run if you stop employing staff for less than a whole tax year (for example if you run a seasonal business). You do not need to give your employees a P45 if you keep them on your payroll."
+],
+[
+"p",
+null,
+"If you will not pay staff for 3 months or more, put ‘Yes’ in the ‘Irregular payment pattern indicator’ on the last FPS before you stop paying them."
+],
+[
+"p",
+null,
+"You should submit an EPS to tell HMRC if there are months when you do not pay staff. For gaps in the current and last tax month, enter dates in the ‘No payments due’ fields. For gaps in the next 12 months, enter the relevant dates in the ‘Period of inactivity’ fields."
+],
+[
+"h",
+null,
+"Mergers and successions"
+],
+[
+"p",
+null,
+"The rules are different if you stop employing staff because your business merges or changes ownership ."
+]
+],
+"sha": "644f70369a97"
+}

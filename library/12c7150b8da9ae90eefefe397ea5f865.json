@@ -1,0 +1,65 @@
+{
+"url": "https://www.gov.uk/sorn-statutory-off-road-notification/motor-traders",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "When you need to make a SORN",
+"blocks": [
+[
+"h",
+null,
+"Exceptions for motor traders"
+],
+[
+"p",
+null,
+"You do not need to make a SORN on a vehicle if you’re a motor trader or vehicle tester and all the following apply:"
+],
+[
+"li",
+1,
+"it’s only temporarily in your possession (until you sell it)"
+],
+[
+"li",
+1,
+"it’s being kept at your business premises"
+],
+[
+"li",
+1,
+"the registered keeper has notified DVLA that the vehicle has been sold or transferred to you"
+],
+[
+"p",
+null,
+"You count as a motor trader if you’re a:"
+],
+[
+"li",
+2,
+"motor dealer"
+],
+[
+"li",
+2,
+"motor auctioneer"
+],
+[
+"li",
+2,
+"vehicle dismantler"
+],
+[
+"li",
+2,
+"vehicle insurer looking after a vehicle while a claim is being settled"
+],
+[
+"li",
+2,
+"finance company licensed to temporarily hold a vehicle following an order for repossession"
+]
+],
+"sha": "37fdf4e127c0"
+}

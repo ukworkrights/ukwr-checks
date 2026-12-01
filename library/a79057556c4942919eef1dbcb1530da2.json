@@ -1,0 +1,275 @@
+{
+"url": "https://www.gov.uk/claim-employment-allowance/claim-for-past-years",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Employment Allowance",
+"blocks": [
+[
+"h",
+null,
+"Check if you can claim for previous years"
+],
+[
+"p",
+null,
+"You can claim Employment Allowance for the previous 4 tax years if either of the following apply:"
+],
+[
+"li",
+1,
+"you’re a business or charity (including community amateur sports clubs )"
+],
+[
+"li",
+1,
+"you employ a care or support worker , for example, to care for someone with a mental or physical disability"
+],
+[
+"p",
+null,
+"To claim for the 2024 to 2025 tax year or earlier, your employers’ Class 1 National Insurance liabilities must have been less than £100,000 the previous tax year."
+],
+[
+"p",
+null,
+"If you’re claiming for the 2025 to 2026 tax year or later, there is no limit on your employers’ Class 1 National Insurance liabilities."
+],
+[
+"h",
+null,
+"Previous rates"
+],
+[
+"p",
+null,
+"Employment Allowance for the previous 4 tax years was:"
+],
+[
+"li",
+2,
+"£10,500 between 6 April 2025 and 5 April 2026"
+],
+[
+"li",
+2,
+"£5,000 each year between 6 April 2022 and 5 April 2025"
+],
+[
+"h",
+null,
+"Who cannot claim Employment Allowance"
+],
+[
+"p",
+null,
+"You cannot claim if you’re a public body or business doing more than half your work in the public sector (such as local councils and NHS services) - unless you’re a charity."
+],
+[
+"p",
+null,
+"You also cannot claim if your company has just one director and that director is the only employee liable for secondary Class 1 National Insurance ."
+],
+[
+"h",
+null,
+"Employees you cannot include in your claim"
+],
+[
+"p",
+null,
+"Certain employees cannot be included in your claim, such as:"
+],
+[
+"li",
+3,
+"someone whose earnings are within IR35 ‘off-payroll working rules’"
+],
+[
+"li",
+3,
+"someone you employ for personal, household or domestic work (like a nanny or gardener) - unless they’re a care or support worker"
+],
+[
+"h",
+null,
+"If you’re part of a group"
+],
+[
+"p",
+null,
+"If you’re part of a group of charities or companies (also known as connected companies), only one company in the group can claim the allowance."
+],
+[
+"h",
+null,
+"If you have more than one payroll"
+],
+[
+"p",
+null,
+"If you have or had more than one employer PAYE reference , you can only claim Employment Allowance against one of the payrolls."
+],
+[
+"p",
+null,
+"If you’re claiming for the 2024 to 2025 tax year or earlier, the total employers’ Class 1 National Insurance liabilities for your combined payrolls must have been less than £100,000 in the previous tax year."
+],
+[
+"h",
+null,
+"If you made off-payroll payments"
+],
+[
+"p",
+null,
+"Payments to off-payroll workers (for example, contractors) are known as ‘deemed payments’ ."
+],
+[
+"p",
+null,
+"If you’re claiming for the 2024 to 2025 tax year or earlier, do not include employers’ Class 1 National Insurance liabilities on deemed payments in your calculations. They do not count towards the £100,000 threshold."
+],
+[
+"h",
+null,
+"Check if de minimis state aid limits apply to your business"
+],
+[
+"p",
+null,
+"For some businesses, Employment Allowance counts as ‘de minimis state aid’ (financial support from the government). There’s a limit to how much de minimis state aid these businesses can get over a 3-year period. If they exceed the limit, they cannot claim Employment Allowance."
+],
+[
+"p",
+null,
+"De minimis state aid limits are likely to apply to your business if both of the following are true:"
+],
+[
+"li",
+4,
+"your business is located in Northern Ireland"
+],
+[
+"li",
+4,
+"your business makes or sells goods or wholesale electricity"
+],
+[
+"p",
+null,
+"If de minimis state aid limits apply to your business, you must:"
+],
+[
+"li",
+5,
+"work out how much state aid you received in total"
+],
+[
+"li",
+5,
+"check that you were below the limit"
+],
+[
+"p",
+null,
+"You must do this even if your business does not make a profit."
+],
+[
+"h",
+null,
+"Check you’re below the de minimis state aid limit"
+],
+[
+"p",
+null,
+"The limit depends on your business sector. It’s worked out in euros."
+],
+[
+"p",
+null,
+"Sector"
+],
+[
+"p",
+null,
+"De minimis state aid limit over 3 years"
+],
+[
+"p",
+null,
+"Agriculture products"
+],
+[
+"p",
+null,
+"20,000 euros"
+],
+[
+"p",
+null,
+"Fisheries and aquaculture"
+],
+[
+"p",
+null,
+"30,000 euros"
+],
+[
+"p",
+null,
+"Road freight transport"
+],
+[
+"p",
+null,
+"100,000 euros"
+],
+[
+"p",
+null,
+"Industrial /other"
+],
+[
+"p",
+null,
+"200,000 euros"
+],
+[
+"h",
+null,
+"Work out how much de minimis state aid you’ve received"
+],
+[
+"li",
+6,
+"Check if you’ve received any de minimis state aid - if so, you should have been told in writing."
+],
+[
+"li",
+6,
+"Add the total amount you’ve received for the tax year you’re claiming for and the two tax years before this."
+],
+[
+"li",
+6,
+"Add this to the full amount of Employment Allowance for the year you’re claiming for. You’ll need to convert this into euros using the exchange rate from 30 March of the previous tax year."
+],
+[
+"li",
+6,
+"If the total is below the limit for your sector, you’re eligible to make a claim."
+],
+[
+"p",
+null,
+"If you’re a connected company, the total de minimis state aid for all of the companies in the group must be below the state aid limit for your sector."
+],
+[
+"p",
+null,
+"The rules are different if your business covers more than one sector ."
+]
+],
+"sha": "f1d770e1e35b"
+}

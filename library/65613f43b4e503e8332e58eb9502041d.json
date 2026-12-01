@@ -1,0 +1,25 @@
+{
+"url": "https://www.gov.uk/pay-psa/check-payment-received",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay a PAYE Settlement Agreement",
+"blocks": [
+[
+"h",
+null,
+"Check your payment has been received"
+],
+[
+"p",
+null,
+"You can check your bank or building society statement to confirm the payment has left your account."
+],
+[
+"p",
+null,
+"If you’re paying by post, you can include a letter with your payment to request a receipt from HM Revenue and Customs (HMRC)."
+]
+],
+"sha": "125271e78f7f"
+}

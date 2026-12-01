@@ -1,0 +1,35 @@
+{
+"url": "https://www.gov.uk/employee-tax-codes/numbers",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Understanding your employees' tax codes",
+"blocks": [
+[
+"h",
+null,
+"What the numbers mean"
+],
+[
+"p",
+null,
+"The numbers in an employee’s tax code show how much tax-free income they get in that tax year."
+],
+[
+"p",
+null,
+"You usually multiply the number in the tax code by 10 to get the total amount of income they can earn before being taxed."
+],
+[
+"p",
+null,
+"For example, an employee with the tax code 1257L can earn £12,570 before being taxed. If they earn £27,000 per year, their taxable income is £14,430."
+],
+[
+"p",
+null,
+"The process is different if the employee has the letter ‘K’ in their tax code ."
+]
+],
+"sha": "8bcee87a646d"
+}

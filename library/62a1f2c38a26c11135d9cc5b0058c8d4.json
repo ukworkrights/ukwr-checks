@@ -1,0 +1,75 @@
+{
+"url": "https://www.gov.uk/tax-codes",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax codes",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"Your tax code is used by your employer or pension provider to work out how much Income Tax to take from your pay or pension. HM Revenue and Customs ( HMRC ) will tell them which code to use."
+],
+[
+"p",
+null,
+"You’ll get a tax code for each employment or pension you have."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"h",
+null,
+"Find your tax code"
+],
+[
+"p",
+null,
+"You can find your tax code:"
+],
+[
+"li",
+1,
+"by checking your tax code for the current year online - you’ll need to sign in or create an online account"
+],
+[
+"li",
+1,
+"on the HMRC app"
+],
+[
+"li",
+1,
+"on your payslip"
+],
+[
+"li",
+1,
+"on a ‘Tax Code Notice’ letter from HMRC if you get one"
+],
+[
+"p",
+null,
+"If you check your tax code online or in the HMRC app, you can also:"
+],
+[
+"li",
+2,
+"find your tax code for previous tax years"
+],
+[
+"li",
+2,
+"sign up for paperless notifications - this means HMRC will email you when your tax code changes"
+]
+],
+"sha": "9e906dd2da61"
+}

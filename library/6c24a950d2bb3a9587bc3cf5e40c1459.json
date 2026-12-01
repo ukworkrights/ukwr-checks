@@ -1,0 +1,585 @@
+{
+"url": "https://www.gov.uk/guidance/set-up-and-run-a-limited-liability-partnership-llp",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Set up and run a limited liability partnership (LLP)",
+"blocks": [
+[
+"p",
+null,
+"You can set up (‘incorporate’) a limited liability partnership ( LLP ) to run a business with 2 or more members. A member can be a person or a company, known as a ‘corporate member’."
+],
+[
+"p",
+null,
+"Each member pays tax on their share of the profits, as in an ‘ordinary’ business partnership , but they are not personally liable for any debts the business cannot pay."
+],
+[
+"p",
+null,
+"You’ll need to:"
+],
+[
+"li",
+1,
+"choose a name"
+],
+[
+"li",
+1,
+"have a registered address — this will be publicly available"
+],
+[
+"li",
+1,
+"have at least 2 ‘designated members’"
+],
+[
+"li",
+1,
+"have an LLP agreement that says how the LLP will be run"
+],
+[
+"li",
+1,
+"register the LLP with Companies House"
+],
+[
+"p",
+null,
+"Check the rules if you’re setting up a limited partnership . The rules are different for setting up an ordinary business partnership or a private limited company ."
+],
+[
+"h",
+null,
+"Choose a name"
+],
+[
+"p",
+null,
+"Your name cannot be the same as, or too similar to, another registered company’s name."
+],
+[
+"p",
+null,
+"Your name must end in ‘Limited Liability Partnership’ or ‘ LLP ’. You can use the Welsh equivalents if your LLP is registered in Wales."
+],
+[
+"p",
+null,
+"Check the Companies House register ."
+],
+[
+"p",
+null,
+"You cannot choose a name that might be considered the ‘same as’ or ‘too like’ an existing name if it’s too similar."
+],
+[
+"h",
+null,
+"‘Same as’ names"
+],
+[
+"p",
+null,
+"‘Same as’ names include those where the only difference to an existing name is:"
+],
+[
+"li",
+2,
+"certain punctuation or a special character, for example the ‘plus’ sign"
+],
+[
+"li",
+2,
+"a word or character that’s similar in appearance or meaning to another from the existing name"
+],
+[
+"li",
+2,
+"a word or character used commonly in UK company names (for example, ‘company’ or ‘co’)"
+],
+[
+"p",
+null,
+"Check the ‘same as’ rules for punctuation, characters, words, expressions, signs and symbols ."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"‘Hands UK Ltd’ and ‘Hand’s Ltd’ are the same as ‘Hands Ltd’."
+],
+[
+"p",
+null,
+"You can only register a ‘same as’ name if:"
+],
+[
+"li",
+3,
+"your LLP is part of the same group as the company or LLP with the existing name"
+],
+[
+"li",
+3,
+"you have written confirmation that the company or LLP has no objection to your new name"
+],
+[
+"p",
+null,
+"You can read more guidance on naming your company if you’re not sure."
+],
+[
+"h",
+null,
+"‘Too like’ names"
+],
+[
+"p",
+null,
+"You may have to change your name if someone complains and Companies House agrees it’s ‘too like’ a name registered before yours."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"‘Easy Electrics For You Ltd’ is the same as ‘EZ Electrix 4U Ltd’."
+],
+[
+"p",
+null,
+"If Companies House think your name is too like another, they will contact you and tell you what to do."
+],
+[
+"h",
+null,
+"Other rules"
+],
+[
+"p",
+null,
+"Your LLP name cannot be offensive."
+],
+[
+"p",
+null,
+"Your name also cannot contain a ‘sensitive’ word or expression, or suggest a connection with government or local authorities, unless you get permission."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"To use ‘Accredited’ in your company’s name, you need permission from the Department for Business and Trade (DBT)."
+],
+[
+"p",
+null,
+"Check which words you need permission to use, and who from ."
+],
+[
+"h",
+null,
+"Business names"
+],
+[
+"p",
+null,
+"You can trade using a different name to your registered name. This is known as a ‘business name’."
+],
+[
+"p",
+null,
+"Business names must not:"
+],
+[
+"li",
+4,
+"include ‘limited’, ‘Ltd’, ‘limited liability partnership, ‘ LLP ’, ‘public limited company’ or ‘plc’"
+],
+[
+"li",
+4,
+"be the same as an existing trade mark"
+],
+[
+"li",
+4,
+"contain a ‘sensitive’ word or expression unless you get permission"
+],
+[
+"p",
+null,
+"You’ll need to register your name as a trade mark if you want to stop people from trading under your business name."
+],
+[
+"p",
+null,
+"You cannot use another company’s trade mark as your business name."
+],
+[
+"h",
+null,
+"Displaying your name"
+],
+[
+"p",
+null,
+"There are rules you must follow about displaying your company name ."
+],
+[
+"p",
+null,
+"You can trade under your own name, or you can choose another name for your business (known as a ‘business name’). You do not need to register your business name."
+],
+[
+"p",
+null,
+"You must include all the partners’ names and business name (if you have one) on official paperwork, for example invoices and letters."
+],
+[
+"h",
+null,
+"Registered office address and email address"
+],
+[
+"p",
+null,
+"You must provide an ‘appropriate’ registered office address and email address when you set up a LLP ."
+],
+[
+"p",
+null,
+"The address you register must be:"
+],
+[
+"li",
+5,
+"a physical address in the UK"
+],
+[
+"li",
+5,
+"in the same country your LLP is registered in, for example a LLP registered in Scotland must have a registered office address in Scotland"
+],
+[
+"p",
+null,
+"An address is an ‘appropriate address’ if, in the ordinary course of events:"
+],
+[
+"li",
+6,
+"a document addressed to the LLP , and delivered there by hand or by post, would be expected to come to the attention of a person acting on behalf of the LLP"
+],
+[
+"li",
+6,
+"the delivery of documents there is capable of being recorded by the obtaining of an acknowledgement of delivery"
+],
+[
+"p",
+null,
+"You cannot use a Royal Mail PO Box or equivalent service as your registered office address."
+],
+[
+"p",
+null,
+"You can use your home address but this will be publicly available on the Companies House register ."
+],
+[
+"h",
+null,
+"Register your limited liability partnership"
+],
+[
+"p",
+null,
+"You can register your LLP yourself, or you can use a formation agent to register your LLP for you."
+],
+[
+"p",
+null,
+"We’ll send you a certificate of incorporation when your LLP has been registered."
+],
+[
+"h",
+null,
+"Register digitally"
+],
+[
+"p",
+null,
+"You can use commercial software to register your LLP ."
+],
+[
+"p",
+null,
+"It’s usually quicker to register your LLP using software. You can also register your LLP the same day if you apply before 3pm."
+],
+[
+"p",
+null,
+"It costs £100 to register your LLP using software. The same day service costs £156."
+],
+[
+"h",
+null,
+"Register by post"
+],
+[
+"p",
+null,
+"Download and fill in the application to register a limited liability partnership ."
+],
+[
+"p",
+null,
+"It costs £124 to register your LLP on paper."
+],
+[
+"p",
+null,
+"It usually takes longer to process paper applications sent by post."
+],
+[
+"h",
+null,
+"Members’ responsibilities"
+],
+[
+"p",
+null,
+"You must have at least 2 ‘designated members’ at all times — they have more responsibilities (for example, keeping company accounts). You can have any number of ordinary members."
+],
+[
+"h",
+null,
+"Making the LLP agreement"
+],
+[
+"p",
+null,
+"You should make an LLP agreement with any other members as part of setting up your LLP . This sets out how the LLP will be run, including:"
+],
+[
+"li",
+7,
+"how profits are shared among members"
+],
+[
+"li",
+7,
+"who needs to agree decisions"
+],
+[
+"li",
+7,
+"members’ responsibilities"
+],
+[
+"li",
+7,
+"how members can join or leave the LLP"
+],
+[
+"p",
+null,
+"You can find a solicitor to help you prepare an agreement, or you can write your own."
+],
+[
+"h",
+null,
+"Responsibilities of all members"
+],
+[
+"p",
+null,
+"Members must carry out their duties and meet their legal responsibilities set out in the LLP agreement."
+],
+[
+"p",
+null,
+"Every member must register for Self Assessment with HM Revenue and Customs ( HMRC ) ."
+],
+[
+"h",
+null,
+"Responsibilities of designated members"
+],
+[
+"p",
+null,
+"Designated members have more responsibilities than ordinary members and must:"
+],
+[
+"li",
+8,
+"register the business for Self Assessment with HMRC — you must also register separately as an individual"
+],
+[
+"li",
+8,
+"register the partnership for VAT if you expect your business’s sales to be more than £90,000 a year"
+],
+[
+"li",
+8,
+"appoint an auditor if needed"
+],
+[
+"li",
+8,
+"keep accounting records"
+],
+[
+"li",
+8,
+"prepare, sign and send annual accounts to Companies House"
+],
+[
+"li",
+8,
+"send a confirmation statement (previously annual return) to Companies House"
+],
+[
+"p",
+null,
+"Designated members must also:"
+],
+[
+"li",
+9,
+"tell Companies House about any changes (for example, to the registered name or address, or members)"
+],
+[
+"li",
+9,
+"act for the LLP if it’s wound up and dissolved"
+],
+[
+"p",
+null,
+"Designated members can be prosecuted if they do not meet their legal obligations. The LLP can also be taken off the register."
+],
+[
+"h",
+null,
+"Changes you must report"
+],
+[
+"p",
+null,
+"You must tell Companies House about changes to the LLP ’s:"
+],
+[
+"li",
+10,
+"registered or alternative address"
+],
+[
+"li",
+10,
+"registered name"
+],
+[
+"li",
+10,
+"members’ details (for example, name or address)"
+],
+[
+"li",
+10,
+"people with significant control (PSCs), or tell Companies House why this information is not available"
+],
+[
+"p",
+null,
+"You can file most changes to your LLP information online ."
+],
+[
+"p",
+null,
+"You can also use this service to tell Companies House which records you’re moving to the alternative address."
+],
+[
+"p",
+null,
+"Check the list of Companies House forms for limited liability partnerships for forms you may be able to file on paper."
+],
+[
+"h",
+null,
+"Change your LLP ’s name"
+],
+[
+"p",
+null,
+"You must tell Companies House if you change your LLP ’s registered name. You can do this using commercial software or by post."
+],
+[
+"h",
+null,
+"Change the name by software"
+],
+[
+"p",
+null,
+"It costs £20 to change your LLP ’s name using software."
+],
+[
+"h",
+null,
+"Same day service"
+],
+[
+"p",
+null,
+"You can use the same day service to change your LLP ’s name (by software only). The same day service costs £85."
+],
+[
+"p",
+null,
+"You must apply before 3pm. If you apply after 3pm, your application will be processed the next working day."
+],
+[
+"h",
+null,
+"Change the name by post"
+],
+[
+"p",
+null,
+"Download and fill in a notice of change of name of an LLP ."
+],
+[
+"p",
+null,
+"It costs £30 to send a paper application."
+],
+[
+"h",
+null,
+"Use an agent"
+],
+[
+"p",
+null,
+"You can use a formation agent to register a name change for you. The cost depends on the agent."
+]
+],
+"sha": "e31d6f8d3b5f"
+}

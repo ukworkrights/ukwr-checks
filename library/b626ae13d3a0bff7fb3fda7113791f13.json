@@ -1,0 +1,200 @@
+{
+"url": "https://www.gov.uk/pay-class-1a-national-insurance/make-an-online-or-telephone-bank-transfer",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' Class 1A National Insurance",
+"blocks": [
+[
+"h",
+null,
+"Make an online or telephone bank transfer"
+],
+[
+"p",
+null,
+"You can make a bank transfer using Faster Payments, CHAPS or Bacs:"
+],
+[
+"li",
+1,
+"from your online bank account"
+],
+[
+"li",
+1,
+"by phoning your bank"
+],
+[
+"p",
+null,
+"Use the following bank details for HMRC :"
+],
+[
+"li",
+2,
+"sort code - 08 32 10"
+],
+[
+"li",
+2,
+"account number - 12001039"
+],
+[
+"li",
+2,
+"account name - HMRC Cumbernauld"
+],
+[
+"h",
+null,
+"Reference number"
+],
+[
+"p",
+null,
+"You’ll need to give a 17-character number as the payment reference. This starts with your 13-character Accounts Office reference number. Then add the tax year you want to pay for and the digits ‘13’ to make sure your payment is assigned correctly."
+],
+[
+"p",
+null,
+"Tax year"
+],
+[
+"p",
+null,
+"Add these digits to your reference number"
+],
+[
+"p",
+null,
+"2022 to 2023"
+],
+[
+"p",
+null,
+"2313"
+],
+[
+"p",
+null,
+"2023 to 2024"
+],
+[
+"p",
+null,
+"2413"
+],
+[
+"p",
+null,
+"2024 to 2025"
+],
+[
+"p",
+null,
+"2513"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your Accounts Office reference number is 123PA00012345."
+],
+[
+"p",
+null,
+"To make a payment in July 2024 for the previous 2023 to 2024 tax year, add the digits ‘2413’ to your reference number so that your reference is now 123PA000123452413."
+],
+[
+"p",
+null,
+"You can find your Accounts Office reference number on the letter HMRC sent you when you first registered as an employer."
+],
+[
+"p",
+null,
+"You must make a separate payment for Class 1A payments. You cannot add them to a standard PAYE payment."
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"How long it takes"
+],
+[
+"p",
+null,
+"Payments by Faster Payments (online or telephone banking) usually reach HMRC on the same or next day, including weekends and bank holidays."
+],
+[
+"p",
+null,
+"CHAPS payments usually reach HMRC the same working day if you pay within your bank’s processing times."
+],
+[
+"p",
+null,
+"Bacs payments usually take 3 working days."
+],
+[
+"p",
+null,
+"Check your bank’s transaction limits and processing times before making a payment."
+],
+[
+"h",
+null,
+"Overseas payments"
+],
+[
+"p",
+null,
+"Use these details to pay from an overseas account:"
+],
+[
+"li",
+3,
+"account number (IBAN) - GB62BARC20114770297690"
+],
+[
+"li",
+3,
+"Business Identifier Code ( BIC ) - BARCGB22"
+],
+[
+"li",
+3,
+"account name - HMRC Cumbernauld"
+],
+[
+"p",
+null,
+"HMRC ’s banking address is:"
+],
+[
+"p",
+null,
+"Barclays Bank PLC 1 Churchill Place London United Kingdom E14 5HP"
+],
+[
+"p",
+null,
+"You should make all overseas payments in sterling. Your bank may charge you if you use any other currency."
+]
+],
+"sha": "14731d29c50d"
+}

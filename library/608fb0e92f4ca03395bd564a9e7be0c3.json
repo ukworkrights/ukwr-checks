@@ -1,0 +1,25 @@
+{
+"url": "https://www.gov.uk/government/publications/application-for-a-vehicle-registration-certificate",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk form",
+"title": "Apply for a vehicle registration certificate (form V62)",
+"blocks": [
+[
+"p",
+null,
+"Use form V62 to apply for a vehicle registration certificate (V5C)."
+],
+[
+"p",
+null,
+"The V62 is a print only form and cannot be completed digitally. The completed form must be posted to DVLA (including a fee, if appropriate) and not sent electronically."
+],
+[
+"p",
+null,
+"You can get a duplicate vehicle log book (V5C) online if you do not need to change anything in the log book. You’ll be able to tax your vehicle at the same time if you need to. If you need to make any changes or you’re not yet registered as the vehicle’s keeper, you must make an application by post using form V62."
+]
+],
+"sha": "c1f032dd4cca"
+}

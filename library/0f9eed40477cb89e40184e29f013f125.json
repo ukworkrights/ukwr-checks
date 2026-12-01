@@ -1,0 +1,50 @@
+{
+"url": "https://www.gov.uk/payroll-annual-reporting/update-software",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Payroll: annual reporting and tasks",
+"blocks": [
+[
+"h",
+null,
+"Update payroll software"
+],
+[
+"p",
+null,
+"Follow your provider’s instructions to update your payroll software so it uses the latest rates and thresholds for:"
+],
+[
+"li",
+1,
+"Income Tax"
+],
+[
+"li",
+1,
+"National Insurance"
+],
+[
+"li",
+1,
+"student loan repayments"
+],
+[
+"h",
+null,
+"Basic PAYE Tools"
+],
+[
+"p",
+null,
+"You must download and install Basic PAYE Tools again if you’re using a version before 14.2.14330.88. The version number displays in the bottom-left corner of the tool."
+],
+[
+"p",
+null,
+"Versions 14.2.14330.88 and later of Basic PAYE Tools check for updates automatically, for example when the tax year changes or new rules come in."
+]
+],
+"sha": "61144a2a4f9b"
+}

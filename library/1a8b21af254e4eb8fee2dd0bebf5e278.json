@@ -1,0 +1,70 @@
+{
+"url": "https://www.gov.uk/find-energy-certificate",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk transaction",
+"title": "Find an energy certificate",
+"blocks": [
+[
+"p",
+null,
+"Find an energy certificate for a property in England, Wales or Northern Ireland. This includes homes, business properties and public buildings."
+],
+[
+"p",
+null,
+"This service is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"There’s a different service to find an energy certificate for properties in Scotland ."
+],
+[
+"p",
+null,
+"You can use this service to find an existing:"
+],
+[
+"li",
+1,
+"energy performance certificate (EPC)"
+],
+[
+"li",
+1,
+"display energy certificate (DEC) for a public building"
+],
+[
+"li",
+1,
+"air conditioning inspection certificate and report"
+],
+[
+"p",
+null,
+"If your property does not have an energy certificate or it has expired, you can get a new energy certificate ."
+],
+[
+"p",
+null,
+"You can search for a certificate by postcode, street name and town, or certificate number."
+],
+[
+"h",
+null,
+"Get help finding an energy certificate"
+],
+[
+"p",
+null,
+"If you need help finding an energy certificate or report, contact the Ministry of Housing, Communities and Local Government ( MHCLG )."
+],
+[
+"p",
+null,
+"mhclg.digital-services@communities.gov.uk Telephone: 020 3829 0748 Monday to Friday, 9am to 5pm Find out more about call charges"
+]
+],
+"sha": "13d07af7ed9a"
+}

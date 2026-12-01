@@ -1,0 +1,105 @@
+{
+"url": "https://www.gov.uk/hmrc-internal-manuals/compliance-handbook/ch53100",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk hmrc_manual_section",
+"title": "Assessing Time Limits: Extended time limits: Overview",
+"blocks": [
+[
+"p",
+null,
+"During a compliance check, you may establish that"
+],
+[
+"li",
+1,
+"all taxes have not been assessed or accounted for, or"
+],
+[
+"li",
+1,
+"sums have been over-repaid or wrongly deducted."
+],
+[
+"p",
+null,
+"You will need to decide what action you can take to recover this tax. That action may be an assessment, see CH51250 , which must follow the assessing time limits outlined at CH51300 ."
+],
+[
+"p",
+null,
+"In certain circumstances the time limits for assessing are extended beyond the normal time limit of 4 years from the end of the relevant tax period."
+],
+[
+"p",
+null,
+"Relevant tax period is explained at CH51700 ."
+],
+[
+"p",
+null,
+"The extended time limits are"
+],
+[
+"li",
+2,
+"6 years (careless) from the end of the relevant tax period, or"
+],
+[
+"li",
+2,
+"12 years (offshore) from the end of the relevant tax period, or"
+],
+[
+"li",
+2,
+"20 years (deliberate) from the end of the relevant tax period."
+],
+[
+"p",
+null,
+"Whether you can use the 6 year or 20 year time limit depends on"
+],
+[
+"li",
+3,
+"the type of tax"
+],
+[
+"li",
+3,
+"whether the person’s behaviour, or that of a person acting on their behalf, has led to the loss of tax, or"
+],
+[
+"li",
+3,
+"whether the person has failed to comply with certain obligations."
+],
+[
+"p",
+null,
+"The 6-year time limit only applies for income tax, capital gains tax, corporation tax, stamp duty land tax, inheritance tax, stamp duty reserve tax and petroleum revenue tax."
+],
+[
+"p",
+null,
+"The 12-year time limit only applies for income tax, capital gains tax and inheritance tax involving offshore matters or offshore transfers."
+],
+[
+"p",
+null,
+"You can find more information about the 6 year time limit in CH53300 , the 12 year time limit in CH53510 , and the 20 year time limit in CH53600 ."
+],
+[
+"p",
+null,
+"There are other time limits for indirect taxes and assessing penalties, see CH53150 ."
+],
+[
+"h",
+null,
+"FA08/SCH39 FA09/SCH51 FA19/S80 and 81 [TMA70/S36A and IHTA84/S240B]"
+]
+],
+"sha": "b43637ab3abe"
+}

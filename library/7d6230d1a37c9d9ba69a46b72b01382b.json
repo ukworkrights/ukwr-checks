@@ -1,0 +1,120 @@
+{
+"url": "https://www.gov.uk/find-utr-number",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Find your UTR number",
+"blocks": [
+[
+"p",
+null,
+"A Unique Taxpayer Reference ( UTR ) is a 10-digit number that HMRC uses to identify you or your business for tax purposes. It is sometimes called a ‘tax reference’."
+],
+[
+"p",
+null,
+"You get a UTR when you:"
+],
+[
+"li",
+1,
+"register for Self Assessment"
+],
+[
+"li",
+1,
+"set up a limited company"
+],
+[
+"p",
+null,
+"You’ll usually get your UTR by post around 15 days after you register. It takes longer if you live overseas."
+],
+[
+"p",
+null,
+"You can check when you can expect a reply from HMRC after you’ve registered."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"h",
+null,
+"Where to find your UTR"
+],
+[
+"p",
+null,
+"How you find your UTR depends on your circumstances."
+],
+[
+"h",
+null,
+"If you’re an individual or sole trader"
+],
+[
+"p",
+null,
+"You can find your individual UTR number:"
+],
+[
+"li",
+2,
+"in your Personal Tax Account"
+],
+[
+"li",
+2,
+"in the HMRC app"
+],
+[
+"li",
+2,
+"on previous tax returns and other documents from HMRC (for example, notices to file a return or payment reminders)"
+],
+[
+"p",
+null,
+"If you cannot find your UTR on any documents or online, contact HMRC ."
+],
+[
+"h",
+null,
+"If you’re acting on behalf of an organisation (for example, a company, partnership or trust)"
+],
+[
+"p",
+null,
+"You can find the organisation’s UTR number on previous tax returns and other documents from HMRC (for example, notices to file a return or payment reminders)."
+],
+[
+"p",
+null,
+"If you cannot find the organisation’s UTR on any documents or online, contact HMRC ."
+],
+[
+"h",
+null,
+"If you have a limited company"
+],
+[
+"p",
+null,
+"You can request your Corporation Tax UTR online . HMRC will send it to the business address that’s registered with Companies House."
+],
+[
+"h",
+null,
+"Get support to grow your business"
+],
+[
+"p",
+null,
+"Find local advice and free support for your business on business.gov.uk ."
+]
+],
+"sha": "8cda65360803"
+}

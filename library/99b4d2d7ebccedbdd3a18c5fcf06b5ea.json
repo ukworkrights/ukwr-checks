@@ -1,0 +1,125 @@
+{
+"url": "https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim13886",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk hmrc_manual_section",
+"title": "PENP formula: how to calculate ‘P’",
+"blocks": [
+[
+"p",
+null,
+"EIM13874 explains that, with effect from 6 April 2018, the post-employment notice pay element of all ‘relevant termination awards’ is chargeable to income tax as general earnings. Post-employment notice pay is calculated using the PENP formula (see EIM13880 )."
+],
+[
+"p",
+null,
+"In the PENP formula, ‘P’ is the number of calendar days in the employee’s last pay period ending before the ‘trigger date’ (see Example 1 at EIM13888)."
+],
+[
+"p",
+null,
+"A pay period reflects the period that the payment represents."
+],
+[
+"p",
+null,
+"For example, say an employee is paid on the 15th of each month and the payment they receive on 15 March represents the period from 1 March to 31 March. The pay period is 1 March to 31 March (not, for example, 16 February to 15 March)."
+],
+[
+"p",
+null,
+"EIM13898 provides the definition of ‘trigger date’."
+],
+[
+"p",
+null,
+"If there is no pay period which ends before the last day of the employment, or the day notice is given then ‘P’ is the period starting on the first day of the employment and ending with the ‘trigger date’ (see example 2 at EIM13888)."
+],
+[
+"h",
+null,
+"Simplified calculation by months"
+],
+[
+"p",
+null,
+"If all of the following conditions are met:"
+],
+[
+"li",
+1,
+"the last pay period of the employee to end before the trigger date (‘P’) is a month"
+],
+[
+"li",
+1,
+"the employee’s contract provides a ‘minimum notice’ period, which is expressed in whole months"
+],
+[
+"li",
+1,
+"the post-employment notice period (‘D’) is equal to the ‘minimum notice’ period, or is otherwise a whole number of months (see EIM13890 to calculate ‘D’)"
+],
+[
+"li",
+1,
+"(from 6 April 2021) the employee’s salary is paid by 12 equal monthly instalments"
+],
+[
+"p",
+null,
+"then take ‘P’ to be 1 and calculate ‘D’ in months rather than days (see example 3 at EIM13888 )."
+],
+[
+"p",
+null,
+"EIM13898 provides the definition of ‘minimum notice’."
+],
+[
+"h",
+null,
+"From 6 April 2021 - alternative calculation for other employees paid by equal monthly instalments"
+],
+[
+"p",
+null,
+"These changes are part of Finance Bill 2021. They will have effect from 6 April 2021 and should be followed from that date."
+],
+[
+"p",
+null,
+"An alternative calculation applies where all of the following conditions are met:"
+],
+[
+"li",
+2,
+"the last pay period of the employee to end before the trigger date (‘P’) is a month"
+],
+[
+"li",
+2,
+"the employee’s salary is paid by 12 equal monthly instalments"
+],
+[
+"li",
+2,
+"the post-employment notice period (‘D’) is not a whole number of months (in which case the simplified calculation by months should be used instead)"
+],
+[
+"p",
+null,
+"From 6 April 2021, s402D(6) requires the employer to substitute 30.42 (being 365 ÷ 12) as the value of P in the PENP calculation where these conditions are met (see example 4 at EIM13888 )."
+],
+[
+"p",
+null,
+"Between 16 October 2019 and 5 April 2021, HMRC allowed employers to use this calculation as a concession if doing so was to the employee’s advantage. From 6 April 2021, the calculation must be used if the conditions are met."
+],
+[
+"p",
+null,
+"This calculation addresses unintended outcomes that could arise where a worker’s contract creates payment periods in months, but they have a notice period in weeks or days. It ensures that PENP for employees who are paid by equal monthly instalments does not vary based on the length of the month prior to the trigger date."
+]
+],
+"sha": "bbd4d72508e4"
+}

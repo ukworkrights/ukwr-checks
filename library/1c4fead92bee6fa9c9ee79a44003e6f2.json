@@ -1,0 +1,40 @@
+{
+"url": "https://www.gov.uk/paye-forms-p45-p60-p11d/p11d",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Your P45, P60 and P11D form",
+"blocks": [
+[
+"h",
+null,
+"P11D"
+],
+[
+"p",
+null,
+"Your employer might submit a P11D to tell HM Revenue and Customs ( HMRC ) if you get ‘benefits in kind’ (for example a company car or interest-free loan)."
+],
+[
+"p",
+null,
+"Your employer may take the tax you owe on your benefits out of your pay. In that case, they will not need to submit a P11D. Your employer will write to you to explain how this works."
+],
+[
+"h",
+null,
+"If you need your P11D details"
+],
+[
+"p",
+null,
+"You can ask your employer for a record of what they reported in the P11D, including how much each benefit is worth."
+],
+[
+"p",
+null,
+"If they cannot give you one, you can contact HMRC ."
+]
+],
+"sha": "50b01c2700e9"
+}

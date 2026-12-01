@@ -1,0 +1,660 @@
+{
+"url": "https://www.gov.uk/guidance/penalty-points-and-penalties-if-you-submit-your-vat-return-late",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Penalty points and penalties if you submit your VAT Return late",
+"blocks": [
+[
+"p",
+null,
+"For VAT accounting periods starting on or after 1 January 2023, late submission penalties apply if you submit your VAT Return late. This includes nil or repayment returns ."
+],
+[
+"p",
+null,
+"The VAT default surcharge is being replaced by new penalties for returns that are submitted late and VAT which is paid late. The way interest is charged is also changing."
+],
+[
+"p",
+null,
+"For VAT accounting periods starting on or before 31 December 2022, read guidance about the VAT default surcharge ."
+],
+[
+"h",
+null,
+"How late submission penalties work"
+],
+[
+"p",
+null,
+"You must send a VAT Return by the deadline for your accounting period. Your accounting period is the period for which you need to send a return to HMRC, for example, quarterly."
+],
+[
+"p",
+null,
+"Late submission penalties work on a points-based system."
+],
+[
+"p",
+null,
+"For each return you submit late, you’ll receive a penalty point until you reach the penalty point threshold."
+],
+[
+"p",
+null,
+"When you reach the threshold, you’ll receive a £200 penalty. You’ll also receive a further £200 penalty for each subsequent late submission while you’re at the threshold."
+],
+[
+"p",
+null,
+"Find out how to remove penalty points"
+],
+[
+"h",
+null,
+"The penalty point threshold for your accounting period"
+],
+[
+"p",
+null,
+"The penalty point threshold is set by your accounting period. The threshold is the maximum points you can receive."
+],
+[
+"p",
+null,
+"Accounting period"
+],
+[
+"p",
+null,
+"Penalty points threshold"
+],
+[
+"p",
+null,
+"Annually"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"h",
+null,
+"Penalty example for a business making quarterly returns"
+],
+[
+"p",
+null,
+"A company submits their VAT Return quarterly. This means their penalty point threshold is 4."
+],
+[
+"p",
+null,
+"They already have 3 penalty points because they submitted 3 previous returns late."
+],
+[
+"p",
+null,
+"They submit their next return late and get a fourth penalty point. Because they’ve reached the penalty point threshold, they receive a £200 penalty."
+],
+[
+"p",
+null,
+"The company submits their next return on time. They stay at threshold of 4 penalty points but do not get a £200 penalty."
+],
+[
+"p",
+null,
+"The company submits their next return late. As they’re still at the penalty point threshold of 4 points, they receive another £200 penalty."
+],
+[
+"p",
+null,
+"Watch a video overview of VAT late submission and late payment penalties and interest changes ."
+],
+[
+"h",
+null,
+"If you use a non-standard accounting period"
+],
+[
+"p",
+null,
+"If you have agreement from HMRC to use non-standard accounting periods, different rules apply."
+],
+[
+"p",
+null,
+"Accounting period"
+],
+[
+"p",
+null,
+"Penalty points threshold"
+],
+[
+"p",
+null,
+"Rules that apply"
+],
+[
+"p",
+null,
+"Over 20 weeks"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"Over 8 weeks and no more than 20 weeks"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"8 weeks or less"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"h",
+null,
+"How changes to your business affect penalty points"
+],
+[
+"h",
+null,
+"Changing your accounting period"
+],
+[
+"p",
+null,
+"If you’ve agreed with HMRC to change how often you submit returns, we will adjust your threshold and penalty points."
+],
+[
+"p",
+null,
+"This is how we will adjust your penalty points threshold:"
+],
+[
+"p",
+null,
+"Previous accounting period"
+],
+[
+"p",
+null,
+"Previous penalty point threshold"
+],
+[
+"p",
+null,
+"New accounting period"
+],
+[
+"p",
+null,
+"New penalty point threshold"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"If you have existing penalty points, this is how we will adjust your penalty points:"
+],
+[
+"p",
+null,
+"Previous accounting period"
+],
+[
+"p",
+null,
+"New accounting period"
+],
+[
+"p",
+null,
+"Penalty points adjustment"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"+ 2 points"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"+ 3 points"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"- 2 points"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"+ 1 point"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"- 3 points"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"-1 point"
+],
+[
+"p",
+null,
+"When you change your accounting period:"
+],
+[
+"li",
+1,
+"we’ll set your penalty points to zero if the adjustment gives you a minus figure"
+],
+[
+"li",
+1,
+"we will not make an adjustment if you have zero points"
+],
+[
+"p",
+null,
+"You cannot appeal adjustments to your penalty points."
+],
+[
+"p",
+null,
+"When you change from a non-standard accounting period to the equivalent standard period, your points will not change."
+],
+[
+"p",
+null,
+"Non-standard accounting period"
+],
+[
+"p",
+null,
+"Equivalent standard accounting period"
+],
+[
+"p",
+null,
+"Over 20 weeks"
+],
+[
+"p",
+null,
+"Annual"
+],
+[
+"p",
+null,
+"Over 8 weeks and no more than 20 weeks"
+],
+[
+"p",
+null,
+"Quarterly"
+],
+[
+"p",
+null,
+"8 weeks or less"
+],
+[
+"p",
+null,
+"Monthly"
+],
+[
+"h",
+null,
+"Taking over a business"
+],
+[
+"p",
+null,
+"If you take over a VAT-registered business as a ‘going concern’ any penalty points built-up by the business will not be transferred to your VAT registration number. This will be the case even if the VAT registration number is transferred from the previous owner to yourself."
+],
+[
+"p",
+null,
+"Find out more about what ‘going concern’ for VAT means in paragraphs 1.3 and 1.4 of VAT Notice 700/9 ."
+],
+[
+"h",
+null,
+"VAT groups and penalty points"
+],
+[
+"p",
+null,
+"If the representative member of a VAT group changes, any penalty points they’ve built-up are transferred to the new representative member."
+],
+[
+"p",
+null,
+"The VAT groups’ penalty points total does not change if a person:"
+],
+[
+"li",
+2,
+"joins the group, even if the joining member had penalty points"
+],
+[
+"li",
+2,
+"leaves the group (the leaving member does not take points with them)"
+],
+[
+"h",
+null,
+"VAT Returns not affected"
+],
+[
+"p",
+null,
+"The late submission penalty rules do not apply to your:"
+],
+[
+"li",
+3,
+"first VAT return if you’re newly VAT registered"
+],
+[
+"li",
+3,
+"final VAT return after you cancel your VAT registration"
+],
+[
+"li",
+3,
+"one-off returns that cover a period other than a month, quarter or year"
+],
+[
+"p",
+null,
+"For example, you might make a one-off return covering a four-month period because you changed from submitting quarterly to annually."
+],
+[
+"h",
+null,
+"Appeal a point or a financial penalty"
+],
+[
+"p",
+null,
+"If you receive a late submission penalty point or a £200 penalty, HMRC will tell you in a penalty decision letter. The letter will offer you a review with HMRC."
+],
+[
+"p",
+null,
+"Find out how and when you can appeal against a penalty ."
+],
+[
+"p",
+null,
+"You can choose a review or appeal to the tax tribunal ."
+],
+[
+"p",
+null,
+"Your penalty may be cancelled or amended if you have a reasonable excuse ."
+],
+[
+"h",
+null,
+"Check and appeal penalties online"
+],
+[
+"p",
+null,
+"You can check details of penalties in your VAT online account and ask for a review through your online account."
+],
+[
+"p",
+null,
+"If you cannot use your online account you can write to this address to ask for a review. You do not need to include a street name, city name or PO box:"
+],
+[
+"p",
+null,
+"Solicitor’s Office and Legal Services HMRC BX9 1ZT"
+]
+],
+"sha": "6123c2ecb88d"
+}

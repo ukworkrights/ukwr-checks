@@ -1,0 +1,3070 @@
+{
+"url": "https://www.gov.uk/government/publications/parental-responsibility-birth-parents-adoption-and-surrogacy-caseworker-guidance/parental-responsibility-birth-parents-adoption-and-surrogacy-accessible-version",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk html_publication",
+"title": "Parental responsibility: birth parents, adoption and surrogacy (accessible version)",
+"blocks": [
+[
+"p",
+null,
+"Version 9.0"
+],
+[
+"p",
+null,
+"This guidance tells His Majesty’s Passport Office staff how to establish parental responsibility for birth and adoptive parents and parents whose child is born through surrogacy"
+],
+[
+"h",
+null,
+"About Parental responsibility: birth parents, adoption and surrogacy"
+],
+[
+"p",
+null,
+"This guidance tells HM Passport Office staff:"
+],
+[
+"li",
+1,
+"how birth and adoptive parents get parental responsibility"
+],
+[
+"li",
+1,
+"how to confirm a birth or adoptive parent has parental responsibility"
+],
+[
+"li",
+1,
+"to use the surrogacy guidance to establish who has parental responsibility for a child born through surrogacy"
+],
+[
+"h",
+null,
+"Contacts"
+],
+[
+"p",
+null,
+"If you have any questions about the guidance and your line manager or senior caseworker cannot help you or you think that the guidance has factual errors then email HM Passport Office’s Guidance team."
+],
+[
+"p",
+null,
+"If you notice any formatting errors in this guidance (broken links, spelling mistakes and so on) or have any comments about the layout or navigability of the guidance then you can email HM Passport Office’s Guidance team."
+],
+[
+"h",
+null,
+"Publication"
+],
+[
+"p",
+null,
+"Below is information on when this version of the guidance was published:"
+],
+[
+"li",
+2,
+"version 9.0"
+],
+[
+"li",
+2,
+"published for Home Office staff on 2 February 2026"
+],
+[
+"h",
+null,
+"Changes from last version of this guidance"
+],
+[
+"p",
+null,
+"This guidance has been restructured and reworded to improve understanding of how to confirm parental consent for first time, renewal and replacement child applications, in the sections:"
+],
+[
+"li",
+3,
+"Parental responsibility: birth mother"
+],
+[
+"li",
+3,
+"Parental responsibility: father"
+],
+[
+"li",
+3,
+"Checking parents’ details: birth parents"
+],
+[
+"li",
+4,
+"What you must consider when checking birth parents’ details"
+],
+[
+"li",
+4,
+"Checking parents’ details: application details do not match documents"
+],
+[
+"li",
+3,
+"PR birth parent: confirming mother (parent 1) has PR"
+],
+[
+"li",
+5,
+"Confirming mother (parent 1) has PR: first time applications"
+],
+[
+"li",
+5,
+"Confirming mother (parent 1) has PR: renewal and replacement applications"
+],
+[
+"li",
+5,
+"When to ask for more information to confirm mother (parent 1) has PR"
+],
+[
+"li",
+3,
+"PR birth parent: confirming father or parent 2 has PR"
+],
+[
+"li",
+6,
+"Confirming father or parent 2 has PR: first time applications"
+],
+[
+"li",
+6,
+"Confirming father or parent 2 has PR: renewal and replacement applications"
+],
+[
+"li",
+6,
+"When to ask for more information to confirm father or parent 2 has PR"
+],
+[
+"li",
+3,
+"Parental responsibility: when a child is habitually resident overseas"
+],
+[
+"li",
+3,
+"When you cannot confirm PR from the information given"
+],
+[
+"li",
+3,
+"How to confirm PR: adoptive parents"
+],
+[
+"li",
+7,
+"Checking adoptive parents’ details: all applications"
+],
+[
+"li",
+7,
+"What you must consider when checking adoptive parents’ details"
+],
+[
+"li",
+7,
+"Checking adoptive parents’ details: application does not match documentation"
+],
+[
+"li",
+3,
+"PR by adoption: first time application"
+],
+[
+"li",
+3,
+"PR by adoption: renewal and replacement applications"
+],
+[
+"li",
+8,
+"When to ask for more information to confirm adoptive parent has PR"
+],
+[
+"h",
+null,
+"Parental responsibility: birth parents"
+],
+[
+"p",
+null,
+"This section tells HM Passport Office staff how birth parents of children born in the UK, Channel Islands and Isle of Man get parental responsibility"
+],
+[
+"p",
+null,
+"You must not assume the people named as a mother or father or parent 1 or 2 on a birth register in the UK, Channel Islands and Isle of Man have parental responsibility (PR) for their child. For example, a father may not have PR if their child was born at a time when unmarried fathers did not get PR or the parents’ PR may have been removed by a court order."
+],
+[
+"p",
+null,
+"In the UK, Channel Islands and Isle of Man, both parents named on the application and the child’s full birth certificate (if we have it as part of the application) will have PR, if they:"
+],
+[
+"li",
+9,
+"were married or in a civil partnership with each other at the time of:"
+],
+[
+"li",
+10,
+"the child’s birth"
+],
+[
+"li",
+10,
+"conception or later (Scotland only)"
+],
+[
+"li",
+9,
+"were married after the child’s birth:"
+],
+[
+"li",
+11,
+"in England and Wales and the birth was re-registered"
+],
+[
+"li",
+11,
+"in Northern Ireland and the father was living there at the time of his marriage"
+],
+[
+"li",
+9,
+"are not married but the father has a court order or PR agreement that gives him parental responsibility"
+],
+[
+"li",
+9,
+"are not married but both parents (jointly) registered the birth on or after:"
+],
+[
+"li",
+12,
+"15 April 2002 (in Northern Ireland)"
+],
+[
+"li",
+12,
+"1 December 2003 (in England and Wales)"
+],
+[
+"li",
+12,
+"4 May 2006 (in Scotland)"
+],
+[
+"li",
+12,
+"4 January 2010 (in Guernsey and Alderney)"
+],
+[
+"li",
+12,
+"1 November 2013 (in the Isle of Man)"
+],
+[
+"li",
+12,
+"2 December 2016 (in Jersey)"
+],
+[
+"p",
+null,
+"Also see, How a UK re-registered or corrected birth record affects PR"
+],
+[
+"h",
+null,
+"Rules for birth registration in the UK"
+],
+[
+"p",
+null,
+"A registrar will only register a birth in the UK if the information they receive fits the criteria of the:"
+],
+[
+"li",
+13,
+"Births and Deaths Registration Act 1953"
+],
+[
+"li",
+13,
+"Registration of Births, Deaths and Marriages (Scotland) Act 1965"
+],
+[
+"li",
+13,
+"Births and Deaths Registration (Northern Ireland) Order 1976"
+],
+[
+"p",
+null,
+"For example:"
+],
+[
+"li",
+14,
+"a child’s birth parents must be married (or in a civil partnership) if they want to register a birth without the other parent’s involvement"
+],
+[
+"li",
+14,
+"a registrar will only add an unmarried birth father’s (or parent 2) details to the birth record if they:"
+],
+[
+"li",
+15,
+"were present at the birth registration; or,"
+],
+[
+"li",
+15,
+"provided the registrar with a declaration of parentage or court order naming them as the child’s father or parent 2"
+],
+[
+"p",
+null,
+"If someone gives incorrect information to register a birth, the registrar can, in certain circumstances, re-register a birth with the correct information or restrict a birth record until the issue is resolved."
+],
+[
+"h",
+null,
+"How a UK re-registered or corrected birth record affects PR"
+],
+[
+"p",
+null,
+"If a birth is re-registered or corrected, the parents named on the original birth certificate will still have PR (if they already held it). Only a court can remove PR from a person once they have it."
+],
+[
+"p",
+null,
+"When a birth is re-registered the parents named on the new certificate may not have PR. You must check where the child was born to confirm if the parents get PR:"
+],
+[
+"li",
+16,
+"Northern Ireland"
+],
+[
+"li",
+16,
+"England and Wales"
+],
+[
+"li",
+16,
+"Scotland"
+],
+[
+"p",
+null,
+"If the birth has been re-registered, you must check:"
+],
+[
+"li",
+17,
+"who were named as parents on the original full birth certificate (by asking the customer to send it to us) and consider the original father’s rights, if:"
+],
+[
+"li",
+18,
+"the change affects the child’s claim to British nationality"
+],
+[
+"li",
+18,
+"the child has a change of name or gender (see Authorisation and consent)"
+],
+[
+"li",
+17,
+"the person consenting to the application is named on the re-registered birth certificate"
+],
+[
+"p",
+null,
+"If the birth has been re-registered and you need additional consent from a parent who has been removed from the original record you must ask the customer for the original certificate (or a copy of it from the registrar’s office) and that person’s consent. You must check their consent is genuine when you receive it. Before you ask for additional consent you must consider if asking for it will place the customer or child at risk of harm (see Safeguarding: consent issues)"
+],
+[
+"p",
+null,
+"If the customer gets a copy of the original birth registration it will show that it has been re-registered. For example, the certificate will show:"
+],
+[
+"p",
+null,
+"Re-registered under section 10A of the Births and Deaths Registration Act 1953 on..."
+],
+[
+"p",
+null,
+"However, birth fathers may not get PR, through the registration alone, if the birth certificate (issued in England or Wales) shows the birth was registered or re-registered:"
+],
+[
+"p",
+null,
+"pursuant to Sections 14A of the Births and Deaths Registration Act 1953 on the authority of the Registrar General (shown on section 11 and 12 of the certificate)"
+],
+[
+"h",
+null,
+"Removing parental responsibility from parents"
+],
+[
+"p",
+null,
+"Parental responsibility (PR), once granted, cannot be removed without a court order. A parent cannot relinquish (give up) their parental responsibility by re-registering a birth."
+],
+[
+"p",
+null,
+"You must ask for the court order if a parent had PR but the other parent now states they have sole parental responsibility. Divorce, separation or lack of contact does not remove PR from a parent who already holds it."
+],
+[
+"p",
+null,
+"If a birth certificate (issued in England and Wales) has been re-registered under section 14A to remove a parent’s PR, this will be shown in a marginal note on the birth certificate. If there is no marginal note the parent will retain PR even if they are no longer named on the certificate."
+],
+[
+"h",
+null,
+"Parental responsibility: birth mother"
+],
+[
+"p",
+null,
+"In the UK, Channel Islands and Isle of Man, the birth mother will always have parental responsibility unless it was removed by a court order, for example, if she is a surrogate mother or the child was placed for adoption. See How to confirm parental responsibility."
+],
+[
+"p",
+null,
+"The person will have PR if they are named:"
+],
+[
+"li",
+19,
+"on a child’s full birth certificate as the birth mother (parent 1); or,"
+],
+[
+"li",
+19,
+"as the birth mother in other documentation (see Birth not registered)"
+],
+[
+"h",
+null,
+"Parental responsibility: father"
+],
+[
+"p",
+null,
+"Most birth fathers of children born in the UK have parental responsibility (PR), and we will accept they have PR if they are named on a UK full birth certificate. In most cases we can accept a father named on the UK birth certificate has PR because he must:"
+],
+[
+"li",
+20,
+"be married to the mother; or,"
+],
+[
+"li",
+20,
+"be at the registration appointment with the mother or have completed a declaration confirming he is the father; or,"
+],
+[
+"li",
+20,
+"a court order has been issued confirming he is the father"
+],
+[
+"p",
+null,
+"However, there are times when a father may not have parental responsibility, for example, if:"
+],
+[
+"li",
+21,
+"the child was born at a time when unmarried fathers did not get PR"
+],
+[
+"li",
+21,
+"the child was born through a surrogacy agreement"
+],
+[
+"li",
+21,
+"a court order has removed PR"
+],
+[
+"li",
+21,
+"the birth certificate (issued in England and Wales) shows the birth was registered or re-registered:"
+],
+[
+"p",
+null,
+"pursuant to Sections 14A of the Births and Deaths Registration Act 1953 on the authority of the Registrar General’ (shown on section 11 and 12 of the certificate)"
+],
+[
+"p",
+null,
+"See, PR for birth parents: England and Wales"
+],
+[
+"p",
+null,
+"If the mother is in a marriage or civil partnership to a member of the opposite-sex, at the time of her child’s birth, her husband or male civil partner is regarded as the father for nationality purposes. However, he will only have PR if the relevant rules in the country of birth apply or he has a court order."
+],
+[
+"h",
+null,
+"PR for birth parents: England and Wales"
+],
+[
+"p",
+null,
+"Birth parents who were married to each other (or in a civil partnership) at the time of the child’s birth will both get parental responsibility (PR) for their child. There is no need for the birth father to be named on the birth certificate if he is married to the mother at the time of the birth. The father must provide the parents’ marriage or civil partnership certificate for passport purposes if he is married to the mother but he is not named on the birth certificate."
+],
+[
+"p",
+null,
+"It is a legal requirement for birth parents who marry after the birth to re-register their child’s birth. A birth father who did not have PR prior to his marriage to the mother will only get PR after his marriage, if the child’s birth is re-registered. You must ask for the re-registered birth certificate in this circumstance as the marriage or civil partnership itself does not give the father PR."
+],
+[
+"p",
+null,
+"The Adoption and Children Act 2002 came into force on 1 December 2003 in England and Wales. It allows mothers and unmarried fathers in England and Wales to get PR if the registrar records their details in the birth register entry either at the time of the registration or later (re-registration)."
+],
+[
+"p",
+null,
+"The registrar will add the information if both parents are present at the registration or one parent provides a statutory declaration of acknowledgement of paternity from the other parent."
+],
+[
+"p",
+null,
+"Fathers may not get PR, through the registration alone, if the birth certificate (issued in England or Wales) shows the birth was registered or re-registered:"
+],
+[
+"p",
+null,
+"pursuant to Sections 14A of the Births and Deaths Registration Act 1953 on the authority of the Registrar General’ (shown on section 11 and 12 of the certificate)"
+],
+[
+"p",
+null,
+"The courts must have been involved if the birth has been registered or re-registered under Sections 14A. If the birth certificate refers to section 14A (in section 11 and 12 on the certificate), you must ask the person consenting to the application to send in the court order so we can check they have PR."
+],
+[
+"p",
+null,
+"Legislation under Section 14A only covers birth registration in England and Wales. It is not retrospective and only affects birth registration in England and Wales on or after 1 December 2003. Before the 1 December 2003 unmarried fathers did not automatically get PR for their child."
+],
+[
+"h",
+null,
+"PR for birth parents: Scotland"
+],
+[
+"p",
+null,
+"In Scotland, a child’s father gets parental responsibility (PR) if:"
+],
+[
+"li",
+22,
+"he is not married to the child’s mother, but the child was born on or after 4 May 2006 and he was named on the birth certificate; or,"
+],
+[
+"li",
+22,
+"the parents were married to each other when the child was conceived or at any time afterward (regardless of whether he was named on the birth certificate), for example, this means if the father was married to the mother at the time of conception, but not at the actual time of birth, he would still have parental responsibility."
+],
+[
+"p",
+null,
+"You must request the child’s birth certificate, contemporaneous evidence (if the father was not named on the certificate) and the parents’ marriage certificate, if you need to confirm the father has PR through his marriage."
+],
+[
+"h",
+null,
+"PR for unmarried fathers in Scotland"
+],
+[
+"p",
+null,
+"The Family Law (Scotland) Act 2006 came into force on 4 May 2006 and allows an unmarried father to get PR for his child registered in Scotland, if his details are on the birth certificate."
+],
+[
+"p",
+null,
+"An unmarried father who does not already have PR can get it by:"
+],
+[
+"li",
+23,
+"marrying the child’s mother; or,"
+],
+[
+"li",
+23,
+"registering a parental responsibilities and parental rights agreement (made between him and the mother) in the Books of Council and Session in Edinburgh; or,"
+],
+[
+"li",
+23,
+"a court order"
+],
+[
+"p",
+null,
+"An unmarried father whose child was born before 4 May 2006 will not have PR unless he has a court order or a parental responsibilities and parental rights agreement."
+],
+[
+"p",
+null,
+"A birth in Scotland can be re-registered under Section 20 of the Registration of Births, Deaths and Marriages (Scotland) Act 1965 , and the parents named on the original birth certificate would not lose PR and the parent added to the re-registered birth certificate will have PR."
+],
+[
+"p",
+null,
+"A birth in Scotland can only be re-registered if the parents who hold parental responsibility agree to it, if neither parent holds parental responsibility a person who has parental responsibility can apply to re-register a birth."
+],
+[
+"h",
+null,
+"PR for birth parents: Northern Ireland"
+],
+[
+"p",
+null,
+"Where parents are married at the time of the birth, the father will automatically get parental responsibility (PR), whether he is named on the birth certificate or not. A parents marriage certificate valid at the time of the birth will confirm the father’s PR if he is not named on the birth certificate."
+],
+[
+"p",
+null,
+"Unmarried fathers did not automatically get PR until 15 April 2002. The Family Law Act (Northern Ireland) 2001 came into force on that date, it defines how an unmarried father in Northern Ireland can get PR for his child. Unmarried fathers of children born on or after 15 April 2002 will have PR if they are named on their child’s full birth certificate (see: Rules for birth registration). Where an unmarried father gains PR because of the birth registration, he will not lose it even if it is established that he is not the father and his details are removed from the birth certificate."
+],
+[
+"p",
+null,
+"Unmarried fathers who were not named on the birth certificate and did not have PR from the birth registration will get PR after the birth if they marry the mother and they were living in Northern Ireland at the time of the marriage. You must ask for the parents’ marriage certificate and contemporaneous evidence to prove he is the birth father and was living in Northern Ireland at the time of marriage, if the parents have not re-registered the birth following their marriage."
+],
+[
+"p",
+null,
+"To establish parental responsibility under the Family Law Act (Northern Ireland) for the father, you (the examiner) must have:"
+],
+[
+"li",
+24,
+"a full birth certificate issued in Northern Ireland:"
+],
+[
+"li",
+25,
+"naming the father; and,"
+],
+[
+"li",
+25,
+"showing the registration took place on or after 15 April 2002"
+],
+[
+"li",
+24,
+"a marriage certificate and evidence the father was resident in Northern Ireland at the time of the marriage (if the father did not have PR at the time of the birth) for example:"
+],
+[
+"li",
+26,
+"a bank statement; or,"
+],
+[
+"li",
+26,
+"utility bill; or,"
+],
+[
+"li",
+26,
+"payslip or P60"
+],
+[
+"p",
+null,
+"A father may also get PR if he has a court order or a parental responsibility agreement with the mother."
+],
+[
+"p",
+null,
+"A birth in Northern Ireland can be re-registered under the Births and Deaths Registration (Northern Ireland) Order 1976 and the parents named on the original birth certificate would not lose PR and the parent added to the re-registered BC will have PR."
+],
+[
+"h",
+null,
+"PR for birth parents: Isle of Man"
+],
+[
+"p",
+null,
+"For children born in the Isle of Man before 1 November 2013:"
+],
+[
+"li",
+27,
+"married parents both have parental responsibility (PR) if their names are shown on the birth certificate"
+],
+[
+"li",
+27,
+"unmarried fathers did not automatically have PR (even if they were named as the father on the birth certificate), they can get PR with:"
+],
+[
+"li",
+28,
+"a parental responsibility agreement"
+],
+[
+"li",
+28,
+"court order"
+],
+[
+"li",
+27,
+"divorced parents will have PR, (unless there is a court order) when both of the following apply:"
+],
+[
+"li",
+29,
+"they were married at the time of the child’s birth, or afterwards"
+],
+[
+"li",
+29,
+"their names are shown on the birth certificate"
+],
+[
+"p",
+null,
+"From 1 November 2013, married and unmarried fathers automatically gained PR, when they are recorded on the birth register and their details are shown on the birth certificate."
+],
+[
+"h",
+null,
+"PR for birth parents: Jersey"
+],
+[
+"p",
+null,
+"Before 2 December 2016 in Jersey:"
+],
+[
+"li",
+30,
+"the father will have PR if both of the following apply:"
+],
+[
+"li",
+31,
+"he is registered as the father on the child’s birth certificate"
+],
+[
+"li",
+31,
+"he was married to the mother of the child, at the time of the child’s birth"
+],
+[
+"li",
+30,
+"an unmarried father has one of the following:"
+],
+[
+"li",
+32,
+"a parental responsibility agreement with the child’s mother"
+],
+[
+"li",
+32,
+"a parental responsibility order through the court"
+],
+[
+"p",
+null,
+"From the 2 December 2016 any unmarried father will have PR if he is registered (named) on the child’s birth certificate, at the time of the child’s birth."
+],
+[
+"p",
+null,
+"An unmarried father who was not named on the registration can get PR by:"
+],
+[
+"li",
+33,
+"applying to the court for an order, stating he has parental responsibility for his child"
+],
+[
+"li",
+33,
+"entering into a parental responsibility agreement with the child’s mother"
+],
+[
+"li",
+33,
+"asking the registrar of the parish where the child was born to re-register the child’s birth and entering his name on the birth certificate (for this to happen, the father will need to cooperate with the child’s mother)"
+],
+[
+"h",
+null,
+"PR for birth parents: Guernsey and Alderney"
+],
+[
+"p",
+null,
+"Married parents (whether married at the time of the child’s birth, or afterwards) will have PR. Parents who separate or divorce continue to have PR."
+],
+[
+"p",
+null,
+"Parents can only lose PR if a court removes it, or the child is adopted (and in some exceptional cases of assisted reproduction)."
+],
+[
+"p",
+null,
+"Unmarried fathers will not have PR but can get it, if:"
+],
+[
+"li",
+34,
+"they marry the child’s mother (you must ask for the birth certificate and the parents’ marriage or civil partnership certificate)"
+],
+[
+"li",
+34,
+"the birth was registered after 4 January 2010 and they are named on the birth certificate (when the Children (Guernsey and Alderney) Law 2008 came into effect)"
+],
+[
+"li",
+34,
+"they enter into a parental responsibility agreement with the mother"
+],
+[
+"li",
+34,
+"the court makes a parental responsibility or residence order to the father"
+],
+[
+"h",
+null,
+"Parental responsibility: when a child is habitually resident overseas"
+],
+[
+"p",
+null,
+"This section tells HM Passport Office staff about parental responsibility for children habitually resident overseas"
+],
+[
+"p",
+null,
+"The UK signed up to the Hague Convention, ‘ Convention on Jurisdiction, Applicable law, Recognition, Enforcement and Co-operation in respect of Parental Responsibility and Measures for the Protection of Children ’ on 19 October 1996."
+],
+[
+"p",
+null,
+"Since 1 November 2012, countries who had signed up to the Hague Convention must consider laws setting out who has parental responsibility in the country of habitual residence (where the person lives long term)."
+],
+[
+"p",
+null,
+"In relation to parental responsibility, following the Court of Appeal decision on case R (GA, OA, RA, SA and ZA) v SSHD [2021] EWHC 868, this means HM Passport Office must abide by the laws of the country of habitual residence:"
+],
+[
+"li",
+35,
+"unless there are strong safeguarding concerns present, such as:"
+],
+[
+"li",
+36,
+"sexual or domestic abuse towards mother and child"
+],
+[
+"li",
+36,
+"potential abduction of the child"
+],
+[
+"li",
+36,
+"exploitation of the child due to the child’s vulnerability (for example, age or disability)"
+],
+[
+"p",
+null,
+"If there are strong safeguarding concerns HM Passport Office must consider the best interests of the child and then consider whether the applicable law amounts to discrimination against the parent. HM Passport Office must have clear justification why the foreign law should not be applied."
+],
+[
+"p",
+null,
+"For example, this means a mother, moving with her family from the UK to a country which restricts parental responsibility to a father (or male family member) will no longer be able to exercise her UK parental responsibility whilst the child is living in that country. She will be unable to apply for a passport without the child’s father’s additional consent. If the mother is unable to get the father’s additional consent see, Habitual residence: guidance advice."
+],
+[
+"p",
+null,
+"You must refer the application to the Public Protection Safeguarding team if you are concerned someone has or intends to unlawfully remove a child from the country where they usually live."
+],
+[
+"h",
+null,
+"Habitual residence: checking Knowledge base"
+],
+[
+"p",
+null,
+"When the child is habitually resident outside the UK, you (the examiner) must check Knowledge Base (KB) to confirm:"
+],
+[
+"li",
+37,
+"if the person consenting to the passport has parental responsibility (PR) in that country; and,"
+],
+[
+"li",
+37,
+"if the documents are acceptable for passport purposes"
+],
+[
+"p",
+null,
+"You can accept the person consenting to the application has PR if both the following points apply:"
+],
+[
+"li",
+38,
+"they are the mother or the child’s biological father who is, or has been, married to the mother; and,"
+],
+[
+"li",
+38,
+"KB has no information about who holds PR"
+],
+[
+"p",
+null,
+"Where the person applying does not have PR in the child’s country of habitual residence (local law) you must request additional consent from someone who does have PR."
+],
+[
+"h",
+null,
+"Habitual residence: guidance advice"
+],
+[
+"p",
+null,
+"You must send a guidance referral through QuESt (Quality and Examination Support team) to ask the Senior Case working team for advice if:"
+],
+[
+"li",
+39,
+"the person applying cannot get additional consent from a parent who can exercise PR (for example, they are not in contact, or they have refused to give it)"
+],
+[
+"p",
+null,
+"and any of the following apply:"
+],
+[
+"li",
+40,
+"the customer suggests anything that indicates there is a safeguarding concern if they were to ask for additional consent from the other parent, or a guardian"
+],
+[
+"li",
+40,
+"KB confirms the person applying does not have PR under local law, and they:"
+],
+[
+"li",
+41,
+"would have PR in the UK"
+],
+[
+"li",
+40,
+"the person consenting to the application is the child’s biological father and:"
+],
+[
+"li",
+42,
+"he has never been married to the mother; and,"
+],
+[
+"li",
+42,
+"KB does not confirm whether he would hold PR"
+],
+[
+"li",
+40,
+"the customer does not agree with the information in KB"
+],
+[
+"p",
+null,
+"HM Passport Office will confirm the information with the Foreign, Commonwealth & Development Office and reply to your query."
+],
+[
+"h",
+null,
+"How to confirm PR: birth parents"
+],
+[
+"p",
+null,
+"This section tells HM Passport Office staff how to confirm a birth parent has parental responsibility"
+],
+[
+"p",
+null,
+"When dealing with child applications, you, the examiner, must check the person who consented to the application has parental responsibility (PR) for the child. You must also check if additional consent is needed for the application and if it is, check the customer will not be put at risk of harm by asking for that consent."
+],
+[
+"p",
+null,
+"You must check Authorisation and consent, Additional consent: overseas PR laws, if a parent is applying for a child who is habitually resident outside the UK. You must do this as the parent may have PR under UK law but due to overseas laws may not have PR in the country the child is habitually resident."
+],
+[
+"p",
+null,
+"To establish if the person giving consent has the right to do so, you must check:"
+],
+[
+"li",
+43,
+"for any court orders or information with the current or previous application that:"
+],
+[
+"li",
+44,
+"removes PR from the person currently giving consent"
+],
+[
+"li",
+44,
+"gives the person consenting to the application PR"
+],
+[
+"li",
+44,
+"references a court order relating to PR"
+],
+[
+"li",
+43,
+"for information in the Knowledge Base relating to PR in the child’s country of habitual residence"
+],
+[
+"li",
+43,
+"for any watchlist matches on the application relating to PR (for example, a caveat preventing the person applying)"
+],
+[
+"li",
+43,
+"UK Visas and Immigration (UKVI) systems to see who has PR, if the child has registered as a British national and the parents have not provided a full birth certificate"
+],
+[
+"h",
+null,
+"Checking parents’ details: birth parents"
+],
+[
+"p",
+null,
+"We ask the customer to enter the intended passport holder’s parents’ details to the application and we use these details for identity, nationality and parental responsibility purposes."
+],
+[
+"p",
+null,
+"You must check the parent (who we are taking parental responsibility through) is named on the application and the details match with the supporting documents, UKVI records or previous passport application."
+],
+[
+"h",
+null,
+"What you must consider when checking birth parents’ details"
+],
+[
+"p",
+null,
+"If the personal details for the parent who applied (and gave consent) have changed and there is no evidence how they have changed it, you must consider:"
+],
+[
+"li",
+45,
+"whether the birth has been re-registered naming different parents"
+],
+[
+"li",
+45,
+"if the change in parents’ details will affect the child’s claim to British nationality (for example, where a claim to British nationality was originally through one parent but a different parent’s details have been given on an application or a birth has been re-registered)"
+],
+[
+"li",
+45,
+"if this indicates potential fraud and must be referred to the Public Protection team"
+],
+[
+"p",
+null,
+"You do not need to question the information given on the application if:"
+],
+[
+"li",
+46,
+"the different details do not affect the British nationality of the customer (for example, when a claim is through Parent 2, but a renewal application does not include their details)"
+],
+[
+"li",
+46,
+"the different details do not relate to the person giving consent to the application"
+],
+[
+"li",
+46,
+"the only difference is the adding or removal of the parent’s middle forename (unless you have reason to doubt the information given)"
+],
+[
+"h",
+null,
+"Checking birth parents’ details: application does not match documentation"
+],
+[
+"p",
+null,
+"Where the parent’s details (who gave consent) on the application do not match the documents provided, the differences may be explained without the need to contact the customer."
+],
+[
+"p",
+null,
+"Where there are differences, you must check:"
+],
+[
+"li",
+47,
+"DAP: Change of parent details"
+],
+[
+"li",
+47,
+"other supporting documents or a linked application (for example, the parent’s application, for a change of name)"
+],
+[
+"li",
+47,
+"our passport records for the parent’s passport history (for example, to confirm a change of name)"
+],
+[
+"li",
+47,
+"UK Visas and Immigration records for more information (if the child has registered as a British national)"
+],
+[
+"p",
+null,
+"Where the details are missing or cannot be explained, you must ask the customer for more information or documents to link the details together (such as a birth certificate or evidence of change of name) before you make your decision."
+],
+[
+"p",
+null,
+"You must case note the differences you have found and the information you used to clear the discrepancy."
+],
+[
+"h",
+null,
+"PR birth parent: confirming mother (parent 1) has PR"
+],
+[
+"p",
+null,
+"The mother (parent 1) is the person who gives birth to the child unless the child is adopted or born through surrogacy and the parent providing consent has a parental or adoption order."
+],
+[
+"h",
+null,
+"Confirming mother (parent 1) has PR: first time applications"
+],
+[
+"p",
+null,
+"For first time applications you can accept the birth mother or parent 1 has parental responsibility and can consent to a passport application, if all the following apply:"
+],
+[
+"li",
+48,
+"they are named in the parental details section of the application; and,"
+],
+[
+"li",
+48,
+"they are named as the birth mother:"
+],
+[
+"li",
+49,
+"on the full birth certificate; or,"
+],
+[
+"li",
+49,
+"in other documentation (see Birth not registered); or,"
+],
+[
+"li",
+49,
+"in the child’s Life Events Verification (LEV) record (if the customer sent a short birth certificate for a child born in England or Wales on, or after, 1 July 2009)"
+],
+[
+"li",
+48,
+"there is nothing to indicate their PR has been removed by a court order; and,"
+],
+[
+"li",
+48,
+"the laws in the country of the child’s habitual residence (including the UK):"
+],
+[
+"li",
+50,
+"do not stop the parent from having PR"
+],
+[
+"li",
+50,
+"allow them to act alone"
+],
+[
+"p",
+null,
+"You must add a case note to the application to record your decision when you have confirmed if the birth mother (parent 1) has PR."
+],
+[
+"p",
+null,
+"If the child has been registered as British see Child registered as British."
+],
+[
+"h",
+null,
+"Confirming mother (parent 1) has PR: renewal and replacement applications"
+],
+[
+"p",
+null,
+"For a renewal or replacement application, you can accept the birth mother (parent 1) submitting the current passport application has PR (without requesting further documents) if they are:"
+],
+[
+"li",
+51,
+"named as the birth mother (parent 1) on the first passport application (seen through an image retrieval from our application records) and the current application; and,"
+],
+[
+"li",
+51,
+"any change of name differences can be explained through our records or the documents provided; and,"
+],
+[
+"li",
+51,
+"there is no indication PR has been removed at any point since the first application (by checking any subsequent applications); and,"
+],
+[
+"li",
+51,
+"the laws in the country of the child’s habitual residence (including the UK, see Knowledge Base for information about PR in countries and territories outside the UK):"
+],
+[
+"li",
+52,
+"do not stop the parent from having PR"
+],
+[
+"li",
+52,
+"allow them to act alone"
+],
+[
+"p",
+null,
+"You must add a case note to the application to record your decision when you have confirmed if the mother (parent 1) has PR."
+],
+[
+"h",
+null,
+"When to ask for more information to confirm mother (parent 1) has PR"
+],
+[
+"p",
+null,
+"You must ask for more information on any child’s application when taking consent from a birth mother (parent 1) if any of the following points apply:"
+],
+[
+"li",
+53,
+"the mother’s (parent 1) personal details are missing from the first application or the current application"
+],
+[
+"li",
+53,
+"you cannot confirm the person applying holds PR for example:"
+],
+[
+"li",
+54,
+"you cannot confirm the mother’s (parent 1) personal details on the application using the supporting documents or previous applications"
+],
+[
+"li",
+53,
+"you need additional consent, for example, to change a name, (also see, Safeguarding: consent issues)"
+],
+[
+"li",
+53,
+"the child is born through surrogacy"
+],
+[
+"p",
+null,
+"See, When you cannot confirm PR from the information given, for how to request additional information."
+],
+[
+"h",
+null,
+"PR birth parents: confirming father or parent 2 has PR"
+],
+[
+"p",
+null,
+"Not all fathers will have automatic parental responsibility as this depends on the laws in place at the time and in the country of the child’s birth or their habitual residence. See, Parental responsibility: birth parents, Parental responsibility: when a child is habitually resident overseas and Knowledge base."
+],
+[
+"h",
+null,
+"Confirming father or parent 2 has PR: first time applications"
+],
+[
+"p",
+null,
+"For first-time applications you can accept the father or parent 2 has parental responsibility and can consent to a passport application, if all the following apply:"
+],
+[
+"li",
+55,
+"they are named in the parental details section of the application; and,"
+],
+[
+"li",
+55,
+"they are named on the child’s:"
+],
+[
+"li",
+56,
+"full UK birth certificate; or,"
+],
+[
+"li",
+56,
+"the child’s Life Events Verification (LEV) register entry (if the customer sent a short birth certificate for a child born in England or Wales on, or after, 1 July 2009); and,"
+],
+[
+"li",
+55,
+"there is nothing to indicate their PR has been removed by a court order; and,"
+],
+[
+"li",
+55,
+"the laws in the country of the child’s habitual residence (including the UK):"
+],
+[
+"li",
+57,
+"do not stop the parent from having PR"
+],
+[
+"li",
+57,
+"allow them to act alone"
+],
+[
+"p",
+null,
+"and any of the following bullet points also apply:"
+],
+[
+"li",
+58,
+"they are (or were) married to the mother (parent 1) at the time of the child’s birth in the UK, (or time of conception in Scotland) including:"
+],
+[
+"li",
+58,
+"when they are not named on the birth certificate for a birth in England, Wales, Scotland or Northern Ireland"
+],
+[
+"li",
+58,
+"the child was born at a time and in a place where an unmarried father or parent 2 will have PR (where they were named on the birth certificate)"
+],
+[
+"li",
+58,
+"the birth was re-registered and the re-registration gave the unmarried parent, parental responsibility"
+],
+[
+"li",
+58,
+"they did not have PR for the child and attained it after the birth, following marriage to the mother and a re-registration of the birth (see PR in England, Wales, Scotland and Northern Ireland for details)"
+],
+[
+"p",
+null,
+"You must ask for the parents’ marriage or civil partnership certificate if the birth in the UK was not jointly registered and you need it to confirm the father (parent 2) holds parental responsibility. You cannot accept a date of marriage alone as evidence of PR for a first time application. Also see PR for birth parents in:"
+],
+[
+"li",
+59,
+"England and Wales"
+],
+[
+"li",
+59,
+"Scotland"
+],
+[
+"li",
+59,
+"Northern Ireland"
+],
+[
+"li",
+59,
+"Isle of Man"
+],
+[
+"li",
+59,
+"Jersey"
+],
+[
+"li",
+59,
+"Guernsey and Alderney"
+],
+[
+"li",
+59,
+"Knowledge base"
+],
+[
+"p",
+null,
+"You must ask for more information if you cannot confirm the person applying holds PR or the parents’ personal details on the application do not match the birth record."
+],
+[
+"p",
+null,
+"If the child has been registered as British see Child registered as British."
+],
+[
+"h",
+null,
+"Confirming father or parent 2 has PR: renewal and replacement applications"
+],
+[
+"p",
+null,
+"Renewal and replacement applications require the parent to provide evidence they hold parental responsibility (PR). Digital Customer Services (DCS) will ask fathers who apply online to provide the child’s full birth certificate to show they hold PR or other proof of PR or a letter of consent from someone who does hold PR."
+],
+[
+"p",
+null,
+"If a father or parent 2 does not supply a full birth certificate or evidence they have PR you must first check the child’s previous applications on our passport and application records. You can accept any previous examiner was correct in their assessment if they have accepted father has PR and have added a case note as described in Authorisation and consent and:"
+],
+[
+"li",
+60,
+"the case notes on that previous application specifically record:"
+],
+[
+"li",
+61,
+"the father or parent 2’s full name"
+],
+[
+"li",
+61,
+"their relationship to the intended passport holder"
+],
+[
+"li",
+61,
+"how the previous examiner confirmed the person who consented had the right to do so (for example, what documents did they see to confirm parental responsibility)"
+],
+[
+"li",
+60,
+"there is evidence in previous application records or images to confirm the parent’s marriage certificate has been seen, if it was required to confirm PR (a date of marriage without a certificate is not sufficient evidence)"
+],
+[
+"h",
+null,
+"When to ask for more information to confirm father or parent 2 has PR"
+],
+[
+"p",
+null,
+"You must ask for more information and documents to confirm PR, from a father or parent 2 who submits any child application if any of the following apply:"
+],
+[
+"li",
+62,
+"the father or parent 2’s personal details are missing from the current application or previous applications, or:"
+],
+[
+"li",
+63,
+"you cannot confirm the father or parent 2s’ personal details on the application using the supporting documents or previous application"
+],
+[
+"li",
+62,
+"you cannot confirm the person applying and consenting to the application holds PR, for example:"
+],
+[
+"li",
+64,
+"they have not provided a full birth certificate that confirms they have PR and there are no case notes on previous applications to show the father or parent 2 has PR"
+],
+[
+"li",
+64,
+"the birth parents married after the birth and the father or parent 2 did not gain automatic PR through the birth registration (the birth must be re-registered to gain PR through subsequent marriage), see Parental responsibility: birth parents"
+],
+[
+"li",
+62,
+"the birth has been re-registered and the parents’ details have changed"
+],
+[
+"li",
+62,
+"you need additional consent, for example, to change a name, (also see, Safeguarding: consent issues)"
+],
+[
+"li",
+62,
+"the child is born through surrogacy"
+],
+[
+"p",
+null,
+"See, When you cannot confirm PR from the information given for how to request additional information."
+],
+[
+"h",
+null,
+"When you cannot confirm PR from the information given"
+],
+[
+"p",
+null,
+"If you cannot confirm the person (mother or father, parent 1 or parent 2) applying for the passport has PR from the information given, (see DAP parental responsibility task) you must:"
+],
+[
+"li",
+65,
+"Ask the customer to send us evidence they hold PR, for example:"
+],
+[
+"li",
+66,
+"the child’s full birth or adoption certificate"
+],
+[
+"li",
+66,
+"the parents’ marriage or civil partnership certificate"
+],
+[
+"li",
+66,
+"any court orders that give them parental responsibility"
+],
+[
+"li",
+66,
+"signed and dated consent (with a wet signature) from a parent who has PR"
+],
+[
+"li",
+65,
+"Consider if the person applying can give consent as a guardian, for example:"
+],
+[
+"li",
+67,
+"in place of a parent (in loco parentis)"
+],
+[
+"li",
+67,
+"testamentary guardianship"
+],
+[
+"li",
+67,
+"because the child is in care"
+],
+[
+"li",
+65,
+"Confirm the consent is genuine if you need to ask for additional written consent."
+],
+[
+"p",
+null,
+"If you cannot obtain the correct consent from someone with PR, you must tell the customer to get a court order confirming a passport can be issued. If there are safeguarding issues around getting consent, see Safeguarding: consent issues."
+],
+[
+"p",
+null,
+"When you receive the necessary documents to confirm who has PR, you must add a case note to the application to record your decision. See, Recording your decision: birth parents."
+],
+[
+"h",
+null,
+"Recording your decision: birth parents"
+],
+[
+"p",
+null,
+"You must add a case note to the application to record your decision when you confirm any birth parent has PR or you needed additional consent to issue the passport."
+],
+[
+"p",
+null,
+"You must"
+],
+[
+"li",
+68,
+"Add a case note:"
+],
+[
+"li",
+69,
+"as described in Case noting consent: recording your decisions, to show the actions and decisions you made; and,"
+],
+[
+"li",
+69,
+"to record the name and place of birth of the other parent, only if their details are included on the full birth certificate but not on the application (you must not request a full birth certificate for a renewal or replacement application solely to case note these details)"
+],
+[
+"li",
+68,
+"Scan the document that confirms parental responsibility (PR), if the document is sent electronically (and it can be accepted electronically) or the application is submitted through a Digital Fast track appointment. See Document scans: scanning, uploading and redating customer documents."
+],
+[
+"h",
+null,
+"Parental responsibility: adoption"
+],
+[
+"p",
+null,
+"This section tells HM Passport Office staff how parental responsibility is given to an adoptive parent and how to confirm they have it."
+],
+[
+"p",
+null,
+"An adoptive parent will have parental responsibility (PR) in the UK if the adoption took place:"
+],
+[
+"li",
+70,
+"in the UK"
+],
+[
+"li",
+70,
+"overseas, through a Hague Convention adoption"
+],
+[
+"li",
+70,
+"overseas and is considered legal in the UK (known as a recognised foreign adoption)"
+],
+[
+"p",
+null,
+"Even though the adoptive parent may have PR through the adoption you must check if the child can claim nationality through adoption."
+],
+[
+"p",
+null,
+"Where the child is habitually resident outside the UK also see Parental responsibility: when a child is habitually resident overseas."
+],
+[
+"h",
+null,
+"Parental responsibility: UK adoptions"
+],
+[
+"p",
+null,
+"For an adoptive parent to have PR, they must be named as the adoptive parent on either, the:"
+],
+[
+"li",
+71,
+"adoption order"
+],
+[
+"li",
+71,
+"full adoption certificate"
+],
+[
+"p",
+null,
+"The customer must send in the full adoption certificate, if they do not, you must ask for one, alternatively we can accept an adoption order."
+],
+[
+"h",
+null,
+"Parental responsibility: UK pending and interim adoption orders"
+],
+[
+"p",
+null,
+"If a child is subject to a Placement Order or has been ‘freed for adoption’ but the adoption has not yet taken place, you must ask the customer to send in a court order."
+],
+[
+"p",
+null,
+"If the pending adoption is by a step-parent and the birth parent continues to have parental responsibility, the birth parent can consent to the passport application."
+],
+[
+"p",
+null,
+"An adopter named on an interim order can consent to a child’s passport application, if they have parental responsibility, under:"
+],
+[
+"li",
+72,
+"section 25 of the Adoption Act 1976 (England or Wales)"
+],
+[
+"li",
+72,
+"article 26 of the Adoption Order 1987 (Northern Ireland)"
+],
+[
+"li",
+72,
+"section 25 of the Adoption Act 1978 (Scotland)"
+],
+[
+"p",
+null,
+"The interim order confirms:"
+],
+[
+"li",
+73,
+"who has parental responsibility"
+],
+[
+"li",
+73,
+"what the child’s new name will be"
+],
+[
+"li",
+73,
+"how long you must issue the passport for"
+],
+[
+"h",
+null,
+"Pending adoptions: England and Wales"
+],
+[
+"p",
+null,
+"Local authorities may have parental responsibility, if:"
+],
+[
+"li",
+74,
+"they get a court order while the child is awaiting adoption"
+],
+[
+"li",
+74,
+"a Placement Order has not been issued"
+],
+[
+"p",
+null,
+"If a Placement Order has been issued and the child is living with the prospective adopters, they will have parental responsibility. The order places restrictions on parental responsibility and the ability to change the child’s name, without either:"
+],
+[
+"li",
+75,
+"the consent of the court"
+],
+[
+"li",
+75,
+"written consent of everyone with parental responsibility"
+],
+[
+"p",
+null,
+"Before you issue a passport, you must check the court order to confirm what restrictions are in place."
+],
+[
+"h",
+null,
+"Pending adoptions: Northern Ireland"
+],
+[
+"p",
+null,
+"In Northern Ireland, the prospective adoptive parents will not have parental responsibility until the adoption is complete."
+],
+[
+"p",
+null,
+"The adoption agency or Guardian Ad litem (a guardian appointed by the court) has parental responsibility."
+],
+[
+"p",
+null,
+"You must ask the customer to send you the freeing order to confirm who has parental responsibility and deal with the application accordingly."
+],
+[
+"h",
+null,
+"Pending adoptions: Scotland"
+],
+[
+"p",
+null,
+"If there is a court order declaring the child is free for adoption, parental responsibility transfers to the adoption agency until the adoption is finalised and the adoptive parents get PR. If this is the case you must process the application as a child in care of the local authority and get the appropriate consent."
+],
+[
+"h",
+null,
+"Pending adoption: moving overseas"
+],
+[
+"p",
+null,
+"To take a child out of the UK, the Channel Islands or the Isle of Man for the purpose of an overseas adoption, the prospective adopters, relatives or legal authority must have a parental responsibility order, granted under:"
+],
+[
+"li",
+76,
+"section 84 and 85 of the Adoption and Children Act 2002"
+],
+[
+"li",
+76,
+"section 49 of the Adoption Act 1978"
+],
+[
+"li",
+76,
+"article 57 and 58 of the Adoption Order 1987"
+],
+[
+"h",
+null,
+"Parental responsibility: overseas adoptions"
+],
+[
+"p",
+null,
+"Adoption from countries outside the UK will not give an automatic claim to British citizenship unless the adoption took place under Article 23 of the Hague Convention and certain criteria are met. See How to establish nationality through an overseas adoption."
+],
+[
+"p",
+null,
+"How HM Passport Office deals with an application for a child adopted overseas depends on if the adoption:"
+],
+[
+"li",
+77,
+"is legally recognised for parental responsibility purposes in the UK"
+],
+[
+"li",
+77,
+"allows an automatic claim to British nationality"
+],
+[
+"h",
+null,
+"Parental responsibility: Hague Convention adoption"
+],
+[
+"p",
+null,
+"You, the examiner, can accept a customer has parental responsibility in the UK if the Article 23 Hague Convention Order names the parent who gives consent to the passport application and the criteria is met."
+],
+[
+"p",
+null,
+"See adoption guidance for an explanation of what an Article 23 Hague Convention adoption is."
+],
+[
+"h",
+null,
+"PR: overseas adoptions (non-Hague convention adoption)"
+],
+[
+"p",
+null,
+"A child adopted overseas through a local adoption (not under Article 23) may have an automatic claim to British citizenship through their birth parent. To establish PR through the adoptive parent, for these children you must check the table below to see if the adoption took place in a country legally recognised for parental responsibility in the UK."
+],
+[
+"p",
+null,
+"To confirm a parent has parental responsibility in the UK through an overseas adoption, you must check the adoption order, was:"
+],
+[
+"li",
+78,
+"issued in the UK from an entry in the Adopted Children’s Register"
+],
+[
+"li",
+78,
+"made in a country named on The Adoption Order 1973, Designation of Overseas Adoptions (before 3 January 2014)"
+],
+[
+"li",
+78,
+"made in a country named on the Adoption Order 2013 or the 2013 Scottish Regulations, Recognition of Overseas Adoption (on or after 3 January 2014)"
+],
+[
+"p",
+null,
+"Evidence of an overseas adoption may be:"
+],
+[
+"li",
+79,
+"an entry from a public adoption register"
+],
+[
+"li",
+79,
+"a certificate signed by an authorised foreign government official"
+],
+[
+"li",
+79,
+"an adoption order from the local court"
+],
+[
+"p",
+null,
+"Where the person giving consent does not appear to have PR in the UK because the adoption is not recognised you must explore other means of confirming PR. For example, by asking for additional consent from someone who does have PR or by applying guidance for loco parentis."
+],
+[
+"h",
+null,
+"Legally recognised country for PR purposes"
+],
+[
+"h",
+null,
+"A"
+],
+[
+"li",
+80,
+"Albania"
+],
+[
+"li",
+80,
+"Andorra"
+],
+[
+"li",
+80,
+"Anguilla"
+],
+[
+"li",
+80,
+"Armenia"
+],
+[
+"li",
+80,
+"Australia"
+],
+[
+"li",
+80,
+"Austria"
+],
+[
+"li",
+80,
+"Azerbaijan"
+],
+[
+"h",
+null,
+"B"
+],
+[
+"li",
+81,
+"Bahamas"
+],
+[
+"li",
+81,
+"Barbados"
+],
+[
+"li",
+81,
+"Belarus"
+],
+[
+"li",
+81,
+"Belize"
+],
+[
+"li",
+81,
+"Belgium"
+],
+[
+"li",
+81,
+"Botswana"
+],
+[
+"li",
+81,
+"Bolivia"
+],
+[
+"li",
+81,
+"Brazil"
+],
+[
+"li",
+81,
+"British Virgin Islands"
+],
+[
+"li",
+81,
+"Bulgaria"
+],
+[
+"li",
+81,
+"Burkina Faso"
+],
+[
+"li",
+81,
+"Burundi"
+],
+[
+"h",
+null,
+"C"
+],
+[
+"li",
+82,
+"Canada"
+],
+[
+"li",
+82,
+"Cape Verde"
+],
+[
+"li",
+82,
+"Cayman Islands"
+],
+[
+"li",
+82,
+"Chile"
+],
+[
+"li",
+82,
+"China (the People’s Republic of) – see adoptions in China"
+],
+[
+"li",
+82,
+"Colombia"
+],
+[
+"li",
+82,
+"Costa Rica"
+],
+[
+"li",
+82,
+"Cuba"
+],
+[
+"li",
+82,
+"Cyprus (the Republic of)"
+],
+[
+"li",
+82,
+"Czech Republic"
+],
+[
+"h",
+null,
+"D"
+],
+[
+"li",
+83,
+"Denmark, Faroe Islands and Greenland"
+],
+[
+"li",
+83,
+"Dominican Republic"
+],
+[
+"h",
+null,
+"E"
+],
+[
+"li",
+84,
+"Ecuador"
+],
+[
+"li",
+84,
+"El Salvador"
+],
+[
+"li",
+84,
+"Estonia"
+],
+[
+"h",
+null,
+"F"
+],
+[
+"li",
+85,
+"Fiji"
+],
+[
+"li",
+85,
+"Finland"
+],
+[
+"li",
+85,
+"France"
+],
+[
+"li",
+85,
+"French Guyana"
+],
+[
+"h",
+null,
+"G"
+],
+[
+"li",
+86,
+"Georgia"
+],
+[
+"li",
+86,
+"Germany"
+],
+[
+"li",
+86,
+"Ghana"
+],
+[
+"li",
+86,
+"Gibraltar"
+],
+[
+"li",
+86,
+"Greece"
+],
+[
+"li",
+86,
+"Guadeloupe"
+],
+[
+"li",
+86,
+"Guinea"
+],
+[
+"li",
+86,
+"Guyana"
+],
+[
+"h",
+null,
+"H"
+],
+[
+"li",
+87,
+"Hong Kong"
+],
+[
+"li",
+87,
+"Hungary"
+],
+[
+"h",
+null,
+"I"
+],
+[
+"li",
+88,
+"Iceland"
+],
+[
+"li",
+88,
+"Ireland (the Republic of)"
+],
+[
+"li",
+88,
+"India"
+],
+[
+"li",
+88,
+"Israel"
+],
+[
+"li",
+88,
+"Italy"
+],
+[
+"h",
+null,
+"J"
+],
+[
+"li",
+89,
+"Jamaica"
+],
+[
+"h",
+null,
+"K"
+],
+[
+"li",
+90,
+"Kazakhstan"
+],
+[
+"li",
+90,
+"Kenya"
+],
+[
+"h",
+null,
+"L"
+],
+[
+"li",
+91,
+"Latvia"
+],
+[
+"li",
+91,
+"Lesotho"
+],
+[
+"li",
+91,
+"Liechtenstein"
+],
+[
+"li",
+91,
+"Lithuania"
+],
+[
+"li",
+91,
+"Luxembourg"
+],
+[
+"h",
+null,
+"M"
+],
+[
+"li",
+92,
+"Macedonia"
+],
+[
+"li",
+92,
+"Madagascar"
+],
+[
+"li",
+92,
+"Malawi"
+],
+[
+"li",
+92,
+"Malaysia"
+],
+[
+"li",
+92,
+"Mali"
+],
+[
+"li",
+92,
+"Malta"
+],
+[
+"li",
+92,
+"Mauritius"
+],
+[
+"li",
+92,
+"Mexico"
+],
+[
+"li",
+92,
+"Moldova (the Republic of)"
+],
+[
+"li",
+92,
+"Monaco"
+],
+[
+"li",
+92,
+"Mongolia"
+],
+[
+"li",
+92,
+"Montenegro"
+],
+[
+"li",
+92,
+"Montserrat"
+],
+[
+"h",
+null,
+"N"
+],
+[
+"li",
+93,
+"Namibia"
+],
+[
+"li",
+93,
+"Netherlands (the), Antilles and the Islands of Bonaire, Sint Eustatius and Saba"
+],
+[
+"li",
+93,
+"New Zealand"
+],
+[
+"li",
+93,
+"Nigeria"
+],
+[
+"li",
+93,
+"Norway"
+],
+[
+"h",
+null,
+"P"
+],
+[
+"li",
+94,
+"Panama"
+],
+[
+"li",
+94,
+"Paraguay"
+],
+[
+"li",
+94,
+"Peru"
+],
+[
+"li",
+94,
+"Philippines"
+],
+[
+"li",
+94,
+"Pitcairn Islands"
+],
+[
+"li",
+94,
+"Portugal, Azores and Madera"
+],
+[
+"li",
+94,
+"Poland"
+],
+[
+"h",
+null,
+"R"
+],
+[
+"li",
+95,
+"Romania"
+],
+[
+"li",
+95,
+"Rwanda"
+],
+[
+"h",
+null,
+"S"
+],
+[
+"li",
+96,
+"Saint Christopher and Nevis"
+],
+[
+"li",
+96,
+"Saint Vincent"
+],
+[
+"li",
+96,
+"San Marino"
+],
+[
+"li",
+96,
+"Senegal"
+],
+[
+"li",
+96,
+"Seychelles"
+],
+[
+"li",
+96,
+"Singapore"
+],
+[
+"li",
+96,
+"Slovakia"
+],
+[
+"li",
+96,
+"Slovenia"
+],
+[
+"li",
+96,
+"South Africa"
+],
+[
+"li",
+96,
+"Spain, the Balearics and Canary Islands"
+],
+[
+"li",
+96,
+"Sri Lanka"
+],
+[
+"li",
+96,
+"Suriname"
+],
+[
+"li",
+96,
+"Sweden"
+],
+[
+"li",
+96,
+"Switzerland"
+],
+[
+"h",
+null,
+"T"
+],
+[
+"li",
+97,
+"Tanzania"
+],
+[
+"li",
+97,
+"Thailand"
+],
+[
+"li",
+97,
+"Togo"
+],
+[
+"li",
+97,
+"Tonga"
+],
+[
+"li",
+97,
+"Trinidad and Tobago"
+],
+[
+"li",
+97,
+"Turkey"
+],
+[
+"h",
+null,
+"U"
+],
+[
+"li",
+98,
+"Uganda"
+],
+[
+"li",
+98,
+"United States of America (the)"
+],
+[
+"li",
+98,
+"Uruguay"
+],
+[
+"h",
+null,
+"V"
+],
+[
+"li",
+99,
+"Venezuela"
+],
+[
+"li",
+99,
+"Vietnam"
+],
+[
+"h",
+null,
+"Z"
+],
+[
+"li",
+100,
+"Zambia"
+],
+[
+"li",
+100,
+"Zimbabwe"
+],
+[
+"h",
+null,
+"How to confirm PR: adoptive parents"
+],
+[
+"p",
+null,
+"This section tells HM Passport Office staff how to confirm parental responsibility for adoptive parents"
+],
+[
+"p",
+null,
+"You must confirm the person consenting to the child’s application has parental responsibility (PR) in the UK. Where the child is habitually resident outside the UK also see Parental responsibility: when a child is habitually resident overseas."
+],
+[
+"h",
+null,
+"Checking adoptive parents’ details: all applications"
+],
+[
+"p",
+null,
+"We ask the customer (the intended passport holder) to give us their parents’ details on the application and we use these details for identity, nationality and parental responsibility purposes."
+],
+[
+"p",
+null,
+"You must check the parent (who we are taking parental responsibility through) is named on the application and the details match with the supporting documents or previous passport application."
+],
+[
+"h",
+null,
+"What you must consider when checking adoptive parents’ details"
+],
+[
+"p",
+null,
+"You do not need to question the information given on the application if:"
+],
+[
+"li",
+101,
+"the different details do not relate to the person giving consent to the application"
+],
+[
+"li",
+101,
+"the only difference is the adding or removal of the parent’s middle forename (unless you have reason to doubt the information given)"
+],
+[
+"h",
+null,
+"Checking adoptive parents’ details: application does not match documentation"
+],
+[
+"p",
+null,
+"Where the parent’s details (who gave consent) on the application do not match, the documents provided, the differences may be explained without the need to contact the customer."
+],
+[
+"p",
+null,
+"Where there are differences, you must check:"
+],
+[
+"li",
+102,
+"DAP: Change of parent details"
+],
+[
+"li",
+102,
+"other supporting documents or a linked application (for example, the parent’s application, for a change of name)"
+],
+[
+"li",
+102,
+"our passport records for the parent’s passport history (for example, to confirm a change of name)"
+],
+[
+"li",
+102,
+"UK Visas and Immigration records for who was recorded as the parents and who gave consent on a child’s application for registration"
+],
+[
+"p",
+null,
+"Where the details are missing or cannot be explained, you must ask the parent for more information or documents to link the details together (such as a birth certificate or evidence of change of name) before you make your decision."
+],
+[
+"p",
+null,
+"You must case note the differences you have found and the information you used to clear the discrepancy."
+],
+[
+"h",
+null,
+"PR by adoption: first time application"
+],
+[
+"p",
+null,
+"If the customer sends in an interim adoption order, you must refer to pending adoptions."
+],
+[
+"p",
+null,
+"You can accept the person who consents to the application has PR, if all the following apply:"
+],
+[
+"li",
+103,
+"their details are given on the parent’s detail section of the application"
+],
+[
+"li",
+103,
+"they are named as the parent:"
+],
+[
+"li",
+104,
+"on the full UK adoption certificate or order; or,"
+],
+[
+"li",
+104,
+"on a full overseas adoption certificate and the adoption took place in a country where the adoption is legally recognised for PR"
+],
+[
+"li",
+103,
+"there is nothing to indicate their PR has been removed by a court order"
+],
+[
+"li",
+103,
+"the laws in the country of the child’s habitual residence (including the UK):"
+],
+[
+"li",
+105,
+"do not stop the parent from having PR"
+],
+[
+"li",
+105,
+"allow them to act alone"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+106,
+"ask for more information if you cannot confirm the person applying holds PR"
+],
+[
+"li",
+106,
+"ask for more information if the parents’ personal details on the application:"
+],
+[
+"li",
+107,
+"have changed"
+],
+[
+"li",
+107,
+"do not match the adoption certificate"
+],
+[
+"li",
+107,
+"are missing"
+],
+[
+"li",
+106,
+"check UKVI systems if the child has registered as a British national and the parents have not provided a full adoption certificate"
+],
+[
+"p",
+null,
+"You must add a case note to the application to record your decision when you have confirmed if the parent has PR."
+],
+[
+"h",
+null,
+"PR by adoption: renewal and replacement applications"
+],
+[
+"p",
+null,
+"For a renewal or replacement application, you can accept the mother (parent 1) submitting the current passport application has PR (without requesting further documents) if:"
+],
+[
+"li",
+108,
+"they are named as the parent:"
+],
+[
+"li",
+109,
+"on the full UK adoption certificate or order; or,"
+],
+[
+"li",
+109,
+"on a full overseas adoption certificate and the adoption took place in a country where the adoption is legally recognised for PR; or,"
+],
+[
+"li",
+108,
+"they are named as the parent on the first passport application and the current application; and,"
+],
+[
+"li",
+110,
+"the original documents list shows an adoption certificate; and,"
+],
+[
+"li",
+110,
+"the case notes on the previous application confirm who has parental responsibility; and"
+],
+[
+"li",
+110,
+"any change of name differences can be explained through our records or the documents provided; and,"
+],
+[
+"li",
+110,
+"there is no indication PR has been removed at any point since the first application (by checking any subsequent applications); and,"
+],
+[
+"li",
+108,
+"the laws in the country of the child’s habitual residence (including the UK, see Knowledge Base for information about PR in countries and territories outside the UK):"
+],
+[
+"li",
+111,
+"do not stop the parent from having PR"
+],
+[
+"li",
+111,
+"allow them to act alone"
+],
+[
+"p",
+null,
+"You must add a case note to the application to record your decision when you have confirmed if the parent has PR."
+],
+[
+"h",
+null,
+"When to ask for more information to confirm adoptive parent has PR"
+],
+[
+"p",
+null,
+"You must ask for more information on any child’s application (for example, the child’s full adoption certificate) when taking consent from an adoptive parent if any of the following points apply:"
+],
+[
+"li",
+112,
+"the parent’s personal details are missing from the first application or the current application"
+],
+[
+"li",
+112,
+"you cannot confirm the person applying holds PR for example:"
+],
+[
+"li",
+113,
+"you cannot confirm the parent’s, personal details on the application using the supporting documents or previous applications"
+],
+[
+"li",
+112,
+"you need additional consent, for example, to change a name, (also see, Safeguarding: consent issues)"
+],
+[
+"li",
+112,
+"there is evidence that suggests:"
+],
+[
+"li",
+114,
+"they no longer have parental responsibility"
+],
+[
+"li",
+114,
+"someone else has parental responsibility"
+],
+[
+"li",
+112,
+"the child is born through surrogacy"
+],
+[
+"p",
+null,
+"See When you cannot confirm PR from the information given for how to request additional information."
+],
+[
+"p",
+null,
+"If you unable to confirm if the adoptive parents have parental responsibility you must check if anyone else has PR and is able to consent to the application, if not refer to loco parentis. You must remain sensitive to the circumstances (for example, do not use the term ‘loco parentis’ when contacting adoptive parents)."
+],
+[
+"h",
+null,
+"Recording your decision: adoptive parents"
+],
+[
+"p",
+null,
+"You must add a case note to the application to record your decision when you confirm the adoptive parent has PR or you needed additional consent to issue the passport."
+],
+[
+"p",
+null,
+"You must"
+],
+[
+"li",
+115,
+"Add a case note:"
+],
+[
+"li",
+116,
+"as described in Authorisation and consent, to show the actions and decisions you made; and,"
+],
+[
+"li",
+116,
+"to record the name and place of birth of the other parent, if their details are included on the adoption certificate but not on the application (you must not request an adoption certificate for a renewal or replacement application solely to case note these details)"
+],
+[
+"li",
+115,
+"Scan the document that confirms parental responsibility (PR) if the Document scans: scanning, uploading and redacting customer documents guidance tells you to."
+],
+[
+"h",
+null,
+"Parental responsibility: surrogacy"
+],
+[
+"p",
+null,
+"This section tells HM Passport Office staff how to confirm parental responsibility when a child is born through surrogacy."
+],
+[
+"p",
+null,
+"You, the examiner, must refer to surrogacy guidance if dealing with child born of a surrogacy agreement."
+]
+],
+"sha": "fc8033347251"
+}

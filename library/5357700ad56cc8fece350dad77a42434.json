@@ -1,0 +1,25 @@
+{
+"url": "https://www.gov.uk/pay-paye-tax/check-payment-received",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' PAYE",
+"blocks": [
+[
+"h",
+null,
+"Check your payment has been received"
+],
+[
+"p",
+null,
+"Check your HM Revenue and Customs ( HMRC ) online account - it should update within 6 working days of making payment."
+],
+[
+"p",
+null,
+"If you’re paying by post, you can include a letter with your payment to request a receipt from HMRC ."
+]
+],
+"sha": "b107a08d10a8"
+}

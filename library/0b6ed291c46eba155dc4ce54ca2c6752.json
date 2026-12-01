@@ -1,0 +1,60 @@
+{
+"url": "https://www.gov.uk/employee-tax-codes",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Understanding your employees' tax codes",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"You put an employee’s tax code into your payroll software to work out how much tax to deduct from their pay throughout the year."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"There’s a separate guide on tax codes if you’re an employee ."
+],
+[
+"h",
+null,
+"What you need to do"
+],
+[
+"p",
+null,
+"When you take on a new employee, you normally work out their tax code by using their P45. The code will usually be made up of several numbers and one letter , such as 1257L."
+],
+[
+"p",
+null,
+"You usually need to update your employee’s tax code at the start of a new tax year . If the tax code changes during the year , HM Revenue and Customs ( HMRC ) will email you - you should update your payroll records as soon as possible."
+],
+[
+"h",
+null,
+"Tax code 1257L"
+],
+[
+"p",
+null,
+"The most common tax code for tax year 2025 to 2026 is 1257L. It’s used for most people with one job and no untaxed income, unpaid tax or taxable benefits (for example a company car)."
+],
+[
+"p",
+null,
+"1257L is an emergency tax code only if followed by ‘W1’, ‘M1’ or ‘X’. Emergency codes can be used if a new employee does not have a P45."
+]
+],
+"sha": "ce8e3ea3cb7b"
+}

@@ -1,0 +1,2695 @@
+{
+"url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "A guide to the data protection exemptions | ICO",
+"blocks": [
+[
+"h",
+null,
+"A guide to the data protection exemptions"
+],
+[
+"li",
+1,
+"Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change. The Plans for new and updated guidance page will tell you about which guidance will be updated and when this will happen."
+],
+[
+"p",
+null,
+"8 March 2024 - We have updated this guidance to reflect a legislative amendment to the immigration exemption that came into force on 8 March 2024."
+],
+[
+"p",
+null,
+"28 November 2023 - We have made updates to the section ‘Functions designed to protect the public’. The guidance now makes clear that this exemption can apply if you handle personal data to perform one of six functions designed to protect the public, or to enable another body to perform those functions. It also makes clear that if you can comply with these provisions and discharge your functions (or enable the relevant body to discharge their functions) as normal, you must do so."
+],
+[
+"p",
+null,
+"19 May 2023 - we have broken the Guide to the UK GDPR down into smaller guides. All the content stays the same."
+],
+[
+"h",
+null,
+"At a glance"
+],
+[
+"li",
+2,
+"The UK GDPR and the Data Protection Act 2018 set out exemptions from some of the rights and obligations in some circumstances."
+],
+[
+"li",
+2,
+"Whether or not you can rely on an exemption often depends on why you process personal data."
+],
+[
+"li",
+2,
+"You should not routinely rely on exemptions; you should consider them on a case-by-case basis."
+],
+[
+"li",
+2,
+"You should justify and document your reasons for relying on an exemption."
+],
+[
+"li",
+2,
+"If no exemption covers what you do with personal data, you need to comply with the UK GDPR as normal."
+],
+[
+"h",
+null,
+"Checklists"
+],
+[
+"h",
+null,
+"Exemptions"
+],
+[
+"p",
+null,
+"☐ We consider whether we can rely on an exemption on a case-by-case basis."
+],
+[
+"p",
+null,
+"☐ Where appropriate, we carefully consider the extent to which the relevant UK GDPR requirements would be likely to prevent, seriously impair, or prejudice the achievement of our processing purposes."
+],
+[
+"p",
+null,
+"☐ We justify and document our reasons for relying on an exemption."
+],
+[
+"p",
+null,
+"☐ When an exemption does not apply (or no longer applies) to our processing of personal data, we comply with the UK GDPR’s requirements as normal."
+],
+[
+"h",
+null,
+"In brief"
+],
+[
+"li",
+3,
+"What are exemptions?"
+],
+[
+"li",
+3,
+"How do exemptions work?"
+],
+[
+"li",
+3,
+"What exemptions are available?"
+],
+[
+"h",
+null,
+"What are exemptions?"
+],
+[
+"p",
+null,
+"In some circumstances, the DPA 2018 provides an exemption from particular UK GDPR provisions. If an exemption applies, you may not have to comply with all the usual rights and obligations."
+],
+[
+"p",
+null,
+"There are several different exemptions; these are detailed in Schedules 2-4 of the DPA 2018. They add to and complement a number of exceptions already built in to certain UK GDPR provisions."
+],
+[
+"p",
+null,
+"This part of the Guide focuses on the exemptions in Schedules 2-4 of the DPA 2018. We give guidance on the exceptions built in to the UK GDPR in the parts of the Guide that relate to the relevant provisions."
+],
+[
+"p",
+null,
+"The exemptions in the DPA 2018 can relieve you of some of your obligations for things such as:"
+],
+[
+"li",
+4,
+"the right to be informed;"
+],
+[
+"li",
+4,
+"the right of access;"
+],
+[
+"li",
+4,
+"dealing with other individual rights;"
+],
+[
+"li",
+4,
+"reporting personal data breaches; and"
+],
+[
+"li",
+4,
+"complying with the principles."
+],
+[
+"p",
+null,
+"Some exemptions apply to only one of the above, but others can exempt you from several things."
+],
+[
+"p",
+null,
+"Some things are not listed here as exemptions, although in practice they work a bit like an exemption. This is simply because they are not covered by the UK GDPR. Here are some examples:"
+],
+[
+"li",
+5,
+"Domestic purposes – personal data processed in the course of a purely personal or household activity, with no connection to a professional or commercial activity, is outside the UK GDPR’s scope. This means that if you only use personal data for such things as writing to friends and family or taking pictures for your own enjoyment, you are not subject to the UK GDPR."
+],
+[
+"li",
+5,
+"Law enforcement – the processing of personal data by competent authorities for law enforcement purposes is outside the UK GDPR’s scope (e.g. the Police investigating a crime). Instead, this type of processing is subject to the rules in Part 3 of the DPA 2018. See our Guide to Law Enforcement Processing for further information."
+],
+[
+"li",
+5,
+"Intelligence services processing – personal data processed by the intelligence services (eg MI5) and their processors is outside the UK GDPR’s scope. Instead, this type of processing is subject to the rules in Part 4 of the DPA 2018. See our Guide to Intelligence Services Processing for further information."
+],
+[
+"h",
+null,
+"How do exemptions work?"
+],
+[
+"p",
+null,
+"Whether or not you can rely on an exemption generally depends on your purposes for processing personal data."
+],
+[
+"p",
+null,
+"Some exemptions apply simply because you have a particular purpose. But others only apply to the extent that complying with the UK GDPR would:"
+],
+[
+"li",
+6,
+"be likely to prejudice your purpose (e.g. have a damaging or detrimental effect on what you are doing); or"
+],
+[
+"li",
+6,
+"prevent or seriously impair you from processing personal data in a way that is required or necessary for your purpose."
+],
+[
+"p",
+null,
+"Exemptions should not routinely be relied upon or applied in a blanket fashion. You must consider each exemption on a case-by-case basis."
+],
+[
+"p",
+null,
+"If an exemption does apply, sometimes you will be obliged to rely on it (for instance, if complying with UK GDPR would break another law), but sometimes you can choose whether or not to rely on it."
+],
+[
+"p",
+null,
+"In line with the accountability principle, you should justify and document your reasons for relying on an exemption so you can demonstrate your compliance."
+],
+[
+"p",
+null,
+"If you cannot identify an exemption that covers what you are doing with personal data, you must comply with the UK GDPR as normal."
+],
+[
+"h",
+null,
+"What exemptions are available?"
+],
+[
+"h",
+null,
+"Crime, law and public protection"
+],
+[
+"li",
+7,
+"Crime and taxation: general"
+],
+[
+"li",
+7,
+"Crime and taxation: risk assessment"
+],
+[
+"li",
+7,
+"Information required to be disclosed by law or in connection with legal proceedings"
+],
+[
+"li",
+7,
+"Legal professional privilege"
+],
+[
+"li",
+7,
+"Self incrimination"
+],
+[
+"li",
+7,
+"Disclosure prohibited or restricted by an enactment"
+],
+[
+"li",
+7,
+"Immigration"
+],
+[
+"li",
+7,
+"Functions designed to protect the public"
+],
+[
+"li",
+7,
+"Audit functions"
+],
+[
+"li",
+7,
+"Bank of England functions"
+],
+[
+"h",
+null,
+"Regulation, parliament and the judiciary"
+],
+[
+"li",
+8,
+"Regulatory functions relating to legal services, the health service and children’s services"
+],
+[
+"li",
+8,
+"Other regulatory functions"
+],
+[
+"li",
+8,
+"Parliamentary privilege"
+],
+[
+"li",
+8,
+"Judicial appointments, independence and proceedings"
+],
+[
+"li",
+8,
+"Crown honours, dignities and appointments"
+],
+[
+"h",
+null,
+"Journalism, research and archiving"
+],
+[
+"li",
+9,
+"Journalism, academia, art and literature"
+],
+[
+"li",
+9,
+"Research and statistics"
+],
+[
+"li",
+9,
+"Archiving in the public interest"
+],
+[
+"h",
+null,
+"Health, social work, education and child abuse"
+],
+[
+"li",
+10,
+"Health data – processed by a court"
+],
+[
+"li",
+10,
+"Health data – an individual’s expectations and wishes"
+],
+[
+"li",
+10,
+"Health data – serious harm"
+],
+[
+"li",
+10,
+"Health data – restriction of the right of access"
+],
+[
+"li",
+10,
+"Social work data – processed by a court"
+],
+[
+"li",
+10,
+"Social work data – an individual’s expectations and wishes"
+],
+[
+"li",
+10,
+"Social work data – serious harm"
+],
+[
+"li",
+10,
+"Social work data – restriction of the right of access"
+],
+[
+"li",
+10,
+"Education data – processed by a court"
+],
+[
+"li",
+10,
+"Education data – serious harm"
+],
+[
+"li",
+10,
+"Education data – restriction of the right of access"
+],
+[
+"li",
+10,
+"Child abuse data"
+],
+[
+"h",
+null,
+"Finance, management and negotiations"
+],
+[
+"li",
+11,
+"Corporate finance"
+],
+[
+"li",
+11,
+"Management forecasts"
+],
+[
+"li",
+11,
+"Negotiations"
+],
+[
+"h",
+null,
+"References and exams"
+],
+[
+"li",
+12,
+"Confidential references"
+],
+[
+"li",
+12,
+"Exam scripts and exam marks"
+],
+[
+"h",
+null,
+"Subject access requests – information about other people"
+],
+[
+"li",
+13,
+"Protection of the rights of others"
+],
+[
+"h",
+null,
+"National security and defence"
+],
+[
+"li",
+14,
+"National security and defence"
+],
+[
+"h",
+null,
+"Crime and taxation: general"
+],
+[
+"p",
+null,
+"There are two parts to this exemption. The first part can apply if you process personal data for the purposes of:"
+],
+[
+"li",
+15,
+"the prevention and detection of crime;"
+],
+[
+"li",
+15,
+"the apprehension or prosecution of offenders; or"
+],
+[
+"li",
+15,
+"the assessment or collection of a tax or duty or an imposition of a similar nature."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+16,
+"the right to be informed;"
+],
+[
+"li",
+16,
+"all the other individual rights, except rights related to automated individual decision-making including profiling;"
+],
+[
+"li",
+16,
+"notifying individuals of personal data breaches;"
+],
+[
+"li",
+16,
+"the lawfulness, fairness and transparency principle, except the requirement for processing to be lawful;"
+],
+[
+"li",
+16,
+"the purpose limitation principle; and"
+],
+[
+"li",
+16,
+"all the other principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would be likely to prejudice your purposes of processing. If this is not so, you must comply with the UK GDPR as normal."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A bank conducts an investigation into suspected financial fraud. The bank wants to pass its investigation file, including the personal data of several customers, to the National Crime Agency (NCA) for further investigation. The bank’s investigation and proposed disclosure to the NCA are for the purposes of the prevention and detection of crime. The bank decides that, were it to inform the individuals in question about this processing of their personal data, this would be likely to prejudice the investigation because they might abscond or destroy evidence. So the bank relies on the crime and taxation exemption and, in this case, does not comply with the right to be informed."
+],
+[
+"p",
+null,
+"The second part of this exemption applies when another controller obtains personal data processed for any of the purposes mentioned above for the purposes of discharging statutory functions. The controller that obtains the personal data is exempt from the UK GDPR provisions below to the same extent that the original controller was exempt:"
+],
+[
+"li",
+17,
+"The right to be informed."
+],
+[
+"li",
+17,
+"The right of access."
+],
+[
+"li",
+17,
+"All the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"Note that if you are a competent authority processing personal data for law enforcement purposes (e.g. the Police conducting a criminal investigation), your processing is subject to the rules of Part 3 of the DPA 2018. See our Guide to Law Enforcement Processing for information on how individual rights may be restricted when personal data is processed for law enforcement purposes by competent authorities."
+],
+[
+"h",
+null,
+"Crime and taxation: risk assessment"
+],
+[
+"p",
+null,
+"This exemption can apply to personal data in a classification applied to an individual as part of a risk assessment system."
+],
+[
+"p",
+null,
+"The risk assessment system must be operated by a government department, local authority, or another authority administering housing benefit, for the purposes of:"
+],
+[
+"li",
+18,
+"the assessment or collection of a tax or duty; or"
+],
+[
+"li",
+18,
+"the prevention or detection of crime or the apprehension or prosecution of offenders, where the offence involves the unlawful use of public money or an unlawful claim for payment out of public money."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+19,
+"the right to be informed;"
+],
+[
+"li",
+19,
+"the right of access;"
+],
+[
+"li",
+19,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would prevent the risk assessment system from operating effectively . If this is not so, you must comply with these provisions as normal."
+],
+[
+"h",
+null,
+"Information required to be disclosed by law or in connection with legal proceedings"
+],
+[
+"p",
+null,
+"This exemption has three parts. The first part can apply if you are required by law to make personal data available to the public."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+20,
+"the right to be informed;"
+],
+[
+"li",
+20,
+"all the other individual rights, except rights related to automated individual decision-making including profiling;"
+],
+[
+"li",
+20,
+"the lawfulness, fairness and transparency principle, except the requirement for processing to be lawful;"
+],
+[
+"li",
+20,
+"the purpose limitation principle; and"
+],
+[
+"li",
+20,
+"all the other principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would prevent you meeting your legal obligation to make personal data publicly available."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"The Registrar of Companies is legally obliged to maintain a public register of certain information about companies, including the names and (subject to certain restrictions) addresses of company directors. A director asks to exercise his right to erasure by having his name and address removed from the register. The request does not need to be complied with as it would prevent the Registrar meeting his legal obligation to make that information publicly available."
+],
+[
+"p",
+null,
+"The second part of this exemption can apply if you are required by law, or court order, to disclose personal data to a third party. It exempts you from the same provisions as above, but only to the extent that complying with those provisions would prevent you disclosing the personal data."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"An employer receives a court order to hand over the personnel file of one of its employees to an insurance company for the assessment of a claim. Normally, the employer would not be able to disclose this information because doing so would be incompatible with the original purposes for collecting the data (contravening the purpose limitation principle). However, on this occasion the employer is exempt from the purpose limitation principle’s requirements because it would prevent the employer disclosing personal data that it must do by court order."
+],
+[
+"p",
+null,
+"The third part of this exemption can apply if it is necessary for you to disclose personal data for the purposes of, or in connection with:"
+],
+[
+"li",
+21,
+"legal proceedings, including prospective legal proceedings;"
+],
+[
+"li",
+21,
+"obtaining legal advice; or"
+],
+[
+"li",
+21,
+"establishing, exercising or defending legal rights."
+],
+[
+"p",
+null,
+"It exempts you from the same provisions as above, but only to the extent that complying with them would prevent you disclosing the personal data. If complying with these provisions would not prevent the disclosure, you cannot rely on the exemption."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"A primary school collects information about the parents of the children who attend the school. The school has informed the parents that they will only use their personal data for specified purposes related to the care, welfare and education of their children."
+],
+[
+"p",
+null,
+"However, a dispute has arisen between a teacher and one of the parents of a 7 year old child. The matter escalates, and the parent makes a number of allegations against the teacher. The school is concerned that the parent’s behaviour is threatening and abusive, and decides to take legal action against them. The parent writes to the school and asks it not to share their information with any other organisation or individual."
+],
+[
+"p",
+null,
+"The school relies on the exemption to the extent that complying with the request, and complying with the purpose limitation principle, would prevent it from disclosing the information to its solicitor."
+],
+[
+"h",
+null,
+"Legal professional privilege"
+],
+[
+"p",
+null,
+"This exemption applies if you process personal data:"
+],
+[
+"li",
+22,
+"to which a claim to legal professional privilege (or confidentiality of communications in Scotland) could be maintained in legal proceedings; or"
+],
+[
+"li",
+22,
+"in respect of which a duty of confidentiality is owed by a professional legal adviser to their client."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+23,
+"the right to be informed;"
+],
+[
+"li",
+23,
+"the right of access; and"
+],
+[
+"li",
+23,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"h",
+null,
+"Self incrimination"
+],
+[
+"p",
+null,
+"This exemption can apply if complying with the UK GDPR provisions below would reveal evidence that you have committed an offence."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+24,
+"the right to be informed;"
+],
+[
+"li",
+24,
+"the right of access; and"
+],
+[
+"li",
+24,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would expose you to proceedings for the offence."
+],
+[
+"p",
+null,
+"This exemption does not apply to an offence under the DPA 2018 or an offence regarding false statements made otherwise than on oath."
+],
+[
+"p",
+null,
+"But any information you do provide to an individual in response to a subject access request is not admissible against you in proceedings for an offence under the DPA 2018."
+],
+[
+"h",
+null,
+"Disclosure prohibited or restricted by an enactment"
+],
+[
+"p",
+null,
+"Five separate exemptions apply to personal data that is prohibited or restricted from disclosure by an enactment."
+],
+[
+"p",
+null,
+"Each of them exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+25,
+"the right of access; and"
+],
+[
+"li",
+25,
+"all the principles, but only so far as they relate to the right of access."
+],
+[
+"p",
+null,
+"But the exemptions only apply to personal data restricted or prohibited from disclosure by certain specific provisions of enactments covering:"
+],
+[
+"li",
+26,
+"human fertilisation and embryology;"
+],
+[
+"li",
+26,
+"adoption;"
+],
+[
+"li",
+26,
+"special educational needs;"
+],
+[
+"li",
+26,
+"parental orders; and"
+],
+[
+"li",
+26,
+"children’s hearings."
+],
+[
+"p",
+null,
+"If you think any of these exemptions might apply to your processing of personal data, see Schedule 4 of the DPA 2018 for full details of the enactments that are covered."
+],
+[
+"h",
+null,
+"Immigration"
+],
+[
+"p",
+null,
+"This exemption can apply to certain rights if complying with those rights would be likely to prejudice effective immigration control."
+],
+[
+"p",
+null,
+"The exemption can only be applied by the Secretary of State (including the Home Office and its agencies) when processing data for the purposes of maintaining effective immigration control, including investigatory/detection work (the immigration purposes)."
+],
+[
+"p",
+null,
+"The exemption is not available to other controllers who liaise with the Home Office on immigration matters."
+],
+[
+"p",
+null,
+"It can exempt the Secretary of State from the UK GDPR’s provisions on:"
+],
+[
+"li",
+27,
+"the right to be informed;"
+],
+[
+"li",
+27,
+"the right of access;"
+],
+[
+"li",
+27,
+"the right to erasure;"
+],
+[
+"li",
+27,
+"the right to restrict processing;"
+],
+[
+"li",
+27,
+"the right to object;"
+],
+[
+"li",
+27,
+"all the principles, but only so far as they relate to the rights to be informed, of access, to erasure, to restrict processing and to object."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that applying these provisions would be likely to prejudice processing for the immigration purposes. If not, the exemption does not apply."
+],
+[
+"p",
+null,
+"The Secretary of State must apply the exemption on a case-by-case basis, and balance the risk to immigration control against the risks to the person’s rights and freedoms (taking into account their potential vulnerabilities). They must only apply the exemption if it is necessary and proportionate in that particular case."
+],
+[
+"p",
+null,
+"The Secretary of State is required to keep records of the use of the exemption and to inform individuals that the exemption has been applied unless it would be prejudicial to immigration purposes to inform them."
+],
+[
+"p",
+null,
+"There is no longer any requirement for the Secretary of State to have an immigration exemption policy document in place."
+],
+[
+"p",
+null,
+"Further reading"
+],
+[
+"p",
+null,
+"The ICO has produced detailed guidance on the immigration exemption ."
+],
+[
+"h",
+null,
+"Functions designed to protect the public"
+],
+[
+"p",
+null,
+"This exemption can apply if you handle personal data to perform one of six functions designed to protect the public, or to enable another body to perform those functions."
+],
+[
+"p",
+null,
+"The first four functions must: be conferred on a person by enactment; be a function of the Crown, a Minister of the Crown or a government department; or be of a public nature and exercised in the public interest. These functions are:"
+],
+[
+"li",
+28,
+"to protect the public against financial loss due to the seriously improper conduct (or unfitness, or incompetence) of financial services providers, or in the management of bodies corporate, or due to the conduct of bankrupts;"
+],
+[
+"li",
+28,
+"to protect the public against seriously improper conduct (or unfitness, or incompetence);"
+],
+[
+"li",
+28,
+"to protect charities or community interest companies against misconduct or mismanagement in their administration, to protect the property of charities or community interest companies from loss or misapplication, or to recover the property of charities or community interest companies; or"
+],
+[
+"li",
+28,
+"to secure workers’ health, safety and welfare or to protect others against health and safety risks in connection with (or arising from) someone at work."
+],
+[
+"p",
+null,
+"The fifth function must be conferred by enactment on: the Parliamentary Commissioner for Administration; the Commissioner for Local Administration in England; the Health Service Commissioner for England; the Public Services Ombudsman for Wales; the Northern Ireland Public Services Ombudsman; the Prison Ombudsman for Northern Ireland; or the Scottish Public Services Ombudsman. This function is:"
+],
+[
+"li",
+29,
+"to protect the public from maladministration, or a failure in services provided by a public body, or from the failure to provide a service that it is a function of a public body to provide."
+],
+[
+"p",
+null,
+"The sixth function must be conferred by enactment on the Competition and Markets Authority. This function is:"
+],
+[
+"li",
+30,
+"to protect members of the public from business conduct adversely affecting them, to regulate conduct (or agreements) preventing, restricting or distorting commercial competition, or to regulate undertakings abusing a dominant market position."
+],
+[
+"p",
+null,
+"If you process personal data for any of the above functions, you are exempt from the UK GDPR’s provisions on:"
+],
+[
+"li",
+31,
+"the right to be informed;"
+],
+[
+"li",
+31,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+31,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would be likely to prejudice the proper discharge of those functions. If you can comply with these provisions and discharge your functions (or enable the relevant body to discharge their functions) as normal, you must do so."
+],
+[
+"h",
+null,
+"Audit functions"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for the purposes of discharging a function conferred by enactment on:"
+],
+[
+"li",
+32,
+"the Comptroller and Auditor General;"
+],
+[
+"li",
+32,
+"the Auditor General for Scotland;"
+],
+[
+"li",
+32,
+"the Auditor General for Wales; or"
+],
+[
+"li",
+32,
+"the Comptroller and Auditor General for Northern Ireland."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+33,
+"the right to be informed;"
+],
+[
+"li",
+33,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+33,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would be likely to prejudice the proper discharge of your functions. If it does not, you must comply with the UK GDPR as normal."
+],
+[
+"h",
+null,
+"Bank of England functions"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for the purposes of discharging a function of the Bank of England:"
+],
+[
+"li",
+34,
+"in its capacity as a monetary authority;"
+],
+[
+"li",
+34,
+"that is a public function (within the meaning of Section 349 of the Financial Services and Markets Act 2000); or"
+],
+[
+"li",
+34,
+"that is conferred on the Prudential Regulation Authority by enactment."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+35,
+"the right to be informed;"
+],
+[
+"li",
+35,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+35,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would be likely to prejudice the proper discharge of your functions. If this is not so, the exemption does not apply."
+],
+[
+"h",
+null,
+"Regulatory functions relating to legal services, the health service and children’s services"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for the purposes of discharging a function of:"
+],
+[
+"li",
+36,
+"the Legal Services Board;"
+],
+[
+"li",
+36,
+"considering a complaint under:"
+],
+[
+"li",
+37,
+"Part 6 of the Legal Services Act 2007,"
+],
+[
+"li",
+37,
+"Section 14 of the NHS Redress Act 2006,"
+],
+[
+"li",
+37,
+"Section 113(1) or (2), or Section 114(1) or (3) of the Health and Social Care (Community Health and Standards) Act 2003,"
+],
+[
+"li",
+37,
+"Section 24D or 26 of the Children’s Act 1989, or"
+],
+[
+"li",
+37,
+"Part 2A of the Public Services Ombudsman (Wales) Act 2005; or"
+],
+[
+"li",
+36,
+"considering a complaint or representations under Chapter 1, Part 10 of the Social Services and Well-being (Wales) Act 2014."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+38,
+"the right to be informed;"
+],
+[
+"li",
+38,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+38,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would be likely to prejudice the proper discharge of your functions. If you can comply with these provisions and discharge your functions as normal, you cannot rely on the exemption."
+],
+[
+"h",
+null,
+"Other regulatory functions"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for the purpose of discharging a regulatory function conferred under specific, listed legislation on any one of 14 bodies and persons. These are:"
+],
+[
+"li",
+39,
+"the Information Commissioner;"
+],
+[
+"li",
+39,
+"the Scottish Information Commissioner;"
+],
+[
+"li",
+39,
+"the Pensions Ombudsman;"
+],
+[
+"li",
+39,
+"the Board of the Pension Protection Fund;"
+],
+[
+"li",
+39,
+"the Ombudsman for the Board of the Pension Protection Fund;"
+],
+[
+"li",
+39,
+"the Pensions Regulator;"
+],
+[
+"li",
+39,
+"the Financial Conduct Authority;"
+],
+[
+"li",
+39,
+"the Financial Ombudsman;"
+],
+[
+"li",
+39,
+"the investigator of complaints against the financial regulators;"
+],
+[
+"li",
+39,
+"a consumer protection enforcer (other than the Competition and Markets Authority);"
+],
+[
+"li",
+39,
+"the monitoring officer of a relevant authority;"
+],
+[
+"li",
+39,
+"the monitoring officer of a relevant Welsh authority;"
+],
+[
+"li",
+39,
+"the Public Services Ombudsman for Wales; or"
+],
+[
+"li",
+39,
+"the Charity Commission."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+40,
+"the right to be informed;"
+],
+[
+"li",
+40,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+40,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with these provisions would be likely to prejudice the proper discharge of your function. If this is not so, you must comply with these provisions as you normally would."
+],
+[
+"h",
+null,
+"Parliamentary privilege"
+],
+[
+"p",
+null,
+"This exemption can apply if it is required to avoid the privileges of either House of Parliament being infringed."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+41,
+"the right to be informed;"
+],
+[
+"li",
+41,
+"all the other individual rights, except rights related to automated individual decision-making including profiling;"
+],
+[
+"li",
+41,
+"the communication of personal data breaches to individuals; and"
+],
+[
+"li",
+41,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But if you can comply with these provisions without infringing parliamentary privilege, you must do so."
+],
+[
+"h",
+null,
+"Judicial appointments, independence and proceedings"
+],
+[
+"p",
+null,
+"This exemption applies if you process personal data:"
+],
+[
+"li",
+42,
+"for the purposes of assessing a person’s suitability for judicial office or the office of Queen’s Counsel;"
+],
+[
+"li",
+42,
+"as an individual acting in a judicial capacity; or"
+],
+[
+"li",
+42,
+"as a court or tribunal acting in its judicial capacity."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+43,
+"the right to be informed;"
+],
+[
+"li",
+43,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+43,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"Additionally, even if you do not process personal data for the reasons above, you are also exempt from the same provisions of the UK GDPR to the extent that complying with them would be likely to prejudice judicial independence or judicial proceedings."
+],
+[
+"h",
+null,
+"Crown honours, dignities and appointments"
+],
+[
+"p",
+null,
+"This exemption applies if you process personal data for the purposes of:"
+],
+[
+"li",
+44,
+"conferring any honour or dignity by the Crown; or"
+],
+[
+"li",
+44,
+"assessing a person’s suitability for any of the following offices:"
+],
+[
+"li",
+45,
+"archbishops and diocesan and suffragan bishops in the Church of England,"
+],
+[
+"li",
+45,
+"deans of cathedrals of the Church of England,"
+],
+[
+"li",
+45,
+"deans and canons of the two Royal Peculiars,"
+],
+[
+"li",
+45,
+"the First and Second Church Estates Commissioners,"
+],
+[
+"li",
+45,
+"lord-lieutenants,"
+],
+[
+"li",
+45,
+"Masters of Trinity College and Churchill College, Cambridge,"
+],
+[
+"li",
+45,
+"the Provost of Eton,"
+],
+[
+"li",
+45,
+"the Poet Laureate, or"
+],
+[
+"li",
+45,
+"the Astronomer Royal."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+46,
+"the right to be informed;"
+],
+[
+"li",
+46,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+46,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"h",
+null,
+"Journalism, academia, art and literature"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for:"
+],
+[
+"li",
+47,
+"journalistic purposes;"
+],
+[
+"li",
+47,
+"academic purposes;"
+],
+[
+"li",
+47,
+"artistic purposes; or"
+],
+[
+"li",
+47,
+"literary purposes."
+],
+[
+"p",
+null,
+"Together, these are known as the ‘special purposes’."
+],
+[
+"p",
+null,
+"The exemption relieves you from your obligations regarding the UK GDPR’s provisions on:"
+],
+[
+"li",
+48,
+"all the principles, except the security and accountability principles;"
+],
+[
+"li",
+48,
+"the lawful bases;"
+],
+[
+"li",
+48,
+"the conditions for consent;"
+],
+[
+"li",
+48,
+"children’s consent;"
+],
+[
+"li",
+48,
+"the conditions for processing special categories of personal data and data about criminal convictions and offences;"
+],
+[
+"li",
+48,
+"processing not requiring identification;"
+],
+[
+"li",
+48,
+"the right to be informed;"
+],
+[
+"li",
+48,
+"all the other individual rights, except rights related to automated individual decision-making including profiling;"
+],
+[
+"li",
+48,
+"the communication of personal data breaches to individuals;"
+],
+[
+"li",
+48,
+"consultation with the ICO for high risk processing;"
+],
+[
+"li",
+48,
+"international transfers of personal data; and"
+],
+[
+"li",
+48,
+"cooperation and consistency between supervisory authorities."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that:"
+],
+[
+"li",
+49,
+"as controller for the processing of personal data, you reasonably believe that compliance with these provisions would be incompatible with the special purposes (this must be more than just an inconvenience);"
+],
+[
+"li",
+49,
+"the processing is being carried out with a view to the publication of some journalistic, academic, artistic or literary material; and"
+],
+[
+"li",
+49,
+"you reasonably believe that the publication of the material would be in the public interest, taking into account the special importance of the general public interest in freedom of expression, any specific public interest in the particular subject, and the potential to harm individuals."
+],
+[
+"p",
+null,
+"When deciding whether it is reasonable to believe that publication would be in the public interest, you must (if relevant) have regard to:"
+],
+[
+"li",
+50,
+"the BBC Editorial Guidelines;"
+],
+[
+"li",
+50,
+"the Ofcom Broadcasting Code; and"
+],
+[
+"li",
+50,
+"the Editors’ Code of Practice."
+],
+[
+"p",
+null,
+"We expect you to be able to explain why the exemption is required in each case, and how and by whom this was considered at the time. The ICO does not have to agree with your view – but we must be satisfied that you had a reasonable belief."
+],
+[
+"h",
+null,
+"Research and statistics"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for:"
+],
+[
+"li",
+51,
+"scientific or historical research purposes; or"
+],
+[
+"li",
+51,
+"statistical purposes."
+],
+[
+"p",
+null,
+"It is unlikely to apply to the processing of personal data for commercial research purposes such as market research or customer satisfaction surveys, unless you can demonstrate that this research uses rigorous scientific methods and furthers a general public interest."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+52,
+"the right of access;"
+],
+[
+"li",
+52,
+"the right to rectification;"
+],
+[
+"li",
+52,
+"the right to restrict processing; and"
+],
+[
+"li",
+52,
+"the right to object."
+],
+[
+"p",
+null,
+"The UK GDPR also provides exceptions from its provisions on the right to be informed (for indirectly collected data) and the right to erasure."
+],
+[
+"p",
+null,
+"But the exemption and the exceptions only apply:"
+],
+[
+"li",
+53,
+"to the extent that complying with the provisions above would prevent or seriously impair the achievement of the purposes for processing;"
+],
+[
+"li",
+53,
+"if the processing is subject to appropriate safeguards for individuals’ rights and freedoms (see Article 89(1) of the UK GDPR – among other things, you must implement data minimisation measures);"
+],
+[
+"li",
+53,
+"if the processing is not likely to cause substantial damage or substantial distress to an individual;"
+],
+[
+"li",
+53,
+"if the processing is not used for measures or decisions about particular individuals, except for approved medical research; and"
+],
+[
+"li",
+53,
+"as regards the right of access, the research results are not made available in a way that identifies individuals."
+],
+[
+"p",
+null,
+"Additionally, the UK GDPR contains specific provisions that adapt the application of the purpose limitation and storage limitation principles when you process personal data for scientific or historical research purposes, or statistical purposes. See the Guide pages on these principles for more detail."
+],
+[
+"h",
+null,
+"Archiving in the public interest"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for archiving purposes in the public interest."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+54,
+"the right of access;"
+],
+[
+"li",
+54,
+"the right to rectification;"
+],
+[
+"li",
+54,
+"the right to restrict processing;"
+],
+[
+"li",
+54,
+"the obligation to notify others regarding rectification, erasure or restriction;"
+],
+[
+"li",
+54,
+"the right to data portability; and"
+],
+[
+"li",
+54,
+"the right to object."
+],
+[
+"p",
+null,
+"The UK GDPR also provides exceptions from its provisions on the right to be informed (for indirectly collected data) and the right to erasure."
+],
+[
+"p",
+null,
+"But the exemption and the exceptions only apply:"
+],
+[
+"li",
+55,
+"to the extent that complying with the provisions above would prevent or seriously impair the achievement of the purposes for processing;"
+],
+[
+"li",
+55,
+"if the processing is subject to appropriate safeguards for individuals’ rights and freedoms (see Article 89(1) of the UK GDPR – among other things, you must implement data minimisation measures);"
+],
+[
+"li",
+55,
+"if the processing is not likely to cause substantial damage or substantial distress to an individual; and"
+],
+[
+"li",
+55,
+"if the processing is not used for measures or decisions about particular individuals, except for approved medical research."
+],
+[
+"p",
+null,
+"Additionally, the UK GDPR contains specific provisions that adapt the application of the purpose limitation and storage limitation principles when you process personal data for archiving purposes in the public interest. See the Guide pages on these principles for more detail."
+],
+[
+"p",
+null,
+"Further reading – The National Archives"
+],
+[
+"p",
+null,
+"The National Archives is the official archive and publisher for the UK Government and for England and Wales. It has published a detailed guide to archiving personal data ."
+],
+[
+"p",
+null,
+"Further reading - ICO guidance"
+],
+[
+"p",
+null,
+"The ICO has produced guidance on the research provisions ."
+],
+[
+"h",
+null,
+"Health data – processed by a court"
+],
+[
+"p",
+null,
+"This exemption can apply to health data (personal data concerning health) that is processed by a court."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+56,
+"the right to be informed;"
+],
+[
+"li",
+56,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+56,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies if the health data is:"
+],
+[
+"li",
+57,
+"supplied in a report or evidence given to the court in the course of proceedings; and"
+],
+[
+"li",
+57,
+"those proceedings are subject to certain specific statutory rules that allow the data to be withheld from the individual it relates to."
+],
+[
+"p",
+null,
+"If you think this exemption might apply to your processing of personal data, see paragraph 3(2) of Schedule 3, Part 2 of the DPA 2018 for full details of the statutory rules."
+],
+[
+"h",
+null,
+"Health data – an individual’s expectations and wishes"
+],
+[
+"p",
+null,
+"This exemption can apply if you receive a request (in exercise of a power conferred by an enactment or rule of law) for health data from:"
+],
+[
+"li",
+58,
+"someone with parental responsibility for an individual aged under 18 (or 16 in Scotland); or"
+],
+[
+"li",
+58,
+"someone appointed by the court to manage the affairs of an individual who is incapable of managing their own affairs."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+59,
+"the right to be informed;"
+],
+[
+"li",
+59,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+59,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with the request would disclose information that:"
+],
+[
+"li",
+60,
+"the individual provided in the expectation that it would not be disclosed to the requestor, unless the individual has since expressly indicated that they no longer have that expectation;"
+],
+[
+"li",
+60,
+"was obtained as part of an examination or investigation to which the individual consented in the expectation that the information would not be disclosed in this way, unless the individual has since expressly indicated that they no longer have that expectation; or"
+],
+[
+"li",
+60,
+"the individual has expressly indicated should not be disclosed in this way."
+],
+[
+"h",
+null,
+"Health data – serious harm"
+],
+[
+"p",
+null,
+"This exemption can apply if you receive a subject access request for health data."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on the right of access regarding your processing of health data."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that compliance with the right of access would be likely to cause serious harm to the physical or mental health of any individual. This is known as the ‘serious harm test’ for health data."
+],
+[
+"p",
+null,
+"You can only rely on this exemption if:"
+],
+[
+"li",
+61,
+"you are a health professional; or"
+],
+[
+"li",
+61,
+"within the last six months you have obtained an opinion from an appropriate health professional that the serious harm test for health data is met. Even if you have done this, you still cannot rely on the exemption if it would be reasonable in all the circumstances to re-consult the appropriate health professional."
+],
+[
+"p",
+null,
+"If you think this exemption might apply to a subject access request you have received, see paragraph 2(1) of Schedule 3, Part 2 of the DPA 2018 for full details of who is considered an appropriate health professional."
+],
+[
+"h",
+null,
+"Health data – restriction of the right of access"
+],
+[
+"p",
+null,
+"This is a restriction rather than an exemption. It applies if you receive a subject access request for health data."
+],
+[
+"p",
+null,
+"It restricts you from disclosing health data in response to a subject access request, unless:"
+],
+[
+"li",
+62,
+"you are a health professional; or"
+],
+[
+"li",
+62,
+"within the last six months you have obtained an opinion from an appropriate health professional that the serious harm test for health data is not met. Even if you have done this, you must re-consult the appropriate health professional if it would be reasonable in all the circumstances."
+],
+[
+"p",
+null,
+"This restriction does not apply if you are satisfied that the health data has already been seen by, or is known by, the individual it is about."
+],
+[
+"p",
+null,
+"If you think this restriction could apply to a subject access request you have received, see paragraph 2(1) of Schedule 3, Part 2 of the DPA 2018 for full details of who is considered an appropriate health professional."
+],
+[
+"h",
+null,
+"Social work data – processed by a court"
+],
+[
+"p",
+null,
+"This exemption can apply to social work data (personal data that isn’t health or education data) processed by a court. If you are unsure whether the data you process is social work data, see paragraphs 7(1) and 8 of Schedule 3, Part 3 of the DPA 2018 for full details of what this is."
+],
+[
+"p",
+null,
+"The exemption relieves you from your obligations regarding the UK GDPR’s provisions on:"
+],
+[
+"li",
+63,
+"the right to be informed;"
+],
+[
+"li",
+63,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+63,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies if the social work data is:"
+],
+[
+"li",
+64,
+"supplied in a report or evidence given to the court in the course of proceedings; and"
+],
+[
+"li",
+64,
+"those proceedings are subject to certain specific statutory rules that allow the social work data to be withheld from the individual it relates to."
+],
+[
+"p",
+null,
+"If you think this exemption might apply to your processing of personal data, see paragraph 9(2) of Schedule 3, Part 3 of the DPA 2018 for full details of the statutory rules."
+],
+[
+"h",
+null,
+"Social work data – an individual’s expectations and wishes"
+],
+[
+"p",
+null,
+"This exemption can apply if you receive a request (in exercise of a power conferred by an enactment or rule of law) for social work data concerning an individual from:"
+],
+[
+"li",
+65,
+"someone with parental responsibility for an individual aged under 18 (or 16 in Scotland); or"
+],
+[
+"li",
+65,
+"someone appointed by court to manage the affairs of an individual who is incapable of managing their own affairs."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+66,
+"the right to be informed;"
+],
+[
+"li",
+66,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+66,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with the request would disclose information that:"
+],
+[
+"li",
+67,
+"the individual provided in the expectation that it would not be disclosed to the requestor, unless the individual has since expressly indicated that they no longer have that expectation;"
+],
+[
+"li",
+67,
+"was obtained as part of an examination or investigation to which the individual consented in the expectation that the information would not be disclosed in this way, unless the individual has since expressly indicated that they no longer have that expectation; or"
+],
+[
+"li",
+67,
+"the individual has expressly indicated should not be disclosed in this way."
+],
+[
+"h",
+null,
+"Social work data – serious harm"
+],
+[
+"p",
+null,
+"This exemption can apply if you receive a subject access request for social work data."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on the right of access regarding your processing of social work data."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with the right of access would be likely to prejudice carrying out social work because it would be likely to cause serious harm to the physical or mental health of any individual. This is known as the ‘serious harm test’ for social work data."
+],
+[
+"h",
+null,
+"Social work data – restriction of the right of access"
+],
+[
+"p",
+null,
+"This is a restriction rather than an exemption. It applies if you process social work data as a local authority in Scotland (as defined by the Social Work (Scotland) Act 1968), and you receive a subject access request for that data."
+],
+[
+"p",
+null,
+"It restricts you from disclosing social work data in response to a subject access request if:"
+],
+[
+"li",
+68,
+"the data came from the Principal Reporter (as defined by the Children’s Hearings (Scotland) Act 2011) in the course of his statutory duties; and"
+],
+[
+"li",
+68,
+"the individual whom the data is about is not entitled to receive it from the Principal Reporter."
+],
+[
+"p",
+null,
+"If there is a question as to whether you need to comply with a subject access request in this situation, you must inform the Principal Reporter within 14 days of the question arising."
+],
+[
+"p",
+null,
+"You must not disclose the social work data in response to the subject access request unless the Principal Reporter has told you they think the serious harm test for social work data is not met."
+],
+[
+"h",
+null,
+"Education data – processed by a court"
+],
+[
+"p",
+null,
+"This exemption can apply to education data (personal data in an educational record) processed by a court. If you are unsure whether the data you process is ‘education data’, see paragraphs 13-17 of Schedule 3, Part 4 of the DPA 2018 for full details of what this is."
+],
+[
+"p",
+null,
+"The exemption relieves you from your obligations regarding the UK GDPR’s provisions on:"
+],
+[
+"li",
+69,
+"the right to be informed;"
+],
+[
+"li",
+69,
+"all the other individual rights, except rights related to automated individual decision-making including profiling; and"
+],
+[
+"li",
+69,
+"all the principles, but only so far as they relate to the right to be informed and the other individual rights."
+],
+[
+"p",
+null,
+"But the exemption only applies if the education data is:"
+],
+[
+"li",
+70,
+"supplied in a report or evidence given to the court in the course of proceedings; and"
+],
+[
+"li",
+70,
+"those proceedings are subject to certain specific statutory rules that allow the education data to be withheld from the individual it relates to."
+],
+[
+"p",
+null,
+"If you think this exemption might apply to your processing of personal data, see paragraph 18(2) of Schedule 3, Part 4 of the DPA 2018 for full details of the statutory rules."
+],
+[
+"h",
+null,
+"Education data – serious harm"
+],
+[
+"p",
+null,
+"This exemption can apply if you receive a subject access request for education data."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on the right of access regarding your processing of education data."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with the right of access would be likely to cause serious harm to the physical or mental health of any individual. This is known as the ‘serious harm test’ for education data."
+],
+[
+"h",
+null,
+"Education data – restriction of the right of access"
+],
+[
+"p",
+null,
+"This is a restriction rather than an exemption. It applies if you process education data as an education authority in Scotland (as defined by the Education (Scotland) Act 1980), and you receive a subject access request for that data."
+],
+[
+"p",
+null,
+"It restricts you from disclosing education data in response to a subject access request if:"
+],
+[
+"li",
+71,
+"you believe that the data came from the Principal Reporter (as defined by the Children’s Hearings (Scotland) Act 2011) in the course of his statutory duties; and"
+],
+[
+"li",
+71,
+"the individual whom the data is about is not entitled to receive it from the Principal Reporter."
+],
+[
+"p",
+null,
+"If there is a question as to whether you need to comply with a subject access request in this situation, you must inform the Principal Reporter within 14 days of the question arising."
+],
+[
+"p",
+null,
+"You must not disclose the education data in response to the subject access request unless the Principal Reporter has told you they think the serious harm test for education data is not met."
+],
+[
+"h",
+null,
+"Child abuse data"
+],
+[
+"p",
+null,
+"This exemption can apply if you receive a request (in exercise of a power conferred by an enactment or rule of law) for child abuse data. If you are unsure whether the data you process is ‘child abuse data’, see paragraph 21(3) of Schedule 3, Part 5 of the DPA 2018 for a definition."
+],
+[
+"p",
+null,
+"The exemption applies if the request is from:"
+],
+[
+"li",
+72,
+"someone with parental responsibility for an individual aged under 18; or"
+],
+[
+"li",
+72,
+"someone appointed by court to manage the affairs of an individual who is incapable of managing their own affairs."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on the right of access."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with the request would not be in the best interests of the individual who the child abuse data is about."
+],
+[
+"p",
+null,
+"This exemption can only apply in England, Wales and Northern Ireland. It cannot apply in Scotland."
+],
+[
+"h",
+null,
+"Corporate finance"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data in connection with a corporate finance service (e.g. if you underwrite financial instruments or give corporate finance advice to undertakings) that you are permitted to provide (as set out in the Financial Services and Markets Act 2000)."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+73,
+"the right to be informed;"
+],
+[
+"li",
+73,
+"the right of access; and"
+],
+[
+"li",
+73,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that complying with the provisions above would:"
+],
+[
+"li",
+74,
+"be likely to affect the price of an instrument; or"
+],
+[
+"li",
+74,
+"have a prejudicial effect on the orderly functioning of financial markets (or the efficient allocation of capital within the economy), and you reasonably believe that complying with the provisions above could affect someone’s decision whether to:"
+],
+[
+"li",
+75,
+"deal in, subscribe for or issue a financial instrument, or"
+],
+[
+"li",
+75,
+"act in a way likely to have an effect on a business activity (e.g. an effect on an undertaking’s capital structure, the legal or beneficial ownership of a business or asset or a person’s industrial strategy"
+],
+[
+"h",
+null,
+"Management forecasts"
+],
+[
+"p",
+null,
+"This exemption can apply if you process personal data for the purposes of management forecasting or management planning in relation to a business or other activity."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+76,
+"the right to be informed;"
+],
+[
+"li",
+76,
+"the right of access; and"
+],
+[
+"li",
+76,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"But the exemption only applies to the extent that compliance with the above provisions would be likely to prejudice the conduct of the business or activity."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"The senior management of an organisation is planning a re-organisation. This is likely to involve making certain employees redundant, and this possibility is included in management plans. Before the plans are revealed to the workforce, an employee makes a subject access request. In responding to that request, the organisation does not have to reveal its plans to make him redundant if doing so would be likely to prejudice the conduct of the business (perhaps by causing staff unrest before the management’s plans are announced)."
+],
+[
+"h",
+null,
+"Negotiations"
+],
+[
+"p",
+null,
+"This exemption can apply to personal data in records of your intentions relating to any negotiations with an individual."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+77,
+"the right to be informed;"
+],
+[
+"li",
+77,
+"the right of access; and"
+],
+[
+"li",
+77,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"But it only applies to the extent that complying with the above provisions would be likely to prejudice negotiations with that individual."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"An individual makes a claim to his insurance company. The claim is for compensation for personal injuries he sustained in an accident. The insurance company disputes the seriousness of the injuries and the amount of compensation it should pay. An internal paper sets out the company’s position on these matters including the maximum sum it would be willing to pay to avoid the claim going to court. If the individual makes a subject access request to the insurance company, it would not have to send him the internal paper – because doing so would be likely to prejudice the negotiations to settle the claim."
+],
+[
+"h",
+null,
+"Confidential references"
+],
+[
+"p",
+null,
+"This exemption applies if you give or receive a confidential reference for the purposes of prospective or actual:"
+],
+[
+"li",
+78,
+"education, training or employment of an individual;"
+],
+[
+"li",
+78,
+"placement of an individual as a volunteer;"
+],
+[
+"li",
+78,
+"appointment of an individual to office; or"
+],
+[
+"li",
+78,
+"provision by an individual of any service."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+79,
+"the right to be informed;"
+],
+[
+"li",
+79,
+"the right of access; and"
+],
+[
+"li",
+79,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Company A provides an employment reference in confidence for one of its employees to company B. If the employee makes a subject access request to company A or company B, the reference will be exempt from disclosure. This is because the exemption applies to the reference regardless of whether it is in the hands of the company that gives it or receives it."
+],
+[
+"h",
+null,
+"Exam scripts and exam marks"
+],
+[
+"p",
+null,
+"This exemption can apply to personal data in exam scripts."
+],
+[
+"p",
+null,
+"It exempts you from the UK GDPR’s provisions on:"
+],
+[
+"li",
+80,
+"the right to be informed;"
+],
+[
+"li",
+80,
+"the right of access; and"
+],
+[
+"li",
+80,
+"all the principles, but only so far as they relate to the right to be informed and the right of access."
+],
+[
+"p",
+null,
+"But it only applies to the information recorded by candidates. This means candidates do not have the right to copies of their answers to the exam questions."
+],
+[
+"p",
+null,
+"However, the information recorded by the person marking the exam is not exempt from the above provisions. If an individual makes a subject access request for this information before the results are announced, special rules apply to how long you have to comply with the request. You must provide the information:"
+],
+[
+"li",
+81,
+"within five months of receiving the request; or"
+],
+[
+"li",
+81,
+"within 40 days of announcing the exam results, if this is earlier."
+],
+[
+"h",
+null,
+"Protection of the rights of others"
+],
+[
+"p",
+null,
+"Paragraphs 16 and 17 of Schedule 2, Part 3 of the DPA 2018 provide an exemption that can apply if you receive a subject access request for information containing the personal data of more than one individual."
+],
+[
+"p",
+null,
+"Further reading"
+],
+[
+"p",
+null,
+"For guidance on what to do if you receive a request for information that includes the personal data of other people, see our Guide page on the right of access ."
+],
+[
+"h",
+null,
+"National security and defence"
+],
+[
+"p",
+null,
+"If you are processing personal data to safeguard national security or for defence purposes, there is an exemption provided for at section 26 of the DPA 2018. You may be able to apply this exemption if you process data under the UK GDPR."
+],
+[
+"p",
+null,
+"National security is not specifically defined but it can cover processing for:"
+],
+[
+"li",
+82,
+"protection against specific threats, such as from terrorists or hostile states;"
+],
+[
+"li",
+82,
+"protection of potential targets even in the absence of specific threats; and"
+],
+[
+"li",
+82,
+"international co-operation with other countries."
+],
+[
+"p",
+null,
+"If the exemption applies, it can exempt you from:"
+],
+[
+"li",
+83,
+"any of the data protection principles (except lawfulness requirements);"
+],
+[
+"li",
+83,
+"any of the rights of individuals;"
+],
+[
+"li",
+83,
+"personal data breach reporting;"
+],
+[
+"li",
+83,
+"international transfers requirements; and"
+],
+[
+"li",
+83,
+"some of the Commissioner’s duties and enforcement powers."
+],
+[
+"p",
+null,
+"You must always ensure that your processing is lawful, and that you have a lawful basis under Article 6. There is no exemption from the requirement to process lawfully."
+],
+[
+"p",
+null,
+"You must always comply with your general accountability and governance obligations."
+],
+[
+"p",
+null,
+"If you are processing special category data for national security purposes there is no exemption from Article 9, but special rules apply. Section 28 of the DPA permits the processing of special category data for safeguarding national security, provided you ensure there are appropriate safeguards for the rights and freedoms of data subjects. This is not a blanket exemption. You must be able to show that the exemption from specified data protection standards is required for the purposes of safeguarding national security. When deciding whether to use this exemption, we suggest you consider whether complying with the UK GDPR would raise a real possibility of an adverse effect on national security."
+],
+[
+"p",
+null,
+"Further reading"
+],
+[
+"p",
+null,
+"See our National security and defence guidance for more information about the National security and defence exemption."
+],
+[
+"p",
+null,
+"29 September 2022 - we have added a link to the detailed guidance we have published about the research provisions"
+]
+],
+"sha": "f1dcce5c9841"
+}

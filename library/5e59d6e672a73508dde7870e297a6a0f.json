@@ -1,0 +1,2260 @@
+{
+"url": "https://www.gov.uk/government/publications/direct-earnings-attachment-an-employers-guide/direct-earnings-attachment-a-guide-for-employers",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk html_publication",
+"title": "Direct Earnings Attachment: a guide for employers",
+"blocks": [
+[
+"h",
+null,
+"What this guide is about"
+],
+[
+"p",
+null,
+"This guide explains what you, as an employer, need to do if Department for Work and Pensions ( DWP ) Debt Management asks you to implement a Direct Earnings Attachment ( DEA ). Where you receive a notice to operate a DEA we ask you to read the information contained in this guide. It provides information on:"
+],
+[
+"li",
+1,
+"what a DEA is"
+],
+[
+"li",
+1,
+"how a DEA operates"
+],
+[
+"li",
+1,
+"how to calculate a DEA"
+],
+[
+"li",
+1,
+"your responsibilities"
+],
+[
+"li",
+1,
+"how to make payments to DWP Debt Management"
+],
+[
+"p",
+null,
+"This guide is intended to help you understand the main points about a DEA . It is not a full description or statement of the law."
+],
+[
+"p",
+null,
+"Further guidance which includes worked examples can be found in our more detailed guide for employers on GOV.UK."
+],
+[
+"h",
+null,
+"Introduction to a Direct Earnings Attachment"
+],
+[
+"p",
+null,
+"The Welfare Reform Act 2012, which became law in March 2012, allows DWP Debt Management, part of the DWP to ask you as an employer, to make deductions directly from a customer’s earnings. We ( DWP Debt Management) do this by asking you to operate a Direct Earnings Attachment ( DEA ). We do not have to go through the civil courts to do this, unlike for example the Attachment of Earnings Order ( AOE ) process. Within the Welfare Reform Act, the legislation covering DEAs, part of the Social Security (Overpayment and Recovery) Regulations 2013, came into force on 8th April 2013 and these regulations are available on the internet. Note that these regulations are only in force in England, Scotland and Wales and so exclude Northern Ireland, Channel Islands and the Isle of Man."
+],
+[
+"p",
+null,
+"A DEA has its own regulations and operates differently from other orders such as a Deduction from Earnings Order ( DEO ), AEO and Council Tax Attachment of Earnings Order ( CTAEO ). A DEA does not replace any of these other orders and in some circumstances employers may receive requests to implement deductions for multiple orders for the same employee."
+],
+[
+"p",
+null,
+"Local Authorities, who can recover monies resulting from Housing Benefit ( HB ) overpayments, also have the power to issue a Direct Earnings Attachment under this legislation. Please note, however, that this guidance reflects only DEAs operated by DWP ."
+],
+[
+"h",
+null,
+"How does a DEA arise?"
+],
+[
+"p",
+null,
+"Where the Secretary of State has been unable to recover monies owed to the DWP from customers not in receipt of a benefit, and who have not voluntarily agreed to repay, those monies may be recovered by deduction from the customer’s earnings."
+],
+[
+"p",
+null,
+"We will send you a formal notice for each qualifying employee asking you to implement a DEA , including basic instructions on how to do this."
+],
+[
+"p",
+null,
+"We will include the National Insurance number of the employee on all departmental letters sent to you."
+],
+[
+"p",
+null,
+"It is important that you quote this reference number:"
+],
+[
+"li",
+2,
+"on any correspondence you send to us"
+],
+[
+"li",
+2,
+"in the payment/payee reference field if you make an online BACS payment for an individual employee"
+],
+[
+"li",
+2,
+"on the back of a cheque if you make a cheque payment for an individual employee"
+],
+[
+"li",
+2,
+"if you are making a card payment for one employee"
+],
+[
+"h",
+null,
+"What legal responsibilities and duties does a DEA place on an employer?"
+],
+[
+"p",
+null,
+"You have a legal obligation to:"
+],
+[
+"li",
+3,
+"calculate a deduction based on the net earnings (see information on net earnings ) for each pay date (see How is a DEA calculated? ), or"
+],
+[
+"li",
+3,
+"apply a fixed amount calculated by us if we ask you to do so"
+],
+[
+"li",
+3,
+"pay us the amounts deducted (other than your administrative costs) by the 19th day of the month following the month in which the deduction is made"
+],
+[
+"li",
+3,
+"ensure payments to DWP Debt Management carry the required reference, DWP Debt Management use the employee’s National Insurance number, that allows us to allocate to the customer’s accounts"
+],
+[
+"li",
+3,
+"keep a record of each employee from whom a DEA deduction has been made, together with the amount of each deduction"
+],
+[
+"p",
+null,
+"If you fail to comply, you may be subject, upon conviction, to a fine of up to £1,000 per notice."
+],
+[
+"p",
+null,
+"You have a duty to notify the DWP Debt Management in writing or by phone within 10 days of the date of the DEA notice:"
+],
+[
+"li",
+4,
+"when someone we have asked you to implement a DEA for does not work for you"
+],
+[
+"li",
+4,
+"when, and the date from which, an employee ceases to be in your employment"
+],
+[
+"p",
+null,
+"If either of the above applies you will need to notify us in writing at the address shown at the top of the DEA notice letter, or by phone."
+],
+[
+"p",
+null,
+"You have a duty to your employee:"
+],
+[
+"li",
+5,
+"to notify your employee in writing of:"
+],
+[
+"li",
+6,
+"the amount of the deduction taken, including any amount taken for administrative costs (see section on administrative costs )"
+],
+[
+"li",
+6,
+"how the deduction amount was calculated"
+],
+[
+"p",
+null,
+"The above information may be provided on the payslip for the pay period to which the deduction relates."
+],
+[
+"p",
+null,
+"Ensure you advise your employee that deductions will be made from their wages/salary and made over to DWP Debt Management, well in advance of the payday when the first deduction will be made."
+],
+[
+"p",
+null,
+"If you have any problems or queries relating to the DEA , please contact our dedicated employer helpline number on:"
+],
+[
+"h",
+null,
+"Employer helpline"
+],
+[
+"p",
+null,
+"Telephone: 0800 916 0614 Monday to Friday, 8am to 7.30pm Find out about call charges"
+],
+[
+"h",
+null,
+"Protected and net earnings"
+],
+[
+"h",
+null,
+"Protected Earnings"
+],
+[
+"p",
+null,
+"Where we ask you to operate a DEA you must consider what is known as the Protected Earnings amount which is an amount equal to 60% of an employee’s net earnings. This means that for each pay period where a DEA calculation is applicable, you must additionally ensure (after adding the amount of the DEA to the total amount of other orders that may be already in place) that your employee is left with at least 60% of their net wage."
+],
+[
+"p",
+null,
+"In cases where the addition of the DEA would increase the overall amount of deductions to more than 40% of the net wage, the DEA deduction must be adjusted to an amount that will leave the employee with 60% of their net earnings. This applies even where we have asked you to apply a fixed rate deduction."
+],
+[
+"p",
+null,
+"Therefore, in the circumstance where (before the consideration of a DEA deduction) other orders are already in place and the employees net wage is already equal to or less than 60% of their overall and initial net wage (some other orders do not apply the protected earnings consideration), you should not deduct any DEA amount calculated for that pay period. However, you must still check if a deduction applies for the next and every subsequent pay period, and additionally ensure that a schedule is sent to us in respect of this pay period, as we will have been expecting to receive a payment."
+],
+[
+"h",
+null,
+"Net earnings"
+],
+[
+"p",
+null,
+"For the purposes of calculating a DEA deduction, net earnings means earnings after the deduction of:"
+],
+[
+"li",
+7,
+"Income Tax"
+],
+[
+"li",
+7,
+"Class 1 National Insurance, and"
+],
+[
+"li",
+7,
+"superannuation contributions"
+],
+[
+"h",
+null,
+"What does count as earnings?"
+],
+[
+"li",
+8,
+"wages"
+],
+[
+"li",
+8,
+"salary"
+],
+[
+"li",
+8,
+"fees"
+],
+[
+"li",
+8,
+"bonuses"
+],
+[
+"li",
+8,
+"commission"
+],
+[
+"li",
+8,
+"overtime pay"
+],
+[
+"li",
+8,
+"occupational pensions, if paid with wages or salary"
+],
+[
+"li",
+8,
+"compensation payments"
+],
+[
+"li",
+8,
+"statutory sick pay"
+],
+[
+"li",
+8,
+"payment in lieu of notice"
+],
+[
+"li",
+8,
+"most other payments on top of wages"
+],
+[
+"h",
+null,
+"What does not count as earnings?"
+],
+[
+"li",
+9,
+"statutory maternity pay"
+],
+[
+"li",
+9,
+"statutory adoption pay"
+],
+[
+"li",
+9,
+"ordinary statutory paternity pay"
+],
+[
+"li",
+9,
+"statutory Shared parental pay"
+],
+[
+"li",
+9,
+"any pension, benefit, allowance or credit paid by DWP , a local authority or His Majesty’s Revenue and Customs ( HMRC )"
+],
+[
+"li",
+9,
+"a guaranteed minimum pension under the Pensions Scheme Act 1993 (b)"
+],
+[
+"li",
+9,
+"amounts paid by a public department of the Government of Northern Ireland or anywhere outside the United Kingdom"
+],
+[
+"li",
+9,
+"sums paid to reimburse expenses wholly and necessarily incurred in the course of the employment"
+],
+[
+"li",
+9,
+"pay or allowances as a member of His Majesty’s forces, other than pay or allowances payable to them by you as a special member of a reserve force"
+],
+[
+"li",
+9,
+"statutory Redundancy Payments"
+],
+[
+"p",
+null,
+"You must continue to calculate a DEA deduction every pay day until either one of the following change of circumstances occurs:"
+],
+[
+"li",
+10,
+"we advise you to stop – you may receive this request by telephone, which will be confirmed later in writing"
+],
+[
+"li",
+10,
+"the employee leaves your employment"
+],
+[
+"li",
+10,
+"the employee dies and the salary is paid after the date of the employee’s death"
+],
+[
+"li",
+10,
+"the amount to recover is no longer outstanding or"
+],
+[
+"li",
+10,
+"we ask you to apply a fixed rate deduction"
+],
+[
+"h",
+null,
+"How is a DEA calculated?"
+],
+[
+"p",
+null,
+"There are two deduction percentage rates for calculation:"
+],
+[
+"li",
+11,
+"Standard Rate."
+],
+[
+"li",
+11,
+"Higher Rate."
+],
+[
+"p",
+null,
+"DWP Debt Management will let you know which of these rates we want you to apply, when we contact you about setting up the DEA . The rate we ask you to apply may change throughout the life of the DEA , from Standard to Higher and vice versa, and you will be notified of this by letter."
+],
+[
+"p",
+null,
+"After considering an employee’s protected earnings requirements:"
+],
+[
+"li",
+12,
+"calculate the employee’s net earnings for the pay period"
+],
+[
+"li",
+12,
+"find the correct deduction percentage rate based on:"
+],
+[
+"li",
+13,
+"the frequency of their pay (apply frequency rate from Table A for Standard Rate or Table B for Higher Rate)"
+],
+[
+"li",
+13,
+"the net earnings figure"
+],
+[
+"li",
+12,
+"multiply the net earnings figure by the percentage rate – Standard or Higher – to calculate the DEA amount"
+],
+[
+"p",
+null,
+"Note: If you are calculating a DEA based on a daily rate, you must also multiply the daily rate figure by the number of days in the pay period. (please refer to the more detailed guide for employers at 7.12 a) and b))"
+],
+[
+"p",
+null,
+"The table below is for calculation of the deduction of net earnings at the Standard Rate."
+],
+[
+"p",
+null,
+"Note: Net earnings are gross pay, less income tax, Class 1 National Insurance and superannuation contributions)"
+],
+[
+"h",
+null,
+"Table A: Deductions from earnings rate (standard)"
+],
+[
+"p",
+null,
+"Daily Earnings"
+],
+[
+"p",
+null,
+"Weekly Earnings"
+],
+[
+"p",
+null,
+"Monthly Earnings"
+],
+[
+"p",
+null,
+"Deduction rate to apply (percentage of net earnings)"
+],
+[
+"p",
+null,
+"Up to £15"
+],
+[
+"p",
+null,
+"Up to £100"
+],
+[
+"p",
+null,
+"Up to £430"
+],
+[
+"p",
+null,
+"Nil"
+],
+[
+"p",
+null,
+"Between £15.01 and £23"
+],
+[
+"p",
+null,
+"Between £100.01 and £160"
+],
+[
+"p",
+null,
+"Between £430.01 and £690"
+],
+[
+"p",
+null,
+"3"
+],
+[
+"p",
+null,
+"Between £23.01 and £32"
+],
+[
+"p",
+null,
+"Between £160.01 and £220"
+],
+[
+"p",
+null,
+"Between £690.01 and £950"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Between £32.01 and £39"
+],
+[
+"p",
+null,
+"Between £220.01 and £270"
+],
+[
+"p",
+null,
+"Between £950.01 and £1160"
+],
+[
+"p",
+null,
+"7"
+],
+[
+"p",
+null,
+"Between £39.01 and £54"
+],
+[
+"p",
+null,
+"Between £270.01 and £375"
+],
+[
+"p",
+null,
+"Between £1160.01 and £1615"
+],
+[
+"p",
+null,
+"11"
+],
+[
+"p",
+null,
+"Between £54.01 and £75"
+],
+[
+"p",
+null,
+"Between £375.01 and £520"
+],
+[
+"p",
+null,
+"Between £1615.01 and £2240"
+],
+[
+"p",
+null,
+"15"
+],
+[
+"p",
+null,
+"£75.01 or more"
+],
+[
+"p",
+null,
+"£520.01 or more"
+],
+[
+"p",
+null,
+"£2240.01 or more"
+],
+[
+"p",
+null,
+"20"
+],
+[
+"p",
+null,
+"The table below is for calculation of the deduction of net earnings at the Higher Rate."
+],
+[
+"p",
+null,
+"Note: Net earnings are gross pay, less income tax, Class 1 National Insurance and superannuation contributions)"
+],
+[
+"h",
+null,
+"Table B: Deductions from earnings rate (higher)"
+],
+[
+"p",
+null,
+"Daily Earnings"
+],
+[
+"p",
+null,
+"Weekly Earnings"
+],
+[
+"p",
+null,
+"Monthly Earnings"
+],
+[
+"p",
+null,
+"Deduction rate to apply (percentage of net earnings)"
+],
+[
+"p",
+null,
+"Up to £15"
+],
+[
+"p",
+null,
+"Up to £100"
+],
+[
+"p",
+null,
+"Up to £430"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"Between £15.01 and £23"
+],
+[
+"p",
+null,
+"Between £100.01 and £160"
+],
+[
+"p",
+null,
+"Between £430.01 and £690"
+],
+[
+"p",
+null,
+"6"
+],
+[
+"p",
+null,
+"Between £23.01 and £32"
+],
+[
+"p",
+null,
+"Between £160.01 and £220"
+],
+[
+"p",
+null,
+"Between £690.01 and £950"
+],
+[
+"p",
+null,
+"10"
+],
+[
+"p",
+null,
+"Between £32.01 and £39"
+],
+[
+"p",
+null,
+"Between £220.01 and £270"
+],
+[
+"p",
+null,
+"Between £950.01 and £1160"
+],
+[
+"p",
+null,
+"14"
+],
+[
+"p",
+null,
+"Between £39.01 and £54"
+],
+[
+"p",
+null,
+"Between £270.01 and £375"
+],
+[
+"p",
+null,
+"Between £1160.01 and £1615"
+],
+[
+"p",
+null,
+"22"
+],
+[
+"p",
+null,
+"Between £54.01 and £75"
+],
+[
+"p",
+null,
+"Between £375.01 and £520"
+],
+[
+"p",
+null,
+"Between £1615.01 and £2240"
+],
+[
+"p",
+null,
+"30"
+],
+[
+"p",
+null,
+"£75.01 or more"
+],
+[
+"p",
+null,
+"£520.01 or more"
+],
+[
+"p",
+null,
+"£2240.01 or more"
+],
+[
+"p",
+null,
+"40"
+],
+[
+"p",
+null,
+"DWP Debt Management will notify you which rate – Standard or Higher – you must apply to the DEA for an individual employee. The rate we ask you to apply may change throughout the life of the DEA , from Standard to Higher and vice versa, and you will be notified of this by letter."
+],
+[
+"p",
+null,
+"If you need to confirm with us that you are deducting at the correct rate, you can do this by phone."
+],
+[
+"h",
+null,
+"Fixed Rate Deductions"
+],
+[
+"p",
+null,
+"In exceptional circumstances we may write to you to apply a fixed rate deduction amount for an employee. This revised amount should be applied from the next (and each subsequent) pay date following the date you receive the notice. However, if the earnings for any pay date are below the threshold (see Tables A and B above) then no DEA deduction can be applied."
+],
+[
+"p",
+null,
+"You must always ensure that the Protected Earnings Rate is taken into account, including when we have asked you to apply a fixed rate deduction."
+],
+[
+"h",
+null,
+"Other Orders and Priorities"
+],
+[
+"p",
+null,
+"After calculating the DEA amount, you must consider:"
+],
+[
+"li",
+14,
+"other priority orders in place, and"
+],
+[
+"li",
+14,
+"the protected earnings amount"
+],
+[
+"p",
+null,
+"The DEA can be imposed without a court order, but if your employee has any other deduction orders against them there are rules that tell you which you should take first."
+],
+[
+"p",
+null,
+"If your employee has one or more of the following in place, or they are received after a DEA notice has been received, these will take priority over a DEA (and are known as priority orders):"
+],
+[
+"h",
+null,
+"England & Wales:"
+],
+[
+"li",
+15,
+"Deduction from Earnings Order ( DEO ) from Child Maintenance Group ( CMG )"
+],
+[
+"li",
+15,
+"Attachment of Earnings Order (AEO) for Maintenance or Fines"
+],
+[
+"li",
+15,
+"Council Tax Attachment of Earnings Order ( CTAEO )"
+],
+[
+"h",
+null,
+"Scotland:"
+],
+[
+"li",
+16,
+"Deduction of Earnings Order ( DEO ) from CMG"
+],
+[
+"li",
+16,
+"Conjoined Arrestment Order ( CAO )"
+],
+[
+"li",
+16,
+"Earnings Arrestment ( EA )"
+],
+[
+"li",
+16,
+"Current Maintenance Arrestment ( CMA )"
+],
+[
+"p",
+null,
+"Where you already have either an EA or CMA in place for an employee and you receive a DEA notice from us, you do not have to apply to the courts for a conjoined order."
+],
+[
+"p",
+null,
+"Applying for a conjoined order only applies where you receive other Scottish orders."
+],
+[
+"p",
+null,
+"Once these priority orders have been taken into account in your calculation a DEA will then take priority over any other orders, known as non-priority orders or notices (such as Local Authority Housing Benefit DEAs), in date order (see below)."
+],
+[
+"p",
+null,
+"The order of non-priority orders will be decided by the date of the notice. For Scottish orders this will be decided by the date they were received."
+],
+[
+"h",
+null,
+"Student Loans"
+],
+[
+"p",
+null,
+"A student loan is not an order but if it is being recovered, it is treated in exactly the same way as a priority order. This applies in both England & Wales and Scotland."
+],
+[
+"p",
+null,
+"If you have any further enquiries on orders or priorities, please contact us using:"
+],
+[
+"h",
+null,
+"Employer helpline"
+],
+[
+"p",
+null,
+"Telephone: 0800 916 0614 Monday to Friday, 8am to 7.30pm Find out about call charges"
+],
+[
+"h",
+null,
+"First DEA deduction (payday)"
+],
+[
+"p",
+null,
+"The DEA notice issued to you has effect from the next pay day which falls on or after 22 days after the date on the notice letter. As an example, if a notice is issued on 2nd September 2015; the first pay date would be on or after the 24th September 2015."
+],
+[
+"p",
+null,
+"Payments to DWP Debt Management need to be made in line with your payroll and at least on a monthly basis. If your employee is paid monthly or four weekly, payments must match this cycle. If your employee is paid weekly, payments may be made either weekly as the deduction is taken or on a per month basis. Regardless of the payment cycle remittance to DWP Debt Management must be made by the 19th of the month following the date the deduction was made."
+],
+[
+"h",
+null,
+"Administrative costs"
+],
+[
+"p",
+null,
+"For each pay period where a calculation results in a DEA deduction, you may take up to £1.00 [footnote 1] from your employee’s earnings towards your administrative costs. This charge is to cover your costs so do not send this administration cost deduction to DWP Debt Management. You can take this charge even if it reduces the employee’s income below the 60% protected earnings amount."
+],
+[
+"p",
+null,
+"Please note that the administration charge of £1.00 is only applied when a DEA deduction is actually made, and cannot be deducted for any pay period when no DEA deduction is made."
+],
+[
+"h",
+null,
+"Responsibilities"
+],
+[
+"h",
+null,
+"Employer"
+],
+[
+"p",
+null,
+"It is your responsibility to ensure you calculate the deduction correctly from your employee’s net earnings each pay period and pay that amount to us. When you calculate the DEA deduction amount, you must:"
+],
+[
+"li",
+17,
+"ensure that your employee has enough net earnings in the pay period for you to calculate a deduction (see Table A)"
+],
+[
+"li",
+17,
+"check that the correct percentage rate Standard or Higher has been applied against those net earnings"
+],
+[
+"li",
+17,
+"check that the total of all deductions does not exceed 40% and therefore leave the employee with less than the protected earnings amount which is 60% of their total net earnings during the calculating period to which the deduction relates"
+],
+[
+"p",
+null,
+"DWP Debt Management has a legal requirement to issue a DEA 2 (letter to employer to implement DEA ) to the employer address provided by HMRC . Even though you may have contracted a payroll provider to undertake your payroll activities associated with DEA , it is your responsibility to ensure the DEA2 is forwarded to the payroll provider. Do not ask DWP Debt Management to amend your employer address as provided by HMRC to direct the DEA2 to your payroll provider."
+],
+[
+"h",
+null,
+"DWP Debt Management"
+],
+[
+"p",
+null,
+"It is Debt Management’s responsibility to:"
+],
+[
+"li",
+18,
+"contact you if you fail to make a payment to us when it is due"
+],
+[
+"li",
+18,
+"contact you to verify payment information, if applicable"
+],
+[
+"li",
+18,
+"refund monies directly to an employee when the balance of the debt has been reduced to zero but a further payment has been received from an employer"
+],
+[
+"li",
+18,
+"return monies to an employer where, under the regulations, no DEA payment should have been made, for example:"
+],
+[
+"li",
+19,
+"a payment made to us in error as the earnings for that pay period were under the earnings threshold and no DEA deduction should therefore have been made"
+],
+[
+"li",
+19,
+"a payment made to us in error because other deductions were already 40% or greater of net earnings for that pay period, and therefore no DEA deduction should have been made"
+],
+[
+"p",
+null,
+"In either of these circumstances you should contact us on the employer helpline number (0800 916 0614) for information on how these monies can be returned to you."
+],
+[
+"h",
+null,
+"DWP Debt Management is not able to:"
+],
+[
+"li",
+20,
+"return monies to an employer where a DEA payment was applicable, but was calculated at an incorrect rate, for example:"
+],
+[
+"li",
+21,
+"where we have received a payment greater than the one which should have been calculated for a specific pay period. In this case, and from the following pay period(s), you should reduce the amount to be deducted by the excess previously taken. For example, an employer sends a payment for £100 when only £80 was due. At the next pay period the amount of the DEA to be deducted should be reduced by £20"
+],
+[
+"li",
+20,
+"trace and return monies to an employer, where:"
+],
+[
+"li",
+22,
+"the employer has sent a payment meant for us to another department or account. In this case you should still make a payment to us but additionally make contact with the other department in order to recover the money you incorrectly paid"
+],
+[
+"h",
+null,
+"Making payments to DWP Debt Management"
+],
+[
+"p",
+null,
+"You are required to pay the amount you have calculated and deducted from your employees net wages to the DWP Debt Management as soon as possible. Ideally this will be at the same time as you make the deduction(s) from your employee’s salary. However, you must send us the payment no later than the 19th day of the month following the month in which you have taken it (For example, if you take the money on 30th September, you must send it to us before 19th October; if you take the money on 1st October, you must send it to us before 19th November)."
+],
+[
+"p",
+null,
+"DWP Debt Management offer several Method of Payment options to employers. These options are explained in detail in the Methods of payment section to ensure that payments sent to DWP Debt Management contain the relevant information to allow them to be allocated correctly to the employees account."
+],
+[
+"p",
+null,
+"Note: Under no circumstances should you send us a cash payment."
+],
+[
+"h",
+null,
+"Methods of payment"
+],
+[
+"p",
+null,
+"The options available to you to make payment to DWP depend on if you are making one payment for one employee or a consolidated payment for many employees."
+],
+[
+"h",
+null,
+"If you are making one payment for one employee"
+],
+[
+"h",
+null,
+"BACS"
+],
+[
+"p",
+null,
+"Actions:"
+],
+[
+"li",
+23,
+"Enter DWP Debt Management bank account and sort code details (shown in Table C below)."
+],
+[
+"li",
+23,
+"Enter employee’s National Insurance Number in the Payment/Payee Reference field."
+],
+[
+"li",
+23,
+"Do not send a schedule. [footnote 2]"
+],
+[
+"h",
+null,
+"Cheque"
+],
+[
+"p",
+null,
+"Actions:"
+],
+[
+"li",
+24,
+"Make cheque payable to DWP DM ."
+],
+[
+"li",
+24,
+"Write employee’s National Insurance Number on reverse of cheque."
+],
+[
+"li",
+24,
+"Send cheque and schedule listing employee’s National Insurance Number to: Freepost DWP DEA DM ."
+],
+[
+"h",
+null,
+"Card"
+],
+[
+"p",
+null,
+"Actions:"
+],
+[
+"li",
+25,
+"Ring 0800 916 0614 to pay by debit card."
+],
+[
+"li",
+25,
+"Give card details and employee’s National Insurance Number."
+],
+[
+"li",
+25,
+"Do not send a schedule. [footnote 2]"
+],
+[
+"h",
+null,
+"If you are making a consolidated payment for many employees"
+],
+[
+"h",
+null,
+"BACS"
+],
+[
+"p",
+null,
+"Actions:"
+],
+[
+"li",
+26,
+"Enter DWP Debt Management bank account and sort code details (shown in Table C below)."
+],
+[
+"li",
+26,
+"Enter DEA in the Payment/Payee Reference field."
+],
+[
+"li",
+26,
+"Send a schedule listing all employees’ National Insurance Numbers (to which the payment relates) to: Freepost DWP DEA DM ."
+],
+[
+"h",
+null,
+"Cheque"
+],
+[
+"p",
+null,
+"Actions:"
+],
+[
+"li",
+27,
+"Make cheque payable to DWP DM ."
+],
+[
+"li",
+27,
+"Write DEA on reverse of cheque"
+],
+[
+"li",
+27,
+"Send cheque and schedule listing all employees’ National Insurance Numbers (to which the payment relates) to: Freepost DWP DEA DM ."
+],
+[
+"h",
+null,
+"Table C: DWP Debt Management bank account and sort code details"
+],
+[
+"p",
+null,
+"DWP account number:"
+],
+[
+"p",
+null,
+"10025634"
+],
+[
+"p",
+null,
+"DWP sort code:"
+],
+[
+"p",
+null,
+"60-70-80"
+],
+[
+"p",
+null,
+"Payment address:"
+],
+[
+"p",
+null,
+"Freepost DWP DEA DM"
+],
+[
+"h",
+null,
+"1. BACS – DWP preferred method of payment"
+],
+[
+"p",
+null,
+"DWP Debt Management bank details are:"
+],
+[
+"p",
+null,
+"Account Number: 10025634 Sort code: 60-70-80 Payment / Payee Reference: It is critical that you enter one of the two references illustrated below, as applicable."
+],
+[
+"p",
+null,
+"Please use either:"
+],
+[
+"p",
+null,
+"1. National Insurance number where you are making:"
+],
+[
+"li",
+28,
+"a single BACS payment in respect of an individual employee, or"
+],
+[
+"li",
+28,
+"a series of single BACS payments in respect of each of a number of individual employees"
+],
+[
+"p",
+null,
+"In both these cases, as each individual payment will be allocated to a National Insurance number it is not necessary for you to separately issue DWP Debt Management with a payment schedule."
+],
+[
+"p",
+null,
+"2. DEA where you are making a single consolidated BACS payment for more than one employee. In this instance, a payment schedule (see Appendix 1) is required to allow DWP Debt Management to correctly allocate payments to individual’s accounts. It is critical that a payment schedule is completed and sent to DWP Debt Management for each consolidated BACS payment. Failure to do this will result in unnecessary contact to you from DWP Debt Management."
+],
+[
+"p",
+null,
+"Appendix 2 shows two examples of how the Payment/Payee Reference fields should be completed for a BACS payment, for an individual employee and for more than one employee."
+],
+[
+"p",
+null,
+"The account screen you use for making BACS (online) payments may look different to the ones shown in the examples in Appendix 2."
+],
+[
+"h",
+null,
+"2. Cheque"
+],
+[
+"p",
+null,
+"You can also pay by cheque. The cheque should be made payable to:"
+],
+[
+"p",
+null,
+"DWP DM"
+],
+[
+"p",
+null,
+"and sent to:"
+],
+[
+"p",
+null,
+"Freepost DWP DEA DM"
+],
+[
+"p",
+null,
+"This is a one line address and you must not mark your envelope in any other way."
+],
+[
+"p",
+null,
+"It is critical that you write on the reverse of the cheque one of the two references illustrated below, as applicable."
+],
+[
+"p",
+null,
+"Please use either:"
+],
+[
+"li",
+29,
+"National Insurance number for a payment for an individual employee only"
+],
+[
+"li",
+29,
+"DEA for a payment for more than one employee"
+],
+[
+"p",
+null,
+"It is also critical that a payment schedule (see Appendix 1) is completed and sent to us for each cheque payment you make, and that the total amount on the schedule and the cheque match. Failure to do so will mean that DWP Debt Management will not be able to allocate payments to the correct accounts and will result in unnecessary contact to you from DWP Debt Management."
+],
+[
+"h",
+null,
+"3. Card"
+],
+[
+"p",
+null,
+"If you wish to make a payment by debit card (or Visa Debit, Debit MasterCard, Maestro, Solo and Visa Electron) use the telephone number 0800 916 0614. Please have your card details and the employee’s National Insurance number to hand along with your letter when you ring."
+],
+[
+"p",
+null,
+"You do not need to complete a payment schedule when paying by card."
+],
+[
+"p",
+null,
+"A card payment can only be made for one individual employee and you must quote the National Insurance number when you telephone. If you have more than one employee, you must make a separate payment for each employee."
+],
+[
+"p",
+null,
+"Note: Under no circumstances should you send us a cash payment."
+],
+[
+"h",
+null,
+"DEA Payment Schedule"
+],
+[
+"p",
+null,
+"DWP Debt Management requires that a payment schedule be completed and issued in order to ensure that the correct payment is allocated to the correct customer account – and prevents any unnecessary contact to you from DWP Debt Management."
+],
+[
+"p",
+null,
+"However, you do not need to complete and issue a schedule provided that the employee’s National Insurance number is given as a reference if you are making either:"
+],
+[
+"li",
+30,
+"a single BACS payment for one employee or"
+],
+[
+"li",
+30,
+"a series of single BACS payments for a number of individual employees, or"
+],
+[
+"li",
+30,
+"a card payment for one employee"
+],
+[
+"p",
+null,
+"In all other circumstances, a schedule must be completed and issues to DWP Debt Management. Other circumstances include:"
+],
+[
+"li",
+31,
+"a BACS payment that consolidates a number of individual DEA deductions into one payment"
+],
+[
+"li",
+31,
+"a cheque payment"
+],
+[
+"li",
+31,
+"where a £0.00 deduction is being made [footnote 3]"
+],
+[
+"p",
+null,
+"Where a number of individual DEA deductions have been consolidated into one payment (either by BACS or cheque), all the individual deduction details can be entered onto one schedule provided that the total adds up to the payment made."
+],
+[
+"p",
+null,
+"For each schedule entry you make, the following information must be included on the schedule:"
+],
+[
+"li",
+32,
+"the full name for each employee the payment relates to"
+],
+[
+"li",
+32,
+"the National Insurance number for each employee the payment relates to"
+],
+[
+"li",
+32,
+"the amount attributable for each employee"
+],
+[
+"li",
+32,
+"reason for any £0.00 deduction [footnote 3]"
+],
+[
+"li",
+32,
+"the total payment amount (this should agree to the payment you made by BACS (online banking) or cheque"
+],
+[
+"li",
+32,
+"an employer contact name and telephone number"
+],
+[
+"p",
+null,
+"The schedule in all cases should be sent to:"
+],
+[
+"p",
+null,
+"Freepost DWP DEA DM"
+],
+[
+"p",
+null,
+"This is a one line address and you must not mark your envelope in any other way."
+],
+[
+"p",
+null,
+"If you wish to use your own schedule, the following information must be included on the schedule:"
+],
+[
+"li",
+33,
+"the full name for each employee the payment relates to"
+],
+[
+"li",
+33,
+"the National Insurance number for each employee the payment relates to"
+],
+[
+"li",
+33,
+"the amount attributable for each employee"
+],
+[
+"li",
+33,
+"reason for any £0.00 deduction"
+],
+[
+"li",
+33,
+"the total payment amount (this should correspond to the payment you made by BACS or cheque."
+],
+[
+"li",
+33,
+"an employer contact name and telephone number"
+],
+[
+"h",
+null,
+"Sending Payment Schedules via email"
+],
+[
+"p",
+null,
+"Following a successful trial with selected employers, DWP Debt Management have introduced an email route to receive payment schedules from employers, and are promoting it as the preferred way for payment schedules to be sent. By employers providing the data via email, the process of allocating payments to our customer records on our DWP Debt Management systems is more efficient and results in fewer queries."
+],
+[
+"p",
+null,
+"For data security reasons the data required for the email payment schedule is slightly different to that on the paper schedule. Our solicitors have advised that by restricting the data recorded on the email payment schedule DWP Debt Management will still have enough information to correctly allocate payments to our customer records, whilst minimising the risk of personal data being fraudulently used should the email fall into the hands of a third party. We have confirmed that schedules do not need to be encrypted before emailing."
+],
+[
+"p",
+null,
+"For the email payment schedule, the following information is to be supplied for each employee:"
+],
+[
+"li",
+34,
+"date of payment"
+],
+[
+"li",
+34,
+"amount"
+],
+[
+"li",
+34,
+"National Insurance Number"
+],
+[
+"li",
+34,
+"initials of employee (max of 5 initials)"
+],
+[
+"li",
+34,
+"identify whether payment is by BACS or cheque"
+],
+[
+"li",
+34,
+"reason for any nil deductions"
+],
+[
+"p",
+null,
+"Further information for cheques only:"
+],
+[
+"li",
+35,
+"sort code"
+],
+[
+"li",
+35,
+"account number"
+],
+[
+"p",
+null,
+"To participate and send payment schedules to DWP Debt Management via email we require a Declaration to be signed by an organisation/company representative with the authority to commit your organisation/company to the agreement. The Declaration details how the email process will work and highlights what is expected of both parties in relation to data security and liability for any loss or misuse of the information."
+],
+[
+"p",
+null,
+"Use the Direct Earnings Attachments: employer declaration form ."
+],
+[
+"p",
+null,
+"Please note that the payment schedule (an Excel template) and the email address to send it to, will only be provided to an employer once a signed Declaration has been received by post via the “Freepost DWP DEA DM ” one line address. Please do not mark your envelope in any other way."
+],
+[
+"p",
+null,
+"The email route for sending payment schedules to DWP Debt Management should only be used to send schedules relating to two or more employees. For payments relating to a single employee, please use one of the payment methods detailed within the methods of payment section."
+],
+[
+"p",
+null,
+"The postal route for sending payment schedules remains in place should you decide to continue with the current arrangements. Should you have any queries regarding the new process allowing payment schedules to be emailed to DWP Debt Management, please contact us on 0800 916 0614."
+],
+[
+"h",
+null,
+"Where can I get more information?"
+],
+[
+"p",
+null,
+"More detailed guidance about how to operate a DEA (including worked examples) can be found in our more detailed guide for employers on GOV.UK."
+],
+[
+"p",
+null,
+"If you need more information about, or help to operate a Direct Earnings Attachment, please contact our dedicated employer helpline:"
+],
+[
+"h",
+null,
+"Employer helpline"
+],
+[
+"p",
+null,
+"Telephone: 0800 916 0614 Monday to Friday, 8am to 7.30pm Find out about call charges"
+],
+[
+"h",
+null,
+"Questions and answers"
+],
+[
+"h",
+null,
+"Where do I find more detailed guidance and worked examples (for example, irregular pay, holiday pay, multiple jobs etc) on how to calculate a DEA deduction?"
+],
+[
+"p",
+null,
+"More detailed guidance about how to operate a DEA (including worked examples) can be found in our more detailed guide for employers on GOV.UK."
+],
+[
+"h",
+null,
+"What if my employee does not earn enough for me to make the deduction?"
+],
+[
+"p",
+null,
+"If the weekly or monthly earnings are below the threshold (see Table A or Table B) you cannot make a DEA deduction, but you must either send us a schedule or contact us via the employers helpline to inform us of this. You must continue to check if a DEA deduction is applicable each pay period until we tell you to stop, the amount to recover is no longer outstanding or your employee leaves your employment."
+],
+[
+"p",
+null,
+"I have received a letter from the DWP Debt Management to apply a fixed rate amount. What is this? Employees can contact us to negotiate a fixed DEA deduction rate, which is usually a lower amount than the DEA deduction calculated by you. If we decide a fixed rate is applicable, we will write to you to apply a fixed rate deduction amount. This new rate will apply from the next pay period after you have received the new notice and until we tell you to stop. The protected earnings rules still applies to a fixed rate deduction (see Table A or Table B)."
+],
+[
+"h",
+null,
+"I have been applying a fixed rate amount as requested by DWP Debt Management but the employees earnings have now changed. What do I do?"
+],
+[
+"p",
+null,
+"If you receive a notice informing you to apply a fixed rate amount, it should be applied from the next available pay day and continue to apply this rate for future pay periods until DWP Debt Management contact you to either apply a different rate or advise you to stop deductions altogether. However, no DEA deduction can be made (calculated or fixed rate) from earnings which are below the threshold (See Table A or Table B). The protected earnings rules still apply to a fixed rate deduction."
+],
+[
+"h",
+null,
+"I have reduced the DEA deduction from January’s pay period because other orders in place would reduce the employee’s net earnings to below 60% if the full deduction was applied. Do I need to make up the difference in the February pay period?"
+],
+[
+"p",
+null,
+"No, this should not be carried forward. A deduction should only be carried forward where a shortfall occurs due to an incorrect lesser amount being deducted in error or when one or more deductions have been missed."
+],
+[
+"h",
+null,
+"What do I do if I receive a request from a Local Authority to implement a Direct Earnings Attachment"
+],
+[
+"p",
+null,
+"Local Authorities can use the same regulations as DWP Debt Management to implement a DEA . However, they are different organisations, and should be treated separately. This guidance only relates to DWP Debt Management DEAs. It is very important that DWP Debt Management DEA payments are sent to the account number and/or address detailed in this leaflet, and Local Authority DEA payments are sent to the account number and/or address provided by that Local Authority. If you send a DWP Debt Management DEA payment to a Local Authority it is your responsibility to ask the Local Authority to return the money to you, and you must still make a payment to DWP Debt Management. DWP Debt Management and LA DEAs are both non priority orders."
+],
+[
+"h",
+null,
+"I send payments to other departments, for example the Child Maintenance Group. Can I use either of their accounts to send DEA deduction payments?"
+],
+[
+"p",
+null,
+"No. Only use the account details provided in this guide or as shown on the DEA schedule when you make a DEA payment to us. The departments work separately and collect the payments for different reasons. Please note that if you send a payment to another department in error it will be your responsibility to contact the other department and to recover the money."
+],
+[
+"h",
+null,
+"What if the employee thinks the amount they owe is wrong?"
+],
+[
+"p",
+null,
+"If your employee thinks that the amount of money they owe is wrong, you should advise them to contact us on the telephone number at the top of the letter they received about the Direct Earnings Attachment. Please do not provide your employee with the Employer helpline number, as use of this number by an employee will cause a hand-off delay when they contact DWP Debt Management to resolve their query."
+],
+[
+"h",
+null,
+"What if the employee thinks the amount I have calculated is too much?"
+],
+[
+"p",
+null,
+"If they think that the amount you have calculated is too much, you should first check that the amount you have calculated following the instructions in this guide is correct. If it is correct, you should explain to the employee that you have made the deduction as instructed to do so. If they feel that this is too much for them to manage, you should advise them to telephone on the number at the top of the letter they received about the Direct Earnings Attachment."
+],
+[
+"h",
+null,
+"Do I have to send a schedule each time I send DWP Debt Management a payment?"
+],
+[
+"p",
+null,
+"Table D illustrates the circumstances when you do not need to send in a schedule and the circumstances when a schedule is necessary."
+],
+[
+"h",
+null,
+"Table D: Under what circumstances do I need to send a payment schedule to DWP Debt Management?"
+],
+[
+"p",
+null,
+"Payment Method"
+],
+[
+"p",
+null,
+"Schedule Required?"
+],
+[
+"p",
+null,
+"Reason"
+],
+[
+"p",
+null,
+"When making a single BACS payment for an individual employee"
+],
+[
+"p",
+null,
+"No"
+],
+[
+"p",
+null,
+"As each individual payment will be automatically allocated to a National Insurance number account."
+],
+[
+"p",
+null,
+"When making a series of single BACS payments in respect of each of a number of individual employees"
+],
+[
+"p",
+null,
+"No"
+],
+[
+"p",
+null,
+"As each individual payment will be automatically allocated to a National Insurance number account."
+],
+[
+"p",
+null,
+"When making a single consolidated BACS payment for more than one employee"
+],
+[
+"p",
+null,
+"Yes"
+],
+[
+"p",
+null,
+"As DWP will need to be able to attribute the right payment to the right individual account."
+],
+[
+"p",
+null,
+"When making any cheque payment"
+],
+[
+"p",
+null,
+"Yes"
+],
+[
+"p",
+null,
+"As DWP will need this to be able to attribute the right payment to the right account."
+],
+[
+"p",
+null,
+"When making any card payment"
+],
+[
+"p",
+null,
+"No"
+],
+[
+"p",
+null,
+"As each individual payment will be automatically allocated to a National Insurance number account. If you have more than one employee, you must make a separate payment for each employee."
+],
+[
+"p",
+null,
+"When your monthly payroll run has identified that no DEA payment (£0.00 deduction) is due for an employee"
+],
+[
+"p",
+null,
+"Yes Or contact us via the employers helpline to inform us"
+],
+[
+"p",
+null,
+"As this will notify DWP , who will have been expecting to receive a payment."
+],
+[
+"h",
+null,
+"Comments about our Service"
+],
+[
+"p",
+null,
+"We hope that the information in this leaflet is helpful, and that when contacting the helpline, the service received is informative, courteous and professional. We welcome your feedback regarding our service. If you have any comments, please contact us on 0800 916 0614 or write to us at the address at the top of the DEA letter."
+],
+[
+"h",
+null,
+"Appendix 1: Direct Earnings Attachment Payments Schedule for Debt Management"
+],
+[
+"p",
+null,
+"To: Freepost DWP DEA DM From: [Employer]"
+],
+[
+"p",
+null,
+"Item"
+],
+[
+"p",
+null,
+"Amount"
+],
+[
+"p",
+null,
+"Week/ Mth no."
+],
+[
+"p",
+null,
+"Employee’s Surname followed by Forename"
+],
+[
+"p",
+null,
+"Staff/Reference Number"
+],
+[
+"p",
+null,
+"Employee’s National Insurance Number"
+],
+[
+"p",
+null,
+"Reason for nil deduction if applicable"
+],
+[
+"p",
+null,
+"1"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"2"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"3"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"4"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"5"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"6"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"7"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"8"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"9"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"p",
+null,
+"10"
+],
+[
+"p",
+null,
+"£"
+],
+[
+"h",
+null,
+"To be completed by the employer"
+],
+[
+"p",
+null,
+"This sheet total"
+],
+[
+"p",
+null,
+"Cheque no."
+],
+[
+"p",
+null,
+"Name"
+],
+[
+"p",
+null,
+"Email address"
+],
+[
+"p",
+null,
+"Phone number"
+],
+[
+"p",
+null,
+"Paid by BACS (tick if applicable)"
+],
+[
+"p",
+null,
+"Date"
+],
+[
+"h",
+null,
+"For DWP use only"
+],
+[
+"p",
+null,
+"Completed by"
+],
+[
+"p",
+null,
+"Date"
+],
+[
+"p",
+null,
+"Checked by"
+],
+[
+"p",
+null,
+"The schedule below must be completed:"
+],
+[
+"li",
+36,
+"when making a single consolidated BACS payment in respect of more than one employee"
+],
+[
+"li",
+36,
+"when making any cheque payment"
+],
+[
+"li",
+36,
+"when a £0.00 DEA deduction is due for an employee"
+],
+[
+"p",
+null,
+"This schedule must be returned to us at the address below; this is also the address if you are paying by cheque. Do not include or send any correspondence to this address:"
+],
+[
+"p",
+null,
+"Freepost DWP DEA DM"
+],
+[
+"p",
+null,
+"This is a one line address and you must not mark your envelope in any other way."
+],
+[
+"p",
+null,
+"If you are paying by Cheque ensure it is payable to DWP DM and that it is referenced on the reverse with either a National Insurance number if the payment is for a single employee, or the reference DEA if the payment is for more than one employee."
+],
+[
+"p",
+null,
+"If you are paying by BACS complete the transaction using the bank details below:"
+],
+[
+"h",
+null,
+"DWP Debt Management bank details"
+],
+[
+"p",
+null,
+"Sort Code: 60-70-80 Account Number: 10025634 Payee Reference: If the payment is for a single employee the reference must be the employee’s National Insurance number but if the payment is for more than one employee, the reference must be DEA If you are paying by card please ring the number at the top of the letter you received."
+],
+[
+"p",
+null,
+"Important: The amount of the cheque or online payment must be the same as the total amount of the deductions shown on the Direct Earnings Attachment payments schedule overleaf. Do not send cash through the post. Do not use this schedule to recover or deduct previous DWP debt."
+],
+[
+"h",
+null,
+"Appendix 2"
+],
+[
+"h",
+null,
+"Payment by BACS – payment for one employee"
+],
+[
+"p",
+null,
+"Payment is for one employee, or is a series of individual payments in respect of each of a number of individual employees – the Payment/Payee reference must be the employees National Insurance number."
+],
+[
+"p",
+null,
+"If you do not enter the employee’s National Insurance number, or use a different Payment/Payee reference, or you input the National Insurance number incorrectly, this will mean the payment you send will not be received correctly and will not automatically allocate it to their account."
+],
+[
+"p",
+null,
+"If this happens we may need to take the following action:"
+],
+[
+"li",
+37,
+"contacting you as we will not be aware that the payment has been sent"
+],
+[
+"li",
+37,
+"manual intervention to trace the customer to match against the right employer"
+],
+[
+"li",
+37,
+"manually allocating the payment to the employees account"
+],
+[
+"p",
+null,
+"This creates delays in payment allocation and unnecessary contact to you from DWP ."
+],
+[
+"h",
+null,
+"Payment by BACS – payment for more than one employee"
+],
+[
+"p",
+null,
+"Payment is a single consolidated BACS payment in respect of more than one employee – the Payment/Payee reference must be DEA ."
+],
+[
+"p",
+null,
+"The Payment/Payee reference DEA identifies to DWP Debt Management that the payment represents a payment from an employer. The action required to manage these payments is different to other multiple payments. Please ensure you also complete the DEA schedule which should contain details for each employee that the payment represents and send the schedule to us as soon as you have made the payment. Failure to send in a schedule will mean that DWP will not be able to allocate payments to the correct accounts and will result in unnecessary contact to you from DWP Debt Management."
+],
+[
+"li",
+38,
+"Where you decide to apply an administration charge of £1.00, this deduction may bring the employees pay below the National Minimum Wage. Employers should read The National Minimum Wage and Living Wage , or contact the ACAS helpline for advice. It is a criminal offence for employers to not pay someone the National Minimum Wage or National Living Wage. ↩"
+],
+[
+"li",
+38,
+"When your payroll makes one BACS payment to DWP Debt Management for one DEA deduction from an employee’s salary and the payment carries their National Insurance Number as the Payment/Payee Reference you do not need to send a schedule. ↩ ↩ 2"
+],
+[
+"li",
+38,
+"This is where on-going deductions have been established but for a given reason in a single pay period (for example, earnings below the earnings threshold), no deduction is being made. DWP Debt Management will be expecting a payment and need to be notified by schedule of the £0.00. ↩ ↩ 2"
+]
+],
+"sha": "041ef7279ff5"
+}

@@ -1,0 +1,185 @@
+{
+"url": "https://www.gov.uk/pay-p800-tax-calculation/pay-by-bank-transfer",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay if your tax calculation (P800) says you owe tax",
+"blocks": [
+[
+"h",
+null,
+"Pay by bank transfer"
+],
+[
+"p",
+null,
+"You can make a bank transfer using Faster Payments, CHAPS or Bacs:"
+],
+[
+"li",
+1,
+"from your online bank account"
+],
+[
+"li",
+1,
+"by phoning your bank"
+],
+[
+"h",
+null,
+"When your payment will reach HMRC"
+],
+[
+"p",
+null,
+"Payments will usually reach HM Revenue and Customs ( HMRC ):"
+],
+[
+"li",
+2,
+"on the same or next day for Faster Payments"
+],
+[
+"li",
+2,
+"the same working day if you pay within your bank’s processing times for CHAPS payments"
+],
+[
+"li",
+2,
+"within 3 working days for Bacs payments"
+],
+[
+"p",
+null,
+"Check your bank’s transaction limits and processing times before making a payment."
+],
+[
+"h",
+null,
+"How to pay by bank transfer"
+],
+[
+"p",
+null,
+"You’ll need to use a 17-character payment reference number when paying. You’ll need your P800 letter to create your reference number."
+],
+[
+"p",
+null,
+"If you’ve had more than one P800 letter, use the most recent letter. You only need to make one payment, even if it covers more than one tax year."
+],
+[
+"h",
+null,
+"Create your payment reference number"
+],
+[
+"p",
+null,
+"Create your reference number by putting the following in order:"
+],
+[
+"li",
+3,
+"your full National Insurance number"
+],
+[
+"li",
+3,
+"the characters: P800"
+],
+[
+"li",
+3,
+"the first year of the tax year that’s shown on your P800 letter"
+],
+[
+"p",
+null,
+"Do not put any spaces in your reference number."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If your National Insurance number is ‘AB123456C’ and your P800 letter is for the 2025 to 2026 tax year, your reference number will be: AB123456CP8002025"
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Income Tax enquiries to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"If you’re paying from a UK account"
+],
+[
+"p",
+null,
+"Pay into this account:"
+],
+[
+"li",
+4,
+"sort code - 08 32 10"
+],
+[
+"li",
+4,
+"account number - 12001020"
+],
+[
+"li",
+4,
+"account name - HMRC Shipley"
+],
+[
+"h",
+null,
+"If you’re paying from an overseas account"
+],
+[
+"p",
+null,
+"You can make a transfer from your overseas bank account by CHAPS , using the following bank details for HMRC :"
+],
+[
+"li",
+5,
+"Business Identifier Code ( BIC ) - BARCGB22"
+],
+[
+"li",
+5,
+"account number ( IBAN ) - GB03 BARC 2011 4783 9776 92"
+],
+[
+"li",
+5,
+"account name - HMRC Shipley"
+],
+[
+"p",
+null,
+"Barclays Bank PLC 1 Churchill Place London United Kingdom E14 5HP"
+],
+[
+"p",
+null,
+"You should make overseas payments in sterling. Your bank may charge you if you use any other currency."
+]
+],
+"sha": "561f146f5fe0"
+}

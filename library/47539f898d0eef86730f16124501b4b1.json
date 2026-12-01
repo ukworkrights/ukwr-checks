@@ -1,0 +1,170 @@
+{
+"url": "https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Gas meter readings and bill calculation",
+"blocks": [
+[
+"h",
+null,
+"Gas bill calculations"
+],
+[
+"p",
+null,
+"Gas meters generally record the volume of gas consumed in cubic feet ( ft3 ) or cubic metres ( m3 ) although consumers are billed in kilowatt hours ( kWh ). The calculations used to generate gas bills are prescribed in:"
+],
+[
+"p",
+null,
+"The Gas (Calculation of Thermal Energy) Regulations 1996 ( SI 1996/439)"
+],
+[
+"p",
+null,
+"The Office of Gas and Electricity Markets ( Ofgem ) is the energy regulator and has responsibility for these regulations."
+],
+[
+"p",
+null,
+"The following steps explain how to read your gas meter (imperial or metric) and convert this reading to kilowatt hours. However, the Office for Product Safety and Standards is only responsible for gas meter accuracy and complaints about billing should firstly be directed to the supplier concerned. The Citizens Advice consumer service can assist you with this and provide independent advice on energy supply. If your supplier is unable to resolve your dispute then the Energy Ombudsman can investigate."
+],
+[
+"h",
+null,
+"Metric or imperial"
+],
+[
+"p",
+null,
+"Although all new gas meters register in cubic metres, a significant number of imperial gas meters (registering in cubic feet) are still used for billing consumers. The approval process for gas meters requires the unit of measurement to be clearly marked on the register of the meter; for example:"
+],
+[
+"p",
+null,
+"A metric gas meter registers in cubic meters while an imperial gas meter registers in cubic feet."
+],
+[
+"p",
+null,
+"With a metric meter the part units of gas are highlighted in red and those digits are often separated by (i.e. to the right hand side of) a decimal point. With an imperial meter the part units are often displayed in the form of a dial as illustrated above. One complete revolution of the dial equates to the consumption of one cubic foot of gas."
+],
+[
+"h",
+null,
+"Providing meter readings"
+],
+[
+"p",
+null,
+"Your gas supplier should take regular readings of your meter. If your supplier is unable to do this for any reason then you may want to take the reading yourself and provide this to the supplier. Submitting your own reading may avoid the potential inconvenience of receiving an estimated bill."
+],
+[
+"p",
+null,
+"The digits on a gas meter are read from left to right and any digit shown in red is ignored. It is important however that any ‘zero’s’ are included in the reading provided to the supplier thus in the following examples:"
+],
+[
+"p",
+null,
+"The reading on the metric meter has eight digits, the first five of which are in black. The reading on the imperial meter has six digits, the first four of which are in black. Only the black numbers are used for a reading to the supplier."
+],
+[
+"h",
+null,
+"Calculation of gas bill"
+],
+[
+"p",
+null,
+"Information found on the gas bill itself will generally explain how the bill has been calculated. While the actual method used may vary slightly depending on the supplier, the method should be similar to that shown below. All conversion factors are prescribed in the Gas (Calculation of Thermal Energy) Regulations 1996 ( SI 1996/439)."
+],
+[
+"h",
+null,
+"Step 1"
+],
+[
+"p",
+null,
+"Subtract your previous reading from your current reading to give the number of units used over the billing period."
+],
+[
+"h",
+null,
+"Step 2"
+],
+[
+"p",
+null,
+"The conversion factor from cubic feet to cubic metres is 0.0283 therefore:"
+],
+[
+"li",
+1,
+"1 cubic foot = 0.0283 cubic metres"
+],
+[
+"li",
+1,
+"100 cubic feet = 2.83 cubic metres"
+],
+[
+"p",
+null,
+"For imperial meters the reading (in hundreds of cubic feet) is therefore multiplied by 2.83 to convert to cubic metres (if the reading to the supplier was provided in cubic feet then this should be multiplied by 0.0283). This step is not required for metric meters as they are read directly in cubic metres."
+],
+[
+"h",
+null,
+"Step 3"
+],
+[
+"p",
+null,
+"This figure is then multiplied by the calorific value of the gas which is a measure of the available heat energy. Calorific values vary and the figure quoted on your bill (eg 39.5 megajoules per cubic metre ( MJ/m3 )) will be an average of the gas supplied to your property (the regulations explain how this is calculated). Gas transporters are required to maintain this figure within 38 MJ/m3 to 41 MJ/m3 as figures outside of this range will cause problems with gas burning appliances."
+],
+[
+"h",
+null,
+"Step 4"
+],
+[
+"p",
+null,
+"The figure is then multiplied by 1.02264 as prescribed in the above regulations. This corrects the volume of gas to account for temperature and pressure (as gas expands and contracts)."
+],
+[
+"h",
+null,
+"Step 5"
+],
+[
+"p",
+null,
+"Finally the figure is converted to kWh by dividing by 3.6. Again, this factor is prescribed in the above regulations."
+],
+[
+"h",
+null,
+"Step 6"
+],
+[
+"p",
+null,
+"The number of kWh is then be multiplied by the price per kilowatt hour as detailed on your gas bill. You may also have a standing charge or one price for the first ‘X’ number of units and a lower price for the remaining units."
+],
+[
+"h",
+null,
+"Further Information"
+],
+[
+"p",
+null,
+"Questions about reading your gas meter or complaints about billing should firstly be directed to the supplier concerned. The Citizens Advice consumer service can assist you with this and provide independent advice on energy supply. If your supplier is unable to resolve your dispute then the Energy Ombudsman can investigate."
+]
+],
+"sha": "b2d95e7e7726"
+}

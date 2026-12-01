@@ -1,0 +1,115 @@
+{
+"url": "https://www.gov.uk/running-payroll",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Running payroll",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"As an employer operating PAYE as part of your payroll, you need to complete certain tasks during each tax month. Tax months run from the 6th of one month to the 5th of the next."
+],
+[
+"p",
+null,
+"You must send an Employer Payment Summary ( EPS ) to HM Revenue and Customs ( HMRC ) if you’ve not paid any employees in a tax month."
+],
+[
+"h",
+null,
+"On or before your employees’ payday"
+],
+[
+"p",
+null,
+"Every time you pay your employees, use your payroll software to:"
+],
+[
+"li",
+1,
+"Record their pay - include their salary or wages and any other pay."
+],
+[
+"li",
+1,
+"Calculate deductions from their pay, like tax and National Insurance."
+],
+[
+"li",
+1,
+"Calculate the employer’s National Insurance contribution that you’ll need to pay on their earnings above £242 a week."
+],
+[
+"li",
+1,
+"Produce payslips for each employee (you can use different software if yours does not have this feature)."
+],
+[
+"li",
+1,
+"Report their pay and deductions to HMRC in a Full Payment Submission ( FPS )."
+],
+[
+"p",
+null,
+"If you’re already operating an employer PAYE scheme and an employee does not meet the conditions for PAYE , you’ll still need to record and report their pay."
+],
+[
+"h",
+null,
+"In the next tax month (starting on the 6th)"
+],
+[
+"p",
+null,
+"You can view what you owe from your FPS online from the 10th."
+],
+[
+"li",
+2,
+"Send an Employer Payment Summary ( EPS ) by the 19th to claim any reduction on what you’ll owe HMRC (for example statutory pay)."
+],
+[
+"li",
+2,
+"View the balance of what you owe in your HMRC online account , within 2 days (or by the 14th if you sent the EPS before the 11th)."
+],
+[
+"li",
+2,
+"Pay HMRC by the 22nd (or the 19th if paying by post) - you may have to pay a penalty if you do not."
+],
+[
+"p",
+null,
+"If you usually pay less than £1,500 per month, you may be able to pay quarterly instead of monthly. Contact the payment helpline to find out."
+],
+[
+"h",
+null,
+"Late reporting"
+],
+[
+"p",
+null,
+"HMRC will send you a late filing notice if you’ve paid any employees and do not send an FPS or send one late. They can also charge you a penalty, unless you have a valid reason for reporting late ."
+],
+[
+"p",
+null,
+"Late, missing or incorrect payroll reports can also affect your employees’ income-related benefits, such as Universal Credit."
+],
+[
+"p",
+null,
+"HMRC will close your PAYE scheme if you’re a new employer and you do not send a report to or pay HMRC in 120 days."
+]
+],
+"sha": "5ea6be697189"
+}

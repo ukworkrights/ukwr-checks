@@ -1,0 +1,165 @@
+{
+"url": "https://www.gov.uk/tax-on-dividends",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tax on dividends",
+"blocks": [
+[
+"h",
+null,
+"Check if you have to pay tax on dividends"
+],
+[
+"p",
+null,
+"You may get a dividend payment if you own shares in a company."
+],
+[
+"p",
+null,
+"You can earn some dividend income each year without paying tax."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"h",
+null,
+"How dividends are taxed"
+],
+[
+"p",
+null,
+"You do not pay tax on any dividend income that falls within your Personal Allowance (the amount of income you can earn each year without paying tax)."
+],
+[
+"p",
+null,
+"You also get a dividend allowance of £500 each year. You only pay tax on any dividend income above the dividend allowance."
+],
+[
+"p",
+null,
+"You do not pay tax on dividends from shares in an ISA ."
+],
+[
+"h",
+null,
+"How much tax you pay"
+],
+[
+"p",
+null,
+"How much tax you pay on dividends above the dividend allowance depends on your Income Tax band ."
+],
+[
+"p",
+null,
+"This table shows the rates from 6 April 2026 to 5 April 2027. You can also see rates and allowances for past tax years ."
+],
+[
+"p",
+null,
+"Tax band"
+],
+[
+"p",
+null,
+"Tax rate on dividends over the allowance"
+],
+[
+"p",
+null,
+"Basic rate"
+],
+[
+"p",
+null,
+"10.75%"
+],
+[
+"p",
+null,
+"Higher rate"
+],
+[
+"p",
+null,
+"35.75%"
+],
+[
+"p",
+null,
+"Additional rate"
+],
+[
+"p",
+null,
+"39.35%"
+],
+[
+"p",
+null,
+"To work out your tax band, add your total dividend income to your other income. You may pay tax at more than one rate."
+],
+[
+"p",
+null,
+"You may be able to get an estimate of how much tax you have to pay on dividends you receive."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You get £3,000 in dividends and earn £29,570 in wages in the 2026 to 2027 tax year."
+],
+[
+"p",
+null,
+"This gives you a total income of £32,570."
+],
+[
+"p",
+null,
+"You have a Personal Allowance of £12,570. Take this off your total income to leave a taxable income of £20,000."
+],
+[
+"p",
+null,
+"This is in the basic rate tax band, so you would pay:"
+],
+[
+"li",
+1,
+"20% tax on £17,000 of wages"
+],
+[
+"li",
+1,
+"no tax on £500 of dividends, because of the dividend allowance"
+],
+[
+"li",
+1,
+"10.75% tax on £2,500 of dividends"
+],
+[
+"h",
+null,
+"Check if you need to tell HMRC"
+],
+[
+"p",
+null,
+"If you have dividend payments over both your unused Personal Allowance and dividend allowance, you need to report these to HM Revenue and Customs ( HMRC )."
+]
+],
+"sha": "62d3430d826d"
+}

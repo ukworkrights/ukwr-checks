@@ -1,0 +1,260 @@
+{
+"url": "https://www.gov.uk/understanding-your-pay/pay-calculations-if-you-work-shifts-or-get-bonuses",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Understanding your pay",
+"blocks": [
+[
+"h",
+null,
+"Pay calculations if you work shifts or get bonuses"
+],
+[
+"p",
+null,
+"If your pay or working hours vary from week to week, the calculations for working out your weekly pay are more complicated."
+],
+[
+"h",
+null,
+"Bonuses and commission"
+],
+[
+"p",
+null,
+"Your pay could vary depending on the amount of work you do, because of:"
+],
+[
+"li",
+1,
+"bonuses"
+],
+[
+"li",
+1,
+"commission"
+],
+[
+"li",
+1,
+"‘piece work’ - you’re paid by the amount of work you do, rather than by the hour"
+],
+[
+"h",
+null,
+"The 12-week period"
+],
+[
+"p",
+null,
+"If you get bonuses, commission or piece work, you’ll need to work out your average hourly rate over a 12-week period to work out your weekly pay."
+],
+[
+"p",
+null,
+"Add up your total pay for the 12 weeks first. You can include overtime, bonuses and commission if your contract says your employer has to pay them."
+],
+[
+"p",
+null,
+"There are special calculations for bonuses."
+],
+[
+"h",
+null,
+"Quarterly bonuses"
+],
+[
+"p",
+null,
+"You can include a proportion of your quarterly bonuses in your calculations."
+],
+[
+"li",
+2,
+"Divide the bonus amount by 13 (the number of weeks in a quarter of a year)."
+],
+[
+"li",
+2,
+"Multiply this figure by 12 (the number of weeks your pay is averaged across)."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If you get a quarterly bonus of £260:"
+],
+[
+"li",
+3,
+"divide £260 by 13 weeks = £20"
+],
+[
+"li",
+3,
+"multiply £20 by 12 weeks = £240"
+],
+[
+"p",
+null,
+"You can include a bonus of £240 as part of your 12-week total."
+],
+[
+"h",
+null,
+"Annual bonuses"
+],
+[
+"p",
+null,
+"If you get an annual bonus here’s what you need to do."
+],
+[
+"li",
+4,
+"Divide the bonus amount by 52 (the number of weeks in a year)."
+],
+[
+"li",
+4,
+"Multiply this by 12."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If you get an annual bonus of £5,200:"
+],
+[
+"li",
+5,
+"divide £5,200 by 52 weeks = £100 per week"
+],
+[
+"li",
+5,
+"multiply £100 by 12 weeks = £1,200"
+],
+[
+"p",
+null,
+"You can include a bonus of £1,200 as part of your 12-week total."
+],
+[
+"h",
+null,
+"Working out your hourly and weekly rate"
+],
+[
+"h",
+null,
+"Hourly rate"
+],
+[
+"p",
+null,
+"Work out the average hourly rate by dividing the total amount you earned in 12-week period by the number of hours you worked."
+],
+[
+"h",
+null,
+"Weekly rate"
+],
+[
+"p",
+null,
+"Multiply your hourly rate by the average number of hours you worked each week in the 12-week period, to get your weekly rate."
+],
+[
+"h",
+null,
+"Shift or rota work"
+],
+[
+"p",
+null,
+"Your week’s pay will be the average number of hours you work at an average pay rate over a 12-week period."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your pay is £9 per hour and you work three 9-hour shifts, then you have 3 days off."
+],
+[
+"p",
+null,
+"You’re paid £11 per hour at weekends. At the start of the 12-week period, your first day at work is a Monday. Here’s how you work out your pay."
+],
+[
+"li",
+6,
+"Work out how many hours you did over the 12-week period (42 x 9-hour shifts = 378 hours)."
+],
+[
+"li",
+6,
+"Divide this by 12 to work out your average weekly hours: 378 divided by 12 = 31.5 hours."
+],
+[
+"li",
+6,
+"Calculate your pay for the weekday shifts. You’d have worked 30 weekday 9-hour shifts at £9 per hour. 30 shifts x 9 hours = 270 hours. Multiply this by £9 to get the total you were paid for your weekday shifts: £2,430."
+],
+[
+"li",
+6,
+"Divide £2,430 by 12 to get the weekly figure: £202.50."
+],
+[
+"li",
+6,
+"Calculate your pay for weekends. You’d have worked 12 weekend 9-hour shifts at £11 per hour. 12 shifts x 9 hours = 108 hours. Multiply this by £11 to get the weekend total: £1,188."
+],
+[
+"li",
+6,
+"Divide this by 12 to get the weekly figure: £99 per week."
+],
+[
+"li",
+6,
+"Add the weekday and weekend figures together: £202.50 + £99 = £301.50. This is your weekly rate."
+],
+[
+"h",
+null,
+"Get help with the calculations"
+],
+[
+"p",
+null,
+"If you need help working out a week’s pay, you can:"
+],
+[
+"li",
+7,
+"find advice on the Acas (Advisory, Conciliation and Arbitration Service) website"
+],
+[
+"li",
+7,
+"contact Citizens Advice"
+]
+],
+"sha": "e7b1e0867b82"
+}

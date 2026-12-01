@@ -1,0 +1,485 @@
+{
+"url": "https://www.mygov.scot/free-school-transport",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Free school transport - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can apply to get free school transport from your local council for your child if:"
+],
+[
+"li",
+1,
+"their school is not within 'walking distance'"
+],
+[
+"li",
+1,
+"they have certain additional support needs - for example a disability"
+],
+[
+"li",
+1,
+"they cannot go to a school in their catchment area"
+],
+[
+"li",
+1,
+"their walk or cycle to school is not safe"
+],
+[
+"li",
+1,
+"they have a health issue that affects their mobility"
+],
+[
+"p",
+null,
+"Your council may give you free transport for other reasons. Contact them to discuss your situation."
+],
+[
+"h",
+null,
+"How to get school transport"
+],
+[
+"p",
+null,
+"Each local council has a different application process for getting free school transport."
+],
+[
+"p",
+null,
+"Free school transport"
+],
+[
+"li",
+2,
+"Aberdeen City Council"
+],
+[
+"li",
+2,
+"Aberdeenshire Council"
+],
+[
+"li",
+2,
+"Angus Council"
+],
+[
+"li",
+2,
+"Argyll and Bute Council"
+],
+[
+"li",
+2,
+"Clackmannanshire Council"
+],
+[
+"li",
+2,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+2,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+2,
+"Dundee City Council"
+],
+[
+"li",
+2,
+"East Ayrshire Council"
+],
+[
+"li",
+2,
+"East Dunbartonshire Council"
+],
+[
+"li",
+2,
+"East Lothian Council"
+],
+[
+"li",
+2,
+"East Renfrewshire Council"
+],
+[
+"li",
+2,
+"Edinburgh Council"
+],
+[
+"li",
+2,
+"Falkirk Council"
+],
+[
+"li",
+2,
+"Fife Council"
+],
+[
+"li",
+2,
+"Glasgow City Council"
+],
+[
+"li",
+2,
+"Highland Council"
+],
+[
+"li",
+2,
+"Inverclyde Council"
+],
+[
+"li",
+2,
+"Midlothian Council"
+],
+[
+"li",
+2,
+"Moray Council"
+],
+[
+"li",
+2,
+"North Ayrshire Council"
+],
+[
+"li",
+2,
+"North Lanarkshire Council"
+],
+[
+"li",
+2,
+"Orkney Islands Council"
+],
+[
+"li",
+2,
+"Perth and Kinross Council"
+],
+[
+"li",
+2,
+"Renfrewshire Council"
+],
+[
+"li",
+2,
+"Scottish Borders Council"
+],
+[
+"li",
+2,
+"Shetland Islands Council"
+],
+[
+"li",
+2,
+"South Ayrshire Council"
+],
+[
+"li",
+2,
+"South Lanarkshire Council"
+],
+[
+"li",
+2,
+"Stirling Council"
+],
+[
+"li",
+2,
+"West Dunbartonshire Council"
+],
+[
+"li",
+2,
+"West Lothian Council"
+],
+[
+"h",
+null,
+"Walking distance"
+],
+[
+"p",
+null,
+"A school is not within walking distance if you live:"
+],
+[
+"li",
+3,
+"2 miles or more from the school if your child is under 8"
+],
+[
+"li",
+3,
+"3 miles or more from the school if your child is 8 or older"
+],
+[
+"p",
+null,
+"If your child is over 16 your local council may continue to help with transport costs."
+],
+[
+"h",
+null,
+"Children with additional support needs or health issues"
+],
+[
+"p",
+null,
+"Local councils may provide free transport if your child has certain additional support needs ."
+],
+[
+"p",
+null,
+"They may also provide free transport if your child has a health issue, for example a mobility issue."
+],
+[
+"p",
+null,
+"Contact your local council to find out if they can support you."
+],
+[
+"h",
+null,
+"Schools outside your 'catchment area'"
+],
+[
+"p",
+null,
+"Your council probably will not provide free transport if you choose to put your child in a school outside of your area."
+],
+[
+"p",
+null,
+"They may provide transport if your child has to go to a school outside your area (for example if there are no spaces in your local school). They can charge for this transport."
+],
+[
+"h",
+null,
+"Safe route"
+],
+[
+"p",
+null,
+"Your child should be given transport to school if there's no safe walking or cycling route."
+],
+[
+"p",
+null,
+"Contact your local council if you think your child's journey to school isn't safe."
+],
+[
+"h",
+null,
+"How to complain about school transport"
+],
+[
+"p",
+null,
+"If you're unhappy about school transport, you should complain to your local council first."
+],
+[
+"p",
+null,
+"Make a complaint"
+],
+[
+"li",
+4,
+"Aberdeen City Council"
+],
+[
+"li",
+4,
+"Aberdeenshire Council"
+],
+[
+"li",
+4,
+"Angus Council"
+],
+[
+"li",
+4,
+"Argyll and Bute Council"
+],
+[
+"li",
+4,
+"Clackmannanshire Council"
+],
+[
+"li",
+4,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+4,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+4,
+"Dundee City Council"
+],
+[
+"li",
+4,
+"East Ayrshire Council"
+],
+[
+"li",
+4,
+"East Dunbartonshire Council"
+],
+[
+"li",
+4,
+"East Lothian Council"
+],
+[
+"li",
+4,
+"East Renfrewshire Council"
+],
+[
+"li",
+4,
+"Edinburgh Council"
+],
+[
+"li",
+4,
+"Falkirk Council"
+],
+[
+"li",
+4,
+"Fife Council"
+],
+[
+"li",
+4,
+"Glasgow City Council"
+],
+[
+"li",
+4,
+"Highland Council"
+],
+[
+"li",
+4,
+"Inverclyde Council"
+],
+[
+"li",
+4,
+"Midlothian Council"
+],
+[
+"li",
+4,
+"Moray Council"
+],
+[
+"li",
+4,
+"North Ayrshire Council"
+],
+[
+"li",
+4,
+"North Lanarkshire Council"
+],
+[
+"li",
+4,
+"Orkney Islands Council"
+],
+[
+"li",
+4,
+"Perth and Kinross Council"
+],
+[
+"li",
+4,
+"Renfrewshire Council"
+],
+[
+"li",
+4,
+"Scottish Borders Council"
+],
+[
+"li",
+4,
+"Shetland Islands Council"
+],
+[
+"li",
+4,
+"South Ayrshire Council"
+],
+[
+"li",
+4,
+"South Lanarkshire Council"
+],
+[
+"li",
+4,
+"Stirling Council"
+],
+[
+"li",
+4,
+"West Dunbartonshire Council"
+],
+[
+"li",
+4,
+"West Lothian Council"
+],
+[
+"p",
+null,
+"Some councils allow you to make a complaint online using the resolver service ."
+],
+[
+"p",
+null,
+"If you're not happy with your council's response, you can complain to the Scottish Public Services Ombudsman (SPSO)."
+],
+[
+"p",
+null,
+"If your child is refused school transport you may be able to take legal action. Speak to Citizens Advice or get legal advice for further information."
+]
+],
+"sha": "7cfc4c5793cd"
+}

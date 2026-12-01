@@ -1,0 +1,120 @@
+{
+"url": "https://www.gov.uk/check-vehicle-safe",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Check your vehicle is safe to drive",
+"blocks": [
+[
+"p",
+null,
+"You’re responsible for making sure your vehicle is always safe to drive (‘roadworthy’). It can be unsafe even if you have a current MOT certificate."
+],
+[
+"p",
+null,
+"You can be fined up to £2,500, be banned from driving and get 3 penalty points for driving a vehicle in a dangerous condition."
+],
+[
+"p",
+null,
+"There are different rules for commercial vehicles ."
+],
+[
+"h",
+null,
+"Checks you should carry out"
+],
+[
+"p",
+null,
+"Every time you drive you should check:"
+],
+[
+"li",
+1,
+"the windscreen, windows and mirrors are clean"
+],
+[
+"li",
+1,
+"all lights work"
+],
+[
+"li",
+1,
+"the brakes work"
+],
+[
+"p",
+null,
+"Your vehicle’s handbook will tell you how often to check the:"
+],
+[
+"li",
+2,
+"engine oil"
+],
+[
+"li",
+2,
+"water level in the radiator or expansion tank"
+],
+[
+"li",
+2,
+"brake fluid level"
+],
+[
+"li",
+2,
+"battery"
+],
+[
+"li",
+2,
+"windscreen and rear window washer bottles - top up with windscreen washer fluid if necessary"
+],
+[
+"li",
+2,
+"tyres - they must have the correct tread depth and be free of cuts and defects"
+],
+[
+"p",
+null,
+"The handbook will also tell you when your vehicle needs to be serviced."
+],
+[
+"h",
+null,
+"Tyre tread"
+],
+[
+"p",
+null,
+"Tread must be a certain depth depending on the type of vehicle:"
+],
+[
+"li",
+3,
+"cars, light vans and light trailers - 1.6 millimetres (mm)"
+],
+[
+"li",
+3,
+"motorcycles, large vehicles and passenger-carrying vehicles - 1mm"
+],
+[
+"p",
+null,
+"Mopeds only need to have visible tread."
+],
+[
+"p",
+null,
+"There must be tread across the middle three-quarters and around the entire tyre."
+]
+],
+"sha": "ce43e3b23c97"
+}

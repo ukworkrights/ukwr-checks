@@ -1,0 +1,555 @@
+{
+"url": "https://www.gov.uk/guidance/work-out-your-qualifying-income-for-making-tax-digital-for-income-tax",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Work out your qualifying income for Making Tax Digital for Income Tax",
+"blocks": [
+[
+"h",
+null,
+"What qualifying income is"
+],
+[
+"p",
+null,
+"Qualifying income is your total income from self‐employment and property. This is the amount before expenses (also known as turnover), based on the tax return you submitted in the previous tax year. Your total income may come from more than one source of self-employment or property income."
+],
+[
+"p",
+null,
+"All other sources of income do not count towards your qualifying income. Other sources of income include:"
+],
+[
+"li",
+1,
+"employment ( PAYE )"
+],
+[
+"li",
+1,
+"your share of profit from a partnership as an individual partner"
+],
+[
+"li",
+1,
+"dividends (including those from your own company)"
+],
+[
+"li",
+1,
+"a State Pension"
+],
+[
+"li",
+1,
+"private pensions"
+],
+[
+"h",
+null,
+"Working out your qualifying income"
+],
+[
+"p",
+null,
+"HMRC will assess your qualifying income for a tax year by checking the Self Assessment tax return that you submitted in the previous tax year. You should also check your qualifying income yourself."
+],
+[
+"p",
+null,
+"For example, your gross income could be:"
+],
+[
+"li",
+2,
+"£25,000 from rental income"
+],
+[
+"li",
+2,
+"£27,000 from self-employment income"
+],
+[
+"p",
+null,
+"In this example, your total qualifying income would be £52,000."
+],
+[
+"p",
+null,
+"If we review your return and find your income is above the relevant threshold, we will write to you confirming that you need to use Making Tax Digital for Income Tax by the start of the next tax year."
+],
+[
+"p",
+null,
+"Even if you do not receive a letter, you must still check your qualifying income to find out if you need to use the service and sign up."
+],
+[
+"h",
+null,
+"Ceased income sources"
+],
+[
+"p",
+null,
+"Ceasing a self-employment or property income source means that your business has stopped trading or you have stopped receiving income from property."
+],
+[
+"h",
+null,
+"Ceasing a single self-employment or property income source"
+],
+[
+"p",
+null,
+"Self-employment or property income that has ceased since you submitted your last tax return will be included in your qualifying income, if you have another continuing source of self-employment or property income."
+],
+[
+"p",
+null,
+"For example, in the 2024 to 2025 tax year you were self-employed and owned one property that you rented out. You then sold the property, ceasing your property income, and included both income sources on your 2024 to 2025 tax return. As you continue to receive self-employment income, the property income will still count towards your qualifying income."
+],
+[
+"p",
+null,
+"If your qualifying income from self-employment or property (including income from ceased sources) is more than the relevant threshold, you’ll need to use Making Tax Digital for Income Tax."
+],
+[
+"p",
+null,
+"Once you start using the service, if your qualifying income drops below the relevant threshold for 3 tax years in a row, you can choose to opt out ."
+],
+[
+"h",
+null,
+"Ceasing all sources of self-employment or property income"
+],
+[
+"p",
+null,
+"If all your self-employment or property income ceased before 6 April 2026, you’ll not need to use Making Tax Digital for Income Tax."
+],
+[
+"p",
+null,
+"For example, in the 2025 to 2026 tax year, you were self-employed and rented out a property. Before 6 April 2026, you sold the property and ended your self-employment to be employed by a company. As you no longer have any income from self-employment or property, you’ll not need to use Making Tax Digital for Income Tax."
+],
+[
+"p",
+null,
+"If you do not tell HMRC that all your self-employment and property income ceased, we’ll sign you up for Making Tax Digital for Income Tax based on the information we have."
+],
+[
+"p",
+null,
+"You should contact HMRC if you’ve not already submitted your 2025 to 2026 tax return that shows all your self-employment and property income has ceased."
+],
+[
+"p",
+null,
+"When you contact us, we’ll update your records and send you a letter confirming you’ll not need to use Making Tax Digital for Income Tax."
+],
+[
+"p",
+null,
+"You must still send a tax return for the relevant tax year by the deadline. This should show:"
+],
+[
+"li",
+3,
+"the income you received before all your self-employment or property income sources ceased"
+],
+[
+"li",
+3,
+"any other income you need to report"
+],
+[
+"h",
+null,
+"If you need to change your Self Assessment tax return"
+],
+[
+"p",
+null,
+"You may need to change your Self Assessment tax return after you submit it."
+],
+[
+"p",
+null,
+"HMRC will consider changes to Self Assessment tax returns to check if they affect:"
+],
+[
+"li",
+4,
+"your qualifying income"
+],
+[
+"li",
+4,
+"when you need to use Making Tax Digital for Income Tax"
+],
+[
+"h",
+null,
+"If you make a change before the start of a tax year"
+],
+[
+"p",
+null,
+"If the change takes your qualifying income above the relevant threshold, you will need to use Making Tax Digital for Income Tax for the upcoming tax year."
+],
+[
+"p",
+null,
+"If the change takes your qualifying income below the threshold, you will not need to use Making Tax Digital for Income Tax."
+],
+[
+"h",
+null,
+"If you make a change after the start of a tax year"
+],
+[
+"p",
+null,
+"After the start of a tax year, if the change takes your qualifying income below the relevant threshold, you will not need to use Making Tax Digital for Income Tax for that tax year."
+],
+[
+"p",
+null,
+"If you have already signed up, you can continue using the service voluntarily or choose to opt out ."
+],
+[
+"p",
+null,
+"Changes you make after the start of a tax year that take your qualifying income above the relevant threshold will not be considered for that tax year."
+],
+[
+"h",
+null,
+"If your accounting period is longer or shorter than 12 months"
+],
+[
+"p",
+null,
+"If you are a sole trader, we’ll annualise your qualifying income if we have the information. This means we’ll work out what your qualifying income would be over a full tax year."
+],
+[
+"p",
+null,
+"For example, if you have become a sole trader but you’ve only been trading for 6 months in your first tax year, we’ll double your income to find out your qualifying income."
+],
+[
+"p",
+null,
+"If you receive income from property, you need to annualise your income yourself to work out your qualifying income."
+],
+[
+"h",
+null,
+"What’s included in your qualifying income"
+],
+[
+"h",
+null,
+"If you get income from a jointly owned property"
+],
+[
+"p",
+null,
+"Your share of the property income will count towards your qualifying income. For example, you:"
+],
+[
+"li",
+5,
+"jointly own a property with your sibling which generates £50,000 in income"
+],
+[
+"li",
+5,
+"both receive an equal share"
+],
+[
+"li",
+5,
+"do not have any income from self-employment"
+],
+[
+"p",
+null,
+"In this example, your qualifying income would be £25,000."
+],
+[
+"p",
+null,
+"If you jointly own a property and only receive notice of your share of the income after expenses have been deducted, then we’ll assess that figure for your qualifying income."
+],
+[
+"h",
+null,
+"If you use the cash basis and are VAT registered"
+],
+[
+"p",
+null,
+"You can choose to include or exclude VAT when you declare your business income. If you include it, then it will count towards your qualifying income."
+],
+[
+"h",
+null,
+"If you’re a beneficiary of a bare trust"
+],
+[
+"p",
+null,
+"Any property or trading income that you’re entitled to will count towards your qualifying income."
+],
+[
+"h",
+null,
+"If you’re a beneficiary of an interest in possession trust"
+],
+[
+"p",
+null,
+"Any property or trading income that is paid directly to you and bypasses the trustees will count towards your qualifying income."
+],
+[
+"h",
+null,
+"If the transactions in UK land rules apply"
+],
+[
+"p",
+null,
+"If your income is treated as profits of a trade under the transactions in UK land rules, it will count towards your qualifying income where it is a continuing income source over more than one tax year."
+],
+[
+"h",
+null,
+"If you receive disguised investment management fees or income-based carried interest"
+],
+[
+"p",
+null,
+"These forms of payment are treated as the profits of a specific trade and will count towards your qualifying income."
+],
+[
+"h",
+null,
+"What’s not included in your qualifying income"
+],
+[
+"p",
+null,
+"If you have self-employment or property income alongside these sources, you could still need to use Making Tax Digital for Income Tax."
+],
+[
+"h",
+null,
+"If you get income from a partnership"
+],
+[
+"p",
+null,
+"Your share of profit from a partnership as an individual partner does not count towards your qualifying income. You do not need to keep digital records or send quarterly updates for this type of income. You will still need to include it in your tax return using your compatible software."
+],
+[
+"p",
+null,
+"Personal self-employment or property income that a partnership tells you about does count towards your qualifying income. This includes disguised investment management fees or income-based carried interest. You will need to create digital records and submit quarterly updates for this income source."
+],
+[
+"h",
+null,
+"If you’re impacted by basis period reform"
+],
+[
+"p",
+null,
+"You may have transition profits from previous tax years that will be assessed in the tax year 2024 to 2025 and the next 4 tax years. These profits will not count towards your qualifying income."
+],
+[
+"h",
+null,
+"If you’re a carer who is eligible for qualifying care relief"
+],
+[
+"p",
+null,
+"You may receive qualifying care relief if you are a carer (such as a foster carer or a kinship carer) who looks after children or adults."
+],
+[
+"p",
+null,
+"The qualifying care relief that you receive will not count towards your qualifying income."
+],
+[
+"p",
+null,
+"If you receive qualifying care relief, you should read the guidance about exemptions from Making Tax Digital for Income Tax ."
+],
+[
+"h",
+null,
+"One-off transactions in UK land"
+],
+[
+"p",
+null,
+"If your income is treated as profits of a trade under the transactions in UK land rules, it will not count towards your qualifying income if it only falls within one tax year and therefore is not a continuing income source."
+],
+[
+"p",
+null,
+"You should have recorded when the income source ceased on your tax return."
+],
+[
+"h",
+null,
+"If you get income from UK Real Estate Investment Trusts (UK REITs ) or Property Authorised Investment Funds ( PAIFs )"
+],
+[
+"p",
+null,
+"Income from REITs or PAIFs will not count towards your qualifying income."
+],
+[
+"h",
+null,
+"If you use averaging relief"
+],
+[
+"p",
+null,
+"Averaging relief does not affect your qualifying income, for example if you’re a farmer or creative artist."
+],
+[
+"h",
+null,
+"How your tax residence in the 2024 to 2025 tax year affects your qualifying income"
+],
+[
+"h",
+null,
+"If you were a UK tax resident"
+],
+[
+"p",
+null,
+"To check your qualifying income, we’ll look at the Self Assessment tax return you submitted for the 2024 to 2025 tax year. This will include your:"
+],
+[
+"li",
+6,
+"self-employment income"
+],
+[
+"li",
+6,
+"UK and foreign property income"
+],
+[
+"p",
+null,
+"For example, you could:"
+],
+[
+"li",
+7,
+"be a sole trader in the UK"
+],
+[
+"li",
+7,
+"rent out a property in France"
+],
+[
+"p",
+null,
+"In this example, both income sources will count towards your qualifying income."
+],
+[
+"h",
+null,
+"If you were not a UK tax resident"
+],
+[
+"p",
+null,
+"To assess your qualifying income, we’ll look at the Self Assessment tax return you submitted for the 2024 to 2025 tax year. Your qualifying income will include:"
+],
+[
+"li",
+8,
+"UK property income"
+],
+[
+"li",
+8,
+"self-employment income that you have declared in your UK Self Assessment tax return"
+],
+[
+"p",
+null,
+"If you have any income from a trade of dealing in or developing UK land, this will be included."
+],
+[
+"p",
+null,
+"Foreign property income and self-employment income that you have not declared on your UK Self Assessment tax return will not count towards your qualifying income."
+],
+[
+"p",
+null,
+"For example, you could:"
+],
+[
+"li",
+9,
+"be tax resident in Spain"
+],
+[
+"li",
+9,
+"rent out a property in the UK"
+],
+[
+"li",
+9,
+"be a sole trader in Spain"
+],
+[
+"p",
+null,
+"In this example, only your UK property income would count towards your qualifying income."
+],
+[
+"p",
+null,
+"You should read the guidance about exemptions from Making Tax Digital for Income Tax if you:"
+],
+[
+"li",
+10,
+"included the SA109 supplementary page in your 2024 to 2025 tax return"
+],
+[
+"li",
+10,
+"did not include the SA109 supplementary page in your 2024 to 2025 tax return, but you reasonably expect to include it in your 2025 to 2026 or 2026 to 2027 tax return"
+],
+[
+"h",
+null,
+"After you work out your qualifying income"
+],
+[
+"p",
+null,
+"Once you’ve worked out your qualifying income, you can find out if and when you need to use Making Tax Digital for Income Tax ."
+]
+],
+"sha": "27d50c3e24d6"
+}

@@ -1,0 +1,1155 @@
+{
+"url": "https://www.gov.uk/guidance/criminal-legal-aid-means-testing",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Criminal legal aid: means testing",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"This page covers means testing for representation in criminal proceedings. For means testing delegated to providers (Advice and Assistance and Advocacy Assistance) go to the further information at the bottom of this page, which includes Keycard 46. You may also refer to the Criminal Bills Assessment Manual and Standard Crime Contract 2025 )."
+],
+[
+"p",
+null,
+"The means test is one aspect of determining if someone qualifies for legal aid to cover some or all of their defence costs. It takes into account:"
+],
+[
+"li",
+1,
+"income"
+],
+[
+"li",
+1,
+"family circumstances, such as number of children"
+],
+[
+"li",
+1,
+"essential living costs, such as mortgage or rent"
+],
+[
+"p",
+null,
+"Eligibility also depends on the type of case and where it’s heard."
+],
+[
+"p",
+null,
+"Applicants must also pass the Interests of Justice test (IoJ) . Applicants automatically pass the IoJ test if applying in relation to:"
+],
+[
+"li",
+2,
+"cases committed, sent or transferred to Crown Court for trial"
+],
+[
+"li",
+2,
+"voluntary bills of indictment"
+],
+[
+"li",
+2,
+"retrials"
+],
+[
+"li",
+2,
+"committals for sentence"
+],
+[
+"p",
+null,
+"Applicants who fail the means test can apply for a review on the grounds of hardship. This will consider any expenditure that we have not yet taken into account, and the likely costs of the case."
+],
+[
+"h",
+null,
+"Use the calculator"
+],
+[
+"h",
+null,
+"Financial eligibility calculator for criminal legal aid"
+],
+[
+"p",
+null,
+"XLSM , 82.5 KB"
+],
+[
+"p",
+null,
+"You can use the calculator before submitting an application to quickly check if your client is likely to pass the means test. The calculator may be particularly useful if you’re trying to estimate eligibility for more complex means cases or to estimate contribution levels in the Crown Court."
+],
+[
+"h",
+null,
+"Passporting"
+],
+[
+"p",
+null,
+"Applicants will passport the means test to automatically get free legal aid if they’re under 18 or receive:"
+],
+[
+"li",
+3,
+"Universal Credit (UC)"
+],
+[
+"li",
+3,
+"Income Support (IS)"
+],
+[
+"li",
+3,
+"income-based Jobseeker’s Allowance (JSA)"
+],
+[
+"li",
+3,
+"State Pension Guarantee Credit"
+],
+[
+"li",
+3,
+"income-based Employment and Support Allowance (ESA)"
+],
+[
+"p",
+null,
+"They must also pass the IoJ test. As shown above some applicants will automatically pass this."
+],
+[
+"p",
+null,
+"If your client receives one of the passporting benefits, they need to provide their National Insurance number (unless your client has been remanded into custody by the court). When completing the application in the Apply for criminal legal aid service, a ‘real time’ link to the DWP benefits checker confirms the Passported Benefit status within a few moments."
+],
+[
+"p",
+null,
+"If your client has missed their benefits sign-on date, it’s possible to search over a longer period. You need to enter their sign-on date in the ‘When did you last sign on?’ field."
+],
+[
+"p",
+null,
+"Find out more about how to make an application for legal aid."
+],
+[
+"h",
+null,
+"Initial means test"
+],
+[
+"p",
+null,
+"You need to work out the applicant’s gross annual income and family circumstances. Gross annual income is weighted to account for the number and ages of family members. The resulting value is known as ‘adjusted annual income’."
+],
+[
+"p",
+null,
+"Use this formula: gross annual income divided by weighting equals adjusted annual income."
+],
+[
+"h",
+null,
+"Calculate gross annual income"
+],
+[
+"p",
+null,
+"Take the client’s gross income (before tax and National Insurance deductions) and, if they have a partner, add their partner’s gross income."
+],
+[
+"p",
+null,
+"The means test includes income from employment and/or self-employment, as well as income from:"
+],
+[
+"li",
+4,
+"relatives and friends"
+],
+[
+"li",
+4,
+"pension"
+],
+[
+"li",
+4,
+"property (including rent from lodgers)"
+],
+[
+"li",
+4,
+"student loan payments"
+],
+[
+"li",
+4,
+"interest from savings"
+],
+[
+"li",
+4,
+"maintenance received from former partners"
+],
+[
+"p",
+null,
+"You also need to include any benefits that aren’t listed above as passporting benefits or included in the Criminal Legal Aid Manual as disregarded benefits, for example:"
+],
+[
+"li",
+5,
+"Child Benefit"
+],
+[
+"li",
+5,
+"Tax Credits"
+],
+[
+"li",
+5,
+"Incapacity Benefit"
+],
+[
+"li",
+5,
+"Industrial Injuries payments"
+],
+[
+"li",
+5,
+"Disablement Benefit"
+],
+[
+"li",
+5,
+"Savings Pension Credit"
+],
+[
+"li",
+5,
+"contribution-based JSA"
+],
+[
+"p",
+null,
+"See Annex S of the Criminal Legal Aid Manual or contact the Criminal applications helpline for more information."
+],
+[
+"h",
+null,
+"Calculate weighting"
+],
+[
+"li",
+6,
+"Single adult: 1.00 + any children"
+],
+[
+"li",
+6,
+"Couple: 1.64 + any children"
+],
+[
+"li",
+6,
+"Each child: based on their age at their next birthday (see table)"
+],
+[
+"p",
+null,
+"Age of child (next birthday)"
+],
+[
+"p",
+null,
+"Weighting"
+],
+[
+"p",
+null,
+"0-1"
+],
+[
+"p",
+null,
+"0.15"
+],
+[
+"p",
+null,
+"2-4"
+],
+[
+"p",
+null,
+"0.30"
+],
+[
+"p",
+null,
+"5-7"
+],
+[
+"p",
+null,
+"0.34"
+],
+[
+"p",
+null,
+"8-10"
+],
+[
+"p",
+null,
+"0.38"
+],
+[
+"p",
+null,
+"11-12"
+],
+[
+"p",
+null,
+"0.41"
+],
+[
+"p",
+null,
+"13-15"
+],
+[
+"p",
+null,
+"0.44"
+],
+[
+"p",
+null,
+"16-18"
+],
+[
+"p",
+null,
+"0.59"
+],
+[
+"h",
+null,
+"How the results work depending on case type"
+],
+[
+"p",
+null,
+"Adjusted income"
+],
+[
+"p",
+null,
+"Magistrates’ court"
+],
+[
+"p",
+null,
+"Committal for sentence"
+],
+[
+"p",
+null,
+"Appeal to the Crown Court"
+],
+[
+"p",
+null,
+"Crown court trial"
+],
+[
+"p",
+null,
+"£12,475 or less"
+],
+[
+"p",
+null,
+"funded"
+],
+[
+"p",
+null,
+"funded"
+],
+[
+"p",
+null,
+"funded"
+],
+[
+"p",
+null,
+"funded, no income contribution"
+],
+[
+"p",
+null,
+"More than £12,475, less than £22,325"
+],
+[
+"p",
+null,
+"depends on full means test"
+],
+[
+"p",
+null,
+"depends on full means test"
+],
+[
+"p",
+null,
+"possible fee, depends on full means test and outcome of appeal"
+],
+[
+"p",
+null,
+"possible income contribution, depends on full means test"
+],
+[
+"p",
+null,
+"£22,325 or more"
+],
+[
+"p",
+null,
+"not funded"
+],
+[
+"p",
+null,
+"not funded"
+],
+[
+"p",
+null,
+"depends on full means test and outcome of appeal"
+],
+[
+"p",
+null,
+"possibly not funded* or possible income contribution, depends on full means test"
+],
+[
+"p",
+null,
+"*For Crown Court trials, applicants with a household disposable income of £37,500 or more are ineligible."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"An applicant for legal aid has a gross income of £20,800 and his partner’s is £11,000. They have a child aged 9 next birthday, a child aged 5 next birthday and a child aged 2 next birthday."
+],
+[
+"p",
+null,
+"The applicant’s adjusted income is calculated as follows:"
+],
+[
+"p",
+null,
+"Applicant and family"
+],
+[
+"p",
+null,
+"Weighting value"
+],
+[
+"p",
+null,
+"Applicant"
+],
+[
+"p",
+null,
+"1.0"
+],
+[
+"p",
+null,
+"Partner"
+],
+[
+"p",
+null,
+"0.64"
+],
+[
+"p",
+null,
+"Child 1"
+],
+[
+"p",
+null,
+"0.38"
+],
+[
+"p",
+null,
+"Child 2"
+],
+[
+"p",
+null,
+"0.34"
+],
+[
+"p",
+null,
+"Child 3"
+],
+[
+"p",
+null,
+"0.30"
+],
+[
+"p",
+null,
+"The total weighting factor is 2.66."
+],
+[
+"p",
+null,
+"The total income received in this family is £31,800. Divide this figure by 2.66 to get £11,955, so the applicant passes the initial means test and gets funding."
+],
+[
+"h",
+null,
+"Full means testing"
+],
+[
+"p",
+null,
+"Use the full means test if the adjusted annual income was found to be more than £12,475 and less than £22,325."
+],
+[
+"p",
+null,
+"The full means test works out your client’s ‘disposable income’. It’s calculated by deducting living costs from the client’s gross annual income. The adjusted income from the initial means test is not valid for the full means test."
+],
+[
+"p",
+null,
+"The client’s living costs include:"
+],
+[
+"li",
+7,
+"tax and National Insurance"
+],
+[
+"li",
+7,
+"annual housing costs"
+],
+[
+"li",
+7,
+"annual childcare costs"
+],
+[
+"li",
+7,
+"annual maintenance to former partners and any children"
+],
+[
+"li",
+7,
+"an adjusted annual living allowance"
+],
+[
+"h",
+null,
+"Calculate adjusted living allowance"
+],
+[
+"p",
+null,
+"For a single person the allowance is £5,676. This covers an average person’s essential spending on items like food, clothing and fuel."
+],
+[
+"p",
+null,
+"The allowance is weighted to take account of the size of an applicant’s family - using the same weighting values as above . The resulting value is known as the ‘adjusted living allowance’."
+],
+[
+"h",
+null,
+"How the results work"
+],
+[
+"p",
+null,
+"Adjusted income"
+],
+[
+"p",
+null,
+"Magistrates’ court"
+],
+[
+"p",
+null,
+"Committal for sentence"
+],
+[
+"p",
+null,
+"Appeal to the Crown Court"
+],
+[
+"p",
+null,
+"Crown Court trial"
+],
+[
+"p",
+null,
+"£3,398 or less"
+],
+[
+"p",
+null,
+"funded"
+],
+[
+"p",
+null,
+"funded"
+],
+[
+"p",
+null,
+"funded"
+],
+[
+"p",
+null,
+"no income contribution"
+],
+[
+"p",
+null,
+"more than £3,398"
+],
+[
+"p",
+null,
+"not funded"
+],
+[
+"p",
+null,
+"not funded"
+],
+[
+"p",
+null,
+"possible funding, depends on outcome of appeal"
+],
+[
+"p",
+null,
+"eligible with income contribution if disposable income is less than £37,500"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"An applicant and his partner have a gross annual income of £43,500 and 2 children aged 12 next birthday and 1 next birthday."
+],
+[
+"p",
+null,
+"The applicant’s adjusted living allowance is calculated as follows:"
+],
+[
+"p",
+null,
+"Applicant and family"
+],
+[
+"p",
+null,
+"Weighting value"
+],
+[
+"p",
+null,
+"Applicant"
+],
+[
+"p",
+null,
+"1"
+],
+[
+"p",
+null,
+"Partner"
+],
+[
+"p",
+null,
+"0.64"
+],
+[
+"p",
+null,
+"Child 1"
+],
+[
+"p",
+null,
+"0.15"
+],
+[
+"p",
+null,
+"Child 2"
+],
+[
+"p",
+null,
+"0.41"
+],
+[
+"p",
+null,
+"The weighting factor is 2.20."
+],
+[
+"p",
+null,
+"So their adjusted living allowance is £12,487 (£5,676 x 2.2)."
+],
+[
+"p",
+null,
+"They also have rent, childcare, tax and National Insurance costs of £28,340. This is deducted from their gross annual income (£43,500), leaving a disposable income of £2,673. This applicant qualifies for legal aid."
+],
+[
+"h",
+null,
+"Complex means"
+],
+[
+"p",
+null,
+"A small number of applicants may have complex financial circumstances. For example, if they’re:"
+],
+[
+"li",
+8,
+"self-employed"
+],
+[
+"li",
+8,
+"in a business partnership"
+],
+[
+"li",
+8,
+"a company director"
+],
+[
+"li",
+8,
+"in the armed forces"
+],
+[
+"li",
+8,
+"subject to a restraint or freezing order"
+],
+[
+"p",
+null,
+"For details on how complex means are assessed refer to the Criminal Legal Aid Manual ."
+],
+[
+"p",
+null,
+"For practical guidance on the evidence required for different types of self-employment, and what information to provide if evidence cannot be obtained, read Self-employed defendants - a guide for providers ( PDF , 479 KB , 16 pages ) . This document has been designed to help avoid delays in the processing of applications and allow us to make a decision on first submission."
+],
+[
+"h",
+null,
+"Means testing and eligibility forms"
+],
+[
+"p",
+null,
+"You must give the client’s means information in the application for legal aid."
+],
+[
+"p",
+null,
+"Apply online using the Apply for criminal legal aid service."
+],
+[
+"p",
+null,
+"See the Apply for legal aid page for further information."
+],
+[
+"p",
+null,
+"You may also need to access CRM16 - application for review on the grounds of hardship (see below)."
+],
+[
+"p",
+null,
+"Please note the CRM16 form for hardship or eligibility reviews is a paper form and should be submitted as follows:"
+],
+[
+"p",
+null,
+"If you are submitting a CRM16 as part of a New Applications Following Ineligibility, or your client is applying for the first time and wishes to submit a CRM16 at the same time, you should upload the CRM16 as evidence to the application in the Apply for criminal legal aid service. Please make a note in the further information field of the application that a CRM16 is attached."
+],
+[
+"p",
+null,
+"In all other circumstances you must email the CRM16 form to Nationalcrimeteam@justice.gov.uk"
+],
+[
+"h",
+null,
+"Making contributions in the Crown Court"
+],
+[
+"p",
+null,
+"For Crown Court trials there are two types of contribution a defendant may have to make - either from income and/or capital."
+],
+[
+"p",
+null,
+"They may have to pay all, some or none of their defence costs, depending on what the means test decides they can afford from their income and capital assets."
+],
+[
+"p",
+null,
+"The following flyer explains the responsibilities of those in receipt of legal aid, as well as those of the LAA and its collection and enforcement agent, and may assist clients:"
+],
+[
+"p",
+null,
+"Important information about legal aid - flyer ( PDF , 184 KB , 2 pages )"
+],
+[
+"p",
+null,
+"For Crown Court trials, clients who fail the means assessment as their annual household disposable income is above the £3,398 threshold (but below the £37,500 eligibility threshold) will be asked to make a contribution from income. Income contributions are set at 90% of disposable income and will be for a maximum of 6 months. For applicants who have a higher disposable income than their likely case costs, contributions will be limited to a maximum income contribution to reduce the risk of over payment."
+],
+[
+"p",
+null,
+"At the end of the case, if the defendant is found not guilty they will get all their money back with interest at a rate of 2%."
+],
+[
+"p",
+null,
+"For Appeals to Crown Court, clients who fail the means assessment, and then abandon, or are unsuccessful in, their appeal will have to pay towards the cost of the appeal as follows:"
+],
+[
+"li",
+9,
+"£500 for an appeal against conviction abandoned or dismissed"
+],
+[
+"li",
+9,
+"£250 for an appeal against conviction dismissed but sentence is reduced"
+],
+[
+"li",
+9,
+"£250 for an appeal against sentence or order abandoned or dismissed"
+],
+[
+"p",
+null,
+"Where payment is required, clients will be contacted after the outcome of the appeal."
+],
+[
+"h",
+null,
+"Enforcement action"
+],
+[
+"p",
+null,
+"If your client fails to make payments after they’ve received contribution orders, they’ll face enforcement action."
+],
+[
+"p",
+null,
+"Where payment is not made or a payment arrangement is not maintained, the LAA continues to instruct the Debt Recovery Company to enforce unpaid contributions."
+],
+[
+"p",
+null,
+"If payment is not made interest will be charged at 6% – enforcement action may follow."
+],
+[
+"p",
+null,
+"The costs of any action will be added to the amount clients owe."
+],
+[
+"p",
+null,
+"Enforcement options include but are not limited to:"
+],
+[
+"li",
+10,
+"charging order secured against any property owned"
+],
+[
+"li",
+10,
+"8% interest on charging orders"
+],
+[
+"li",
+10,
+"third party debt order against any money deposited in an account"
+],
+[
+"li",
+10,
+"attachment of earnings order, where payment can be deducted at source"
+],
+[
+"li",
+10,
+"High Court enforcement, via writ of Fi Fa"
+],
+[
+"li",
+10,
+"distress warrants, where goods can be seized, removed and sold"
+],
+[
+"li",
+10,
+"order to clamp and/or sell any vehicle owned"
+],
+[
+"p",
+null,
+"See the Motor vehicle order scheme guidance ( PDF , 215 KB , 19 pages ) for practical guidance on what to do if you are subject to an application for a clamping order or vehicle sale order and wish to contest the application. This guidance may also be relevant to any other person who shares ownership of the vehicle or who relies on the vehicle for transport."
+],
+[
+"p",
+null,
+"Money recovered will be returned to the legal aid fund."
+],
+[
+"h",
+null,
+"Exceptional circumstances: hardship and eligibility reviews"
+],
+[
+"h",
+null,
+"Magistrates’ court hardship application"
+],
+[
+"p",
+null,
+"Applicants who fail the means test (or are likely to fail) can apply for a review on the grounds of hardship. This will consider any expenditure that we have not yet taken into account. You may also estimate the likely costs of their case."
+],
+[
+"p",
+null,
+"We will assess whether additional expenditure takes your client’s disposable income below £3,398. They will also deduct the likely costs estimate (where provided)."
+],
+[
+"h",
+null,
+"Crown Court eligibility review"
+],
+[
+"p",
+null,
+"Applicants assessed to have disposable income of £37,500 or more can apply for an eligibility review. This will consider any expenditure that we have not yet taken into account."
+],
+[
+"p",
+null,
+"You should also estimate the likely private costs of their case."
+],
+[
+"p",
+null,
+"We will assess whether the estimated private legal fees, alone or together with extra expenditure, take your client’s disposable income below £37,500."
+],
+[
+"p",
+null,
+"If the application is successful, we will calculate whether they’re liable for any income contribution towards costs."
+],
+[
+"h",
+null,
+"Crown Court hardship application"
+],
+[
+"p",
+null,
+"Applicants who have been granted a Crown Court representation order but asked to make monthly contributions from their income (or are likely to be granted legal aid with an income contribution) may want additional expenditure to be considered. They need to make a Crown Court hardship application."
+],
+[
+"p",
+null,
+"A revised contribution order will be issued if your client’s disposable income is reduced. If it’s £3,398 or less, the contribution order will be revoked."
+],
+[
+"h",
+null,
+"How to apply for a hardship or eligibility review"
+],
+[
+"p",
+null,
+"The applicant can seek a hardship review at the same time as their initial legal aid application or afterwards. They must complete a CRM16 hardship application form ."
+],
+[
+"p",
+null,
+"Please note the CRM16 form for hardship or eligibility reviews is a paper form. It should be submitted as follows:"
+],
+[
+"p",
+null,
+"If you are submitting a CRM16 as part of a New Applications Following Ineligibility, or your client is applying for the first time and wishes to submit a CRM16 at the same time, you should upload the CRM16 as evidence to the application in the Apply for criminal legal aid service. Please make a note in the further information field of the application that a CRM16 is attached."
+],
+[
+"p",
+null,
+"In all other circumstances you must email the CRM16 form to Nationalcrimeteam@justice.gov.uk ."
+],
+[
+"p",
+null,
+"Full details of the eligibility review and the hardship review can be found in section 15 of the Criminal Legal Aid Manual."
+],
+[
+"h",
+null,
+"Further guidance"
+],
+[
+"h",
+null,
+"Guide to understanding the effect of Universal Credit on means testing"
+],
+[
+"p",
+null,
+"PDF , 286 KB , 2 pages"
+],
+[
+"h",
+null,
+"Criminal keycard 48"
+],
+[
+"p",
+null,
+"PDF , 116 KB , 4 pages"
+],
+[
+"p",
+null,
+"This file may not be suitable for users of assistive technology."
+],
+[
+"h",
+null,
+"Disregarded income guidance"
+],
+[
+"p",
+null,
+"PDF , 292 KB , 3 pages"
+],
+[
+"p",
+null,
+"This file may not be suitable for users of assistive technology."
+],
+[
+"h",
+null,
+"Guidance on disregard of Windrush Compensation Scheme payments"
+],
+[
+"p",
+null,
+"PDF , 35.1 KB , 3 pages"
+],
+[
+"p",
+null,
+"This file may not be suitable for users of assistive technology."
+],
+[
+"h",
+null,
+"Guidance on determining financial eligibility for criminal legal aid under the civil and criminal legal aid financial resources and contribution - November 2024"
+],
+[
+"p",
+null,
+"PDF , 335 KB , 14 pages"
+],
+[
+"p",
+null,
+"This file may not be suitable for users of assistive technology."
+]
+],
+"sha": "ddcc94e1f1a4"
+}

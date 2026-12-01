@@ -1,0 +1,135 @@
+{
+"url": "https://www.gov.uk/employee-immigration-employment-status",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk transaction",
+"title": "Use the Employer Checking Service",
+"blocks": [
+[
+"p",
+null,
+"Use this service to ask the Home Office to check an employee’s or potential employee’s immigration status if they cannot show their documents or online immigration status."
+],
+[
+"p",
+null,
+"This could be, for example, because:"
+],
+[
+"li",
+1,
+"they have an outstanding appeal, review or application with the Home Office"
+],
+[
+"li",
+1,
+"they arrived in the UK before 1988 and do not have documents to prove their immigration status or right to work"
+],
+[
+"li",
+1,
+"they’re having technical issues getting a share code to prove their right to work"
+],
+[
+"li",
+1,
+"you’re unable to use a digital service to check their right to work due to a technical issue"
+],
+[
+"p",
+null,
+"You must also ask the Home Office to check their status if they have:"
+],
+[
+"li",
+2,
+"a non-digital Certificate of Application that says you need to ask the Home Office to check their right to work"
+],
+[
+"li",
+2,
+"an Application Registration Card"
+],
+[
+"p",
+null,
+"You only need to use this service if you cannot check the applicant’s right to work online using their share code or check the applicant’s original documents ."
+],
+[
+"p",
+null,
+"You can be fined up to £60,000 for employing illegal workers ."
+],
+[
+"p",
+null,
+"You can read the guidance on how to carry out right to work checks, including how to keep a record of the checks you make ."
+],
+[
+"p",
+null,
+"You’ll need to provide the following information to request a check."
+],
+[
+"p",
+null,
+"Your employee’s or potential employee’s:"
+],
+[
+"li",
+3,
+"full name"
+],
+[
+"li",
+3,
+"date of birth"
+],
+[
+"li",
+3,
+"nationality"
+],
+[
+"li",
+3,
+"job title"
+],
+[
+"li",
+3,
+"hours worked per week"
+],
+[
+"li",
+3,
+"home address in the UK"
+],
+[
+"p",
+null,
+"You need to see their original Application Registration Card or Certificate of Application, if this is what you’re checking."
+],
+[
+"p",
+null,
+"You’ll also need to provide your:"
+],
+[
+"li",
+4,
+"business name"
+],
+[
+"li",
+4,
+"business type"
+],
+[
+"li",
+4,
+"business contact information"
+]
+],
+"sha": "2fee6262eed3"
+}

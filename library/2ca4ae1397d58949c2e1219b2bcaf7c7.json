@@ -1,0 +1,40 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-food-and-groceries",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk answer",
+"title": "Expenses and benefits: food and groceries",
+"blocks": [
+[
+"p",
+null,
+"As an employer, you have to report the cost of any food or groceries with no resale value that you give to employees or directors."
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+1,
+"report the cost on form P11D"
+],
+[
+"li",
+1,
+"pay Class 1A National Insurance on the cost to you"
+],
+[
+"h",
+null,
+"Salary sacrifice arrangements"
+],
+[
+"p",
+null,
+"If the cost of the food or groceries is less than the amount of salary given up, report the salary amount instead."
+]
+],
+"sha": "d4d76a1981de"
+}

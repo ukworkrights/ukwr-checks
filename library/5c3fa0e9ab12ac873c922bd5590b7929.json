@@ -1,0 +1,530 @@
+{
+"url": "https://www.hse.gov.uk/riddor/types-of-reportable-incidents.htm",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Types of reportable incidents - HSE",
+"blocks": [
+[
+"h",
+null,
+"Types of reportable incidents"
+],
+[
+"p",
+null,
+"If someone has died or has been injured because of a work-related accident, this may have to be reported under the Reporting of Injuries, Diseases and Dangerous Occurrences Regulations (RIDDOR)."
+],
+[
+"p",
+null,
+"Not all accidents need to be reported – a RIDDOR report is only required when:"
+],
+[
+"li",
+1,
+"the accident is work related , and"
+],
+[
+"li",
+1,
+"it results in a reportable injury"
+],
+[
+"p",
+null,
+"This page summarises the following types of reportable incidents and provides links to more detailed guidance:"
+],
+[
+"li",
+2,
+"reportable injuries"
+],
+[
+"li",
+2,
+"occupational diseases"
+],
+[
+"li",
+2,
+"dangerous occurrences"
+],
+[
+"li",
+2,
+"gas incidents"
+],
+[
+"h",
+null,
+"Reportable injuries"
+],
+[
+"p",
+null,
+"The following types of injury must be reported under RIDDOR."
+],
+[
+"h",
+null,
+"The death of any person"
+],
+[
+"p",
+null,
+"With the exception of suicides, the death of any person must be reported if it resulted from a work-related accident."
+],
+[
+"p",
+null,
+"If a person suffers a reportable work-related injury and dies due to that injury within one year (365 days), this must be reported as a work-related fatality."
+],
+[
+"p",
+null,
+"There is no requirement to report the death of a self-employed person when it occurs in premises where they are the sole owner or occupier."
+],
+[
+"h",
+null,
+"Specified, reportable injuries to workers"
+],
+[
+"p",
+null,
+"Regulation 4 of RIDDOR lists ‘specified injuries’ which must be reported:"
+],
+[
+"li",
+3,
+"fractures (other than to fingers, thumbs, and toes)"
+],
+[
+"li",
+3,
+"amputation of an arm, hand, finger, thumb, leg, foot or toe"
+],
+[
+"li",
+3,
+"any injury likely to cause permanent blinding or reduction in sight in one or both eyes"
+],
+[
+"li",
+3,
+"any crush injury to the head or torso causing damage to the brain or internal organs in the chest or abdomen"
+],
+[
+"li",
+3,
+"serious burns (including scalding) which:"
+],
+[
+"li",
+4,
+"cover more than 10% of the body"
+],
+[
+"li",
+4,
+"cause significant damage to the eyes, respiratory system, or other vital organs"
+],
+[
+"li",
+3,
+"any scalping requiring hospital treatment"
+],
+[
+"li",
+3,
+"any loss of consciousness caused by head injury or asphyxia"
+],
+[
+"li",
+3,
+"any other injury arising from working in an enclosed space which:"
+],
+[
+"li",
+5,
+"leads to hypothermia or heat-induced illness"
+],
+[
+"li",
+5,
+"requires resuscitation or admittance to hospital for more than 24 hours"
+],
+[
+"p",
+null,
+"You should refer to the detailed guidance on specified, reportable injuries ."
+],
+[
+"h",
+null,
+"Over-7-day incapacitation of a worker"
+],
+[
+"p",
+null,
+"Work-related accidents must be reported where they result in an employee (or self-employed person) being away from work, or unable to do their normal work duties, for more than 7 consecutive days as the result of their injury."
+],
+[
+"p",
+null,
+"Where the worker’s injury or condition does not become apparent until some time after the accident, it must be reported as soon as it has prevented them from doing their normal work duties for more than 7 consecutive days."
+],
+[
+"p",
+null,
+"This 7-day period does not include the day of the accident, but does include weekends and rest days. The report must be made within 15 days of the accident."
+],
+[
+"p",
+null,
+"Some situations will include days when the injured person would not normally have been expected to work. You must take those days into account when deciding whether they were unable to do their normal duties for ‘more than 7 consecutive days’."
+],
+[
+"h",
+null,
+"Over-3-day incapacitation"
+],
+[
+"p",
+null,
+"Accidents must be recorded where they result in a worker being away from work, or unable to do their normal work duties, for more than 3 consecutive days."
+],
+[
+"p",
+null,
+"As an employer, you don’t need to report this type of accident – recording it in your accident book (under social security law) will be enough."
+],
+[
+"p",
+null,
+"There is information on HSE’s accident book ."
+],
+[
+"h",
+null,
+"Non-fatal accidents to people other than workers"
+],
+[
+"p",
+null,
+"Accidents to members of the public or others who are not at work (such as customers or volunteers) must be reported if:"
+],
+[
+"li",
+6,
+"they involve work activity"
+],
+[
+"li",
+6,
+"they result in an injury"
+],
+[
+"li",
+6,
+"the person is taken directly from the scene of the accident to hospital for treatment to that injury"
+],
+[
+"p",
+null,
+"Examinations and diagnostic tests, such as X-rays, do not count as 'treatment'. However, you must report treatment that involves the person having:"
+],
+[
+"li",
+7,
+"a dressing applied"
+],
+[
+"li",
+7,
+"stitches"
+],
+[
+"li",
+7,
+"a plaster cast"
+],
+[
+"li",
+7,
+"surgery"
+],
+[
+"p",
+null,
+"There is no need to report incidents where people are taken to hospital purely as a precaution when no injury is apparent."
+],
+[
+"p",
+null,
+"If the accident occurred at a hospital the report only needs to be made by the responsible person at the hospital if there is a specified injury ."
+],
+[
+"h",
+null,
+"Occupational diseases"
+],
+[
+"p",
+null,
+"Employers and self-employed people must report diagnoses of certain occupational diseases, where these are likely to have been caused or made worse by their work. These diseases include:"
+],
+[
+"li",
+8,
+"carpal tunnel syndrome (where the person’s work involves regular use of hand-held percussive power tools involving repetitive blows, such as jackhammers, or vibrating power tools such as sanders, grinders or chainsaws)"
+],
+[
+"li",
+8,
+"cramp of the hand or forearm (where the person’s work involves prolonged periods of repetitive movement of the fingers, hand or arm)"
+],
+[
+"li",
+8,
+"occupational dermatitis (where the person’s work involves significant or regular exposure to a known skin sensitiser or irritant)"
+],
+[
+"li",
+8,
+"hand-arm vibration syndrome (where the person’s work involves regular use of percussive power tools, vibrating power tools, or holding materials which vibrate while being processed by powered machinery)"
+],
+[
+"li",
+8,
+"occupational asthma (where the person’s work involves significant or regular exposure to a known respiratory sensitiser)"
+],
+[
+"li",
+8,
+"tendonitis or tenosynovitis of the hand or forearm (where the person’s work is physically demanding and involves frequent, repetitive movements)"
+],
+[
+"p",
+null,
+"There is more information on reportable occupational diseases ."
+],
+[
+"h",
+null,
+"Carcinogens, mutagens and biological agents"
+],
+[
+"h",
+null,
+"Occupational cancers"
+],
+[
+"p",
+null,
+"Cases of cancer must be reported where there is an established causal link between:"
+],
+[
+"li",
+9,
+"the type of cancer diagnosed, and"
+],
+[
+"li",
+9,
+"the hazards to which the person has been exposed through work. These hazards include all known human carcinogens and mutagens, including ionising radiation"
+],
+[
+"p",
+null,
+"For example, the following diagnosed occupational cancers must be reported:"
+],
+[
+"li",
+10,
+"mesothelioma or lung cancer in a person who is occupationally exposed to asbestos fibres"
+],
+[
+"li",
+10,
+"cancer of the nasal cavity or sinuses in a person who is occupationally exposed to wood dust"
+],
+[
+"p",
+null,
+"Reports are only required when the person's work significantly increases the risk of developing the cancer. In some cases, the medical practitioner may indicate the significance of any occupational factors when making their diagnosis."
+],
+[
+"p",
+null,
+"Cases of cancer are not reportable when they are not linked with work-related exposures to carcinogens or mutagens."
+],
+[
+"p",
+null,
+"There is more information on reportable carcinogens ."
+],
+[
+"h",
+null,
+"Biological agents"
+],
+[
+"p",
+null,
+"All diseases must be reported when there is a causal link between an occupational exposure and a biological agent."
+],
+[
+"p",
+null,
+"The term ‘biological agent’ is defined in the Control of Substances Hazardous to Health Regulations (COSHH) . It means a micro-organism, cell culture, or human endoparasite which may cause infection, allergy, toxicity or other hazard to human health."
+],
+[
+"p",
+null,
+"Occupational exposures to biological agents may happen as a result of:"
+],
+[
+"li",
+11,
+"an identifiable incident, such as accidentally breaking a laboratory flask, accidental injury with a contaminated syringe needle, or an animal bite"
+],
+[
+"li",
+11,
+"unidentified incidents, where workers are exposed to the agent without their knowledge, for example where a worker is exposed to legionella bacteria during routine maintenance on a hot water service system"
+],
+[
+"p",
+null,
+"A report should be made whenever there is reasonable evidence that an occupational exposure was the likely cause of the disease. The doctor may indicate the significance of any occupational factors when making their diagnosis."
+],
+[
+"p",
+null,
+"Infections in the community, such as colds or flu, are generally not reportable as they cannot usually be attributed to occupational exposures to biological agents."
+],
+[
+"p",
+null,
+"There is more information on reportable biological agents ."
+],
+[
+"p",
+null,
+"There is also general guidance on infections at work and occupational illnesses associated with biological agents ."
+],
+[
+"h",
+null,
+"Dangerous occurrences"
+],
+[
+"p",
+null,
+"A dangerous occurrence is one which ‘arises out of or in connection with work’ and could risk harm to others. Not all of these events need to be reported."
+],
+[
+"p",
+null,
+"HSE has detailed guidance on dangerous occurrences that must be reported under Schedule 2 of RIDDOR. It explains which sections of the Schedule apply for occurrences at:"
+],
+[
+"li",
+12,
+"all workplaces"
+],
+[
+"li",
+12,
+"all workplaces except those offshore"
+],
+[
+"li",
+12,
+"mines"
+],
+[
+"li",
+12,
+"quarries"
+],
+[
+"li",
+12,
+"transport systems"
+],
+[
+"li",
+12,
+"offshore workplaces"
+],
+[
+"h",
+null,
+"Gas incidents"
+],
+[
+"p",
+null,
+"Distributors, fillers, importers and suppliers of flammable gas must report incidents in connection with that gas, where someone has:"
+],
+[
+"li",
+13,
+"died"
+],
+[
+"li",
+13,
+"lost consciousness, or"
+],
+[
+"li",
+13,
+"been taken to hospital for treatment"
+],
+[
+"p",
+null,
+"These incidents should be reported using the Report of a Flammable Gas Incident - online form ."
+],
+[
+"p",
+null,
+"Gas Safe Registered engineers must provide details of any gas appliances or fittings they consider to be dangerous anywhere where people could die, lose consciousness or require hospital treatment. This includes domestic premises."
+],
+[
+"p",
+null,
+"The danger could be due to the design, construction, installation, modification or servicing of that appliance or fitting, which could cause:"
+],
+[
+"li",
+14,
+"an accidental leakage of gas"
+],
+[
+"li",
+14,
+"incomplete combustion of gas, or"
+],
+[
+"li",
+14,
+"products from the combustion of gas not being fully removed"
+],
+[
+"p",
+null,
+"Unsafe gas appliances and fittings should be reported using the Report of a Dangerous Gas Fitting - online form ."
+],
+[
+"p",
+null,
+"There is advice on requirements for notifying and reporting gas incidents ."
+]
+],
+"sha": "50950ca3f0d2"
+}

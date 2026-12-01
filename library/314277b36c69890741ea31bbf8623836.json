@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/appeal-housing-benefit-decision",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk local_transaction",
+"title": "Appeal a Housing Benefit decision",
+"blocks": [
+[
+"p",
+null,
+"Housing Benefit is handled by your local council. If you’re unhappy with a housing benefit decision, you can:"
+],
+[
+"li",
+1,
+"ask the council to review their decision"
+],
+[
+"li",
+1,
+"appeal against it at a tribunal"
+],
+[
+"p",
+null,
+"This service is only available in England and Wales."
+],
+[
+"h",
+null,
+"Get help and advice"
+],
+[
+"p",
+null,
+"You can get free help and advice from:"
+],
+[
+"li",
+2,
+"Citizens Advice"
+],
+[
+"li",
+2,
+"Shelter"
+],
+[
+"p",
+null,
+"You can also seek advice from a legal adviser or solicitor ."
+]
+],
+"sha": "dc63011a31a7"
+}

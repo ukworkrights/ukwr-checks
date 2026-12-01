@@ -1,0 +1,50 @@
+{
+"url": "https://www.gov.uk/government/publications/adult-social-care-charging-reform-care-account-functionality-technical-specification",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guidance",
+"title": "Adult social care charging reform: care account functionality technical specification",
+"blocks": [
+[
+"p",
+null,
+"Following an announcement by the Chancellor of the Exchequer on 29 July 2024 , the planned adult social care charging reforms, which were inherited from the previous government, will not be taken forward in October 2025."
+],
+[
+"p",
+null,
+"On 7 September 2021, government set out its new plan for adult social care ( ASC ) reform in England . This included a lifetime cap on the amount anyone in England will need to spend on their personal care, alongside a more generous means test for local authority financial support."
+],
+[
+"p",
+null,
+"Further details on ASC charging reform were published on 5 January 2022."
+],
+[
+"p",
+null,
+"Specifically, on technology, the reforms require local authorities to maintain individual care accounts by October 2023, allowing local authorities to monitor a person’s progress towards the cap."
+],
+[
+"p",
+null,
+"This guidance is the technical specification for the care account functionality and associated documents. This is intended to support ASC IT system suppliers to develop the care account functionality before October 2023. The specification defines the functionality requirements to be developed in, or surfaced through, local authorities’ existing case management systems. It has been developed in consultation with local authorities and ASC IT system suppliers."
+],
+[
+"p",
+null,
+"On 15 June, the government announced the first phase of implementation support funding . This funding is intended to support local authorities to begin planning and preparations for charging reform and dedicate resource to overseeing the implementation of the care account functionality."
+],
+[
+"p",
+null,
+"The revised guidance published on 15 June, ‘supporting local preparations’, set out that local authorities will want to consider new ways of working to adapt to new capacity requirements. This could include best practice use of digital tools or using supported self-assessments where appropriate. Therefore, in addition to the care account functionality, additional support will be made available to local authorities to support the use of technologies in driving efficiencies and managing capacity as they implement charging reforms."
+],
+[
+"p",
+null,
+"DHSC and NHS Transformation Directorate will, working with the sector, support sharing good practice of digital tools that could facilitate efficiency savings for assessments, including learnings from the trailblazer initiative."
+]
+],
+"sha": "05b97e029b2d"
+}

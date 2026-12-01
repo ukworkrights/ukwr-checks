@@ -1,0 +1,30 @@
+{
+"url": "https://www.gov.uk/pay-paye-penalty/check-your-payment-has-been-received",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay a PAYE late payment or filing penalty",
+"blocks": [
+[
+"h",
+null,
+"Check your payment has been received"
+],
+[
+"p",
+null,
+"View your HMRC online account to see if your payment has been received - it should update within 6 working days."
+],
+[
+"p",
+null,
+"You can also check your bank or building society statement to confirm the payment has left your account."
+],
+[
+"p",
+null,
+"If you’re paying by post, you can include a letter with your payment to request a receipt from HMRC."
+]
+],
+"sha": "a7ed478cd403"
+}

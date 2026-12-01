@@ -1,0 +1,430 @@
+{
+"url": "https://www.nidirect.gov.uk/articles/benefit-debt-deductions-your-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Benefit debt deductions from your pay | nidirect",
+"blocks": [
+[
+"h",
+null,
+"Benefit debt deductions from your pay"
+],
+[
+"p",
+null,
+"The Department for Communities may ask your employer to deduct benefit over-payments from your pay, including Social Fund loans, that you owe. This is called a Direct Earnings Attachment (DEA)."
+],
+[
+"h",
+null,
+"How a Direct Earnings Attachment works"
+],
+[
+"p",
+null,
+"In cases where the Department for Communities (DfC) Debt Management has been unable to agree a repayment plan directly with you, the department will write to your employer to let them know they need to make DEA deductions."
+],
+[
+"p",
+null,
+"Your employer will then:"
+],
+[
+"li",
+1,
+"work out how much to deduct from your pay"
+],
+[
+"li",
+1,
+"check if you have other debt orders to pay and if they take priority over a DEA"
+],
+[
+"li",
+1,
+"tell you that money will be deducted from your pay"
+],
+[
+"li",
+1,
+"take the money from your pay and pay it to DfC"
+],
+[
+"li",
+1,
+"continue to make deductions and payments to DfC until the debt is repaid"
+],
+[
+"h",
+null,
+"How much will be deducted"
+],
+[
+"p",
+null,
+"There are two deduction rates – Standard Rate and Higher Rate."
+],
+[
+"p",
+null,
+"Your employer will tell you which rate will apply when you are contacted about the DEA. The rate applied may change throughout the life of the DEA, from Standard to Higher and vice versa."
+],
+[
+"p",
+null,
+"The deduction will be calculated based on your net earnings after tax, National Insurance and workplace pension contributions."
+],
+[
+"p",
+null,
+"A percentage will then be deducted from your earnings based on the tables below."
+],
+[
+"h",
+null,
+"Standard Rate"
+],
+[
+"p",
+null,
+"Employee’s daily net earnings"
+],
+[
+"p",
+null,
+"Employee’s weekly net earnings"
+],
+[
+"p",
+null,
+"Employee’s monthly net earnings"
+],
+[
+"p",
+null,
+"Deduction rate to apply (percentage of net earnings)"
+],
+[
+"p",
+null,
+"£15 or less"
+],
+[
+"p",
+null,
+"£100 or less"
+],
+[
+"p",
+null,
+"£430 or less"
+],
+[
+"p",
+null,
+"Nothing to deduct"
+],
+[
+"p",
+null,
+"£15.01 - £23"
+],
+[
+"p",
+null,
+"£100.01 - £160"
+],
+[
+"p",
+null,
+"£430.01 - £690"
+],
+[
+"p",
+null,
+"3%"
+],
+[
+"p",
+null,
+"£23.01 - £32"
+],
+[
+"p",
+null,
+"£160.01 - £220"
+],
+[
+"p",
+null,
+"£690.01 - £950"
+],
+[
+"p",
+null,
+"5%"
+],
+[
+"p",
+null,
+"£32.01 - £39"
+],
+[
+"p",
+null,
+"£220.01 - £270"
+],
+[
+"p",
+null,
+"£950.01 - £1,160"
+],
+[
+"p",
+null,
+"7%"
+],
+[
+"p",
+null,
+"£39.01 - £54"
+],
+[
+"p",
+null,
+"£270.01 - £375"
+],
+[
+"p",
+null,
+"£1,160.01 - £1,615"
+],
+[
+"p",
+null,
+"11%"
+],
+[
+"p",
+null,
+"£54.01 - £75"
+],
+[
+"p",
+null,
+"£375.01 - £520"
+],
+[
+"p",
+null,
+"£1,615.01 - £2,240"
+],
+[
+"p",
+null,
+"15%"
+],
+[
+"p",
+null,
+"£75.01 or more"
+],
+[
+"p",
+null,
+"£520.01 or more"
+],
+[
+"p",
+null,
+"£2,240.01 or more"
+],
+[
+"p",
+null,
+"20%"
+],
+[
+"p",
+null,
+"The maximum amount which can be deducted by a DEA at Standard Rate is 20 per cent of the net earnings."
+],
+[
+"h",
+null,
+"Higher Rate"
+],
+[
+"p",
+null,
+"Employee’s daily net earnings"
+],
+[
+"p",
+null,
+"Employee’s weekly net earnings"
+],
+[
+"p",
+null,
+"Employee’s monthly net earnings"
+],
+[
+"p",
+null,
+"Deduction rate to apply (percentage of net earnings)"
+],
+[
+"p",
+null,
+"£15 or less"
+],
+[
+"p",
+null,
+"£100 or less"
+],
+[
+"p",
+null,
+"£430 or less"
+],
+[
+"p",
+null,
+"5%"
+],
+[
+"p",
+null,
+"£15.01 - £23"
+],
+[
+"p",
+null,
+"£100.01 - £160"
+],
+[
+"p",
+null,
+"£430.01 - £690"
+],
+[
+"p",
+null,
+"6%"
+],
+[
+"p",
+null,
+"£23.01 - £32"
+],
+[
+"p",
+null,
+"£160.01 - £220"
+],
+[
+"p",
+null,
+"£690.01 - £950"
+],
+[
+"p",
+null,
+"10%"
+],
+[
+"p",
+null,
+"£32.01 - £39"
+],
+[
+"p",
+null,
+"£220.01 - £270"
+],
+[
+"p",
+null,
+"£950.01 - £1,160"
+],
+[
+"p",
+null,
+"14%"
+],
+[
+"p",
+null,
+"£39.01 - £54"
+],
+[
+"p",
+null,
+"£270.01 -£375"
+],
+[
+"p",
+null,
+"£1,160.01 - £1,615"
+],
+[
+"p",
+null,
+"22%"
+],
+[
+"p",
+null,
+"£54.01 - £75"
+],
+[
+"p",
+null,
+"£375.01 - £520"
+],
+[
+"p",
+null,
+"£1,615.01 - £2,240"
+],
+[
+"p",
+null,
+"30%"
+],
+[
+"p",
+null,
+"£75.01 or more"
+],
+[
+"p",
+null,
+"£520.01 or more"
+],
+[
+"p",
+null,
+"£2,240.01 or more"
+],
+[
+"p",
+null,
+"40%"
+],
+[
+"p",
+null,
+"The maximum amount which can be deducted by a DEA at Higher Rate is 40 per cent of the net earnings."
+],
+[
+"p",
+null,
+"If you think your employer may be asked to start deductions from your pay and you want to make a repayment arrangement without involving your employer, phone Debt Management"
+]
+],
+"sha": "5c69725772c2"
+}

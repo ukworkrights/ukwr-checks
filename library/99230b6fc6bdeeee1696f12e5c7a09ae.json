@@ -1,0 +1,30 @@
+{
+"url": "https://www.gov.uk/expenses-benefits-income-tax-paid-directors-behalf/what-to-report-and-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: income tax paid on directors' behalf",
+"blocks": [
+[
+"h",
+null,
+"What to report and pay"
+],
+[
+"p",
+null,
+"If the income tax you pay on a director’s behalf is not exempt, you’ll need to:"
+],
+[
+"li",
+1,
+"report on form P11D"
+],
+[
+"li",
+1,
+"add the value of the benefit to the director’s earnings when deducting and paying Class 1 National Insurance (but not PAYE tax) through your payroll"
+]
+],
+"sha": "fbed151cf74d"
+}

@@ -1,0 +1,340 @@
+{
+"url": "https://www.acas.org.uk/national-minimum-wage-entitlement/check-if-you-are-getting-minimum-wage",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "Checking pay - National Minimum Wage - Acas",
+"blocks": [
+[
+"li",
+1,
+"What is the minimum wage"
+],
+[
+"li",
+1,
+"Who gets the minimum wage"
+],
+[
+"li",
+1,
+"When increases are paid"
+],
+[
+"li",
+1,
+"Checking pay"
+],
+[
+"li",
+1,
+"If your employer pays less"
+],
+[
+"li",
+1,
+"The real living wage"
+],
+[
+"p",
+null,
+"Use the National Minimum Wage and National Living Wage calculator on GOV.UK to check if someone:"
+],
+[
+"li",
+2,
+"is getting paid the National Minimum Wage or National Living Wage"
+],
+[
+"li",
+2,
+"has been paid correctly in previous years"
+],
+[
+"h",
+null,
+"Calculating the minimum wage"
+],
+[
+"p",
+null,
+"On average, a worker must get the minimum wage for each 'pay reference period'. This is the period of time their pay covers, for example a week or a month."
+],
+[
+"p",
+null,
+"You work out the average hourly rate using:"
+],
+[
+"li",
+3,
+"'gross' pay each time someone's paid – this is the total pay before tax and National Insurance (NI) are taken out"
+],
+[
+"li",
+3,
+"how many hours someone worked for that pay"
+],
+[
+"h",
+null,
+"Example of working out average hourly rate"
+],
+[
+"p",
+null,
+"Sam is paid weekly and works 40 hours a week. Their weekly salary is £510 before tax is taken out. They're 24 years old and not an apprentice."
+],
+[
+"p",
+null,
+"When you divide £510 by 40, their average hourly rate is £12.75. This is above the minimum wage for a worker aged 24."
+],
+[
+"h",
+null,
+"Minimum wage for different types of work"
+],
+[
+"p",
+null,
+"The National Minimum Wage and National Living Wage are worked out as hourly rates. But they apply to all eligible workers, even if they do different types of work or are not paid by the hour. For example, if they are paid an annual salary."
+],
+[
+"p",
+null,
+"If someone is not paid hourly, they need to work out their hourly rate. This is to check they are being paid minimum wage."
+],
+[
+"p",
+null,
+"Find out about working out minimum wage for different types of work on GOV.UK"
+],
+[
+"h",
+null,
+"Payments that count towards the minimum wage"
+],
+[
+"p",
+null,
+"The National Minimum Wage is calculated on a worker's total pay before tax and National Insurance (NI) are taken out."
+],
+[
+"p",
+null,
+"Payments that count towards the minimum wage include:"
+],
+[
+"li",
+4,
+"basic pay"
+],
+[
+"li",
+4,
+"incentive pay – if performance related"
+],
+[
+"li",
+4,
+"bonuses"
+],
+[
+"li",
+4,
+"commission"
+],
+[
+"h",
+null,
+"Example of including a bonus when checking pay"
+],
+[
+"p",
+null,
+"Pat is 22 years old and not an apprentice. They're paid weekly and work 40 hours a week. Their total weekly pay is £560 before tax is taken out. This includes a £100 bonus."
+],
+[
+"p",
+null,
+"You need to use £560 as the starting point to work out if they're getting the minimum wage. When you divide £560 by 40, their average hourly rate is £14. This is above the minimum wage for a worker aged 22."
+],
+[
+"h",
+null,
+"Parts of pay that do not count towards the minimum wage"
+],
+[
+"p",
+null,
+"Some parts of pay do not count towards the minimum wage. This includes:"
+],
+[
+"li",
+5,
+"tips and gratuities"
+],
+[
+"li",
+5,
+"premium payments – for example, extra pay for working bank holidays or overtime"
+],
+[
+"li",
+5,
+"a loan from an employer"
+],
+[
+"li",
+5,
+"a pay advance"
+],
+[
+"li",
+5,
+"repayment of expenses"
+],
+[
+"li",
+5,
+"redundancy pay"
+],
+[
+"li",
+5,
+"'benefits in kind' – for example, meal vouchers"
+],
+[
+"li",
+5,
+"pay given up under a salary sacrifice arrangement – for example, childcare vouchers or a company car"
+],
+[
+"h",
+null,
+"Example – part of pay does not count towards the minimum wage"
+],
+[
+"p",
+null,
+"Alex is 22 years old and not an apprentice. They're paid weekly and work 40 hours a week."
+],
+[
+"p",
+null,
+"Their total weekly pay is £540 before tax is taken out. This includes £100 in tips. You need to use £440 as the starting point to work out if they're getting the minimum wage."
+],
+[
+"p",
+null,
+"When you divide £440 by 40, their average hourly rate is £11. This is below the minimum wage for a worker aged 22. The employer needs to pay at least £12.71 an hour not including tips."
+],
+[
+"h",
+null,
+"Tasks that count as working time when calculating minimum wage"
+],
+[
+"p",
+null,
+"When calculating minimum wage, you can only include time spent on tasks that count as working time. This includes tasks like travelling to training and being on standby. It does not include things like holidays and travelling between home and your usual place of work."
+],
+[
+"p",
+null,
+"Find out more about the working hours for which minimum wage must be paid on GOV.UK"
+],
+[
+"h",
+null,
+"What can be deducted from the minimum wage"
+],
+[
+"p",
+null,
+"An employer is allowed to make some deductions from pay. This could leave someone with less than the minimum wage in their take-home pay. This includes:"
+],
+[
+"li",
+6,
+"tax and National Insurance contributions"
+],
+[
+"li",
+6,
+"paying back an advance or overpayment"
+],
+[
+"li",
+6,
+"pension contributions"
+],
+[
+"li",
+6,
+"trade union fees"
+],
+[
+"li",
+6,
+"a charge for accommodation provided by an employer – find out about accommodation rates on GOV.UK"
+],
+[
+"h",
+null,
+"What cannot be deducted from the minimum wage"
+],
+[
+"p",
+null,
+"Some pay deductions and work-related expenses must not reduce pay below the minimum wage."
+],
+[
+"p",
+null,
+"These include deductions for:"
+],
+[
+"li",
+7,
+"tools"
+],
+[
+"li",
+7,
+"uniforms"
+],
+[
+"li",
+7,
+"travel costs, except getting to and from work"
+],
+[
+"li",
+7,
+"costs for mandatory training courses"
+],
+[
+"p",
+null,
+"Find out more about calculating the minimum wage on GOV.UK"
+],
+[
+"li",
+8,
+"Share on LinkedIn"
+],
+[
+"li",
+8,
+"Share on X (formerly Twitter)"
+],
+[
+"li",
+8,
+"Share on Facebook"
+]
+],
+"sha": "a42541c20f4e"
+}

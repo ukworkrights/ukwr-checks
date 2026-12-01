@@ -1,0 +1,115 @@
+{
+"url": "https://www.gov.uk/payroll-errors",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Fix problems with running payroll",
+"blocks": [
+[
+"h",
+null,
+"Your PAYE bill is not what you expected"
+],
+[
+"p",
+null,
+"Every month you have to pay HM Revenue and Customs ( HMRC ) what you owe as part of running payroll for your employees."
+],
+[
+"p",
+null,
+"There are things you should check if your PAYE bill is not what you expected when you view your online account."
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"h",
+null,
+"What to check"
+],
+[
+"p",
+null,
+"Make sure you sent your Full Payment Submission ( FPS ) or Employer Payment Summary ( EPS ) in time for the account to update."
+],
+[
+"p",
+null,
+"You should also check that you:"
+],
+[
+"li",
+1,
+"used the date you paid your employees on your FPS report, not the date you sent it"
+],
+[
+"li",
+1,
+"reported other details in your FPS correctly, for example pay and deductions"
+],
+[
+"li",
+1,
+"reported your EPS correctly, for example to reclaim any statutory pay"
+],
+[
+"li",
+1,
+"previously paid HMRC the right amount - you may have paid too much or too little if your reports were incorrect"
+],
+[
+"h",
+null,
+"Employees starting and leaving"
+],
+[
+"p",
+null,
+"Check that you correctly reported any employees starting or employees leaving ."
+],
+[
+"p",
+null,
+"You may get an incorrect bill and duplicate payroll records if you made a mistake. Both are usually corrected automatically. If your PAYE bill is still wrong by the 12th of the next tax month, you can ask HMRC for help ."
+],
+[
+"h",
+null,
+"Correcting errors"
+],
+[
+"p",
+null,
+"If you find a mistake, follow the guidance to:"
+],
+[
+"li",
+2,
+"correct an error in your FPS or EPS"
+],
+[
+"li",
+2,
+"correct a payment to HMRC"
+],
+[
+"p",
+null,
+"You can also correct mistakes if you paid your employee the wrong amount or made incorrect deductions ."
+],
+[
+"h",
+null,
+"Get help to correct your PAYE bill"
+],
+[
+"p",
+null,
+"If you’ve checked your payroll records and cannot find a mistake, you can ask HMRC for help ."
+]
+],
+"sha": "e36028258ebc"
+}

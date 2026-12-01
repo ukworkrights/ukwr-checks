@@ -1,0 +1,315 @@
+{
+"url": "https://www.gov.uk/guidance/smart-meters-how-they-work",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Smart meters: a guide for households",
+"blocks": [
+[
+"h",
+null,
+"Overview"
+],
+[
+"p",
+null,
+"Unlike traditional meters, which simply register a running total of energy used, smart gas and electricity meters can record half-hourly price and consumption data and provide automatic meter readings to your energy supplier."
+],
+[
+"p",
+null,
+"Most homes have 2 meters, one for gas and one for electricity – both will be replaced with smart meters. You will also be offered an In-Home Display (sometimes referred to as an IHD ), an easy-to-use handheld device that sits within your home."
+],
+[
+"p",
+null,
+"This will show you the cost and amount of energy you are using, updating every 30 minutes for gas and in near real-time for electricity."
+],
+[
+"p",
+null,
+"The installation will also include a communications hub, which allows the smart meters and IHD to communicate with each other, and links your smart metering system to the secure national smart meter network."
+],
+[
+"h",
+null,
+"How to get a smart meter"
+],
+[
+"p",
+null,
+"The government has required energy suppliers in England, Scotland and Wales to provide smart meters to their customers."
+],
+[
+"p",
+null,
+"Get in touch with your energy supplier, which can arrange for smart meters to be installed at a time and date that suits you. You will not be charged for the installation."
+],
+[
+"h",
+null,
+"Smart meter benefits"
+],
+[
+"h",
+null,
+"National benefits"
+],
+[
+"p",
+null,
+"Smart meters are underpinning the transition to a greener, more reliable energy system. Our latest analysis shows that the rollout is delivering more benefits to the country than it is costing to deliver."
+],
+[
+"p",
+null,
+"Engineers will know much faster when power cuts have occurred and will have better information about what caused them. This will enable them to conduct quicker and cheaper repairs and reduce the risk of similar problems occurring in the future."
+],
+[
+"p",
+null,
+"Smart meters are also helping to reduce our reliance on imported fossil fuels. For example, innovative smart tariffs allow consumers to save money by using energy away from peak times or when there is excess clean electricity available. Some customers have even been paid to use electricity during very windy days."
+],
+[
+"p",
+null,
+"Consumers can opt for electric vehicles, heating systems and smart appliances, such as washing machines and dishwashers, that can connect to the smart metering system to access pricing data. Activity can be programmed to automatically take advantage of cheaper rates, reduce the impact on our energy grid and save consumers money."
+],
+[
+"h",
+null,
+"Consumer benefits"
+],
+[
+"p",
+null,
+"Smart meters have a wide range of benefits for individual consumers. For example, customers with smart meters are only charged for the energy they use rather than receiving estimated bills, helping them to budget better."
+],
+[
+"p",
+null,
+"Smart meters come with an In-Home Display ( IHD ) which shows households their energy use in near-real time, expressed in pounds and pence. Evidence shows that consumers are using this information to manage their energy use, save money and reduce emissions that lead to climate change."
+],
+[
+"p",
+null,
+"Because smart meters lower costs to energy suppliers by avoiding manual meter reads and reducing billing queries, some of the cheapest tariffs are available to people who have smart meters installed."
+],
+[
+"p",
+null,
+"Prepayment customers see additional benefits, as smart meters allow:"
+],
+[
+"li",
+1,
+"customers to top-up remotely without leaving home"
+],
+[
+"li",
+1,
+"customers to see credit balances on an easy-to-access In-Home Display, so they do not unknowingly run out of credit"
+],
+[
+"li",
+1,
+"customers to top-up automatically, so that if credit runs out at night or when the shops are shut, they will not be left without power"
+],
+[
+"li",
+1,
+"energy suppliers to see when customers are not being supplied with energy so they can offer timely support"
+],
+[
+"h",
+null,
+"Switching energy supplier"
+],
+[
+"p",
+null,
+"Consumers can switch energy supplier no matter which type of meter they have. Smart meters can make switching energy supplier easier, without any interruption to energy readings or bill payments."
+],
+[
+"p",
+null,
+"Energy suppliers are now installing the latest generation of smart meters, which are connected to a national smart metering communications network from the outset, making them compatible between suppliers from the point of installation."
+],
+[
+"p",
+null,
+"A number of energy suppliers have also installed first generation smart meters, which initially used their own communication systems. This means consumers with these meters may temporarily lose some smart functionality when they switch. Meters will continue to record energy use accurately like a traditional meter until smart services are restored."
+],
+[
+"p",
+null,
+"First generation smart meters are being moved onto the national network so that customers regain and keep smart services. Meters are being transferred remotely, without consumers needing to take any action, and priority is given to meters which have temporarily lost some of their smart functionality."
+],
+[
+"p",
+null,
+"Use the smart meter checker tool to find out what type of smart meter you have in your home and if it is working in smart mode."
+],
+[
+"h",
+null,
+"Consumer protections"
+],
+[
+"h",
+null,
+"Your rights and expectations"
+],
+[
+"p",
+null,
+"Find out what you should expect at each stage of the smart meter installation process, from arranging an installation appointment to resolving any issues after installation."
+],
+[
+"p",
+null,
+"Check your rights and expectations ."
+],
+[
+"h",
+null,
+"Code of practice for energy suppliers"
+],
+[
+"p",
+null,
+"The government has put in place a Code of Practice for smart meter installations to protect customers, which requires that:"
+],
+[
+"li",
+2,
+"energy efficiency advice, tailored to the customer’s circumstances, and an IHD is offered to households as part of the installation"
+],
+[
+"li",
+2,
+"the consumer is provided with an opportunity to have a demonstration of the smart metering system installed, including relevant information for prepayment and vulnerable consumers in a clear and accurate manner"
+],
+[
+"li",
+2,
+"permission needs to be given in advance of the visit for installers to be able to talk to consumers about their energy suppliers’ additional products and services"
+],
+[
+"h",
+null,
+"Accuracy"
+],
+[
+"p",
+null,
+"Smart meters must meet strict and regulated accuracy standards, and their accuracy is also monitored through the Office for Product Safety and Standards. Your first bill after installation may be estimated depending on the timing of your billing cycle."
+],
+[
+"h",
+null,
+"Privacy"
+],
+[
+"p",
+null,
+"Households have control over who can access their detailed energy consumption data and for what purposes, except where this is required for regulated purposes (for example, billing)."
+],
+[
+"p",
+null,
+"Energy suppliers are subject to a strict data access framework for smart meters. This means you have a choice about how your energy consumption data is used."
+],
+[
+"h",
+null,
+"Security"
+],
+[
+"p",
+null,
+"The national smart metering infrastructure has been developed from the outset in consultation with experts from industry and government, including the National Cyber Security Centre, part of Government Communications Headquarters ( GCHQ )."
+],
+[
+"p",
+null,
+"The national smart metering network is separate from the internet and uses a secure system that ensures only authorised parties, such as energy suppliers and network companies, can access. Personal details like your name and address are not stored on smart meters."
+],
+[
+"p",
+null,
+"Find out about the design considerations underpinning the security of the smart metering system."
+],
+[
+"h",
+null,
+"Safety"
+],
+[
+"p",
+null,
+"Smart meters are covered by UK product safety legislation, which requires manufacturers to ensure that any product placed on the market is safe."
+],
+[
+"p",
+null,
+"Evidence shows that the rollout of smart meters is delivering a net safety benefit by providing a unique opportunity for installers to identify pre-existing safety issues unrelated to smart metering to be addressed by the energy networks or consumers, helping to make their homes safer."
+],
+[
+"h",
+null,
+"Health"
+],
+[
+"p",
+null,
+"There is no evidence that smart meters pose any risk to health. The UK Health Security Agency (formerly Public Health England), has found that exposure to radio waves produced by smart meters is likely to be much lower than that from other everyday devices such as mobile phones and wifi equipment."
+],
+[
+"p",
+null,
+"More information about this research can be found on the UKHA website ."
+],
+[
+"h",
+null,
+"If you’re having problems with your smart meter"
+],
+[
+"p",
+null,
+"If you have a smart meter but think it’s not working properly, there are things you can do. Check what to do if you’re having problems with your smart meter ."
+],
+[
+"p",
+null,
+"Citizens Advice can also provide advice if you need to complain to your energy supplier. Check how to complain to your energy supplier ."
+],
+[
+"h",
+null,
+"More information"
+],
+[
+"p",
+null,
+"Find further information at:"
+],
+[
+"li",
+3,
+"Smart Energy GB , the campaign for a smarter Britain"
+],
+[
+"li",
+3,
+"the independent Energy Ombudsman , which handles disputes that cannot be resolved between consumers and energy suppliers"
+],
+[
+"li",
+3,
+"Citizens Advice , which provides confidential and impartial advice on consumer issues"
+]
+],
+"sha": "1109ef2ca4bd"
+}

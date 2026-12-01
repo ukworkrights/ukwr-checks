@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/pay-class-2-national-insurance/direct-debit",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay voluntary Class 2 National Insurance contributions if you do not pay through Self Assessment",
+"blocks": [
+[
+"h",
+null,
+"Set up a Direct Debit"
+],
+[
+"p",
+null,
+"You can set up a Direct Debit to make regular payments from a UK bank account."
+],
+[
+"p",
+null,
+"You cannot pay by Direct Debit:"
+],
+[
+"li",
+1,
+"from a foreign bank account"
+],
+[
+"li",
+1,
+"if you have a certificate of coverage"
+],
+[
+"p",
+null,
+"Allow 21 days to set up a new Direct Debit."
+],
+[
+"p",
+null,
+"HM Revenue and Customs ( HMRC ) will send you a letter telling you when payments will be taken and how much they will be."
+],
+[
+"p",
+null,
+"Payments will appear on your statement as ‘ HMRC NI-DD’. HMRC will write to you if your payments change for any reason."
+],
+[
+"p",
+null,
+"If you have a question about your Direct Debit payments contact the National Insurance helpline ."
+]
+],
+"sha": "5343fb815211"
+}

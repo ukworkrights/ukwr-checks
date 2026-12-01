@@ -1,0 +1,50 @@
+{
+"url": "https://www.gov.uk/view-right-to-work",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk transaction",
+"title": "Check a job applicant's right to work: use their share code",
+"blocks": [
+[
+"p",
+null,
+"Check details of a job applicant’s right to work in the UK, including:"
+],
+[
+"li",
+1,
+"the types of work they’re allowed to do"
+],
+[
+"li",
+1,
+"how long they can work in the UK for, if there’s a time limit"
+],
+[
+"p",
+null,
+"You’ll need the job applicant’s:"
+],
+[
+"li",
+2,
+"date of birth"
+],
+[
+"li",
+2,
+"right to work share code"
+],
+[
+"p",
+null,
+"You can also check someone’s original documents instead - for example if you do not have a share code."
+],
+[
+"p",
+null,
+"British and Irish citizens cannot get a share code. You can check their physical documents yourself or use an online identity service provider (IDSP) to check them."
+]
+],
+"sha": "263a7bc80990"
+}

@@ -1,0 +1,285 @@
+{
+"url": "https://www.gov.uk/child-maintenance-for-employers/how-to-make-deductions",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Make child maintenance deductions from an employee's pay",
+"blocks": [
+[
+"h",
+null,
+"How to make deductions"
+],
+[
+"p",
+null,
+"You must deduct the amount of child maintenance stated on the deduction from earnings order ( DEO ) from your employee’s net earnings or pension."
+],
+[
+"p",
+null,
+"By law you must send payments to the Child Maintenance Service . They’ll send the money to the other parent to help cover their child’s living costs."
+],
+[
+"h",
+null,
+"How it works"
+],
+[
+"li",
+1,
+"Check what counts as earnings ."
+],
+[
+"li",
+1,
+"Calculate 60% of your employee’s net earnings (known as their ‘protected earnings’)."
+],
+[
+"li",
+1,
+"Make the deduction from your employee’s net earnings - as long as it leaves them with their protected earnings."
+],
+[
+"li",
+1,
+"Take off an extra £1 towards your administrative costs (if you want to)."
+],
+[
+"li",
+1,
+"Send the deduction to the Child Maintenance Service."
+],
+[
+"p",
+null,
+"If you’re unable to deduct the full amount from their protected earnings, you must send an updated payment schedule to the Child Maintenance Service."
+],
+[
+"h",
+null,
+"How to calculate protected earnings"
+],
+[
+"p",
+null,
+"You must make sure that your deduction leaves your employee with at least 60% of their net earnings (known as ‘protected earnings’)."
+],
+[
+"p",
+null,
+"You can still deduct the £1 administrative cost if it takes your employee’s income below their protected earnings rate - but not if it takes their income below the National Minimum Wage ."
+],
+[
+"h",
+null,
+"If you can deduct the full amount from your employee’s earnings"
+],
+[
+"p",
+null,
+"Deduct the full amount from your employee’s earnings if it does not affect their protected earnings. Send it to the Child Maintenance Service as soon as you make the deduction."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"The amount your employee owes in child maintenance is £150 a month."
+],
+[
+"p",
+null,
+"Your employee’s net earnings are £1,200 a month."
+],
+[
+"p",
+null,
+"Their protected earnings are £720 a month."
+],
+[
+"p",
+null,
+"Net earnings of £1,200 minus the protected earnings of £720 = £480."
+],
+[
+"p",
+null,
+"In this case, the employee has enough left for you to deduct the full amount of £150."
+],
+[
+"h",
+null,
+"If you cannot deduct the full amount from your employee’s earnings"
+],
+[
+"p",
+null,
+"If you cannot deduct the full amount, you must:"
+],
+[
+"li",
+2,
+"send any deduction you’ve been able to make to the Child Maintenance Service"
+],
+[
+"li",
+2,
+"keep a record of the unpaid difference"
+],
+[
+"li",
+2,
+"send an updated payment schedule to the Child Maintenance Service"
+],
+[
+"p",
+null,
+"You must calculate the unpaid difference, plus the regular amount your employee owes in child maintenance the next time you pay them. You must still leave your employee with their protected earnings."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"The amount your employee owes in child maintenance is £250 a month."
+],
+[
+"p",
+null,
+"Your employee’s net earnings are £500 a month."
+],
+[
+"p",
+null,
+"Their protected earnings are £300 a month."
+],
+[
+"p",
+null,
+"Net earnings of £500 minus the protected earnings of £300 = £200."
+],
+[
+"p",
+null,
+"In this case, the employee does not have enough left for you to deduct the full amount of £250."
+],
+[
+"p",
+null,
+"You must send £200 to the Child Maintenance Service."
+],
+[
+"p",
+null,
+"The unpaid difference of £50 is carried forward to the next time you pay your employee."
+],
+[
+"p",
+null,
+"If the unpaid difference is carried forward for several weeks before being repaid, keep a record of the ongoing amount."
+],
+[
+"h",
+null,
+"If you pay your employee holiday pay in advance"
+],
+[
+"p",
+null,
+"You’ll have to:"
+],
+[
+"li",
+3,
+"calculate your employee’s total net earnings for the pay period"
+],
+[
+"li",
+3,
+"multiply the protected earnings and the deduction by the number of weeks in the pay period"
+],
+[
+"li",
+3,
+"send the deduction to the Child Maintenance Service"
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"The earnings include 1 week’s pay plus 2 weeks’ holiday pay paid in advance."
+],
+[
+"p",
+null,
+"Your employee has net earnings of £160 a week."
+],
+[
+"p",
+null,
+"The amount your employee owes in child maintenance is £32 a week and the protected earnings are £96 a week."
+],
+[
+"p",
+null,
+"Your employee’s net earnings are £160 x 3 = £480 (1 week’s pay + 2 weeks’ holiday pay)."
+],
+[
+"p",
+null,
+"Net earnings of £480 minus the protected earnings of £96 x 3 (£288) = £192"
+],
+[
+"p",
+null,
+"In this case, the employee has enough left for you to deduct the full amount of £96 (£32 x 3)."
+],
+[
+"h",
+null,
+"If you need to deduct other debts from your employees pay"
+],
+[
+"p",
+null,
+"If your employee has other debt to pay, for example council tax debt, a court can issue:"
+],
+[
+"li",
+4,
+"an Attachment of Earnings Order (England, Wales and Northern Ireland)"
+],
+[
+"li",
+4,
+"Earnings Arrestment Order (Scotland)"
+],
+[
+"p",
+null,
+"How you prioritise a deduction depends on which country the order was issued in."
+],
+[
+"p",
+null,
+"In England, Wales and Northern Ireland, a DEO takes priority unless you have received a priority Attachment of Earnings Order ( AEO ) for your employee."
+],
+[
+"p",
+null,
+"In Scotland, a DEO takes priority over other deductions."
+]
+],
+"sha": "e2cab94ed39a"
+}

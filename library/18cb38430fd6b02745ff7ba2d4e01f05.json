@@ -1,0 +1,90 @@
+{
+"url": "https://www.gov.uk/check-state-pension",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk transaction",
+"title": "Check your State Pension forecast",
+"blocks": [
+[
+"p",
+null,
+"Use this service to find out:"
+],
+[
+"li",
+1,
+"how much State Pension you could get"
+],
+[
+"li",
+1,
+"when you can get it"
+],
+[
+"li",
+1,
+"if you can increase it"
+],
+[
+"li",
+1,
+"how you could increase it (for example, by paying to fill gaps)"
+],
+[
+"p",
+null,
+"This page is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"The State Pension age is regularly reviewed, so the results of this tool may change in the future. You can read about the launch of the latest review of the State Pension age ."
+],
+[
+"p",
+null,
+"You cannot use this service if you’re already getting your State Pension or if you’ve delayed (‘deferred’) claiming it."
+],
+[
+"p",
+null,
+"You’ll need to sign in to use this service. If you do not already have sign in details, you’ll be able to create them."
+],
+[
+"p",
+null,
+"You’ll be told when you sign in if you need to prove your identity. This is to keep your details safe and normally involves using photo ID like a passport or driving licence."
+],
+[
+"p",
+null,
+"You can also check your State Pension forecast through the HMRC app ."
+],
+[
+"p",
+null,
+"Applying online is the quickest way to get a forecast. If you’ll reach your State Pension age in more than 30 days you can also:"
+],
+[
+"li",
+2,
+"fill in the BR19 application form and send it by post"
+],
+[
+"li",
+2,
+"call the Future Pension Centre who will post the forecast to you"
+],
+[
+"h",
+null,
+"If you’re already getting your State Pension or have delayed claiming it"
+],
+[
+"p",
+null,
+"To get information about your State Pension, contact the Pension Service if you’re in the UK or the International Pension Centre if you live abroad."
+]
+],
+"sha": "c4f38890a0c3"
+}

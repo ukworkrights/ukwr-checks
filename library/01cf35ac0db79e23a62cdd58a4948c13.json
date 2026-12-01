@@ -1,0 +1,410 @@
+{
+"url": "https://www.gov.uk/guidance/fee-payer-responsibilities-under-the-off-payroll-working-rules",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Deemed employer responsibilities under off-payroll working rules",
+"blocks": [
+[
+"p",
+null,
+"The off-payroll working rules make sure that a worker (sometimes known as a contractor) pays broadly the same Income Tax and National Insurance as an employee would."
+],
+[
+"p",
+null,
+"The rules apply if the worker who provides services to a client through their own intermediary would have been an employee if they were providing their services directly to that client."
+],
+[
+"h",
+null,
+"Who determines if the rules apply"
+],
+[
+"p",
+null,
+"The person responsible for administering the rules, including determining whether the worker is employed for tax purposes, depends on whether the client is in the public or private sector and whether the client is a small business."
+],
+[
+"p",
+null,
+"The client is usually responsible for determining the employment status of the worker and if the rules apply. However, the worker’s intermediary is responsible if the worker provides services to a small client outside the public sector. Different rules also apply if the client is entirely based overseas. Read more about off-payroll working for clients ."
+],
+[
+"p",
+null,
+"The off-payroll working rules apply on a contract-by-contract basis. A worker may have some contracts which fall within the off-payroll working rules and some which do not."
+],
+[
+"p",
+null,
+"You can use the Check Employment Status for Tax tool to help you determine:"
+],
+[
+"li",
+1,
+"if the off-payroll working rules (IR35) apply to a contract"
+],
+[
+"li",
+1,
+"the employment status of an individual"
+],
+[
+"p",
+null,
+"If the client determines that the contractor should be treated as employed for tax purposes, the client should produce a status determination statement ( SDS ) setting out its assessment, and the reasons for this. While there is no specific legal format for an SDS , best practice would be to set this out in writing, such as an email, letter, or providing it online."
+],
+[
+"p",
+null,
+"If there is a labour supply chain, the client should pass the SDS to the agency or other organisation they contract with, who should pass it down the labour supply chain until it reaches the party immediately above the worker’s intermediary. The party immediately above the worker’s intermediary is known as the fee-payer. The client should also pass the SDS to the worker."
+],
+[
+"p",
+null,
+"The labour supply chain is the chain of separate contracts between each party, from the client to the worker’s intermediary. A contract for the purpose of the off-payroll working rules is a written, verbal, or implied agreement between parties."
+],
+[
+"h",
+null,
+"Check if you’re the deemed employer"
+],
+[
+"p",
+null,
+"Under the off-payroll working rules, the deemed employer is the qualifying person at the lowest point in the labour supply chain in possession of the SDS . You are not the deemed employer until you have received the SDS , unless you are the client."
+],
+[
+"p",
+null,
+"The deemed employer will often be the fee-payer (the party immediately above the worker’s intermediary) but a person or organisation will only qualify as the deemed employer if certain conditions are met."
+],
+[
+"p",
+null,
+"To qualify as a deemed employer, you must:"
+],
+[
+"li",
+2,
+"be resident in the UK, or have a place of business in the UK"
+],
+[
+"li",
+2,
+"pay an intermediary that is controlled by the worker or associate of the worker"
+],
+[
+"li",
+2,
+"not be controlled, or a material interest be held, by either a worker, alone or with one or more associates of a worker, or an associate of a worker, with or without other associates"
+],
+[
+"p",
+null,
+"If no party in the labour supply chain meets the qualifying conditions to be a deemed employer, the client remains the deemed employer."
+],
+[
+"p",
+null,
+"The deemed employer is responsible for:"
+],
+[
+"li",
+3,
+"deducting Income Tax (PAYE) and employee National Insurance contributions, and paying these to HMRC"
+],
+[
+"li",
+3,
+"paying National Insurance contributions and Apprenticeship Levy, if applicable, to HMRC — this cannot be deducted from the payment to the worker’s intermediary and should be paid on top of the payment to the worker’s intermediary"
+],
+[
+"p",
+null,
+"The client is responsible for deducting Income Tax and employee National Insurance contributions, and paying employer National Insurance contributions until they share the SDS with the worker and person or organisation they contract with."
+],
+[
+"p",
+null,
+"If you receive an SDS but do not pass it on, you will be the deemed employer and will be responsible for deducting Income Tax and employee National Insurance contributions and paying these to HMRC. You will also be responsible for the employer National Insurance contributions and Apprenticeship Levy."
+],
+[
+"p",
+null,
+"You will remain the deemed employer until the determination is passed on."
+],
+[
+"p",
+null,
+"If you are the deemed employer, you can challenge the client’s status determination if you think it’s wrong."
+],
+[
+"h",
+null,
+"Your responsibilities as the deemed employer"
+],
+[
+"p",
+null,
+"If you are the deemed employer you must:"
+],
+[
+"li",
+4,
+"calculate the deemed direct payment to account for employment taxes and National Insurance contributions associated with the contract"
+],
+[
+"li",
+4,
+"deduct those taxes and employee National Insurance contributions from the payment to a worker’s intermediary"
+],
+[
+"li",
+4,
+"pay employer National Insurance contributions"
+],
+[
+"li",
+4,
+"report to HMRC through Real Time Information the Income Tax and National Insurance contributions deducted"
+],
+[
+"li",
+4,
+"use the ‘off-payroll worker subject to the rules’ indicator in PAYE Real Time Information (the name of this indicator may be different in your software)"
+],
+[
+"li",
+4,
+"apply the Apprenticeship Levy and make any payments"
+],
+[
+"p",
+null,
+"Employment allowance cannot be used against payments to deemed employees."
+],
+[
+"p",
+null,
+"Read further guidance on operating PAYE ."
+],
+[
+"h",
+null,
+"What you are not responsible for"
+],
+[
+"p",
+null,
+"You are not responsible for deducting student or postgraduate loan repayments for workers engaged through their own companies. The worker will account for student or postgraduate loan obligations in their own tax return."
+],
+[
+"p",
+null,
+"As the worker is not one of your employees they are not entitled to:"
+],
+[
+"li",
+5,
+"statutory payments"
+],
+[
+"li",
+5,
+"be automatically enrolled into a pension"
+],
+[
+"p",
+null,
+"The worker’s entitlement to statutory payments comes through their employment with their intermediary. They can also contribute to a pension as an employee of their intermediary."
+],
+[
+"p",
+null,
+"Workers providing services through intermediaries are also not entitled to employment rights from you, such as holiday pay."
+],
+[
+"h",
+null,
+"How to calculate deemed direct payments"
+],
+[
+"p",
+null,
+"The deemed direct payment is the amount paid by the deemed employer to the worker’s intermediary that should be treated as earnings for the purposes of the off-payroll rules."
+],
+[
+"li",
+6,
+"Work out the value of the payment to the worker’s intermediary, having deducted any VAT that applies."
+],
+[
+"li",
+6,
+"Deduct the direct costs of materials that have, or will be, used in providing their services."
+],
+[
+"li",
+6,
+"Deduct expenses met by the intermediary that would have been deductible from taxable earnings if the worker was employed."
+],
+[
+"p",
+null,
+"The resulting amount is the deemed direct payment. If it is nil or negative there is no deemed direct payment."
+],
+[
+"p",
+null,
+"You then need to deduct Income Tax and employee National Insurance contributions as appropriate from the deemed direct payment. You also need to pay employer National Insurance contributions. Employer National Insurance contributions cannot be deducted from the deemed direct payment."
+],
+[
+"p",
+null,
+"You’ll need to report the pay and deductions you make to HMRC using a Full Payment Submission, as you do for workers on your payroll . You should indicate that this person is an off-payroll worker by using the ‘off-payroll worker subject to the rules’ indicator in PAYE Real Time Information (the name of this indicator may be shown differently in your software)."
+],
+[
+"p",
+null,
+"You do not have to add these workers to your existing payroll, but you can do this if you wish. If the payments are not reported under your existing PAYE scheme, then you’ll have to open a new one."
+],
+[
+"p",
+null,
+"You should keep records of any payments as well as amounts of Income Tax and National Insurance contributions deducted."
+],
+[
+"p",
+null,
+"Find out how to calculate the deemed employment payment ."
+],
+[
+"h",
+null,
+"How much Income Tax and National Insurance contributions must be paid"
+],
+[
+"p",
+null,
+"You should give the worker a new starter checklist. This will decide the worker’s tax code. The Income Tax code will often be code ‘BR’, as the worker will have a primary employment with their own intermediary."
+],
+[
+"p",
+null,
+"You must use the normal National Insurance rates and thresholds on the value of the deemed payment."
+],
+[
+"p",
+null,
+"To work out how much Income Tax and National Insurance contributions need to be paid on the deemed employment payment, you can use either:"
+],
+[
+"li",
+7,
+"your payroll software"
+],
+[
+"li",
+7,
+"Basic PAYE Tools"
+],
+[
+"h",
+null,
+"How to correct errors"
+],
+[
+"p",
+null,
+"Use your PAYE software if you need to correct an error you’ve made on a previous PAYE or Real Time Information submission, as you would with any other mistake."
+],
+[
+"h",
+null,
+"If you disagree with a status determination"
+],
+[
+"p",
+null,
+"If you are the deemed employer, but not the client, you can challenge a status determination if you think it’s wrong. The worker can also challenge the determination."
+],
+[
+"p",
+null,
+"You can use the Check Employment Status for Tax tool to check the accuracy of a determination you’ve been given."
+],
+[
+"p",
+null,
+"The client who made the determination will need to have processes in place for dealing with disagreements about determinations they make."
+],
+[
+"p",
+null,
+"If you disagree, you must explain the reasons why you think the client’s determination was wrong. You can provide any evidence you feel supports the reasons for your disagreement."
+],
+[
+"p",
+null,
+"You will need to write to the client to give reasons why you disagree."
+],
+[
+"p",
+null,
+"This should include details of:"
+],
+[
+"li",
+8,
+"the employment status determination they disagree with"
+],
+[
+"li",
+8,
+"their reasons for disagreeing"
+],
+[
+"p",
+null,
+"Keep copies of any records about disagreements."
+],
+[
+"p",
+null,
+"The client will need to:"
+],
+[
+"li",
+9,
+"consider any further information that you provide to them and reconsider the employment status determination"
+],
+[
+"li",
+9,
+"decide whether to maintain the determination because they feel it is correct and give reasons why, or withdraw the determination because they feel it was wrong"
+],
+[
+"li",
+9,
+"respond to you within 45 days of receiving your disagreement"
+],
+[
+"li",
+9,
+"confirm which date the determination is valid from"
+],
+[
+"p",
+null,
+"You can raise a disagreement to the client until the last payment is made for the worker’s services."
+],
+[
+"p",
+null,
+"The client will continue to apply the rules in line with their original determination until they respond."
+]
+],
+"sha": "25d66daac701"
+}

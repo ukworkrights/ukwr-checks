@@ -1,0 +1,40 @@
+{
+"url": "https://www.gov.uk/pay-paye-penalty/direct-debit",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay a PAYE late payment or filing penalty",
+"blocks": [
+[
+"h",
+null,
+"Direct Debit"
+],
+[
+"p",
+null,
+"Set up a Direct Debit through your business’s HM Revenue and Customs ( HMRC ) online account to make a single payment."
+],
+[
+"p",
+null,
+"You’ll need to use your 14-character payment reference number starting with X when you pay. You’ll find this on the penalty notice HM Revenue and Customs ( HMRC ) sent you."
+],
+[
+"p",
+null,
+"Do not use your PAYE Accounts Office reference number. If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"p",
+null,
+"Allow 5 working days to process a Direct Debit the first time you set one up. It should take 3 working days next time if you’re using the same bank details."
+],
+[
+"p",
+null,
+"If you’ve not used your Direct Debit for 2 years or more, check with your bank that it’s still set up."
+]
+],
+"sha": "1a55557b63cc"
+}

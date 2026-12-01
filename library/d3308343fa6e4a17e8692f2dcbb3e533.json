@@ -1,0 +1,35 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-cash-sum-payments/round-sum-allowances",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: cash sum payments to employees",
+"blocks": [
+[
+"h",
+null,
+"Round sum allowances"
+],
+[
+"p",
+null,
+"If you provide a set amount of cash for employees regardless of how they spend it, this is known as a ‘round sum allowance’."
+],
+[
+"p",
+null,
+"This counts as earnings, so you’ll need to:"
+],
+[
+"li",
+1,
+"add the full amount of the round sum allowance to the employee’s other earnings when deducting and paying Pay As You Earn ( PAYE ) tax through payroll"
+],
+[
+"li",
+1,
+"add the amount of the round sum allowance - minus any specific business expenses covered by it - to the employee’s other earnings when deducting and paying Class 1 National Insurance through payroll"
+]
+],
+"sha": "e4d471c5339e"
+}

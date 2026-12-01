@@ -1,0 +1,70 @@
+{
+"url": "https://www.gov.uk/guidance/statutory-sick-pay-business-changes-that-affect-payment",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Statutory Sick Pay: business changes that affect payment",
+"blocks": [
+[
+"h",
+null,
+"You take over a business or part of a business"
+],
+[
+"p",
+null,
+"If the Transfer of Undertakings (Protection of Employment) ( TUPE ) Regulations 2006 apply, then continuity of employment is not broken. The regulations apply when you take over a business, part of a business, or a service provision together with the transfer of contracts of employment. The transferring employer must provide the identities of those employees being transferred with the business."
+],
+[
+"p",
+null,
+"If you are not sure if the TUPE Regulations 2006 apply contact Acas or in Northern Ireland contact the Labour Relations Agency ."
+],
+[
+"p",
+null,
+"If you take over a business during the relevant period you must add together all their earnings in the relevant period including those paid by the previous employer. If the employee was getting Statutory Sick Pay ( SSP ) when you took over the business you must continue paying it until the Period of Incapacity for Work ( PIW ) ends."
+],
+[
+"h",
+null,
+"You cease to trade"
+],
+[
+"p",
+null,
+"When an employer ceases to trade, entitlement to SSP only ends when the employee’s contract ends. You remain liable to pay any outstanding SSP payments up to and including the end of the employee’s contract. You must issue form SSP1 so that the employee can contact Jobcentre Plus or in Northern Ireland the Jobs and Benefits Office to claim Employment Support Allowance ( ESA )."
+],
+[
+"h",
+null,
+"You become insolvent"
+],
+[
+"p",
+null,
+"Any SSP due for the period before the insolvency date is payable by you."
+],
+[
+"p",
+null,
+"If your employees’ contracts:"
+],
+[
+"li",
+1,
+"haven’t been terminated, any SSP due in that employment from the insolvency date will be paid by HM Revenue and Customs"
+],
+[
+"li",
+1,
+"are terminated, entitlement to SSP ends when the contracts end"
+],
+[
+"p",
+null,
+"If the incapacity continues after the insolvency date and the employee’s contracts are terminated, you or the liquidator must complete form SSP1 and give it to your employee so that they can claim ESA ."
+]
+],
+"sha": "2d1dfb25faa5"
+}

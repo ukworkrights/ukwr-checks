@@ -1,0 +1,180 @@
+{
+"url": "https://www.gov.uk/drivers-hours/goods-vehicles",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Drivers' hours",
+"blocks": [
+[
+"h",
+null,
+"Goods vehicles"
+],
+[
+"p",
+null,
+"The rules that apply to goods vehicles depend on:"
+],
+[
+"li",
+1,
+"whether your journey includes EU or non- EU countries"
+],
+[
+"li",
+1,
+"whether you’re driving a zero-emissions vehicle"
+],
+[
+"li",
+1,
+"the weight of your vehicle"
+],
+[
+"li",
+1,
+"what you’re using the vehicle for"
+],
+[
+"h",
+null,
+"Driving in the UK only"
+],
+[
+"p",
+null,
+"If your journey does not include any countries outside of the UK, the rules you must follow depend on whether you’re driving in Great Britain or Northern Ireland."
+],
+[
+"h",
+null,
+"Driving in England, Scotland or Wales (Great Britain)"
+],
+[
+"p",
+null,
+"In Great Britain, you must follow the assimilated rules (previously called EU rules) if the maximum weight of your goods vehicle or vehicle combination is either:"
+],
+[
+"li",
+2,
+"over 3,500kg if you’re driving a petrol, diesel or hybrid vehicle"
+],
+[
+"li",
+2,
+"over 4,250kg if you’re driving a zero-emission vehicle (this includes battery electric and hydrogen fuel cell vehicles)"
+],
+[
+"p",
+null,
+"If your vehicle is under these weights and you’re transporting goods commercially for your own or someone else’s business, you must follow the Great Britain ( GB ) domestic rules ."
+],
+[
+"p",
+null,
+"The GB domestic rules might also apply if your vehicle is exempt from assimilated rules when driven in Great Britain."
+],
+[
+"h",
+null,
+"Driving in Northern Ireland"
+],
+[
+"p",
+null,
+"When driving in Northern Ireland, you must follow the assimilated rules if the maximum weight of your goods vehicle or vehicle combination is over 3,500kg."
+],
+[
+"p",
+null,
+"If your vehicle is under 3,500kg and you’re transporting goods commercially for your own or someone else’s business, you must follow the Northern Ireland ( NI ) domestic rules ."
+],
+[
+"p",
+null,
+"The NI domestic rules might also apply if your vehicle is exempt from assimilated rules when driven in Northern Ireland."
+],
+[
+"h",
+null,
+"If your journey includes an EU country"
+],
+[
+"p",
+null,
+"If your journey includes an EU country, but not any non- EU countries other than UK countries, you must follow the assimilated rules if either:"
+],
+[
+"li",
+3,
+"the maximum weight of your vehicle or vehicle combination is more than 3,500kg"
+],
+[
+"li",
+3,
+"the maximum weight of your vehicle or vehicle combination is between 2,500kg and 3,500kg and you’re transporting goods commercially for your own or someone else’s business"
+],
+[
+"p",
+null,
+"If your vehicle is under these weights, check local rules with the country’s British embassy ."
+],
+[
+"p",
+null,
+"You must follow these rules for the whole journey, including when you’re driving in the UK."
+],
+[
+"h",
+null,
+"If your journey includes a non- EU country"
+],
+[
+"p",
+null,
+"Most countries in Europe outside of the EU follow the European Agreement Concerning the Work of Crews Engaged in International Road Transport ( AETR )."
+],
+[
+"p",
+null,
+"You must follow the AETR rules for the whole journey (including in the UK and EU countries) if both of the following apply:"
+],
+[
+"li",
+4,
+"your journey includes a country which follows the AETR rules"
+],
+[
+"li",
+4,
+"the maximum weight of your vehicle or vehicle combination is more than 3,500kg"
+],
+[
+"p",
+null,
+"If the AETR rules do not apply, check the local rules with the country’s British embassy ."
+],
+[
+"h",
+null,
+"More information"
+],
+[
+"p",
+null,
+"Read Goods vehicles: rules on drivers’ hours and tachographs for the main rules."
+],
+[
+"p",
+null,
+"Read the rules for drivers’ hours in the recovery vehicle industry ."
+],
+[
+"p",
+null,
+"There are specific rules for tachographs and horse boxes or trailers ."
+]
+],
+"sha": "7c56b15a711e"
+}

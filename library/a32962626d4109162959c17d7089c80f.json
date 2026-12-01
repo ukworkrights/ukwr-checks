@@ -1,0 +1,25 @@
+{
+"url": "https://www.gov.uk/government/publications/v890-statutory-off-road-notification-sorn",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk form",
+"title": "Make a statutory off road notification (SORN) (form V890)",
+"blocks": [
+[
+"p",
+null,
+"You can make a SORN online or by phoning 0300 123 4321 if you’re registered as the vehicle’s keeper."
+],
+[
+"p",
+null,
+"If you’re not yet registered as the vehicle’s keeper, you must make a SORN by post using a V890 form. Please fill in the appropriate part of the V5C and send it with the V890."
+],
+[
+"p",
+null,
+"If you don’t have the V5C, fill in form V62 (there’s a fee) and send it with the V890."
+]
+],
+"sha": "3c00324e8d43"
+}

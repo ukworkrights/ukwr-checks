@@ -1,0 +1,50 @@
+{
+"url": "https://www.gov.uk/appeal-householder-planning-decision/how-long-you-have-to-appeal",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Appeal against a householder planning decision",
+"blocks": [
+[
+"h",
+null,
+"How long you have to appeal"
+],
+[
+"p",
+null,
+"If your application was refused, you can appeal for up to 12 weeks from the date on the decision letter you got from your local planning authority (LPA)."
+],
+[
+"h",
+null,
+"Enforcement notices"
+],
+[
+"p",
+null,
+"You’ll have less time to appeal if you received an enforcement notice in the last 2 years."
+],
+[
+"p",
+null,
+"If you received the enforcement notice before your application was refused, you have 28 days from the date on your decision letter to appeal."
+],
+[
+"p",
+null,
+"If the enforcement notice came after your application was refused, you need to appeal by whichever of these dates is sooner:"
+],
+[
+"li",
+1,
+"28 days from the date you received the enforcement notice"
+],
+[
+"li",
+1,
+"6 months from the date on your application decision letter"
+]
+],
+"sha": "b8a361c02ddc"
+}

@@ -1,0 +1,1855 @@
+{
+"url": "https://www.gov.uk/guidance/what-payroll-information-to-report-to-hmrc",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk detailed_guide",
+"title": "Payroll information to report to HMRC",
+"blocks": [
+[
+"p",
+null,
+"As an employer running payroll , you need to report your employee’s pay, any payrolled benefits , and deductions in a Full Payment Submission ( FPS ) on or before their payday (unless an exception applies)."
+],
+[
+"p",
+null,
+"You will also need to send an Employer Payment Summary ( EPS ) by the 19th of the following tax month for HMRC to apply any reduction (for example, statutory pay) on what you’ll owe from your FPS ."
+],
+[
+"p",
+null,
+"If you’ve not paid any employees in a tax month, send an EPS instead of a FPS ."
+],
+[
+"p",
+null,
+"Your payroll software may have different names for the fields below."
+],
+[
+"h",
+null,
+"Employer information"
+],
+[
+"p",
+null,
+"Report these in every FPS and EPS ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"HMRC office number"
+],
+[
+"p",
+null,
+"The first part of your employer PAYE reference (3 digits). This is on the letter HMRC sent you when you registered as an employer. You can also find it on P6 or P9 coding notices"
+],
+[
+"p",
+null,
+"Employer PAYE reference"
+],
+[
+"p",
+null,
+"The second part of your employer PAYE reference (the letters and numbers after the slash)"
+],
+[
+"p",
+null,
+"Accounts Office reference"
+],
+[
+"p",
+null,
+"Format ‘123PA00012345’. You’ll get this from HMRC after you’ve registered as an employer. It’s available online if you pay electronically"
+],
+[
+"p",
+null,
+"Related tax year"
+],
+[
+"p",
+null,
+"The Income Tax year that this report relates to"
+],
+[
+"p",
+null,
+"Include these if they apply to your business."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"SA UTR"
+],
+[
+"p",
+null,
+"Your Unique Taxpayer Reference ( UTR ) for Self Assessment ( SA ) if you’re a sole trader, or the partnership UTR if you’re a partnership"
+],
+[
+"p",
+null,
+"COTAX reference"
+],
+[
+"p",
+null,
+"Your Corporation Tax reference, if you’re a limited company. If you have more than one, enter the reference for the company responsible for employment contracts"
+],
+[
+"h",
+null,
+"Employee information"
+],
+[
+"p",
+null,
+"Report this information in a FPS every time you pay an employee."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"National Insurance number"
+],
+[
+"p",
+null,
+"The employee’s National Insurance number. Leave blank if you do not know it, but make sure you enter their address"
+],
+[
+"p",
+null,
+"Title"
+],
+[
+"p",
+null,
+"Mr, Mrs, Miss, Ms, or other title"
+],
+[
+"p",
+null,
+"Surname or family name"
+],
+[
+"p",
+null,
+"Make sure the surname or family name is spelt correctly"
+],
+[
+"p",
+null,
+"Forename or given name"
+],
+[
+"p",
+null,
+"Use your employee’s first full forename and do not use nicknames or familiar names. Make sure the forename or given name is spelt correctly"
+],
+[
+"p",
+null,
+"Second forename or given name"
+],
+[
+"p",
+null,
+"Enter your employee’s second full forename if applicable. Do not use nicknames or familiar names"
+],
+[
+"p",
+null,
+"Initials"
+],
+[
+"p",
+null,
+"Only needed if you do not know their full forenames"
+],
+[
+"p",
+null,
+"Date of birth"
+],
+[
+"p",
+null,
+"Enter the date of birth of your employee. Do not use a fictitious or default date of birth. You must show an employee’s date of birth on all Real Time Information ( RTI ) submissions"
+],
+[
+"p",
+null,
+"Gender"
+],
+[
+"p",
+null,
+"You must show an employee’s current gender on all RTI submissions"
+],
+[
+"p",
+null,
+"Address"
+],
+[
+"p",
+null,
+"Enter their address if they’re a new employee, you do not know their National Insurance number or the employee’s address has changed"
+],
+[
+"p",
+null,
+"UK postcode"
+],
+[
+"p",
+null,
+"It is important that if you enter your employee’s post code, you ensure that it is correct. If you enter an incorrect post code this could result in the employee’s address being changed on our systems leading to correspondence being issued to the wrong address"
+],
+[
+"p",
+null,
+"Foreign country"
+],
+[
+"p",
+null,
+"Only enter their country of residence if they live outside the UK, Channel Islands or Isle of Man. Also complete the ‘Address’ field"
+],
+[
+"p",
+null,
+"Payroll ID"
+],
+[
+"p",
+null,
+"You can assign payroll IDs to your employees. The ID must be unique. Use a different one if you re-employ someone (if you do this within the same tax year restart their year to date information from ‘£0.00’) or have an employee who has more than one job in the same PAYE scheme. If you reuse a previous payroll ID you’ll create a duplicate record and report payroll incorrectly"
+],
+[
+"p",
+null,
+"Payroll ID changed indicator"
+],
+[
+"p",
+null,
+"Only set the payroll ID changed indicator when reporting payroll ID changes and ensure both the ‘OLD’ and ‘NEW’ payroll ID is entered. You should not include the original start date. Do not put ‘Yes’ if you used a different payroll ID when you re-employed someone who left in the same tax year. You should ensure that the year to date financial data cumulates from that on the previous submission."
+],
+[
+"p",
+null,
+"Old payroll ID for this employment"
+],
+[
+"p",
+null,
+"Only enter their old ID if it’s changed since your last FPS . You must not complete this if you are re-employing someone. If you do not supply it, and they have more than one job in your PAYE scheme, your PAYE bill may be calculated incorrectly"
+],
+[
+"p",
+null,
+"Irregular payment pattern indicator"
+],
+[
+"p",
+null,
+"Only put ‘Yes’ if the employee is not being paid regularly (for example, they’re a casual employee or on long-term sick leave) or if you’re not going to pay them for 3 months or more"
+],
+[
+"h",
+null,
+"Pay and deductions"
+],
+[
+"p",
+null,
+"Report information about each employee’s pay and deductions in a FPS ."
+],
+[
+"h",
+null,
+"Pay and deductions made this period"
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Taxable pay"
+],
+[
+"p",
+null,
+"The total pay to the employee that is taxable (even if tax is not due) in this period, including any benefits in kind which you have taxed through the payroll"
+],
+[
+"p",
+null,
+"Tax deducted or refunded"
+],
+[
+"p",
+null,
+"Enter the tax deducted or refunded from this payment"
+],
+[
+"p",
+null,
+"Student Loan repayment recovered"
+],
+[
+"p",
+null,
+"Enter the student loan deductions in this pay period"
+],
+[
+"p",
+null,
+"Postgraduate Loan repayment recovered"
+],
+[
+"p",
+null,
+"Enter the postgraduate loan deductions in this pay period"
+],
+[
+"p",
+null,
+"Pay after statutory deductions"
+],
+[
+"p",
+null,
+"Their net pay after you’ve deducted tax, National Insurance contributions and Student Loan repayments. Do not include payments you’re including in ‘Non-tax or National Insurance contribution payment’"
+],
+[
+"p",
+null,
+"Deductions from net pay"
+],
+[
+"p",
+null,
+"Any other deductions you’ve taken for example, child maintenance payments (do not include tax, National Insurance contributions and Student Loan repayments)"
+],
+[
+"p",
+null,
+"On strike"
+],
+[
+"p",
+null,
+"Only put ‘Yes’ if you reduced your employee’s pay because they were on strike"
+],
+[
+"p",
+null,
+"Non-tax or National Insurance contribution payment"
+],
+[
+"p",
+null,
+"Any payment made to the employee that is not subject to PAYE tax or National Insurance contributions that has been sent with the ‘salary’ payment for this period"
+],
+[
+"p",
+null,
+"Student Loan Plan type"
+],
+[
+"p",
+null,
+"Select the student loan plan type that your employee is on. If you do not know, your employee should check with Student Loans Company, otherwise default to plan type 1 until you receive a student loan start notice (SL1)"
+],
+[
+"h",
+null,
+"Year to date totals"
+],
+[
+"p",
+null,
+"Field name"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Taxable pay to date"
+],
+[
+"p",
+null,
+"The total taxable pay to date in this employment only, including any benefits that have been taxed through the payroll, including this payment"
+],
+[
+"p",
+null,
+"Total tax to date"
+],
+[
+"p",
+null,
+"Enter the total tax to date in this employment within the tax year, including this payment. Do not include tax deducted from any previous employment."
+],
+[
+"p",
+null,
+"Total Student Loan repayment recovered to date"
+],
+[
+"p",
+null,
+"Enter the total student loans repayment recovered to date in this employment within the tax year, including this payment"
+],
+[
+"p",
+null,
+"Total Postgraduate Loan repayment recovered to date"
+],
+[
+"p",
+null,
+"Enter the total postgraduate loan repayment recovered to date in this employment within the tax year, including this payment"
+],
+[
+"p",
+null,
+"If you’ve employed the same person more than once in a tax year, report for their current employment only."
+],
+[
+"h",
+null,
+"Pension deductions"
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Employee pension contributions paid under ‘net pay arrangements’"
+],
+[
+"p",
+null,
+"Pension contributions paid under ‘net pay arrangements’ in this pay period"
+],
+[
+"p",
+null,
+"Employee pension contributions not paid under a ‘net pay arrangement’"
+],
+[
+"p",
+null,
+"Contributions taken from their pay after deducting tax and National Insurance contributions in this period"
+],
+[
+"p",
+null,
+"Employee pension contributions paid under ‘net pay arrangements’ year to date"
+],
+[
+"p",
+null,
+"The amount of pension contributions your employee paid under the ‘net pay arrangements’, to date, in this employment, within the tax year"
+],
+[
+"p",
+null,
+"Employee pension contributions not paid under a ‘net pay arrangement’ year to date"
+],
+[
+"p",
+null,
+"The amount of pension contributions that are not paid under the ‘net pay arrangements’, to date, in this employment, within the tax year"
+],
+[
+"h",
+null,
+"Statutory maternity, paternity, adoption, shared parental, parental bereavement and neonatal care pay"
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Statutory Maternity Pay ( SMP ) year to date"
+],
+[
+"p",
+null,
+"Enter the total SMP paid to date in this employment"
+],
+[
+"p",
+null,
+"Statutory Paternity Pay ( SPP ) year to date"
+],
+[
+"p",
+null,
+"Enter the total SPP paid to date in this employment"
+],
+[
+"p",
+null,
+"Statutory Adoption Pay ( SAP ) year to date"
+],
+[
+"p",
+null,
+"Enter the total SAP paid to date in this employment"
+],
+[
+"p",
+null,
+"Statutory Shared Parental Pay ( ShPP ) year to date"
+],
+[
+"p",
+null,
+"Enter the total ShPP paid to date in this employment"
+],
+[
+"p",
+null,
+"Statutory Parental Bereavement Pay ( SPBP ) year to date"
+],
+[
+"p",
+null,
+"Enter the total SPBP paid to date in this employment"
+],
+[
+"p",
+null,
+"Statutory Parental Bereavement Pay Northern Ireland ( SPBP NIRE) year to date"
+],
+[
+"p",
+null,
+"Enter the total SPBP NIRE paid to date in this employment. The SPBP NIRE fields are only for cases for claims under miscarriage or expected earnings/day 1 right. Amounts reported in this field should not also be reported in the SPBP Year to date field"
+],
+[
+"p",
+null,
+"Access to Statutory Parental Bereavement pay ( SPBP ) in Northern Ireland due to miscarriage"
+],
+[
+"p",
+null,
+"Enter ‘Yes’ if the SPBP NIRE claim reason is for miscarriage and ‘No’ if it is not."
+],
+[
+"p",
+null,
+"Northern Ireland employee workplace postcode"
+],
+[
+"p",
+null,
+"Enter the employee’s workplace postcode"
+],
+[
+"p",
+null,
+"Statutory Neonatal Care Pay ( SNCP ) year to date"
+],
+[
+"p",
+null,
+"Enter the total SNCP paid to date in this employment"
+],
+[
+"p",
+null,
+"ShPP : Partner surname or family name"
+],
+[
+"p",
+null,
+"Only put this when you report ShPP for the first time for this employee"
+],
+[
+"p",
+null,
+"ShPP : Partner forename or given name"
+],
+[
+"p",
+null,
+"Only put this when you report ShPP for the first time for this employee"
+],
+[
+"p",
+null,
+"ShPP : Partner second forename or given name"
+],
+[
+"p",
+null,
+"Only put this when you report ShPP for the first time for this employee"
+],
+[
+"p",
+null,
+"ShPP : Partner National Insurance number"
+],
+[
+"p",
+null,
+"Only put this when you report ShPP for the first time for this employee"
+],
+[
+"h",
+null,
+"If you pay benefits through payroll"
+],
+[
+"p",
+null,
+"Enter this information if you’ve agreed with HMRC to tax benefits through payroll , instead of reporting in the normal way ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Items subject to Class 1 National Insurance only"
+],
+[
+"p",
+null,
+"Enter the value of items which are subject to Class 1 National Insurance only"
+],
+[
+"p",
+null,
+"Benefits this period taxed through payroll"
+],
+[
+"p",
+null,
+"Enter the value of benefits in kind on which PAYE has been operated through the payroll in this pay period. Also include this in ‘Taxable pay in this period’"
+],
+[
+"p",
+null,
+"Benefits taxed through payroll year to date"
+],
+[
+"p",
+null,
+"Enter the value of benefits in kind on which PAYE has been operated through the payroll to date in this employment within the tax year"
+],
+[
+"h",
+null,
+"Employee pay information"
+],
+[
+"p",
+null,
+"Report details of each payment you make an employee in a FPS ."
+],
+[
+"p",
+null,
+"Field name"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Employee tax code"
+],
+[
+"p",
+null,
+"Enter the tax code operated"
+],
+[
+"p",
+null,
+"Employee tax code: Week 1/Month 1 indicator"
+],
+[
+"p",
+null,
+"Only put ‘Yes’ if their tax code has ‘W1’ or ‘M1’ at the end"
+],
+[
+"p",
+null,
+"Employee hours normally worked"
+],
+[
+"p",
+null,
+"Put ‘A’ if less than 16 hours, ‘B’ if 16 to 23.99 hours, ‘C’ if 24 to 29.99 hours, or ‘D’ if 30 hours or more. Put ‘E’ if you do not pay your employee regularly or you pay them a workplace pension or annuity"
+],
+[
+"p",
+null,
+"Pay frequency"
+],
+[
+"p",
+null,
+"Put ‘W1’ if weekly, ‘W2’ if fortnightly, ‘W4’ if every 4 weeks, ‘M1’ if monthly, ‘M3’ if quarterly, ‘M6’ if twice a year, ‘MA’ if annually, ‘IO’ if a one-off payment, or ‘IR’ if you pay your employee irregularly"
+],
+[
+"p",
+null,
+"Payment date"
+],
+[
+"p",
+null,
+"The date you paid them, not the date you run your payroll. Use the normal payday if it falls on a non-banking day"
+],
+[
+"p",
+null,
+"Tax week number"
+],
+[
+"p",
+null,
+"The week you paid them if you pay them weekly, fortnightly or every 4 weeks"
+],
+[
+"p",
+null,
+"Tax month number"
+],
+[
+"p",
+null,
+"The month you paid them if you pay them monthly, quarterly, twice a year or annually"
+],
+[
+"p",
+null,
+"Number of earnings periods covered by payment"
+],
+[
+"p",
+null,
+"Enter ‘1’ if your employee is paid at regular intervals, for example, weekly, monthly, multiples of weeks or months However, if your employee gets paid in advance or arrears for more than one earnings period, then you should reflect the number of earnings periods covered. For example, if your employee is paid 1 week’s wage and 2 weeks’ wages paid in advance for holidays the number of earnings periods covered is 3 and you should enter ‘3’ You can find guidance on earnings periods in the CWG2 further guide to PAYE and National Insurance contributions For occupational pensioners enter ‘1’"
+],
+[
+"p",
+null,
+"Aggregated earnings indicator"
+],
+[
+"p",
+null,
+"Only put ‘Yes’ if you’ve added the earnings from more than one job to work out their National Insurance"
+],
+[
+"h",
+null,
+"Late reporting reason"
+],
+[
+"p",
+null,
+"If you send a FPS after your employee’s payday , let HMRC know why in the ‘Late reporting reason’ field."
+],
+[
+"p",
+null,
+"HMRC code"
+],
+[
+"p",
+null,
+"Situation"
+],
+[
+"p",
+null,
+"When to report"
+],
+[
+"p",
+null,
+"G"
+],
+[
+"p",
+null,
+"You have a reasonable excuse"
+],
+[
+"p",
+null,
+"As soon as possible"
+],
+[
+"p",
+null,
+"G"
+],
+[
+"p",
+null,
+"You are paying foreign tax on your employee’s behalf and it is taking longer than usual to calculate the PAYE and National Insurance contributions on that tax"
+],
+[
+"p",
+null,
+"As soon as possible and no later than one month after usual reporting date select ‘Late reporting reason’ code G"
+],
+[
+"p",
+null,
+"H"
+],
+[
+"p",
+null,
+"You correct an earlier payroll report"
+],
+[
+"p",
+null,
+"On your next regular FPS , or an additional FPS , report the correct payment details. Send by the 19th of the tax month after your original FPS for HMRC to show the correction in that month’s PAYE bill"
+],
+[
+"p",
+null,
+"F"
+],
+[
+"p",
+null,
+"You have an employee who’s either paid less than £96 a week or has worked with you for less than a week"
+],
+[
+"p",
+null,
+"Within 7 days of paying your employee"
+],
+[
+"p",
+null,
+"D"
+],
+[
+"p",
+null,
+"You pay your employee an expense or benefit where you must pay National Insurance contributions, but not Income Tax, through payroll. This depends on the benefit"
+],
+[
+"p",
+null,
+"Within 14 days of the end of the tax month"
+],
+[
+"p",
+null,
+"F"
+],
+[
+"p",
+null,
+"You pay your employee based on their work on the day (for example, harvest workers paid based on how much they pick)"
+],
+[
+"p",
+null,
+"Within 7 days of paying your employee"
+],
+[
+"p",
+null,
+"A"
+],
+[
+"p",
+null,
+"You’re an overseas employer paying an expat employee, or you pay them through a third party"
+],
+[
+"p",
+null,
+"By the 19th of the tax month after making the payment"
+],
+[
+"p",
+null,
+"B"
+],
+[
+"p",
+null,
+"You pay your employee in shares at less than market value"
+],
+[
+"p",
+null,
+"Usually by the 19th of the tax month of giving them the shares, contact HMRC for complex situations"
+],
+[
+"p",
+null,
+"C"
+],
+[
+"p",
+null,
+"You make any other non-cash payment (for example, vouchers or credit tokens) to your employee"
+],
+[
+"p",
+null,
+"By the 19th of the tax month after making the payment"
+],
+[
+"p",
+null,
+"If HMRC disagrees or you do not send a FPS or EPS , they may send you a filing notice through PAYE Online or your commercial payroll software package. Penalties for late reporting started from 6 October 2014."
+],
+[
+"h",
+null,
+"National Insurance"
+],
+[
+"p",
+null,
+"Include information about National Insurance in your FPS when you pay an employee £96 or more a week."
+],
+[
+"p",
+null,
+"For employees paid less, you only need to include this information if you’re not required to report their earnings for tax (for example, you’re an overseas employer that does not need to pay tax in the UK)."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"National Insurance category letter"
+],
+[
+"p",
+null,
+"Your employee’s National Insurance category letter . You can use up to 4 for each payment"
+],
+[
+"p",
+null,
+"Freeport and Investment Zone special tax sites employee workplace postcode"
+],
+[
+"p",
+null,
+"Put the employees’ workplace postcode. Only put this if you are claiming Freeport and Investment Zone employer National Insurance contributions relief and using a Freeport or Investment Zone specific National Insurance category letter. This must be a UK postcode. If your employee is based in a designated Freeport or Investment Zone special tax site which does not have a postcode assigned by Royal Mail, contact the employer helpline for more information. If you make a mistake by submitting an incorrect employee workplace postcode, use the correct workplace postcode from your next regular FPS ."
+],
+[
+"p",
+null,
+"Gross earnings for National Insurance contributions in this period"
+],
+[
+"p",
+null,
+"The total pay that’s subject to National Insurance contributions this period, usually all payments £96 a week or over. Also include pay below this if you’re not required to report it for tax"
+],
+[
+"p",
+null,
+"Gross earnings for National Insurance contributions year to date"
+],
+[
+"p",
+null,
+"The total pay subject to National Insurance contributions this tax year"
+],
+[
+"p",
+null,
+"Earnings at the Lower Earnings Limit ( LEL ) year to date"
+],
+[
+"p",
+null,
+"The total pay at £129 a week (£559 a month) or over. Do not include any smaller payments, even if you’re not required to report it for tax"
+],
+[
+"p",
+null,
+"Earnings above LEL up to and including the Primary Threshold ( PT ) year to date"
+],
+[
+"p",
+null,
+"The total pay between £129 and £242 a week, or £559 and £1048 a month"
+],
+[
+"p",
+null,
+"Earnings above the PT , up to and including the Upper Earnings Limit ( UEL ) year to date"
+],
+[
+"p",
+null,
+"The total pay between £242 and £967 a week, or £1048 and £4189 a month"
+],
+[
+"p",
+null,
+"Employee contributions payable this period"
+],
+[
+"p",
+null,
+"The primary contributions (employee’s National Insurance contributions) deducted from your employee’s pay this period. If you do not pay an employee in a pay period enter 0.00"
+],
+[
+"p",
+null,
+"Employee contributions payable year to date"
+],
+[
+"p",
+null,
+"The total primary contributions (employee’s National Insurance contributions) deducted from your employee’s pay. If you do not pay an employee in a pay period put the same figure as on your last FPS"
+],
+[
+"p",
+null,
+"Total of employer’s contributions payable in this pay period"
+],
+[
+"p",
+null,
+"The secondary contributions (employer’s National Insurance contributions) you need to pay this period. If you do not pay an employee in a pay period enter 0.00"
+],
+[
+"p",
+null,
+"Total of employer’s contributions payable year to date"
+],
+[
+"p",
+null,
+"The total secondary contributions (employer’s National Insurance contributions). If you do not pay an employee in a pay period put the same figure as on your last FPS"
+],
+[
+"p",
+null,
+"Scheme Contracted Out Number ( SCON )"
+],
+[
+"p",
+null,
+"Do not complete if reporting National Insurance contributions for tax years 2016 to 2017 onwards"
+],
+[
+"p",
+null,
+"Report this National Insurance information when you pay a director ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Director’s National Insurance contribution calculation method"
+],
+[
+"p",
+null,
+"Put ‘AN’ if you’re using the standard annual method of work out the director’s National Insurance contributions, or ‘AL’ if you’re using the alternative method"
+],
+[
+"p",
+null,
+"Week of director’s appointment"
+],
+[
+"p",
+null,
+"Put the tax week the director was appointed"
+],
+[
+"h",
+null,
+"EPS : what to report"
+],
+[
+"p",
+null,
+"Send an EPS by the 19th to claim any reduction on what you’ll owe HMRC (for example, statutory pay) from your FPS sent the previous tax month. If you’ve not paid any employees in a tax month, send an EPS instead of an FPS ."
+],
+[
+"p",
+null,
+"Include your employer information as well as the information below."
+],
+[
+"h",
+null,
+"Reclaiming statutory pay for parents and Construction Industry Scheme deductions"
+],
+[
+"p",
+null,
+"Fill in these fields in your EPS if you:"
+],
+[
+"li",
+1,
+"reclaim statutory maternity, paternity, adoption, shared parental bereavement and neonatal care pay — you can reclaim 92%, or 109% if your business qualifies for Small Employers’ Relief"
+],
+[
+"li",
+1,
+"made Construction Industry Scheme ( CIS ) deductions and you are a Limited Company"
+],
+[
+"p",
+null,
+"If you run more than one payroll under the same PAYE employer reference, include the total amount of reductions for all those payrolls."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Tax month"
+],
+[
+"p",
+null,
+"Put which tax month the EPS credit is for"
+],
+[
+"p",
+null,
+"SMP reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much statutory maternity payment you’ve claimed"
+],
+[
+"p",
+null,
+"SMP National Insurance contribution compensation recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much National Insurance contributions compensation you’ve recovered through Small Employers’ Relief"
+],
+[
+"p",
+null,
+"SPP reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much statutory paternity payment you’ve reclaimed"
+],
+[
+"p",
+null,
+"SPP National Insurance contribution compensation recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much compensation you’ve recovered through Small Employers’ Relief"
+],
+[
+"p",
+null,
+"SAP reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much statutory adoption payment you’ve reclaimed"
+],
+[
+"p",
+null,
+"SAP National Insurance contribution compensation recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much National Insurance contributions compensation you’ve reclaimed through Small Employers’ Relief"
+],
+[
+"p",
+null,
+"ShPP reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much ShPP you’ve reclaimed this tax year"
+],
+[
+"p",
+null,
+"ShPP recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much National Insurance contributions compensation you’ve recovered through Small Employers’ Relief"
+],
+[
+"p",
+null,
+"SPBP reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much SPBP you’ve reclaimed this tax year"
+],
+[
+"p",
+null,
+"SPBP recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much National Insurance contributions compensation you’ve recovered through Small Employers’ Relief"
+],
+[
+"p",
+null,
+"SPBP NIRE reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much SPBP NIRE you’ve reclaimed this tax year. The SPBP NIRE fields are only for cases for claims under miscarriage or expected earnings/day 1 right. Amounts reported in this field should NOT also be reported in the SPBP reclaimed field"
+],
+[
+"p",
+null,
+"SPBP NIRE recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much National Insurance contributions compensation you’ve recovered through Small Employers’ Relief. The SPBP NIRE fields are only for cases for claims under miscarriage or expected earnings/day 1 right. Amounts reported in this field should NOT also be reported in the SPBP reclaimed field"
+],
+[
+"p",
+null,
+"SNCP reclaimed this tax year"
+],
+[
+"p",
+null,
+"Put how much SNCP you’ve reclaimed this tax year"
+],
+[
+"p",
+null,
+"SNCP recovered this tax year"
+],
+[
+"p",
+null,
+"Put how much National Insurance contributions compensation you’ve recovered through Small Employers’ Relief"
+],
+[
+"p",
+null,
+"CIS deductions suffered"
+],
+[
+"p",
+null,
+"If you’re a limited company that has had CIS deductions made from payments received for work in the construction industry, enter the total amount of CIS deductions suffered year to date"
+],
+[
+"h",
+null,
+"You did not pay any employees in a period"
+],
+[
+"p",
+null,
+"Send an EPS with the following information by the 19th after the tax month you did not pay any employees. The tax month starts on the 6th. Do not send an FPS ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"No payment for period"
+],
+[
+"p",
+null,
+"Put ‘Yes’ to tell HMRC you did not pay any employees"
+],
+[
+"p",
+null,
+"No payment dates from"
+],
+[
+"p",
+null,
+"Put the 6th of the first month where you did not pay any employees"
+],
+[
+"p",
+null,
+"No payment dates to"
+],
+[
+"p",
+null,
+"Put the 5th of the last month where you did not pay any employees"
+],
+[
+"p",
+null,
+"Period of inactivity from"
+],
+[
+"p",
+null,
+"Tell HMRC in advance if you will not be paying any employees for a minimum period of one month, and a maximum of 12 months. Put the 6th of the first month where you will not pay employees. You can only notify from the beginning of the next tax month"
+],
+[
+"p",
+null,
+"Period of inactivity to"
+],
+[
+"p",
+null,
+"Put the 5th of the last month where you will not pay any employees"
+],
+[
+"h",
+null,
+"Claim Employment Allowance"
+],
+[
+"p",
+null,
+"You could get up to £10,500 a year off your National Insurance if you claim Employment Allowance ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Employment Allowance indicator"
+],
+[
+"p",
+null,
+"Put ‘Yes’ to claim the allowance. This is your declaration that you’ve checked your eligibility to receive Employment Allowance. If you do not check your eligibility or you answer incorrectly you may have to repay any Employment Allowance you have received Employment allowance must be claimed each tax year. The claim will be retained for the full tax year and the following year you’ll need to submit a new claim. Only select ‘No’ if you are not eligible to claim or want to withdraw a claim. If your claim is rejected you’ll receive a Generic Notification Service (GNS) message to advise you."
+],
+[
+"h",
+null,
+"Report Apprenticeship Levy"
+],
+[
+"p",
+null,
+"Employers who have an annual pay bill greater than £3 million need to tell HMRC about their Apprenticeship Levy . This also applies to connected employers who have a total annual pay bill of more than £3 million, under the rules for connected companies and connected charities."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Tax year"
+],
+[
+"p",
+null,
+"Put the tax year to which the return of the Apprenticeship Levy relates"
+],
+[
+"p",
+null,
+"Employer’s HMRC office number"
+],
+[
+"p",
+null,
+"The first part of your employer PAYE reference (3 digits). This is on the letter HMRC sent you when you registered as an employer. You can also find it on P6 or P9 coding notices"
+],
+[
+"p",
+null,
+"Employer‘s PAYE reference"
+],
+[
+"p",
+null,
+"Put the PAYE reference to which the return of the Apprenticeship Levy relates"
+],
+[
+"p",
+null,
+"Employer’s accounts office reference"
+],
+[
+"p",
+null,
+"Format ‘123PA00012345’. You’ll get this from HMRC after you’ve registered as an employer. It’s available online if you pay electronically"
+],
+[
+"p",
+null,
+"Annual Apprenticeship Levy allowance amount"
+],
+[
+"p",
+null,
+"Amount of annual Apprenticeship Levy allowance the employer is allocating to the employer’s PAYE reference"
+],
+[
+"p",
+null,
+"Apprenticeship Levy due year to date"
+],
+[
+"p",
+null,
+"Amount of Apprenticeship Levy liability due to date which the employer has calculated"
+],
+[
+"p",
+null,
+"Tax month"
+],
+[
+"p",
+null,
+"Put the tax month to which the return of Apprenticeship Levy relates"
+],
+[
+"h",
+null,
+"New employees"
+],
+[
+"p",
+null,
+"When an employee starts working for you , register them with HMRC by including this information in your FPS the first time you pay them."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Start date"
+],
+[
+"p",
+null,
+"Only fill this in the first time you pay a new employee"
+],
+[
+"p",
+null,
+"Starter declaration"
+],
+[
+"p",
+null,
+"Put the starter declaration that you’ve worked out. Do not put anything for new pensioners, or employees seconded from abroad"
+],
+[
+"p",
+null,
+"Student Loan indicator"
+],
+[
+"p",
+null,
+"Put ‘Yes’ if your employee needs you to make Student Loan deductions"
+],
+[
+"p",
+null,
+"Address"
+],
+[
+"p",
+null,
+"Enter your employee’s current residential address"
+],
+[
+"p",
+null,
+"UK postcode"
+],
+[
+"p",
+null,
+"Enter a valid UK postcode. Do not make an entry here if your employee’s address is in a foreign country, Channel Islands or Isle of Man"
+],
+[
+"p",
+null,
+"Foreign country"
+],
+[
+"p",
+null,
+"Only put their country of residence if they live outside the UK, Channel Islands or Isle of Man"
+],
+[
+"p",
+null,
+"Passport number"
+],
+[
+"p",
+null,
+"Include this if you reviewed your employee’s passport to check they can work in the UK"
+],
+[
+"p",
+null,
+"There are special rules for what to fill in if you:"
+],
+[
+"li",
+2,
+"pay a workplace pension"
+],
+[
+"li",
+2,
+"take on an employee seconded from abroad"
+],
+[
+"h",
+null,
+"When an employee leaves"
+],
+[
+"p",
+null,
+"Report this information when an employee leaves or if you close your PAYE scheme ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Date of leaving"
+],
+[
+"p",
+null,
+"Enter the date your employee stopped working for you, at the time of reporting the final payment to your employee, if they both fall in the same tax year."
+],
+[
+"p",
+null,
+"Payment after leaving indicator"
+],
+[
+"p",
+null,
+"Put ‘Yes’ if you pay an employee after you’ve sent an FPS with their leaving date (for example, you’re paying them after giving them a P45)"
+],
+[
+"h",
+null,
+"Workplace pensions"
+],
+[
+"p",
+null,
+"Report this information when you’re paying a workplace pension or annuity."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description"
+],
+[
+"p",
+null,
+"Occupational pension indicator"
+],
+[
+"p",
+null,
+"Put ‘Yes’ if you make occupational pension payments"
+],
+[
+"p",
+null,
+"Annual amount of occupational pension"
+],
+[
+"p",
+null,
+"Only put this the first time you pay someone from an HMRC-registered workplace pension scheme. Otherwise leave this field blank (do not enter £0.00)"
+],
+[
+"p",
+null,
+"Employee receiving occupational pension because they’re a recently bereaved spouse/civil partner"
+],
+[
+"p",
+null,
+"Put ‘Yes’ if this applies"
+],
+[
+"p",
+null,
+"Trivial commutation payment type"
+],
+[
+"p",
+null,
+"If you’re paying a lump sum put ‘A’ for a trivial commutation lump sum ( TCLS ), ‘B’ if it’s from a personal pension scheme, or ‘C’ if it’s from a workplace or public service pension scheme"
+],
+[
+"p",
+null,
+"Trivial commutation payment"
+],
+[
+"p",
+null,
+"The lump sum paid. Also fill in the ‘Taxable pay to date’ and ‘Taxable pay in this period’ fields, and put any non-taxable amount in the ‘Non-tax or National Insurance contribution payment’ field"
+],
+[
+"p",
+null,
+"Payment to a non-individual"
+],
+[
+"p",
+null,
+"Put ‘Yes’ if you make payments to a personal representative, trustee or corporate organisation etc"
+],
+[
+"h",
+null,
+"End-of-year or final reports"
+],
+[
+"p",
+null,
+"You’ll need to complete certain annual reports and tasks to prepare for the next tax year, which starts on 6 April."
+],
+[
+"p",
+null,
+"Report this information in your final FPS or EPS of the tax year . You will also need to fill in the relevant fields if it’s your last report because you’re closing your PAYE scheme ."
+],
+[
+"p",
+null,
+"Field"
+],
+[
+"p",
+null,
+"Description new"
+],
+[
+"p",
+null,
+"Final submission for year"
+],
+[
+"p",
+null,
+"Put ‘Yes’ to tell HMRC this is your final payroll report of the tax year"
+],
+[
+"p",
+null,
+"Ceased indicator"
+],
+[
+"p",
+null,
+"Put ‘Yes’ if this is the last report because you’re closing your PAYE scheme. Also enter ‘Date scheme ceased’ and the ‘Date of leaving’ for all your employees. Do not fill in ‘Final submission for year’"
+],
+[
+"p",
+null,
+"Date scheme ceased"
+],
+[
+"p",
+null,
+"Enter the date if you have ceased as an employer and are paying your employees for the last time and this is your final submission. You also need to complete the ‘Ceased indicator’. The date must be in the same tax year as your final submission"
+]
+],
+"sha": "a8ecad940b9e"
+}

@@ -1,0 +1,90 @@
+{
+"url": "https://www.gov.uk/pay-class-1a-national-insurance/debit-or-credit-card",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' Class 1A National Insurance",
+"blocks": [
+[
+"h",
+null,
+"By debit or corporate credit card online"
+],
+[
+"p",
+null,
+"You can pay online ."
+],
+[
+"p",
+null,
+"There’s a fee if you pay by corporate credit card or corporate debit card. The fee is not refundable."
+],
+[
+"p",
+null,
+"There’s no fee if you pay by personal debit card."
+],
+[
+"p",
+null,
+"You cannot pay by personal credit card."
+],
+[
+"p",
+null,
+"HM Revenue and Customs ( HMRC ) will accept your payment on the date you make it (even on bank holidays and weekends) - not the date it reaches HMRC ’s account."
+],
+[
+"p",
+null,
+"If you’re unable to pay your Class 1A National Insurance bill in full by card, you should use another payment method like a bank transfer."
+],
+[
+"h",
+null,
+"Reference number"
+],
+[
+"p",
+null,
+"Make your payment to ‘ HMRC Cumbernauld’ office. You’ll need to give a 17-character payment reference. This starts with your 13-character Accounts Office reference number."
+],
+[
+"p",
+null,
+"You can find this on the letter HMRC sent you when you first registered as an employer."
+],
+[
+"p",
+null,
+"Add the tax year you want to pay for and the digits ‘13’. If you do not do this, your payment will be allocated to the current tax year instead."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your Accounts Office reference number is 123PA00012345."
+],
+[
+"p",
+null,
+"To make a payment for the 2023 to 2024 tax year, add the digits ‘2413’ to your reference number. Your 17-character reference is 123PA000123452413."
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+]
+],
+"sha": "9a30ff474f22"
+}

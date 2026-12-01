@@ -1,0 +1,45 @@
+{
+"url": "https://www.gov.uk/income-tax/find-out-if-you-need-to-pay-income-tax",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Income Tax: introduction",
+"blocks": [
+[
+"h",
+null,
+"Work out if you need to pay Income Tax"
+],
+[
+"p",
+null,
+"To work out if you should be paying Income Tax, follow these steps."
+],
+[
+"li",
+1,
+"Add up all your taxable income , including taxable state benefits ."
+],
+[
+"li",
+1,
+"Work out your tax-free allowances ."
+],
+[
+"li",
+1,
+"Take your tax-free allowances away from your taxable income."
+],
+[
+"p",
+null,
+"If there’s anything left, you’re a taxpayer. Contact the Income Tax helpline if you’re not already paying tax."
+],
+[
+"p",
+null,
+"If there’s nothing left, you should not be paying tax and may be due a refund ."
+]
+],
+"sha": "377cb2ca7729"
+}

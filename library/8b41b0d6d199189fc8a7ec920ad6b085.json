@@ -1,0 +1,55 @@
+{
+"url": "https://www.gov.uk/payroll-errors/correcting-payments-to-hmrc",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Fix problems with running payroll",
+"blocks": [
+[
+"h",
+null,
+"You paid HMRC the wrong amount"
+],
+[
+"p",
+null,
+"What you need to do to correct a payment depends on whether you paid too much or too little, and how the error occurred."
+],
+[
+"h",
+null,
+"If you’ve paid HMRC too little"
+],
+[
+"p",
+null,
+"If you underpaid because of a mistake in your Full Payment Submission ( FPS ) or Employer Payment Summary ( EPS ), correct it in your next regular report. HM Revenue and Customs ( HMRC ) will add the underpayment to your next PAYE bill."
+],
+[
+"p",
+null,
+"If you underpaid because you entered the wrong amount when paying HMRC , pay the balance as soon as possible or you may have to pay interest or a penalty. Use your Accounts Office reference when paying."
+],
+[
+"h",
+null,
+"If you’ve paid HMRC too much"
+],
+[
+"p",
+null,
+"If you overpaid because of a mistake in your FPS or EPS , make the correction in your next regular report. HMRC will take the overpayment off your next PAYE bill."
+],
+[
+"p",
+null,
+"If you overpaid because you entered the wrong amount when paying HMRC , or you made a duplicate payment, you can balance your account by paying less in your next PAYE bill."
+],
+[
+"p",
+null,
+"You can also claim a refund if you’ve overpaid ."
+]
+],
+"sha": "9050b1cde72f"
+}

@@ -1,0 +1,3380 @@
+{
+"url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part06",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "PART 6 – SERVICE OF DOCUMENTS – Civil Procedure Rules – Justice UK",
+"blocks": [
+[
+"h",
+null,
+"PART 6 – SERVICE OF DOCUMENTS"
+],
+[
+"p",
+null,
+"Contents of this Part"
+],
+[
+"p",
+null,
+"Title"
+],
+[
+"p",
+null,
+"Number"
+],
+[
+"p",
+null,
+"I SCOPE OF THIS PART AND INTERPRETATION"
+],
+[
+"p",
+null,
+"Part 6 rules about service apply generally"
+],
+[
+"p",
+null,
+"Rule 6.1"
+],
+[
+"p",
+null,
+"Interpretation"
+],
+[
+"p",
+null,
+"Rule 6.2"
+],
+[
+"p",
+null,
+"II SERVICE OF THE CLAIM FORM IN THE JURISDICTION"
+],
+[
+"p",
+null,
+"Methods of service"
+],
+[
+"p",
+null,
+"Rule 6.3"
+],
+[
+"p",
+null,
+"Who is to serve the claim form"
+],
+[
+"p",
+null,
+"Rule 6.4"
+],
+[
+"p",
+null,
+"Personal service"
+],
+[
+"p",
+null,
+"Rule 6.5"
+],
+[
+"p",
+null,
+"Where to serve the claim form – general provisions"
+],
+[
+"p",
+null,
+"Rule 6.6"
+],
+[
+"p",
+null,
+"Service on a solicitor or within the United Kingdom"
+],
+[
+"p",
+null,
+"Rule 6.7"
+],
+[
+"p",
+null,
+"Service of the claim form where before service the defendant gives an address at which the defendant may be served"
+],
+[
+"p",
+null,
+"Rule 6.8"
+],
+[
+"p",
+null,
+"Service of the claim form where the defendant does not give an address at which the defendant may be served"
+],
+[
+"p",
+null,
+"Rule 6.9"
+],
+[
+"p",
+null,
+"Service of the claim form in proceedings against the Crown"
+],
+[
+"p",
+null,
+"Rule 6.10"
+],
+[
+"p",
+null,
+"Service of the claim form by contractually agreed method"
+],
+[
+"p",
+null,
+"Rule 6.11"
+],
+[
+"p",
+null,
+"Service of the claim form relating to a contract on an agent of a principal who is out of the jurisdiction"
+],
+[
+"p",
+null,
+"Rule 6.12"
+],
+[
+"p",
+null,
+"Service of the claim form on children and protected parties"
+],
+[
+"p",
+null,
+"Rule 6.13"
+],
+[
+"p",
+null,
+"Deemed service"
+],
+[
+"p",
+null,
+"Rule 6.14"
+],
+[
+"p",
+null,
+"Service of the claim form by an alternative method or at an alternative place"
+],
+[
+"p",
+null,
+"Rule 6.15"
+],
+[
+"p",
+null,
+"Power of court to dispense with service of the claim form"
+],
+[
+"p",
+null,
+"Rule 6.16"
+],
+[
+"p",
+null,
+"Notice and certificate of service relating to the claim form"
+],
+[
+"p",
+null,
+"Rule 6.17"
+],
+[
+"p",
+null,
+"Notification of outcome of postal service by the court"
+],
+[
+"p",
+null,
+"Rule 6.18"
+],
+[
+"p",
+null,
+"Notice of non-service by bailiff"
+],
+[
+"p",
+null,
+"Rule 6.19"
+],
+[
+"p",
+null,
+"III SERVICE OF DOCUMENTS OTHER THAN THE CLAIM FORM IN THE UNITED KINGDOM"
+],
+[
+"p",
+null,
+"Methods of service"
+],
+[
+"p",
+null,
+"Rule 6.20"
+],
+[
+"p",
+null,
+"Who is to serve"
+],
+[
+"p",
+null,
+"Rule 6.21"
+],
+[
+"p",
+null,
+"Personal service"
+],
+[
+"p",
+null,
+"Rule 6.22"
+],
+[
+"p",
+null,
+"Address for service to be given after proceedings are started"
+],
+[
+"p",
+null,
+"Rule 6.23"
+],
+[
+"p",
+null,
+"Change of address for service"
+],
+[
+"p",
+null,
+"Rule 6.24"
+],
+[
+"p",
+null,
+"Service on children and protected parties"
+],
+[
+"p",
+null,
+"Rule 6.25"
+],
+[
+"p",
+null,
+"Deemed Service"
+],
+[
+"p",
+null,
+"Rule 6.26"
+],
+[
+"p",
+null,
+"Service by an alternative method or at an alternative place"
+],
+[
+"p",
+null,
+"Rule 6.27"
+],
+[
+"p",
+null,
+"Power to dispense with service"
+],
+[
+"p",
+null,
+"Rule 6.28"
+],
+[
+"p",
+null,
+"Certificate of service"
+],
+[
+"p",
+null,
+"Rule 6.29"
+],
+[
+"p",
+null,
+"IV SERVICE OF THE CLAIM FORM AND OTHER DOCUMENTS OUT OF THE JURISDICTION"
+],
+[
+"p",
+null,
+"Scope of this Section"
+],
+[
+"p",
+null,
+"Rule 6.30"
+],
+[
+"p",
+null,
+"Interpretation"
+],
+[
+"p",
+null,
+"Rule 6.31"
+],
+[
+"p",
+null,
+"Service of the claim form where the permission of the court is not required – Scotland and Northern Ireland"
+],
+[
+"p",
+null,
+"Rule 6.32"
+],
+[
+"p",
+null,
+"Service of the claim form where the permission of the court is not required – out of the United Kingdom"
+],
+[
+"p",
+null,
+"Rule 6.33"
+],
+[
+"p",
+null,
+"Notice of statement of grounds where the permission of the court is not required for service"
+],
+[
+"p",
+null,
+"Rule 6.34"
+],
+[
+"p",
+null,
+"Period for responding to the claim form where permission was not required for service"
+],
+[
+"p",
+null,
+"Rule 6.35"
+],
+[
+"p",
+null,
+"Service of the claim form where the permission of the court is required"
+],
+[
+"p",
+null,
+"Rule 6.36"
+],
+[
+"p",
+null,
+"Application for permission to serve the claim form out of the jurisdiction"
+],
+[
+"p",
+null,
+"Rule 6.37"
+],
+[
+"p",
+null,
+"Service of documents other than the claim form – permission"
+],
+[
+"p",
+null,
+"Rule 6.38"
+],
+[
+"p",
+null,
+"Service of application notice on a non-party to the proceedings"
+],
+[
+"p",
+null,
+"Rule 6.39"
+],
+[
+"p",
+null,
+"Methods of service – general provisions"
+],
+[
+"p",
+null,
+"Rule 6.40"
+],
+[
+"p",
+null,
+"Service through foreign governments, judicial authorities and British Consular authorities"
+],
+[
+"p",
+null,
+"Rule 6.42"
+],
+[
+"p",
+null,
+"Procedure where service is to be through foreign governments, judicial authorities and British Consular authorities"
+],
+[
+"p",
+null,
+"Rule 6.43"
+],
+[
+"p",
+null,
+"Service of claim form or other document on a State"
+],
+[
+"p",
+null,
+"Rule 6.44"
+],
+[
+"p",
+null,
+"Translation of claim form or other document"
+],
+[
+"p",
+null,
+"Rule 6.45"
+],
+[
+"p",
+null,
+"Undertaking to be responsible for expenses"
+],
+[
+"p",
+null,
+"Rule 6.46"
+],
+[
+"p",
+null,
+"Proof of service before obtaining judgment"
+],
+[
+"p",
+null,
+"Rule 6.47"
+],
+[
+"p",
+null,
+"V SERVICE OF DOCUMENTS FROM FOREIGN COURTS OR TRIBUNALS"
+],
+[
+"p",
+null,
+"Scope of this Section"
+],
+[
+"p",
+null,
+"Rule 6.48"
+],
+[
+"p",
+null,
+"Interpretation"
+],
+[
+"p",
+null,
+"Rule 6.49"
+],
+[
+"p",
+null,
+"Request for service"
+],
+[
+"p",
+null,
+"Rule 6.50"
+],
+[
+"p",
+null,
+"Method of service"
+],
+[
+"p",
+null,
+"Rule 6.51"
+],
+[
+"p",
+null,
+"After service"
+],
+[
+"p",
+null,
+"Rule 6.52"
+],
+[
+"h",
+null,
+"I SCOPE OF THIS PART AND INTERPRETATION"
+],
+[
+"h",
+null,
+"Part 6 rules about service apply generally"
+],
+[
+"p",
+null,
+"6.1 This Part applies to the service of documents, except where –"
+],
+[
+"p",
+null,
+"(a) another Part, any other enactment or a practice direction makes different provision; or"
+],
+[
+"p",
+null,
+"(b) the court orders otherwise."
+],
+[
+"p",
+null,
+"(Other Parts, for example, Part 54 (Judicial Review) and Part 55 (Possession Claims) contain specific provisions about service.)"
+],
+[
+"h",
+null,
+"Interpretation"
+],
+[
+"p",
+null,
+"6.2 In this Part –"
+],
+[
+"p",
+null,
+"(a) ‘bank holiday’ means a bank holiday under the Banking and Financial Dealings Act 1971 1 in the part of the United Kingdom where service is to take place;"
+],
+[
+"p",
+null,
+"(b) ‘business day’ means any day except Saturday, Sunday, a bank holiday, Good Friday or Christmas Day;"
+],
+[
+"p",
+null,
+"(c) ‘claim’ includes petition and any application made before action or to commence proceedings and ‘claim form’, ‘claimant’ and ‘defendant’ are to be construed accordingly;"
+],
+[
+"p",
+null,
+"(d) ‘solicitor’ includes any other person who, for the purposes of the Legal Services Act 2007, is an authorised person in relation to an activity which constitutes the conduct of litigation (within the meaning of that Act)"
+],
+[
+"h",
+null,
+"II SERVICE OF THE CLAIM FORM IN THE JURISDICTION"
+],
+[
+"h",
+null,
+"Methods of service"
+],
+[
+"p",
+null,
+"6.3"
+],
+[
+"p",
+null,
+"(1) A claim form may be served by any of the following methods –"
+],
+[
+"p",
+null,
+"(a) personal service in accordance with rule 6.5;"
+],
+[
+"p",
+null,
+"(b) first class post, document exchange or other service which provides for delivery on the next business day, in accordance with Practice Direction 6A;"
+],
+[
+"p",
+null,
+"(c) leaving it at a place specified in rule 6.7, 6.8, 6.9 or 6.10;"
+],
+[
+"p",
+null,
+"(d) fax or other means of electronic communication in accordance with Practice Direction 6A; or"
+],
+[
+"p",
+null,
+"(e) any method authorised by the court under rule 6.15."
+],
+[
+"p",
+null,
+"(2) A company may be served –"
+],
+[
+"p",
+null,
+"(a) by any method permitted under this Part; or"
+],
+[
+"p",
+null,
+"(b) by any of the methods of service permitted under the Companies Act 2006 2 ."
+],
+[
+"p",
+null,
+"(3) A limited liability partnership may be served –"
+],
+[
+"p",
+null,
+"(a) by any method permitted under this Part; or"
+],
+[
+"p",
+null,
+"(b) by any of the methods of service permitted under the Companies Act 2006 3 as applied with modification by regulations made under the Limited Liability Partnerships Act 2000 4 ."
+],
+[
+"h",
+null,
+"Who is to serve the claim form"
+],
+[
+"p",
+null,
+"6.4"
+],
+[
+"p",
+null,
+"(1) The court will serve the claim form except where –"
+],
+[
+"p",
+null,
+"(a) a rule or practice direction provides that the claimant must serve it;"
+],
+[
+"p",
+null,
+"(b) the claimant notifies the court that the claimant wishes to serve it; or"
+],
+[
+"p",
+null,
+"(c) the court orders or directs otherwise."
+],
+[
+"p",
+null,
+"(2) Where the court is to serve the claim form, it is for the court to decide which method of service is to be used."
+],
+[
+"p",
+null,
+"(3) Where the court is to serve the claim form, the claimant must, in addition to filing a copy for the court, provide a copy for each defendant to be served."
+],
+[
+"p",
+null,
+"(4) Where the court has sent –"
+],
+[
+"p",
+null,
+"(a) a notification of outcome of postal service to the claimant in accordance with rule 6.18; or"
+],
+[
+"p",
+null,
+"(b) a notification of non-service by a bailiff in accordance with rule 6.19, the court will not try to serve the claim form again."
+],
+[
+"h",
+null,
+"Personal service"
+],
+[
+"p",
+null,
+"6.5"
+],
+[
+"p",
+null,
+"(1) Where required by another Part, any other enactment, a practice direction or a court order, a claim form must be served personally."
+],
+[
+"p",
+null,
+"(2) In other cases, a claim form may be served personally except –"
+],
+[
+"p",
+null,
+"(a) where rule 6.7 applies; or"
+],
+[
+"p",
+null,
+"(b) in any proceedings against the Crown."
+],
+[
+"p",
+null,
+"(Part 54 contains provisions about judicial review claims and Part 66 contains provisions about Crown proceedings.)"
+],
+[
+"p",
+null,
+"(3) A claim form is served personally on –"
+],
+[
+"p",
+null,
+"(a) an individual by leaving it with that individual;"
+],
+[
+"p",
+null,
+"(b) a company or other corporation by leaving it with a person holding a senior position within the company or corporation; or"
+],
+[
+"p",
+null,
+"(c) a partnership (where partners are being sued in the name of their firm) by leaving it with –"
+],
+[
+"p",
+null,
+"(i) a partner; or"
+],
+[
+"p",
+null,
+"(ii) a person who, at the time of service, has the control or management of the partnership business at its principal place of business."
+],
+[
+"p",
+null,
+"(Practice Direction 6A sets out the meaning of ‘senior position’.)"
+],
+[
+"h",
+null,
+"Where to serve the claim form – general provisions"
+],
+[
+"p",
+null,
+"6.6"
+],
+[
+"p",
+null,
+"(1) The claim form must be served within the jurisdiction except where rule 6.7(2) or 6.11 applies or as provided by Section IV of this Part."
+],
+[
+"p",
+null,
+"(2) The claimant must include in the claim form an address at which the defendant may be served. That address must include a full postcode, unless the court orders otherwise."
+],
+[
+"p",
+null,
+"(3) Paragraph (2) does not apply where an order made by the court under rule 6.15 (service by an alternative method or at an alternative place) specifies the place or method of service of the claim form."
+],
+[
+"h",
+null,
+"Service on a solicitor or within the United Kingdom"
+],
+[
+"p",
+null,
+"6.7"
+],
+[
+"p",
+null,
+"(1) Solicitor within the jurisdiction: Subject to rule 6.5(1), where –"
+],
+[
+"p",
+null,
+"(a) the defendant has given in writing the business address within the jurisdiction of a solicitor as an address at which the defendant may be served with the claim form; or"
+],
+[
+"p",
+null,
+"(b) a solicitor acting for the defendant has notified the claimant in writing that the solicitor is instructed by the defendant to accept service of the claim form on behalf of the defendant at a business address within the jurisdiction,"
+],
+[
+"p",
+null,
+"the claim form must be served at the business address of that solicitor."
+],
+[
+"p",
+null,
+"(‘Solicitor’ has the extended meaning set out in rule 6.2(d).)"
+],
+[
+"p",
+null,
+"(2) Solicitor in Scotland or Northern Ireland: Subject to rule 6.5(1) and the provisions of Section IV of this Part, and except where any other rule or practice direction makes different provision, where—"
+],
+[
+"p",
+null,
+"(a) the defendant has given in writing the business address in Scotland or Northern Ireland of a solicitor as an address at which the defendant may be served with the claim form;"
+],
+[
+"p",
+null,
+"(aa) a solicitor acting for the defendant has notified the claimant in writing that the solicitor is instructed by the defendant to accept service of the claim form on behalf of the defendant at a business address within Scotland or Northern Ireland;"
+],
+[
+"p",
+null,
+"(b) [Omitted]"
+],
+[
+"p",
+null,
+"(c) [Omitted]"
+],
+[
+"p",
+null,
+"the claim form must be served at the business address of that solicitor."
+],
+[
+"h",
+null,
+"Service of the claim form where before service the defendant gives an address at which the defendant may be served"
+],
+[
+"p",
+null,
+"6.8 Subject to rules 6.5(1) and 6.7 except where any other rule or practice direction makes different provision –"
+],
+[
+"p",
+null,
+"(a) the defendant may be served with the claim form at an address at which the defendant resides or carries on business within the UK and which the defendant has given for the purpose of being served with the proceedings; or"
+],
+[
+"p",
+null,
+"(b) in any claim by a tenant or contract-holder against a landlord, the claim form may be served at an address given by the landlord under section 48 of the Landlord and Tenant Act 1987 or section 39 of the Renting Homes (Wales) Act 2016."
+],
+[
+"p",
+null,
+"(For Production Centre Claims see paragraph 2.3(7A) of Practice Direction 7B; for Money Claims Online see paragraph 4(6) of Practice Direction 7C; and for Possession Claims Online see paragraph 5.1(4) of Practice Direction 55B.)"
+],
+[
+"p",
+null,
+"(For service out of the jurisdiction see rules 6.40 to 6.47.)"
+],
+[
+"h",
+null,
+"Service of the claim form where the defendant does not give an address at which the defendant may be served"
+],
+[
+"p",
+null,
+"6.9"
+],
+[
+"p",
+null,
+"(1) This rule applies where –"
+],
+[
+"p",
+null,
+"(a) rule 6.5(1) (personal service);"
+],
+[
+"p",
+null,
+"(b) rule 6.7 (service of claim form on solicitor); and"
+],
+[
+"p",
+null,
+"(c) rule 6.8 (defendant gives address at which the defendant may be served), do not apply and the claimant does not wish to effect personal service under rule 6.5(2)."
+],
+[
+"p",
+null,
+"(2) Subject to paragraphs (3) to (6), the claim form must be served on the defendant at the place shown in the following table."
+],
+[
+"p",
+null,
+"(For service out of the jurisdiction see rules 6.40 to 6.47.)"
+],
+[
+"p",
+null,
+"Nature of defendant to be served"
+],
+[
+"p",
+null,
+"Place of service"
+],
+[
+"p",
+null,
+"1. Individual"
+],
+[
+"p",
+null,
+"Usual or last known residence."
+],
+[
+"p",
+null,
+"2. Individual being sued in the name of a business"
+],
+[
+"p",
+null,
+"Usual or last known residence of the individual; or principal or last known place of business."
+],
+[
+"p",
+null,
+"3. Individual being sued in the business name of a partnership"
+],
+[
+"p",
+null,
+"Usual or last known residence of the individual; or principal or last known place of business of the partnership."
+],
+[
+"p",
+null,
+"4. Limited liability partnership"
+],
+[
+"p",
+null,
+"Principal office of the partnership; or any place of business of the partnership within the jurisdiction which has a real connection with the claim."
+],
+[
+"p",
+null,
+"5. Corporation (other than a company) incorporated in England and Wales"
+],
+[
+"p",
+null,
+"Principal office of the corporation; or any place within the jurisdiction where the corporation carries on its activities and which has a real connection with the claim."
+],
+[
+"p",
+null,
+"6. Company registered in England and Wales"
+],
+[
+"p",
+null,
+"Principal office of the company; or any place of business of the company within the jurisdiction which has a real connection with the claim."
+],
+[
+"p",
+null,
+"7. Any other company or corporation"
+],
+[
+"p",
+null,
+"Any place within the jurisdiction where the corporation carries on its activities; or any place of business of the company within the jurisdiction."
+],
+[
+"p",
+null,
+"(3) Where a claimant has reason to believe that the address of the defendant referred to in entries 1, 2 or 3 in the table in paragraph (2) is an address at which the defendant no longer resides or carries on business, the claimant must take reasonable steps to ascertain the address of the defendant’s current residence or place of business (‘current address’)."
+],
+[
+"p",
+null,
+"(4) Where, having taken the reasonable steps required by paragraph (3), the claimant –"
+],
+[
+"p",
+null,
+"(a) ascertains the defendant’s current address, the claim form must be served at that address; or"
+],
+[
+"p",
+null,
+"(b) is unable to ascertain the defendant’s current address, the claimant must consider whether there is –"
+],
+[
+"p",
+null,
+"(i) an alternative place where; or"
+],
+[
+"p",
+null,
+"(ii) an alternative method by which,"
+],
+[
+"p",
+null,
+"service may be effected."
+],
+[
+"p",
+null,
+"(5) If, under paragraph (4)(b), there is such a place where or a method by which service may be effected, the claimant must make an application under rule 6.15."
+],
+[
+"p",
+null,
+"(6) Where paragraph (3) applies, the claimant may serve on the defendant’s usual or last known address in accordance with the table in paragraph (2) where the claimant –"
+],
+[
+"p",
+null,
+"(a) cannot ascertain the defendant’s current residence or place of business; and"
+],
+[
+"p",
+null,
+"(b) cannot ascertain an alternative place or an alternative method under paragraph (4)(b)."
+],
+[
+"h",
+null,
+"Service of the claim form in proceedings against the Crown"
+],
+[
+"p",
+null,
+"6.10 In proceedings against the Crown –"
+],
+[
+"p",
+null,
+"(a) service on the Attorney General must be effected on the Treasury Solicitor; and"
+],
+[
+"p",
+null,
+"(b) service on a government department must be effected on the solicitor acting for that department."
+],
+[
+"p",
+null,
+"(Practice Direction 66 gives the list published under section 17 of the Crown Proceedings Act 1947 6 of the solicitors acting in civil proceedings (as defined in that Act) for the different government departments on whom service is to be effected, and of their addresses.)"
+],
+[
+"h",
+null,
+"Service of the claim form by contractually agreed method"
+],
+[
+"p",
+null,
+"6.11"
+],
+[
+"p",
+null,
+"(1) Where –"
+],
+[
+"p",
+null,
+"(a) a contract contains a term providing that, in the event of a claim being started in relation to the contract, the claim form may be served by a method or at a place specified in the contract; and"
+],
+[
+"p",
+null,
+"(b) a claim solely in respect of that contract is started, the claim form may, subject to paragraph (2), be served on the defendant by the method or at the place specified in the contract."
+],
+[
+"p",
+null,
+"(2) Where in accordance with the contract the claim form is to be served out of the jurisdiction, it may be served –"
+],
+[
+"p",
+null,
+"(a) if permission to serve it out of the jurisdiction has been granted under rule 6.36; or"
+],
+[
+"p",
+null,
+"(b) without permission under rule 6.32 or 6.33."
+],
+[
+"h",
+null,
+"Service of the claim form relating to a contract on an agent of a principal who is out of the jurisdiction"
+],
+[
+"p",
+null,
+"6.12"
+],
+[
+"p",
+null,
+"(1) The court may, on application, permit a claim form relating to a contract to be served on the defendant’s agent where –"
+],
+[
+"p",
+null,
+"(a) the defendant is out of the jurisdiction;"
+],
+[
+"p",
+null,
+"(b) the contract to which the claim relates was entered into within the jurisdiction with or through the defendant’s agent; and"
+],
+[
+"p",
+null,
+"(c) at the time of the application either the agent’s authority has not been terminated or the agent is still in business relations with the defendant."
+],
+[
+"p",
+null,
+"(2) An application under this rule –"
+],
+[
+"p",
+null,
+"(a) must be supported by evidence setting out –"
+],
+[
+"p",
+null,
+"(i) details of the contract and that it was entered into within the jurisdiction or through an agent who is within the jurisdiction;"
+],
+[
+"p",
+null,
+"(ii) that the principal for whom the agent is acting was, at the time the contract was entered into and is at the time of the application, out of the jurisdiction; and"
+],
+[
+"p",
+null,
+"(iii) why service out of the jurisdiction cannot be effected; and"
+],
+[
+"p",
+null,
+"(b) may be made without notice."
+],
+[
+"p",
+null,
+"(3) An order under this rule must state the period within which the defendant must respond to the particulars of claim."
+],
+[
+"p",
+null,
+"(4) Where the court makes an order under this rule –"
+],
+[
+"p",
+null,
+"(a) a copy of the application notice and the order must be served with the claim form on the agent; and"
+],
+[
+"p",
+null,
+"(b) unless the court orders otherwise, the claimant must send to the defendant a copy of the application notice, the order and the claim form."
+],
+[
+"p",
+null,
+"(5) This rule does not exclude the court’s power under rule 6.15 (service by an alternative method or at an alternative place)."
+],
+[
+"h",
+null,
+"Service of the claim form on children and protected parties"
+],
+[
+"p",
+null,
+"6.13"
+],
+[
+"p",
+null,
+"(1) Where the defendant is a child who is not also a protected party, the claim form must be served on –"
+],
+[
+"p",
+null,
+"(a) one of the child’s parents or guardians; or"
+],
+[
+"p",
+null,
+"(b) if there is no parent or guardian, an adult with whom the child resides or in whose care the child is."
+],
+[
+"p",
+null,
+"(2) Where the defendant is a protected party, the claim form must be served on –"
+],
+[
+"p",
+null,
+"(a) one of the following persons with authority in relation to the protected party as –"
+],
+[
+"p",
+null,
+"(i) the attorney under a registered enduring power of attorney;"
+],
+[
+"p",
+null,
+"(ii) the donee of a lasting power of attorney; or"
+],
+[
+"p",
+null,
+"(iii) the deputy appointed by the Court of Protection; or"
+],
+[
+"p",
+null,
+"(b) if there is no such person, an adult with whom the protected party resides or in whose care the protected party is."
+],
+[
+"p",
+null,
+"(3) Any reference in this Section to a defendant or a party to be served includes the person to be served with the claim form on behalf of a child or protected party under paragraph (1) or (2)."
+],
+[
+"p",
+null,
+"(4) The court may make an order permitting a claim form to be served on a child or protected party, or on a person other than the person specified in paragraph (1) or (2)."
+],
+[
+"p",
+null,
+"(5) An application for an order under paragraph (4) may be made without notice."
+],
+[
+"p",
+null,
+"(6) The court may order that, although a claim form has been sent or given to someone other than the person specified in paragraph (1) or (2), it is to be treated as if it had been properly served."
+],
+[
+"p",
+null,
+"(7) This rule does not apply where the court has made an order under rule 21.2(3) allowing a child to conduct proceedings without a litigation friend."
+],
+[
+"p",
+null,
+"(Part 21 contains rules about the appointment of a litigation friend and ‘child’ and ‘protected party’ have the same meaning as in rule 21.1.)"
+],
+[
+"h",
+null,
+"Deemed service"
+],
+[
+"p",
+null,
+"6.14 A claim form served within the United Kingdom in accordance with this Part is deemed to be served on the second business day after completion of the relevant step under rule 7.5(1)."
+],
+[
+"h",
+null,
+"Service of the claim form by an alternative method or at an alternative place"
+],
+[
+"p",
+null,
+"6.15"
+],
+[
+"p",
+null,
+"(1) Where it appears to the court that there is a good reason to authorise service by a method or at a place not otherwise permitted by this Part, the court may make an order permitting service by an alternative method or at an alternative place."
+],
+[
+"p",
+null,
+"(2) On an application under this rule, the court may order that steps already taken to bring the claim form to the attention of the defendant by an alternative method or at an alternative place is good service."
+],
+[
+"p",
+null,
+"(3) An application for an order under this rule –"
+],
+[
+"p",
+null,
+"(a) must be supported by evidence; and"
+],
+[
+"p",
+null,
+"(b) may be made without notice."
+],
+[
+"p",
+null,
+"(4) An order under this rule must specify –"
+],
+[
+"p",
+null,
+"(a) the method or place of service;"
+],
+[
+"p",
+null,
+"(b) the date on which the claim form is deemed served; and"
+],
+[
+"p",
+null,
+"(c) the period for –"
+],
+[
+"p",
+null,
+"(i) filing an acknowledgment of service;"
+],
+[
+"p",
+null,
+"(ii) filing an admission; or"
+],
+[
+"p",
+null,
+"(iii) filing a defence."
+],
+[
+"h",
+null,
+"Power of court to dispense with service of the claim form"
+],
+[
+"p",
+null,
+"6.16"
+],
+[
+"p",
+null,
+"(1) The court may dispense with service of a claim form in exceptional circumstances."
+],
+[
+"p",
+null,
+"(2) An application for an order to dispense with service may be made at any time and –"
+],
+[
+"p",
+null,
+"(a) must be supported by evidence; and"
+],
+[
+"p",
+null,
+"(b) may be made without notice."
+],
+[
+"h",
+null,
+"Notice and certificate of service relating to the claim form"
+],
+[
+"p",
+null,
+"6.17"
+],
+[
+"p",
+null,
+"(1) Where the court serves a claim form, the court will send to the claimant a notice which will include the date on which the claim form is deemed served under rule 6.14."
+],
+[
+"p",
+null,
+"(2) Where the claimant serves the claim form, the claimant –"
+],
+[
+"p",
+null,
+"(a) must file a certificate of service within 21 days of service of the particulars of claim, unless all the defendants to the proceedings have filed acknowledgments of service within that time; and"
+],
+[
+"p",
+null,
+"(b) may not obtain judgment in default under Part 12 unless a certificate of service has been filed."
+],
+[
+"p",
+null,
+"(3) The certificate of service must state –"
+],
+[
+"p",
+null,
+"(a) where rule 6.7, 6.8, 6.9 or 6.10 applies, the category of address at which the claimant believes the claim form has been served; and"
+],
+[
+"p",
+null,
+"(b) the details set out in the following table."
+],
+[
+"p",
+null,
+"Method of service"
+],
+[
+"p",
+null,
+"Details to be certified"
+],
+[
+"p",
+null,
+"1. Personal service"
+],
+[
+"p",
+null,
+"Date of personal service."
+],
+[
+"p",
+null,
+"2. First class post, document exchange or other service which provides for delivery on the next business day"
+],
+[
+"p",
+null,
+"Date of posting, or leaving with, delivering to or collection by the relevant service provider."
+],
+[
+"p",
+null,
+"3. Delivery of document to or leaving it at a permitted place"
+],
+[
+"p",
+null,
+"Date when the document was delivered to or left at the permitted place."
+],
+[
+"p",
+null,
+"4. Fax"
+],
+[
+"p",
+null,
+"Date of completion of the transmission."
+],
+[
+"p",
+null,
+"5. Other electronic method"
+],
+[
+"p",
+null,
+"Date of sending the e-mail or other electronic transmission."
+],
+[
+"p",
+null,
+"6. Alternative method or place"
+],
+[
+"p",
+null,
+"As required by the court."
+],
+[
+"h",
+null,
+"Notification of outcome of postal service by the court"
+],
+[
+"p",
+null,
+"6.18"
+],
+[
+"p",
+null,
+"(1) Where –"
+],
+[
+"p",
+null,
+"(a) the court serves the claim form by post; and"
+],
+[
+"p",
+null,
+"(b) the claim form is returned to the court,"
+],
+[
+"p",
+null,
+"the court will send notification to the claimant that the claim form has been returned."
+],
+[
+"p",
+null,
+"(2) The claim form will be deemed to be served unless the address for the defendant on the claim form is not the relevant address for the purpose of rules 6.7 to 6.10."
+],
+[
+"h",
+null,
+"Notice of non-service by bailiff"
+],
+[
+"p",
+null,
+"6.19 Where –"
+],
+[
+"p",
+null,
+"(a) the court bailiff is to serve a claim form; and"
+],
+[
+"p",
+null,
+"(b) the bailiff is unable to serve it on the defendant,"
+],
+[
+"p",
+null,
+"the court will send notification to the claimant."
+],
+[
+"h",
+null,
+"III SERVICE OF DOCUMENTS OTHER THAN THE CLAIM FORM IN THE UNITED KINGDOM"
+],
+[
+"h",
+null,
+"Methods of service"
+],
+[
+"p",
+null,
+"6.20"
+],
+[
+"p",
+null,
+"(1) A document may be served by any of the following methods –"
+],
+[
+"p",
+null,
+"(a) personal service, in accordance with rule 6.22;"
+],
+[
+"p",
+null,
+"(b) first class post, document exchange or other service which provides for delivery on the next business day, in accordance with Practice Direction 6A;"
+],
+[
+"p",
+null,
+"(c) leaving it at a place specified in rule 6.23;"
+],
+[
+"p",
+null,
+"(d) fax or other means of electronic communication in accordance with Practice Direction 6A; or"
+],
+[
+"p",
+null,
+"(e) any method authorised by the court under rule 6.27."
+],
+[
+"p",
+null,
+"(2) A company may be served –"
+],
+[
+"p",
+null,
+"(a) by any method permitted under this Part; or"
+],
+[
+"p",
+null,
+"(b) by any of the methods of service permitted under the Companies Act 2006."
+],
+[
+"p",
+null,
+"(3) A limited liability partnership may be served –"
+],
+[
+"p",
+null,
+"(a) by any method permitted under this Part; or"
+],
+[
+"p",
+null,
+"(b) by any of the methods of service permitted under the Companies Act 2006 as applied with modification by regulations made under the Limited Liability Partnerships Act 2000."
+],
+[
+"h",
+null,
+"Who is to serve"
+],
+[
+"p",
+null,
+"6.21"
+],
+[
+"p",
+null,
+"(1) A party to proceedings will serve a document which that party has prepared except where –"
+],
+[
+"p",
+null,
+"(a) a rule or practice direction provides that the court will serve the document; or"
+],
+[
+"p",
+null,
+"(b) the court orders otherwise."
+],
+[
+"p",
+null,
+"(2) The court will serve a document which it has prepared except where –"
+],
+[
+"p",
+null,
+"(a) a rule or practice direction provides that a party must serve the document;"
+],
+[
+"p",
+null,
+"(b) the party on whose behalf the document is to be served notifies the court that the party wishes to serve it; or"
+],
+[
+"p",
+null,
+"(c) the court orders otherwise."
+],
+[
+"p",
+null,
+"(3) Where the court is to serve a document, it is for the court to decide which method of service is to be used."
+],
+[
+"p",
+null,
+"(4) Where the court is to serve a document prepared by a party, that party must provide a copy for the court and for each party to be served."
+],
+[
+"h",
+null,
+"Personal service"
+],
+[
+"p",
+null,
+"6.22"
+],
+[
+"p",
+null,
+"(1) Where required by another Part, any other enactment, a practice direction or a court order, a document must be served personally."
+],
+[
+"p",
+null,
+"(2) In other cases, a document may be served personally except –"
+],
+[
+"p",
+null,
+"(a) where the party to be served has given an address for service under rule 6.23; or"
+],
+[
+"p",
+null,
+"(b) in any proceedings by or against the Crown."
+],
+[
+"p",
+null,
+"(3) A document may be served personally as if the document were a claim form in accordance with rule 6.5(3)."
+],
+[
+"p",
+null,
+"(For service out of the jurisdiction see rules 6.40 to 6.47.)"
+],
+[
+"h",
+null,
+"Address for service to be given after proceedings are started"
+],
+[
+"p",
+null,
+"6.23"
+],
+[
+"p",
+null,
+"(1) Unless the court orders otherwise, a party to proceedings must give an address at which that party may be served with documents relating to those proceedings. The address must include a full postcode."
+],
+[
+"p",
+null,
+"(2) Except where any other rule, practice direction or order makes different provision, a party’s address for service must be –"
+],
+[
+"p",
+null,
+"(a) the business address within the United Kingdom of a solicitor acting for the party to be served; or"
+],
+[
+"p",
+null,
+"(b) Omitted"
+],
+[
+"p",
+null,
+"(c) where there is no solicitor acting for the party –"
+],
+[
+"p",
+null,
+"(i) an address within the United Kingdom at which the party resides or carries on business;"
+],
+[
+"p",
+null,
+"(For Production Centre Claims see paragraph 2.3(7) and (7A) of Practice Direction 7B; for Money Claims Online see paragraph 4(3A) and (6) of Practice Direction 7C; and for Possession Claims Online see paragraph 5.1(3A) and (4) of Practice Direction 55B.)"
+],
+[
+"p",
+null,
+"(3) Where none of sub-paragraphs (2)(a) or (c) applies unless the court orders otherwise, the party must give an address for service within the United Kingdom."
+],
+[
+"p",
+null,
+"(Part 42 contains provisions about change of solicitor. Rule 42.1 provides that where a party gives the business address of a solicitor as that party’s address for service, that solicitor will be considered to be acting for the party until the provisions of Part 42 are complied with.)"
+],
+[
+"p",
+null,
+"(4) Subject to the provisions of Section IV of this Part (where applicable), any document to be served in proceedings must be sent or transmitted to, or left at, the party’s address for service under paragraph (2) or (3) unless it is to be served personally or the court orders otherwise."
+],
+[
+"p",
+null,
+"(5) Where, in accordance with Practice Direction 6A, a party indicates or is deemed to have indicated that they will accept service by fax, the fax number given by that party must be at the address for service."
+],
+[
+"p",
+null,
+"(6) Where a party indicates in accordance with Practice Direction 6A that they will accept service by electronic means other than fax, the e-mail address or electronic identification given by that party will be deemed to be at the address for service."
+],
+[
+"p",
+null,
+"(7) In proceedings by or against the Crown, service of any document in the proceedings on the Crown must be effected in the same manner prescribed in rule 6.10 as if the document were a claim form."
+],
+[
+"p",
+null,
+"(8) This rule does not apply where an order made by the court under rule 6.27 (service by an alternative method or at an alternative place) specifies where a document may be served."
+],
+[
+"p",
+null,
+"(For service out of the jurisdiction see rules 6.40 to 6.47.)"
+],
+[
+"h",
+null,
+"Change of address for service"
+],
+[
+"p",
+null,
+"6.24 Where the address for service of a party changes, that party must give notice in writing of the change as soon as it has taken place to the court and every other party."
+],
+[
+"h",
+null,
+"Service on children and protected parties"
+],
+[
+"p",
+null,
+"6.25"
+],
+[
+"p",
+null,
+"(1) An application for an order appointing a litigation friend where a child or protected party has no litigation friend must be served in accordance with rule 21.8(1) and (2)."
+],
+[
+"p",
+null,
+"(2) Any other document which would otherwise be served on a child or a protected party must be served on the litigation friend conducting the proceedings on behalf of the child or protected party."
+],
+[
+"p",
+null,
+"(3) The court may make an order permitting a document to be served on the child or protected party or on some person other than the person specified in rule 21.8 or paragraph (2)."
+],
+[
+"p",
+null,
+"(4) An application for an order under paragraph (3) may be made without notice."
+],
+[
+"p",
+null,
+"(5) The court may order that, although a document has been sent or given to someone other than the person specified in rule 21.8 or paragraph (2), the document is to be treated as if it had been properly served."
+],
+[
+"p",
+null,
+"(6) This rule does not apply where the court has made an order under rule 21.2(3) allowing a child to conduct proceedings without a litigation friend."
+],
+[
+"h",
+null,
+"Deemed Service"
+],
+[
+"p",
+null,
+"6.26 A document, other than a claim form, served within the United Kingdom in accordance with these Rules or any relevant practice direction is deemed to be served on the day shown in the following table –"
+],
+[
+"p",
+null,
+"Method of service"
+],
+[
+"p",
+null,
+"Deemed date of service"
+],
+[
+"p",
+null,
+"1. First class post (or other service which provides for delivery on the next business day)"
+],
+[
+"p",
+null,
+"The second day after it was posted, left with, delivered to or collected by the relevant service provider provided that day is a business day; or if not, the next business day after that day."
+],
+[
+"p",
+null,
+"2. Document exchange"
+],
+[
+"p",
+null,
+"The second day after it was left with, delivered to or collected by the relevant service provider provided that day is a business day; or if not, the next business day after that day."
+],
+[
+"p",
+null,
+"3. Delivering the document to or leaving it at a permitted address"
+],
+[
+"p",
+null,
+"If it is delivered to or left at the permitted address on a business day before 4.30p.m., on that day; or in any other case, on the next business day after that day."
+],
+[
+"p",
+null,
+"4. Fax"
+],
+[
+"p",
+null,
+"If the transmission of the fax is completed on a business day before 4.30p.m., on that day; or in any other case, on the next business day after the day on which it was transmitted."
+],
+[
+"p",
+null,
+"5. Other electronic method"
+],
+[
+"p",
+null,
+"If the e-mail or other electronic transmission is sent on a business day before 4.30p.m., on that day; or in any other case, on the next business day after the day on which it was sent."
+],
+[
+"p",
+null,
+"6. Personal service"
+],
+[
+"p",
+null,
+"If the document is served personally before 4.30p.m. on a business day, on that day; or in any other case, on the next business day after that day."
+],
+[
+"p",
+null,
+"(Paragraphs 10.1 to 10.7 of Practice Direction 6A contain examples of how the date of deemed service is calculated.)"
+],
+[
+"h",
+null,
+"Service by an alternative method or at an alternative place"
+],
+[
+"p",
+null,
+"6.27 Rule 6.15 applies to any document in the proceedings as it applies to a claim form and reference to the defendant in that rule is modified accordingly."
+],
+[
+"h",
+null,
+"Power to dispense with service"
+],
+[
+"p",
+null,
+"6.28"
+],
+[
+"p",
+null,
+"(1) The court may dispense with service of any document which is to be served in the proceedings."
+],
+[
+"p",
+null,
+"(2) An application for an order to dispense with service must be supported by evidence and may be made without notice."
+],
+[
+"h",
+null,
+"Certificate of service"
+],
+[
+"p",
+null,
+"6.29 Where a rule, practice direction or court order requires a certificate of service, the certificate must state the details required by the following table –"
+],
+[
+"p",
+null,
+"Method of Service"
+],
+[
+"p",
+null,
+"Details to be certified"
+],
+[
+"p",
+null,
+"1. Personal service"
+],
+[
+"p",
+null,
+"Date and time of personal service."
+],
+[
+"p",
+null,
+"2. First class post, document exchange or other service which provides for delivery on the next business day"
+],
+[
+"p",
+null,
+"Date of posting, or leaving with, delivering to or collection by the relevant service provider."
+],
+[
+"p",
+null,
+"3. Delivery of document to or leaving it at a permitted place"
+],
+[
+"p",
+null,
+"Date and time of when the document was delivered to or left at the permitted place."
+],
+[
+"p",
+null,
+"4. Fax"
+],
+[
+"p",
+null,
+"Date and time of completion of the transmission."
+],
+[
+"p",
+null,
+"5. Other electronic method"
+],
+[
+"p",
+null,
+"Date and time of sending the e-mail or other electronic transmission."
+],
+[
+"p",
+null,
+"6. Alternative method or place permitted by the court"
+],
+[
+"p",
+null,
+"As required by the court."
+],
+[
+"h",
+null,
+"IV SERVICE OF THE CLAIM FORM AND OTHER DOCUMENTS OUT OF THE JURISDICTION"
+],
+[
+"h",
+null,
+"Scope of this Section"
+],
+[
+"p",
+null,
+"6.30 This Section contains rules about –"
+],
+[
+"p",
+null,
+"(a) service of the claim form and other documents out of the jurisdiction;"
+],
+[
+"p",
+null,
+"(b) when the permission of the court is required and how to obtain that permission; and"
+],
+[
+"p",
+null,
+"(c) the procedure for service."
+],
+[
+"p",
+null,
+"(‘Jurisdiction’ is defined in rule 2.3(1).)"
+],
+[
+"h",
+null,
+"Interpretation"
+],
+[
+"p",
+null,
+"6.31"
+],
+[
+"p",
+null,
+"(1) For the purposes of this Section –"
+],
+[
+"p",
+null,
+"(a) ‘the Hague Convention’ means the Convention on the service abroad of judicial and extrajudicial documents in civil or commercial matters signed at the Hague on 15 November 1965 7 ;"
+],
+[
+"p",
+null,
+"(b) ‘the 1982 Act’ means the Civil Jurisdiction and Judgments Act 1982 8 ;"
+],
+[
+"p",
+null,
+"(c) ‘Civil Procedure Convention’ means any and any other Convention (including the Hague Convention) entered into by the United Kingdom regarding service out of the jurisdiction;"
+],
+[
+"p",
+null,
+"(d) Omitted"
+],
+[
+"p",
+null,
+"(e) Omitted"
+],
+[
+"p",
+null,
+"(f) ‘Commonwealth State’ means a state listed in Schedule 3 to the British Nationality Act 1981 14 ;"
+],
+[
+"p",
+null,
+"(g) Omitted"
+],
+[
+"p",
+null,
+"(h) Omitted"
+],
+[
+"p",
+null,
+"(j) Omitted"
+],
+[
+"p",
+null,
+"(k) ‘the 2005 Hague Convention’ means the Convention on Choice of Court Agreements concluded on 30th June 2005 at the Hague."
+],
+[
+"h",
+null,
+"Service of the claim form where the permission of the court is not required – Scotland and Northern Ireland"
+],
+[
+"p",
+null,
+"6.32"
+],
+[
+"p",
+null,
+"(1) The claimant may serve the claim form on a defendant in Scotland or Northern Ireland where each claim made against the defendant to be served and included in the claim form is a claim which the court has power to determine under the 1982 Act and –"
+],
+[
+"p",
+null,
+"(a) no proceedings between the parties concerning the same claim are pending in the courts of any other part of the United Kingdom; and"
+],
+[
+"p",
+null,
+"(b)"
+],
+[
+"p",
+null,
+"(i) the defendant is domiciled in the United Kingdom;"
+],
+[
+"p",
+null,
+"(ii) the proceedings are within paragraph 11 of Schedule 4 to the 1982 Act; or"
+],
+[
+"p",
+null,
+"(iii) the defendant is a party to an agreement conferring jurisdiction, within paragraph 12 of Schedule 4 to the 1982 Act."
+],
+[
+"p",
+null,
+"(2) The claimant may serve the claim form on a defendant in Scotland or Northern Ireland where each claim made against the defendant to be served and included in the claim form is a claim which the court has power to determine under any enactment other than the 1982 Act notwithstanding that –"
+],
+[
+"p",
+null,
+"(a) the person against whom the claim is made is not within the jurisdiction; or"
+],
+[
+"p",
+null,
+"(b) the facts giving rise to the claim did not occur within the jurisdiction."
+],
+[
+"h",
+null,
+"Service of the claim form where the permission of the court is not required – out of the United Kingdom"
+],
+[
+"p",
+null,
+"6.33"
+],
+[
+"p",
+null,
+"(1) Omitted"
+],
+[
+"p",
+null,
+"(2) The claimant may serve the claim form on a defendant out of the United Kingdom where each claim made against the defendant to be served and included in the claim form is a claim which the court has power to determine under sections 15A to 15E of the 1982 Act and –"
+],
+[
+"p",
+null,
+"(a) No proceedings between the parties concerning the same claim are pending in the courts of any other part of the United Kingdom; and"
+],
+[
+"p",
+null,
+"(b)"
+],
+[
+"p",
+null,
+"(i) Omitted (ii) the defendant is not a consumer, but is a party to a consumer contract within section 15B(1) of the 1982 Act; or (iii) the defendant is an employer and a party to a contract of employment within section 15C(1) of the 1982 Act;"
+],
+[
+"p",
+null,
+"(2A) Omitted"
+],
+[
+"p",
+null,
+"2B) The claimant may serve the claim form on a defendant outside the United Kingdom where, for each claim made against the defendant to be served and included in the claim form—"
+],
+[
+"p",
+null,
+"(a) the court has power to determine that claim under the 2005 Hague Convention and the defendant is a party to an exclusive choice of court agreement conferring jurisdiction on that court within the meaning of Article 3 of the 2005 Hague Convention;"
+],
+[
+"p",
+null,
+"(b) a contract contains a term to the effect that the court shall have jurisdiction to determine that claim; or"
+],
+[
+"p",
+null,
+"(c) the claim is in respect of a contract falling within sub-paragraph (b)."
+],
+[
+"p",
+null,
+"(3) The claimant may serve the claim form on a defendant out of the United Kingdom where each claim made against the defendant to be served and included in the claim form is a claim which the court has power to determine other than under the 2005 Hague Convention, notwithstanding that –"
+],
+[
+"p",
+null,
+"(a) the person against whom the claim is made is not within the jurisdiction; or"
+],
+[
+"p",
+null,
+"(b) the facts giving rise to the claim did not occur within the jurisdiction."
+],
+[
+"h",
+null,
+"Notice of statement of grounds where the permission of the court is not required for service"
+],
+[
+"p",
+null,
+"6.34"
+],
+[
+"p",
+null,
+"(1) Where the claimant intends to serve a claim form on a defendant under rule 6.32 or 6.33, the claimant must –"
+],
+[
+"p",
+null,
+"(a) file with the claim form a notice containing a statement of the grounds on which the claimant is entitled to serve the claim form out of the jurisdiction; and"
+],
+[
+"p",
+null,
+"(b) serve a copy of that notice with the claim form."
+],
+[
+"p",
+null,
+"(2) Where the claimant fails to file with the claim form a copy of the notice referred to in paragraph (1)(a), the claim form may only be served –"
+],
+[
+"p",
+null,
+"(a) once the claimant files the notice; or"
+],
+[
+"p",
+null,
+"(b) if the court gives permission."
+],
+[
+"h",
+null,
+"Period for responding to the claim form where permission was not required for service"
+],
+[
+"p",
+null,
+"6.35"
+],
+[
+"p",
+null,
+"(1) This rule sets out the period for –"
+],
+[
+"p",
+null,
+"(a) filing an acknowledgment of service;"
+],
+[
+"p",
+null,
+"(b) filing an admission; or"
+],
+[
+"p",
+null,
+"(c) filing a defence,"
+],
+[
+"p",
+null,
+"where a claim form has been served out of the jurisdiction under rule 6.32 or 6.33."
+],
+[
+"p",
+null,
+"(Part 10 contains rules about acknowledgments of service, Part 14 contains rules about admissions and Part 15 contains rules about defences.)"
+],
+[
+"p",
+null,
+"Service of the claim form on a defendant in Scotland or Northern Ireland"
+],
+[
+"p",
+null,
+"(2) Where the claimant serves on a defendant in Scotland or Northern Ireland under rule 6.32, the period –"
+],
+[
+"p",
+null,
+"(a) for filing an acknowledgment of service or admission is 21 days after service of the particulars of claim; or"
+],
+[
+"p",
+null,
+"(b) for filing a defence is –"
+],
+[
+"p",
+null,
+"(i) 21 days after service of the particulars of claim; or"
+],
+[
+"p",
+null,
+"(ii) where the defendant files an acknowledgment of service, 35 days after service of the particulars of claim."
+],
+[
+"p",
+null,
+"(Part 7 provides that particulars of claim must be contained in or served with the claim form or served separately on the defendant within 14 days after service of the claim form.)"
+],
+[
+"p",
+null,
+"Service on a defendant elsewhere"
+],
+[
+"p",
+null,
+"(5) Where the claimant serves the claim form under rule 6.33, the period for responding to the claim form is set out in Practice Direction 6B."
+],
+[
+"h",
+null,
+"Service of the claim form where the permission of the court is required"
+],
+[
+"p",
+null,
+"6.36 In any proceedings to which rule 6.32 or 6.33 does not apply, the claimant may serve a claim form out of the jurisdiction with the permission of the court if any of the grounds set out in paragraph 3.1 of Practice Direction 6B apply."
+],
+[
+"h",
+null,
+"Application for permission to serve the claim form out of the jurisdiction"
+],
+[
+"p",
+null,
+"6.37"
+],
+[
+"p",
+null,
+"(1) An application for permission under rule 6.36 must set out –"
+],
+[
+"p",
+null,
+"(a) which ground in paragraph 3.1 of Practice Direction 6B is relied on;"
+],
+[
+"p",
+null,
+"(b) that the claimant believes that the claim has a reasonable prospect of success; and"
+],
+[
+"p",
+null,
+"(c) the defendant’s address or, if not known, in what place the defendant is, or is likely, to be found."
+],
+[
+"p",
+null,
+"(2) Where the application is made in respect of a claim referred to in paragraph 3.1(3) of Practice Direction 6B, the application must also state the grounds on which the claimant believes that there is between the claimant and the defendant a real issue which it is reasonable for the court to try."
+],
+[
+"p",
+null,
+"(3) The court will not give permission unless satisfied that England and Wales is the proper place in which to bring the claim."
+],
+[
+"p",
+null,
+"(4) In particular, where –"
+],
+[
+"p",
+null,
+"(a) the application is for permission to serve a claim form in Scotland or Northern Ireland; and"
+],
+[
+"p",
+null,
+"(b) it appears to the court that the claimant may also be entitled to a remedy in Scotland or Northern Ireland, the court, in deciding whether to give permission, will –"
+],
+[
+"p",
+null,
+"(i) compare the cost and convenience of proceeding there or in the jurisdiction; and"
+],
+[
+"p",
+null,
+"(ii) (where relevant) have regard to the powers and jurisdiction of the Sheriff court in Scotland or the county courts or courts of summary jurisdiction in Northern Ireland."
+],
+[
+"p",
+null,
+"(5) Where the court gives permission to serve a claim form out of the jurisdiction –"
+],
+[
+"p",
+null,
+"(a) it will specify the periods within which the defendant may –"
+],
+[
+"p",
+null,
+"(i) file an acknowledgment of service;"
+],
+[
+"p",
+null,
+"(ii) file or serve an admission;"
+],
+[
+"p",
+null,
+"(iii) file a defence; or"
+],
+[
+"p",
+null,
+"(iv) file any other response or document required by a rule in another Part, any other enactment or a practice direction; and"
+],
+[
+"p",
+null,
+"(b) it may give directions about the method of service-"
+],
+[
+"p",
+null,
+"(i) give directions about the method of service; and"
+],
+[
+"p",
+null,
+"(ii) give permission for other documents in the proceedings to be served out of the jurisdiction."
+],
+[
+"p",
+null,
+"(The periods referred to in paragraphs (5)(a)(i), (ii) and (iii) are those specified in the Table in Practice Direction 6B.)"
+],
+[
+"h",
+null,
+"Service of documents other than the claim form – permission"
+],
+[
+"p",
+null,
+"6.38"
+],
+[
+"p",
+null,
+"Any application notice issued or order made in any proceedings, or other document which is required to be served in the proceedings, may be served on a defendant out of the jurisdiction without permission where—"
+],
+[
+"p",
+null,
+"(a)the claim form has been served on the defendant out of the jurisdiction with permission; or"
+],
+[
+"p",
+null,
+"(b)permission is or was not required to serve the claim form (whether within or out of the jurisdiction)."
+],
+[
+"h",
+null,
+"Service of application notice on a non-party to the proceedings"
+],
+[
+"p",
+null,
+"6.39"
+],
+[
+"p",
+null,
+"(1) Where an application notice is to be served out of the jurisdiction on a person who is not a party to the proceedings rules 6.35 and 6.37(5)(a)(i), (ii) and (iii) do not apply."
+],
+[
+"p",
+null,
+"(2) Where an application is served out of the jurisdiction on a person who is not a party to the proceedings, that person may make an application to the court under Part 11 as if that person were a defendant, but rule 11(2) does not apply."
+],
+[
+"p",
+null,
+"(Part 11 contains provisions about disputing the court’s jurisdiction.)"
+],
+[
+"h",
+null,
+"Methods of service – general provisions"
+],
+[
+"p",
+null,
+"6.40"
+],
+[
+"p",
+null,
+"(1) This rule contains general provisions about the method of service of a claim form or other document on a party out of the jurisdiction."
+],
+[
+"p",
+null,
+"Where service is to be effected on a party in Scotland or Northern Ireland"
+],
+[
+"p",
+null,
+"(2) Where a party serves a claim form or other document on a party in Scotland or Northern Ireland, it must be served by a method permitted by Section II (and references to ‘jurisdiction’ in that Section are modified accordingly) or Section III of this Part and rule 6.23(4) applies."
+],
+[
+"p",
+null,
+"Where service is to be effected on a party out of the United Kingdom"
+],
+[
+"p",
+null,
+"(3) Where a party wishes to serve a claim form or other document on a party out of the United Kingdom, it may be served –"
+],
+[
+"p",
+null,
+"(a) by any method provided for by –"
+],
+[
+"p",
+null,
+"(i) Omitted"
+],
+[
+"p",
+null,
+"(ii) rule 6.42 (service through foreign governments, judicial authorities and British Consular authorities); or"
+],
+[
+"p",
+null,
+"(iii) rule 6.44 (service of claim form or other document on a State);"
+],
+[
+"p",
+null,
+"(b) by any method permitted by a Civil Procedure Convention or Treaty; or"
+],
+[
+"p",
+null,
+"(c) by any other method permitted by the law of the country in which it is to be served."
+],
+[
+"p",
+null,
+"(4) Nothing in paragraph (3) or in any court order authorises or requires any person to do anything which is contrary to the law of the country where the claim form or other document is to be served."
+],
+[
+"p",
+null,
+"(The texts of the Civil Procedure Treaties which the United Kingdom has entered into may be found on the Foreign and Commonwealth Office website at http://www.fco.gov.uk/en/publications-and-documents/treaties/lists-treaties/bilateral-civil-procedure.)"
+],
+[
+"p",
+null,
+"6.41"
+],
+[
+"p",
+null,
+"Omitted"
+],
+[
+"h",
+null,
+"Service through foreign governments, judicial authorities and British Consular authorities"
+],
+[
+"p",
+null,
+"6.42"
+],
+[
+"p",
+null,
+"(1) Where a party wishes to serve a claim form or any other document in any country which is a party to a Civil Procedure Convention or Treaty providing for service in that country, it may be served –"
+],
+[
+"p",
+null,
+"(a) through the authority designated under the Hague Convention or any other Civil Procedure Convention or Treaty (where relevant) in respect of that country; or"
+],
+[
+"p",
+null,
+"(b) if the law of that country permits –"
+],
+[
+"p",
+null,
+"(i) through the judicial authorities of that country, or"
+],
+[
+"p",
+null,
+"(ii) through a British Consular authority in that country (subject to any provisions of the applicable convention about the nationality of persons who may be served by such a method)."
+],
+[
+"p",
+null,
+"(2) Where a party wishes to serve a claim form or any other document in any country with respect to which there is no Civil Procedure Convention or Treaty providing for service in that country, the claim form or other document may be served, if the law of that country so permits –"
+],
+[
+"p",
+null,
+"(a) through the government of that country, where that government is willing to serve it; or"
+],
+[
+"p",
+null,
+"(b) through a British Consular authority in that country."
+],
+[
+"p",
+null,
+"(3) Where a party wishes to serve the claim form or other document in –"
+],
+[
+"p",
+null,
+"(a) any Commonwealth State which is not a party to the Hague Convention or is such a party but HM Government has not declared acceptance of its accession to the Convention;"
+],
+[
+"p",
+null,
+"(b) the Isle of Man or the Channel Islands; or"
+],
+[
+"p",
+null,
+"(c) any British overseas territory, the methods of service permitted by paragraphs (1)(b) and (2) are not available and the party or the party’s agent must effect service direct, unless Practice Direction 6B provides otherwise."
+],
+[
+"p",
+null,
+"(A list of British overseas territories is reproduced in paragraph 5.2 of Practice Direction 6B.)"
+],
+[
+"h",
+null,
+"Procedure where service is to be through foreign governments, judicial authorities and British Consular authorities"
+],
+[
+"p",
+null,
+"6.43"
+],
+[
+"p",
+null,
+"(1) This rule applies where a party wishes to serve a claim form or any other document under rule 6.42(1) or 6.42(2)."
+],
+[
+"p",
+null,
+"(2) Where this rule applies, that party must file –"
+],
+[
+"p",
+null,
+"(a) a request for service of the claim form or other document specifying one or more of the methods in rule 6.42(1) or 6.42(2);"
+],
+[
+"p",
+null,
+"(b) a copy of the claim form or other document;"
+],
+[
+"p",
+null,
+"(c) any other documents or copies of documents required by Practice Direction 6B; and"
+],
+[
+"p",
+null,
+"(d) any translation required under rule 6.45."
+],
+[
+"p",
+null,
+"(3) Where a party files the documents specified in paragraph (2), the court officer will –"
+],
+[
+"p",
+null,
+"(a) seal(GL) the copy of the claim form or other document; and"
+],
+[
+"p",
+null,
+"(b) forward the documents to the Senior Master."
+],
+[
+"p",
+null,
+"(4) The Senior Master will send documents forwarded under this rule –"
+],
+[
+"p",
+null,
+"(a) where the claim form or other document is being served through the authority designated under the Hague Convention or any other Civil Procedure Convention or Treaty, to that authority; or"
+],
+[
+"p",
+null,
+"(b) in any other case, to the Foreign and Commonwealth Office with a request that it arranges for the claim form or other document to be served."
+],
+[
+"p",
+null,
+"(5) An official certificate which –"
+],
+[
+"p",
+null,
+"(a) states that the method requested under paragraph (2)(a) has been performed and the date of such performance;"
+],
+[
+"p",
+null,
+"(b) states, where more than one method is requested under paragraph (2)(a), which method was used; and"
+],
+[
+"p",
+null,
+"(c) is made by –"
+],
+[
+"p",
+null,
+"(i) a British Consular authority in the country where the method requested under paragraph (2)(a) was performed;"
+],
+[
+"p",
+null,
+"(ii) the government or judicial authorities in that country; or"
+],
+[
+"p",
+null,
+"(iii) the authority designated in respect of that country under the a Civil Procedure Convention or Treaty, is evidence of the facts stated in the certificate."
+],
+[
+"p",
+null,
+"(6) A document purporting to be an official certificate under paragraph (5) is to be treated as such a certificate, unless it is proved not to be."
+],
+[
+"h",
+null,
+"Service of claim form or other document on a State"
+],
+[
+"p",
+null,
+"6.44"
+],
+[
+"p",
+null,
+"(1) This rule applies where a party wishes to serve the claim form or other document on a State."
+],
+[
+"p",
+null,
+"(2) In this rule, ‘State’ has the meaning given by section 14 of the State Immunity Act 1978 16 ."
+],
+[
+"p",
+null,
+"(3) The party must file in the Central Office of the Royal Courts of Justice –"
+],
+[
+"p",
+null,
+"(a) a request for service to be arranged by the Foreign and Commonwealth Office;"
+],
+[
+"p",
+null,
+"(b) a copy of the claim form or other document; and"
+],
+[
+"p",
+null,
+"(c) any translation required under rule 6.45."
+],
+[
+"p",
+null,
+"(4) The Senior Master will send the documents filed under this rule to the Foreign and Commonwealth Office with a request that it arranges for them to be served."
+],
+[
+"p",
+null,
+"(5) An official certificate by the Foreign and Commonwealth Office stating that a claim form or other document has been duly served on a specified date in accordance with a request made under this rule is evidence of that fact."
+],
+[
+"p",
+null,
+"(6) A document purporting to be such a certificate is to be treated as such a certificate, unless it is proved not to be."
+],
+[
+"p",
+null,
+"(7) Where –"
+],
+[
+"p",
+null,
+"(a) section 12(6) of the State Immunity Act 1978 applies; and"
+],
+[
+"p",
+null,
+"(b) the State has agreed to a method of service other than through the Foreign and Commonwealth Office, the claim form or other document may be served either by the method agreed or in accordance with this rule."
+],
+[
+"p",
+null,
+"(Section 12(6) of the State Immunity Act 1978 provides that section 12(1) enables the service of a claim form or other document in a manner to which the State has agreed.)"
+],
+[
+"h",
+null,
+"Translation of claim form or other document"
+],
+[
+"p",
+null,
+"6.45"
+],
+[
+"p",
+null,
+"(1) Except where paragraph (4) or (5) applies, every copy of the claim form or other document filed under rule 6.43 (service through foreign governments, judicial authorities etc.) or 6.44 (service of claim form or other document on a State) must be accompanied by a translation of the claim form or other document."
+],
+[
+"p",
+null,
+"(2) The translation must be –"
+],
+[
+"p",
+null,
+"(a) in the official language of the country in which it is to be served; or"
+],
+[
+"p",
+null,
+"(b) if there is more than one official language of that country, in any official language which is appropriate to the place in the country where the claim form or other document is to be served."
+],
+[
+"p",
+null,
+"(3) Every translation filed under this rule must be accompanied by a statement by the person making it that it is a correct translation, and the statement must include that person’s name, address and qualifications for making the translation."
+],
+[
+"p",
+null,
+"(4) A party is not required to file a translation of a claim form or other document filed under rule 6.43 (service through foreign governments, judicial authorities etc.) where the claim form or other document is to be served –"
+],
+[
+"p",
+null,
+"(a) in a country of which English is an official language; or"
+],
+[
+"p",
+null,
+"(b) on a British citizen (within the meaning of the British Nationality Act 1981 17 ), unless a Civil Procedure Convention or Treaty requires a translation."
+],
+[
+"p",
+null,
+"(5) A party is not required to file a translation of a claim form or other document filed under rule 6.44 (service of claim form or other document on a State) where English is an official language of the State in which the claim form or other document is to be served."
+],
+[
+"h",
+null,
+"Undertaking to be responsible for expenses"
+],
+[
+"p",
+null,
+"6.46 Every request for service filed under rule 6.43 (service through foreign governments, judicial authorities etc.) or rule 6.44 (service of claim form or other document on a State) must contain an undertaking by the person making the request –"
+],
+[
+"p",
+null,
+"(a) to be responsible for all expenses incurred by the Foreign and Commonwealth Office or foreign judicial authority; and"
+],
+[
+"p",
+null,
+"(b) to pay those expenses to the Foreign and Commonwealth Office or foreign judicial authority on being informed of the amount."
+],
+[
+"h",
+null,
+"Proof of service before obtaining judgment"
+],
+[
+"p",
+null,
+"6.47 Where"
+],
+[
+"p",
+null,
+"(a) a hearing is fixed when the claim form is issued;"
+],
+[
+"p",
+null,
+"(b) the claim form is served on a defendant out of the jurisdiction; and"
+],
+[
+"p",
+null,
+"(c) that defendant does not appear at the hearing,"
+],
+[
+"p",
+null,
+"the claimant may not obtain judgment against the defendant until the claimant files written evidence that the claim form has been duly served in accordance with this Part."
+],
+[
+"h",
+null,
+"V SERVICE OF DOCUMENTS FROM FOREIGN COURTS OR TRIBUNALS"
+],
+[
+"h",
+null,
+"Scope of this Section"
+],
+[
+"p",
+null,
+"6.48 This Section –"
+],
+[
+"p",
+null,
+"(a) applies to the service in England and Wales of any document in connection with civil or commercial proceedings in a foreign court or tribunal"
+],
+[
+"h",
+null,
+"Interpretation"
+],
+[
+"p",
+null,
+"6.49 In this Section –"
+],
+[
+"p",
+null,
+"(a) ‘convention country’ means a country in relation to which there is a Civil Procedure Convention (which has the same meaning as in rule 6.31(c));"
+],
+[
+"p",
+null,
+"(b) ‘foreign court or tribunal’ means a court or tribunal in a country outside of the United Kingdom; and"
+],
+[
+"p",
+null,
+"(c) ‘process server’ means –"
+],
+[
+"p",
+null,
+"(i) a process server appointed by the Lord Chancellor to serve documents to which this Section applies, or"
+],
+[
+"p",
+null,
+"(ii) the process server’s agent."
+],
+[
+"h",
+null,
+"Request for service"
+],
+[
+"p",
+null,
+"6.50 The Senior Master will serve a document to which this Section applies upon receipt of –"
+],
+[
+"p",
+null,
+"(a) a written request for service –"
+],
+[
+"p",
+null,
+"(i) where the foreign court or tribunal is in a convention country, from a consular or other authority of that country; or"
+],
+[
+"p",
+null,
+"(ii) from the Secretary of State for Foreign and Commonwealth Affairs, with a recommendation that service should be effected;"
+],
+[
+"p",
+null,
+"(b) a translation of that request into English;"
+],
+[
+"p",
+null,
+"(c) two copies of the document to be served; and"
+],
+[
+"p",
+null,
+"(d) unless the foreign court or tribunal certifies that the person to be served understands the language of the document, two copies of a translation of it into English."
+],
+[
+"h",
+null,
+"Method of service"
+],
+[
+"p",
+null,
+"6.51 The Senior Master will determine the method of service."
+],
+[
+"h",
+null,
+"After service"
+],
+[
+"p",
+null,
+"6.52"
+],
+[
+"p",
+null,
+"(1) Where service of a document has been effected by a process server, the process server must –"
+],
+[
+"p",
+null,
+"(a) send to the Senior Master a copy of the document, and"
+],
+[
+"p",
+null,
+"(i) proof of service; or"
+],
+[
+"p",
+null,
+"(ii) a statement why the document could not be served; and"
+],
+[
+"p",
+null,
+"(b) if the Senior Master directs, specify the costs incurred in serving or attempting to serve the document."
+],
+[
+"p",
+null,
+"(2) The Senior Master will send to the person who requested service –"
+],
+[
+"p",
+null,
+"(a) a certificate, sealed with the seal of the Senior Courts for use out of the jurisdiction, stating –"
+],
+[
+"p",
+null,
+"(i) when and how the document was served or the reason why it has not been served; and"
+],
+[
+"p",
+null,
+"(ii) where appropriate, an amount certified by a costs judge to be the costs of serving or attempting to serve the document; and"
+],
+[
+"p",
+null,
+"(b) a copy of the document."
+],
+[
+"h",
+null,
+"Footnotes"
+],
+[
+"li",
+1,
+"1971 c. 80. Back to text"
+],
+[
+"li",
+1,
+"2006 c. 46. Back to text"
+],
+[
+"li",
+1,
+"2006 c. 46. Back to text"
+],
+[
+"li",
+1,
+"2000 c. 12. Back to text"
+],
+[
+"li",
+1,
+"1987 c. 31. Back to text"
+],
+[
+"li",
+1,
+"1947 c. 44. Back to text"
+],
+[
+"li",
+1,
+"Cmnd. 3986. Back to text"
+],
+[
+"li",
+1,
+"1982 c. 27. Back to text"
+],
+[
+"li",
+1,
+"OJ No. L 351, 20.12.2012, p.1. Back to text"
+],
+[
+"li",
+1,
+"OJ No L 299, 16.11.2005, p.62. Back to text"
+],
+[
+"li",
+1,
+"OJ No L324, 10.12.2007, p.79. Back to text"
+],
+[
+"li",
+1,
+"OJ No L160, 30.6.2000, p.37. Back to text"
+],
+[
+"li",
+1,
+"OJ No L300, 17.11.2005, p.53. Back to text"
+],
+[
+"li",
+1,
+"1981 c. 61. Back to text"
+],
+[
+"li",
+1,
+"S.I. 2001/3929. Back to text"
+],
+[
+"li",
+1,
+"1978 c. 33. Back to text"
+],
+[
+"li",
+1,
+"1981 c. 61. Back to text"
+],
+[
+"p",
+null,
+"Updated: Thursday, 6 April 2023"
+]
+],
+"sha": "848a592020f9"
+}

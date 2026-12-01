@@ -1,0 +1,140 @@
+{
+"url": "https://www.gov.uk/pay-class-1a-national-insurance/direct-debit",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' Class 1A National Insurance",
+"blocks": [
+[
+"h",
+null,
+"Direct Debit"
+],
+[
+"p",
+null,
+"You can set up a Direct Debit through your HM Revenue and Customs ( HMRC ) online account to either:"
+],
+[
+"li",
+1,
+"pay your bill automatically"
+],
+[
+"li",
+1,
+"make a single payment"
+],
+[
+"p",
+null,
+"You cannot:"
+],
+[
+"li",
+2,
+"use an existing Direct Debit for standard PAYE payments"
+],
+[
+"li",
+2,
+"make a payment of more than £20 million using Direct Debit"
+],
+[
+"h",
+null,
+"Pay your bill automatically"
+],
+[
+"p",
+null,
+"HMRC will automatically collect the payment from your bank account based on the amount in your return. You’ll only need to set the Direct Debit up once."
+],
+[
+"p",
+null,
+"Set it up at least 4 working days before your payment due date."
+],
+[
+"p",
+null,
+"HMRC will usually take the payment either:"
+],
+[
+"li",
+3,
+"shortly after the 22nd of the month"
+],
+[
+"li",
+3,
+"4 working days after you file the return (if you file it after the 19th of the month)"
+],
+[
+"p",
+null,
+"HMRC will tell you the date and amount no later than 3 working days before the payment is collected. The payments will show on your bank statement as ‘ HMRC SDDS’."
+],
+[
+"p",
+null,
+"HMRC will automatically collect the payment from your bank account if you have a Variable Direct Debit for Employers’ PAYE in place."
+],
+[
+"h",
+null,
+"Make a single payment"
+],
+[
+"p",
+null,
+"You’ll need to give a 17-character payment reference. This starts with your 13-character Accounts Office reference number."
+],
+[
+"p",
+null,
+"You can find this on the letter HMRC sent you when you first registered as an employer."
+],
+[
+"p",
+null,
+"Add the tax year you want to pay for and the digits ‘13’. If you do not do this, your payment will be allocated to the current tax year instead."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"Your Accounts Office reference number is 123PA00012345."
+],
+[
+"p",
+null,
+"To make a payment for the 2023 to 2024 tax year, add the digits ‘2413’ to your reference number. Your 17-character reference is 123PA000123452413."
+],
+[
+"p",
+null,
+"Allow 5 working days to process a Direct Debit the first time you set one up. It should take 3 working days the next time if you’re using the same bank details."
+],
+[
+"p",
+null,
+"If you’ve not used your Direct Debit for 2 years or more, check with your bank that it’s still set up."
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+]
+],
+"sha": "6a34ba33fbc9"
+}

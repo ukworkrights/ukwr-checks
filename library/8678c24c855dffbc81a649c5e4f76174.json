@@ -1,0 +1,60 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-assets-bought-sold-or-given/what-to-report-and-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: assets bought, sold or given ",
+"blocks": [
+[
+"h",
+null,
+"What to report and pay"
+],
+[
+"p",
+null,
+"What you have to deduct, pay and report to HM Revenue and Customs ( HMRC ) depends on what you did with the asset, for example, whether you bought it, sold it or gave it away."
+],
+[
+"h",
+null,
+"Selling or giving away an asset"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+1,
+"report on form P11D"
+],
+[
+"li",
+1,
+"pay Class 1A National Insurance and tax on the value of the benefit"
+],
+[
+"h",
+null,
+"Buying an asset"
+],
+[
+"p",
+null,
+"If you buy an asset from an employee for more than its market value, the premium you’ve paid counts as earnings, so:"
+],
+[
+"li",
+2,
+"add it to your employee’s other earnings"
+],
+[
+"li",
+2,
+"deduct and pay PAYE tax and Class 1 National Insurance through payroll"
+]
+],
+"sha": "bba6600c3f3c"
+}

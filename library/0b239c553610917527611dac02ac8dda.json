@@ -1,0 +1,175 @@
+{
+"url": "https://www.gov.uk/national-minimum-wage-accommodation/effect-on-the-minimum-wage",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "National Minimum Wage and Living Wage: accommodation",
+"blocks": [
+[
+"h",
+null,
+"Effect on the minimum wage"
+],
+[
+"p",
+null,
+"This effect of accommodation rates on the National Minimum Wage or National Living Wage depends on how much an employer charges for accommodation."
+],
+[
+"p",
+null,
+"It’s calculated by ‘pay period’, the intervals at which someone is being paid. This can be weekly, monthly or in irregular intervals like every 10 days."
+],
+[
+"p",
+null,
+"If the accommodation is free, it still affects the minimum wage. There is an offset rate of £11.10 per day for this."
+],
+[
+"p",
+null,
+"It does not matter if the cost of the accommodation is taken from the worker’s wages beforehand or if the worker pays the cost after they get their wages."
+],
+[
+"h",
+null,
+"Examples"
+],
+[
+"p",
+null,
+"Example 1: accommodation is free"
+],
+[
+"p",
+null,
+"John is 24 and gets £10.60 an hour. This is below the National Living Wage (which he should get as he’s over 21)."
+],
+[
+"p",
+null,
+"He works 30 hours a week."
+],
+[
+"p",
+null,
+"He gets paid every 7 days (his pay period)."
+],
+[
+"p",
+null,
+"His employer provides free accommodation 7 days a week."
+],
+[
+"p",
+null,
+"This brings John’s pay up to £13.19 an hour, which is above the National Living Wage of £12.71."
+],
+[
+"p",
+null,
+"Calculation:"
+],
+[
+"li",
+1,
+"£11.10 (offset rate used when accommodation is free) × 7 (days accommodation provided in pay period) = £77.70"
+],
+[
+"li",
+1,
+"£77.70 + (£10.60 × 30 - the total pay in reference period) = £395.70"
+],
+[
+"li",
+1,
+"£395.70 ÷ 30 (total hours in pay period) = £13.19"
+],
+[
+"p",
+null,
+"Example 2: accommodation is charged below the maximum rate"
+],
+[
+"p",
+null,
+"Lisa is 20 and gets £11 an hour. This is above the National Minimum Wage."
+],
+[
+"p",
+null,
+"Her employer charges £6.50 per day for accommodation which is below the threshold of £11.10. No offset rate is applied."
+],
+[
+"p",
+null,
+"The accommodation charge does not affect Lisa’s pay of £11 an hour."
+],
+[
+"p",
+null,
+"Example 3: accommodation is charged above the maximum rate"
+],
+[
+"p",
+null,
+"Sam is 35 and gets £12.90 an hour. This is above the National Living Wage (which he should get as he’s over 21)."
+],
+[
+"p",
+null,
+"He works 40 hours a week."
+],
+[
+"p",
+null,
+"He gets paid every 3 weeks (his pay period)."
+],
+[
+"p",
+null,
+"His employer charges £12.50 per day for accommodation."
+],
+[
+"p",
+null,
+"Sam lives in the accommodation full time which is 21 days for his pay period."
+],
+[
+"p",
+null,
+"This brings Sam’s pay down to £12.65 an hour, which is below the National Living Wage."
+],
+[
+"p",
+null,
+"Calculation:"
+],
+[
+"li",
+2,
+"£12.90 (hourly rate) × 120 (total hours in pay period) = £1,548"
+],
+[
+"li",
+2,
+"£12.50 (accommodation rate) × 21 (days accommodation provided in pay period) = £262.50"
+],
+[
+"li",
+2,
+"£11.10 (offset rate used when accommodation is free) × 21 (days accommodation provided in pay period) = £233.10"
+],
+[
+"li",
+2,
+"£1,548 (total pay in pay period) – £262.50 (total accommodation cost in pay period) + £233.10 (total accommodation offset in pay period) = £1518.60"
+],
+[
+"li",
+2,
+"£1518.60 ÷ 120 (total hours in pay period) = £12.65"
+]
+],
+"sha": "1353fa7cc61e"
+}

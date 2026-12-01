@@ -1,0 +1,150 @@
+{
+"url": "https://www.gov.uk/pay-psa/make-an-online-or-telephone-bank-transfer",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay a PAYE Settlement Agreement",
+"blocks": [
+[
+"h",
+null,
+"Make an online or telephone bank transfer"
+],
+[
+"p",
+null,
+"You can make a bank transfer using Faster Payments, CHAPS or Bacs:"
+],
+[
+"li",
+1,
+"from your online bank account"
+],
+[
+"li",
+1,
+"by phoning your bank"
+],
+[
+"h",
+null,
+"Reference number"
+],
+[
+"p",
+null,
+"You’ll need your 14-character PAYE Settlement Agreement ( PSA ) reference number starting with X when you pay. You’ll find this on the payslip HM Revenue and Customs ( HMRC ) sent you."
+],
+[
+"p",
+null,
+"If you do not have your PSA reference number, contact the HMRC employer helpline ."
+],
+[
+"p",
+null,
+"Do not use your PAYE Accounts Office reference number."
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"If you’re paying from a UK bank account"
+],
+[
+"p",
+null,
+"Pay into this HMRC account:"
+],
+[
+"li",
+2,
+"sort code - 08 32 10"
+],
+[
+"li",
+2,
+"account number - 12001020"
+],
+[
+"li",
+2,
+"account name - HMRC Shipley"
+],
+[
+"h",
+null,
+"If you’re paying from an overseas bank account"
+],
+[
+"p",
+null,
+"Pay into this HMRC account:"
+],
+[
+"li",
+3,
+"account number (IBAN) - GB03 BARC 2011 4783 9776 92"
+],
+[
+"li",
+3,
+"Business Identifier Code (BIC) - BARCGB22"
+],
+[
+"li",
+3,
+"account name - HMRC Shipley"
+],
+[
+"p",
+null,
+"You should make all overseas payments in sterling. Your bank may charge you if you use any other currency."
+],
+[
+"p",
+null,
+"HMRC ’s banking address is:"
+],
+[
+"p",
+null,
+"Barclays Bank PLC 1 Churchill Place London United Kingdom E14 5HP"
+],
+[
+"h",
+null,
+"How long it takes"
+],
+[
+"p",
+null,
+"Payments made by Faster Payments (online or telephone banking) will usually reach HMRC on the same or next day, including weekends and bank holidays."
+],
+[
+"p",
+null,
+"CHAPS payments usually reach HMRC the same working day if you pay within your bank’s processing times."
+],
+[
+"p",
+null,
+"Bacs payments usually take 3 working days."
+],
+[
+"p",
+null,
+"Check your bank’s transaction limits and processing times before making a payment."
+]
+],
+"sha": "9ed1b99aba21"
+}

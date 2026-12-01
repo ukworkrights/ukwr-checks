@@ -1,0 +1,95 @@
+{
+"url": "https://www.gov.uk/new-employee/registering",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tell HMRC about a new employee",
+"blocks": [
+[
+"h",
+null,
+"Registering your new employee"
+],
+[
+"p",
+null,
+"Register your new employee with HM Revenue and Customs ( HMRC ) by including their details on a Full Payment Submission ( FPS ) the first time you pay them."
+],
+[
+"p",
+null,
+"On this FPS , include:"
+],
+[
+"li",
+1,
+"information you’ve collected from them"
+],
+[
+"li",
+1,
+"the tax code and starter declaration that you’ve worked out"
+],
+[
+"li",
+1,
+"pay and deductions (for example tax, National Insurance and student loan deductions ) since they started working for you - do not include figures from their previous job"
+],
+[
+"h",
+null,
+"Giving your employee a payroll ID"
+],
+[
+"p",
+null,
+"You can assign payroll IDs to your employees. The ID must be unique - so use a different one if:"
+],
+[
+"li",
+2,
+"you re-employ someone - if you do this within the same tax year restart their year-to-date information from ‘£0.00’"
+],
+[
+"li",
+2,
+"an employee has more than one job in the same PAYE scheme"
+],
+[
+"p",
+null,
+"If you re-use a previous payroll ID, you’ll create a duplicate record and report payroll incorrectly."
+],
+[
+"h",
+null,
+"Special rules"
+],
+[
+"p",
+null,
+"There are special rules for making deductions for:"
+],
+[
+"li",
+3,
+"female employees entitled to reduced National Insurance"
+],
+[
+"li",
+3,
+"employees you only pay once"
+],
+[
+"li",
+3,
+"harvest workers and casual beaters"
+],
+[
+"li",
+3,
+"certain employees with more than one job"
+]
+],
+"sha": "e4b145b5cbe0"
+}

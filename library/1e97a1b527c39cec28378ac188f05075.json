@@ -1,0 +1,85 @@
+{
+"url": "https://www.gov.uk/expenses-and-benefits-medical-treatment/what-to-report-and-pay",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits: medical or dental treatment and insurance",
+"blocks": [
+[
+"h",
+null,
+"What to report and pay"
+],
+[
+"p",
+null,
+"If the medical or dental treatment or insurance you provide is not exempt, you must report it to HMRC and may have to deduct and pay tax and National Insurance on it."
+],
+[
+"h",
+null,
+"You arrange and pay the provider directly for treatment or insurance"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+1,
+"report it on form P11D"
+],
+[
+"li",
+1,
+"pay Class 1A National Insurance on the value of the benefit"
+],
+[
+"h",
+null,
+"Your employee arranges treatment or insurance, but you pay the provider"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+2,
+"report it on form P11D"
+],
+[
+"li",
+2,
+"add the value of the benefit to the employee’s earnings when deducting and paying Class 1 National Insurance (but not PAYE tax) through payroll"
+],
+[
+"h",
+null,
+"You reimburse your employee’s costs"
+],
+[
+"p",
+null,
+"This counts as earnings, so:"
+],
+[
+"li",
+3,
+"add the payments to your employee’s other earnings"
+],
+[
+"li",
+3,
+"deduct and pay PAYE tax and Class 1 National Insurance through payroll"
+],
+[
+"p",
+null,
+"The same rules apply whether you provide your employee with a cash allowance or additional salary to meet medical costs."
+]
+],
+"sha": "89859816094b"
+}

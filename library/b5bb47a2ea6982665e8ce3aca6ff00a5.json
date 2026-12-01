@@ -1,0 +1,120 @@
+{
+"url": "https://www.gov.uk/government/publications/confirmation-statement-form-cs01-new-version",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk form",
+"title": "Confirmation statement (CS01)",
+"blocks": [
+[
+"p",
+null,
+"This form confirms that your company’s details are up to date on the Companies House register. It costs £110 to file your confirmation statement on paper."
+],
+[
+"p",
+null,
+"It’s quicker, easier and costs less to file your confirmation statement online ."
+],
+[
+"h",
+null,
+"Changes to your company information"
+],
+[
+"p",
+null,
+"Use parts 1 to 4 to make changes to the company’s:"
+],
+[
+"li",
+1,
+"principal business activities or standard industrial classification (SIC)"
+],
+[
+"li",
+1,
+"statement of capital"
+],
+[
+"li",
+1,
+"trading status of shares and exemption from providing people with significant control (PSC) information"
+],
+[
+"li",
+1,
+"shareholder information"
+],
+[
+"h",
+null,
+"Registered email address"
+],
+[
+"p",
+null,
+"You must use part 5 to provide a registered email address if you have not already provided one."
+],
+[
+"p",
+null,
+"There’s a different process if you need to change your company’s registered email address ."
+],
+[
+"h",
+null,
+"Identity verification"
+],
+[
+"p",
+null,
+"You must give the identity verification details for all your current directors, unless you have already provided this information. See Verifying your identity for Companies House ."
+],
+[
+"h",
+null,
+"Standard industrial classification (SIC) codes"
+],
+[
+"p",
+null,
+"Use the condensed list of SIC codes if you need to update your nature of business activity on your confirmation statement."
+],
+[
+"h",
+null,
+"Restoring a company"
+],
+[
+"p",
+null,
+"If you’re restoring a company to the register, you must put the confirmation date that was due before it was struck off."
+],
+[
+"p",
+null,
+"If you’re not sure of the correct date, contact Companies House before completing your form."
+],
+[
+"p",
+null,
+"You’ll need to file a paper confirmation statement (CS01) if you’re restoring a company."
+],
+[
+"h",
+null,
+"Continuation pages"
+],
+[
+"p",
+null,
+"The continuation pages are optional. Only use them if you need to provide more details."
+],
+[
+"p",
+null,
+"Forms must be printed at full size on white A4 sized paper."
+]
+],
+"sha": "c7fc088ce7fa"
+}

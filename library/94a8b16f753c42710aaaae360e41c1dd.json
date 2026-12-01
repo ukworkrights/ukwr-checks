@@ -1,0 +1,80 @@
+{
+"url": "https://www.gov.uk/pay-psa/by-post",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay a PAYE Settlement Agreement",
+"blocks": [
+[
+"h",
+null,
+"By cheque through the post"
+],
+[
+"p",
+null,
+"You can send a cheque by post to HM Revenue and Customs ( HMRC )."
+],
+[
+"p",
+null,
+"HMRC Direct BX5 5BD"
+],
+[
+"p",
+null,
+"You do not need to include a street name, city name or PO box with this address."
+],
+[
+"p",
+null,
+"You must make sure your payment reaches HMRC by the deadline ."
+],
+[
+"h",
+null,
+"What to include"
+],
+[
+"p",
+null,
+"Make your cheque payable to ‘HM Revenue and Customs only’."
+],
+[
+"p",
+null,
+"Write your 14-character PAYE Settlement Agreement ( PSA ) payment reference number on the back of the cheque."
+],
+[
+"p",
+null,
+"If you do not have your PSA reference number, contact the HMRC employer helpline ."
+],
+[
+"p",
+null,
+"If HMRC sent you a payslip, include it with your cheque. Do not fold the payslip or cheque or fasten them together."
+],
+[
+"p",
+null,
+"If you do not fill in your cheque correctly your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"p",
+null,
+"If you want a receipt, include a note asking for one."
+],
+[
+"h",
+null,
+"If you do not have an HMRC payslip"
+],
+[
+"p",
+null,
+"You can still pay by cheque through the post. Make sure your PSA reference number is on the back of the cheque."
+]
+],
+"sha": "ffdc2b3ee6e0"
+}

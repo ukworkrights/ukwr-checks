@@ -1,0 +1,50 @@
+{
+"url": "https://www.gov.uk/paye-forms-p45-p60-p11d",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Your P45, P60 and P11D form",
+"blocks": [
+[
+"h",
+null,
+"Why you get each form"
+],
+[
+"p",
+null,
+"If you’re an employee, your employer tells you about your taxable income using different forms. You get a:"
+],
+[
+"li",
+1,
+"P45 form if you stop working for them"
+],
+[
+"li",
+1,
+"P60 form if you’re working for them at the end of the tax year"
+],
+[
+"li",
+1,
+"P11D form if you get company benefits"
+],
+[
+"p",
+null,
+"Your employer also gives this information to HMRC ."
+],
+[
+"p",
+null,
+"You’ll only get these forms if you’re an employee ."
+],
+[
+"p",
+null,
+"If you’re an employer there’s a separate guide for getting P45, P60 and other forms ."
+]
+],
+"sha": "a180a9caf2ae"
+}

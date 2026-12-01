@@ -1,0 +1,95 @@
+{
+"url": "https://www.gov.uk/hmrc-internal-manuals/employment-status-manual/esm10023",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk hmrc_manual_section",
+"title": "off-payroll working legislation: Chapter 10, ITEPA 2003 (from 6 April 2021): basic principles: consequences of providing fraudulent information",
+"blocks": [
+[
+"h",
+null,
+"Section 61V Chapter 10, Part 2 ITEPA 2003"
+],
+[
+"h",
+null,
+"Regulation 22 Social Security Contribution (Intermediaries) Regulations 2000"
+],
+[
+"p",
+null,
+"The fraudulent information provisions apply where a relevant person (see below) provides another person with any document designed with the purpose of avoiding the legislation. The provisions protect clients and deemed employers from having liability under the off-payroll working rules where they have acted in good faith upon fraudulent information given to them."
+],
+[
+"p",
+null,
+"A fraudulent document is any document which has the intended effect of achieving a false position which shows:"
+],
+[
+"li",
+1,
+"the contract is not an engagement to which the legislation applies, or"
+],
+[
+"li",
+1,
+"that none of the conditions at ESM10003 are met."
+],
+[
+"p",
+null,
+"Examples:"
+],
+[
+"li",
+2,
+"a document wrongly indicating the worker does not have an interest in the intermediary"
+],
+[
+"li",
+2,
+"evidence the worker provides to the client for them to consider within the status determination that is false."
+],
+[
+"p",
+null,
+"In these circumstances the relevant person who provides the fraudulent documentation to any other person is treated as the deemed employer for the purposes of making the deemed direct payment. If it is the worker who is treated as the deemed employer, this applies even though the worker is treated as both the employee and the employer. In this circumstance the worker will be liable for tax, primary NICs and secondary NICs."
+],
+[
+"p",
+null,
+"Relevant persons are:"
+],
+[
+"li",
+3,
+"the services-provider (the worker),"
+],
+[
+"li",
+3,
+"a person connected with the worker,"
+],
+[
+"li",
+3,
+"if the worker’s intermediary is a company, an office-holder of that company, and"
+],
+[
+"li",
+3,
+"a person in the contractual chain who is UK resident or has a place of business in the UK."
+],
+[
+"p",
+null,
+"In situations where there are multiple relevant persons within the contractual chain, the relevant person who first provides the fraudulent documents to another person will be liable for the unpaid tax and NICs."
+],
+[
+"p",
+null,
+"If a party unwittingly and in good faith receives fraudulent information and passes it further up the chain, they will not be responsible for tax and NICs by virtue of these provisions."
+]
+],
+"sha": "524ab9ab4fd0"
+}

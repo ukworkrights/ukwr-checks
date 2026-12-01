@@ -1,0 +1,410 @@
+{
+"url": "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/5-responsibilities-of-vehicle-operators",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk manual_section",
+"title": "5. Responsibilities of vehicle operators",
+"blocks": [
+[
+"h",
+null,
+"Assimilated and AETR rules"
+],
+[
+"p",
+null,
+"Operators have legal responsibilities and liabilities for their own compliance with the regulations and that of the drivers under their control."
+],
+[
+"p",
+null,
+"Operators must:"
+],
+[
+"li",
+1,
+"ensure that tachographs have been calibrated, inspected and re-calibrated in line with the rules"
+],
+[
+"li",
+1,
+"supply sufficient quantity of type-approved charts and print roll to drivers"
+],
+[
+"li",
+1,
+"ensure the return of used tachograph charts or manual records kept on printout paper from drivers - this responsibility continues after a driver has left employment until all charts and manual records are returned"
+],
+[
+"li",
+1,
+"ensure drivers are properly trained and instructed on the rules relating to drivers’ hours and the correct functioning and use of tachographs"
+],
+[
+"li",
+1,
+"properly schedule work so the rules are met"
+],
+[
+"li",
+1,
+"not make payments to drivers related to speed of delivery, distances travelled and/or the amount of goods carried if that would encourage breaches of the rules"
+],
+[
+"li",
+1,
+"keep documents at their premises to show compliance with the requirement for drivers to return to their home or the operator’s base (assimilated rules only)"
+],
+[
+"h",
+null,
+"Download data from the vehicle unit"
+],
+[
+"p",
+null,
+"Operators must download data from the vehicle unit:"
+],
+[
+"li",
+2,
+"at least every 90 calendar days"
+],
+[
+"li",
+2,
+"immediately before transferring control of the use of the vehicle to another person (for example, when the vehicle is sold or un-hired)"
+],
+[
+"li",
+2,
+"without delay upon permanently removing the unit from service in the vehicle"
+],
+[
+"li",
+2,
+"without delay upon becoming aware that the unit is malfunctioning, if it is possible to download data"
+],
+[
+"li",
+2,
+"without delay in any circumstances where it is reasonably foreseeable that data will be erased imminently"
+],
+[
+"li",
+2,
+"in any case as often as necessary to ensure that no data is lost (the Vehicle Unit holds 365 days’ worth of average data, after which the memory is full and the oldest data is overwritten and lost)"
+],
+[
+"h",
+null,
+"Download data from driver cards"
+],
+[
+"p",
+null,
+"Operators must download data from driver cards:"
+],
+[
+"li",
+3,
+"at least every 28 calendar days"
+],
+[
+"li",
+3,
+"immediately before the driver ceases to be employed by the undertaking (remember that this also applies to agency drivers)"
+],
+[
+"li",
+3,
+"without delay upon being aware that the card has been damaged or is malfunctioning, if it is possible to download data"
+],
+[
+"li",
+3,
+"without delay in any circumstances where it is reasonably foreseeable that data will be erased imminently"
+],
+[
+"li",
+3,
+"where it is only possible to download the card via a vehicle unit (for example, if the card is stuck), immediately before ceasing control of the use of the vehicle"
+],
+[
+"li",
+3,
+"in any case as often as necessary to ensure that no data is lost (the driver card holds 28 days of average data, after which the memory is full and the oldest data is overwritten and lost. An average day is deemed to be 93 activity changes. In certain operations where more than 93 activity changes are recorded in a day, a driver card may hold less than 28 days of data)"
+],
+[
+"h",
+null,
+"Provide copies"
+],
+[
+"p",
+null,
+"Provide copies of charts, manual records and digital data to drivers if requested to do so."
+],
+[
+"h",
+null,
+"Regular checks"
+],
+[
+"p",
+null,
+"Make regular checks of charts, manual records and digital data to ensure compliance."
+],
+[
+"h",
+null,
+"Produce records"
+],
+[
+"p",
+null,
+"Be able to produce records to enforcement officers for 12 months."
+],
+[
+"h",
+null,
+"Breaches of rules"
+],
+[
+"p",
+null,
+"Take all reasonable steps to prevent breaches of the rules."
+],
+[
+"h",
+null,
+"Tachograph calibration and inspection"
+],
+[
+"p",
+null,
+"All tachographs used for recording drivers’ hours, whether analogue, digital or smart, must be properly installed, calibrated and sealed. This task must be performed either by a vehicle manufacturer or an approved tachograph calibration centre . An installation plaque must be fixed to or near the tachograph. Tachograph calibration centres will issue a certificate showing details of any inspection conducted."
+],
+[
+"p",
+null,
+"Analogue tachographs must be inspected every 2 years and recalibrated every 6 years. Digital and smart tachographs must be recalibrated:"
+],
+[
+"li",
+4,
+"every 2 years"
+],
+[
+"li",
+4,
+"after any repair"
+],
+[
+"li",
+4,
+"if the vehicle registration number changes"
+],
+[
+"li",
+4,
+"if UTC is out by more than 20 minutes"
+],
+[
+"li",
+4,
+"after an alteration to the circumference of the tyres or characteristic coefficient"
+],
+[
+"p",
+null,
+"Inspection and recalibration dates are shown on the plaque and updated by calibration centres. Operators must ensure that these tachograph requirements are complied with before a new or used vehicle goes into service."
+],
+[
+"h",
+null,
+"Breakdown of the tachograph"
+],
+[
+"p",
+null,
+"Assimilated and AETR drivers’ hours rules requires that in the event of a breakdown or faulty operation of the tachograph, it must be repaired as soon as possible. If the vehicle is unable to return to its base within a week the repair must be carried out en route."
+],
+[
+"p",
+null,
+"GB legislation also provides that a driver or operator will not be liable to be convicted if they can prove to a court that the vehicle was on its way to a place where the tachograph could be repaired, or that it was not immediately practicable for it to be repaired and the driver was keeping a manual record. Additionally, they will not be liable where a seal is broken and the breaking of the seal was unavoidable and it could not be immediately repaired, providing that all other aspects of assimilated or AETR rules were being complied with."
+],
+[
+"p",
+null,
+"For faults and breakdowns involving digital or smart tachographs, operators should ask the repair centre to download any data held on the unit. If this is not possible the centre should issue the operator with a ‘certificate of undownloadability’, which must be kept for at least 12 months."
+],
+[
+"h",
+null,
+"What type of tachograph to replace a faulty tachograph with"
+],
+[
+"h",
+null,
+"Analogue tachograph"
+],
+[
+"p",
+null,
+"If the vehicle with a faulty analogue tachograph is being used for international journeys, the tachograph must be replaced with a smart 2 tachograph."
+],
+[
+"p",
+null,
+"For all other journeys, a faulty analogue tachograph can be replaced with either:"
+],
+[
+"li",
+5,
+"analogue tachograph"
+],
+[
+"li",
+5,
+"digital tachograph"
+],
+[
+"li",
+5,
+"smart 1 tachograph"
+],
+[
+"li",
+5,
+"smart 2 tachograph"
+],
+[
+"h",
+null,
+"Digital tachograph"
+],
+[
+"p",
+null,
+"If the vehicle with a faulty digital tachograph is being used for international journeys, the tachograph must be replaced with a smart 2 tachograph."
+],
+[
+"p",
+null,
+"For all other journeys, a faulty digital tachograph can be replaced with either:"
+],
+[
+"li",
+6,
+"digital tachograph"
+],
+[
+"li",
+6,
+"smart 1 tachograph"
+],
+[
+"li",
+6,
+"smart 2 tachograph"
+],
+[
+"h",
+null,
+"Smart 1 or smart 2 tachograph"
+],
+[
+"p",
+null,
+"A faulty smart 1 or smart 2 tachograph must be replaced with a smart 2 tachograph."
+],
+[
+"p",
+null,
+"International journeys: Although this is the position under assimilated and AETR rules, it is not advisable to start or continue an international journey with a defective tachograph, even if manual records are kept. This is because many countries will not permit entry by such vehicles, since their own domestic laws require a fully functioning system."
+],
+[
+"h",
+null,
+"Digital or smart tachographs – company cards"
+],
+[
+"p",
+null,
+"Company cards are issued by DVLA in the company name. Company cards do not primarily hold data but act as an electronic key to protect and access data from the VU . A company can hold up to 2,232 cards, which will have identical card numbers but different issue numbers at the end of the card number that enable operators to tell them apart."
+],
+[
+"p",
+null,
+"Company cards are needed to download data from the VU – they can be placed in either driver card slot. Company cards are not needed in order to access information from a driver card where it is being downloaded separately from the VU ."
+],
+[
+"p",
+null,
+"Operators may also use the company card to lock in (in other words, protect) their drivers’ details. Once an operator has locked in, all subsequent data is protected and the full details may only be downloaded by inserting the same numbered company card. Locking in is especially recommended since failure to do so could lead to an operator being unable to download its data if the data held in the VU has been protected by a previous operator locking in with its card."
+],
+[
+"p",
+null,
+"The cards can also be used to lock out when an operator has finished with a vehicle – for example, if it has been sold or if the operator has used a hired vehicle. This will signify the end of their interest in the vehicle and its operations, although failing to do this will not prevent another operator protecting its own data by locking in, as locking in will automatically lock out the previous protection."
+],
+[
+"p",
+null,
+"Operators who use hired vehicles may need to train their drivers, and equip them with the means to download VU data from vehicles at the point of un-hire where this occurs away from base."
+],
+[
+"h",
+null,
+"How to apply for a company card"
+],
+[
+"p",
+null,
+"You can apply online:"
+],
+[
+"li",
+7,
+"for a first digital tachograph company card"
+],
+[
+"li",
+7,
+"for additional company cards"
+],
+[
+"li",
+7,
+"to renew an existing card"
+],
+[
+"li",
+7,
+"to replace lost, stolen, damaged or faulty cards"
+],
+[
+"li",
+7,
+"to change the name or address on your company cards"
+],
+[
+"p",
+null,
+"Apply for a company digital tachograph card ."
+],
+[
+"p",
+null,
+"This service is available for UK companies."
+],
+[
+"p",
+null,
+"There’s more information about digital company tachograph cards for Northern Ireland ."
+]
+],
+"sha": "2399aee34bdf"
+}

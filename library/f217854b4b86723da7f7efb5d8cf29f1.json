@@ -1,0 +1,240 @@
+{
+"url": "https://www.gov.uk/employer-reporting-expenses-benefits/reporting-and-paying",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Expenses and benefits for employers",
+"blocks": [
+[
+"h",
+null,
+"Reporting and paying"
+],
+[
+"p",
+null,
+"You must report taxable expenses or benefits you provide to your employees to HM Revenue and Customs ( HMRC ). You can do this either through your payroll or online at the end of the tax year."
+],
+[
+"p",
+null,
+"You also need to report how much Class 1A National Insurance you owe on all the expenses and benefits you’ve provided and pay any outstanding National Insurance."
+],
+[
+"h",
+null,
+"What to report"
+],
+[
+"p",
+null,
+"Each expense or benefit is calculated differently. Find the type of expense or benefit you’ve provided to see what you’ll need to report and pay."
+],
+[
+"p",
+null,
+"For ‘minor’ expenses or benefits, you might be able to make a one-off payment, known as a PAYE Settlement Agreement ."
+],
+[
+"h",
+null,
+"If you pay expenses and benefits through payroll (‘payrolling’)"
+],
+[
+"p",
+null,
+"Report employee expenses and benefits through your payroll software and pay tax on them throughout the year."
+],
+[
+"p",
+null,
+"You do not need to report expenses and benefits for each employee at the end of the tax year if all their expenses and benefits are payrolled."
+],
+[
+"p",
+null,
+"At the end of the tax year, you must still report the Class 1A National Insurance you owe by submitting an online form called a P11D(b)."
+],
+[
+"p",
+null,
+"Find out more about payrolling benefits and expenses ."
+],
+[
+"h",
+null,
+"If you do not pay expenses and benefits through payroll"
+],
+[
+"p",
+null,
+"You must fill in an online form called a P11D and submit it to HMRC at the end of the tax year."
+],
+[
+"p",
+null,
+"Complete a P11D for each employee you’ve provided with taxable expenses or benefits that were not payrolled."
+],
+[
+"p",
+null,
+"You must also submit an online form to HMRC at the end of the tax year for any Class 1A National Insurance you owe. This is called a P11D(b)."
+],
+[
+"h",
+null,
+"How to submit a P11D or P11D(b) form"
+],
+[
+"p",
+null,
+"If you have fewer than 500 employees, fill in and submit the forms through HMRC ’s PAYE Online service ."
+],
+[
+"p",
+null,
+"If you have more than 500 employees, fill in and submit the forms through your payroll software ."
+],
+[
+"p",
+null,
+"HMRC will only accept paper forms if you have stopped trading."
+],
+[
+"h",
+null,
+"If you stop trading during the tax year"
+],
+[
+"p",
+null,
+"You can only submit a P11D or P11D(b) form online after the end of a tax year."
+],
+[
+"p",
+null,
+"If you stop trading, you (or an insolvency practitioner acting on your behalf) can submit paper versions to HMRC ."
+],
+[
+"p",
+null,
+"You must submit a covering letter with the forms to tell HMRC that you have stopped trading in the current tax year. You can print a P11D or P11D(b) form using your payroll software."
+],
+[
+"p",
+null,
+"If you do not have payroll software, you can send typed lists. Use size 11 point Arial font."
+],
+[
+"p",
+null,
+"For the P11D list, you will need to use one line for each employee who has received benefits since the beginning of the tax year. The list must include the employee’s:"
+],
+[
+"li",
+1,
+"full name"
+],
+[
+"li",
+1,
+"date of birth"
+],
+[
+"li",
+1,
+"National Insurance number"
+],
+[
+"li",
+1,
+"type of benefit provided"
+],
+[
+"li",
+1,
+"amount of benefit provided"
+],
+[
+"p",
+null,
+"For P11D(b), you will need to list all employees who need a P11D form, and a summary of the Class 1A National Insurance contributions due."
+],
+[
+"p",
+null,
+"Send your covering letter and forms to:"
+],
+[
+"p",
+null,
+"P11D & P11D(b) HM Revenue and Customs BX9 1WE"
+],
+[
+"h",
+null,
+"Correct an error or report earlier years"
+],
+[
+"p",
+null,
+"To fix an error, report benefits and expenses for earlier tax years or tell HMRC about any changes, fill in both online correction forms:"
+],
+[
+"li",
+2,
+"P11D correction form"
+],
+[
+"li",
+2,
+"P11D(b) correction form"
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You submitted a P11D showing a medical benefit of £300 and a car benefit of £2,100. The car benefit is correct but the medical benefit should be £500. Submit a P11D correction form showing both the medical benefit of £500 and the car benefit of £2,100."
+],
+[
+"p",
+null,
+"If you’re correcting a P11D(b), include the total amount of Class 1A National Insurance you need to pay - not the difference from your previous version."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You submitted a P11D(b) showing you needed to pay £10,000 of Class 1A National Insurance and you realise you forgot to add £500. Your amended P11D(b) should show the amount as £10,500."
+],
+[
+"h",
+null,
+"Penalties"
+],
+[
+"p",
+null,
+"You may have to pay a penalty if you carelessly or deliberately give inaccurate information in your tax return that results in you:"
+],
+[
+"li",
+3,
+"not paying enough tax"
+],
+[
+"li",
+3,
+"over-claiming tax reliefs"
+]
+],
+"sha": "8d0949ff45c4"
+}

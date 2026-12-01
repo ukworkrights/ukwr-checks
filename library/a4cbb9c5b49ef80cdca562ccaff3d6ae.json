@@ -1,0 +1,80 @@
+{
+"url": "https://www.gov.uk/pay-self-assessment-tax-bill/direct-debit",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay your Self Assessment tax bill",
+"blocks": [
+[
+"h",
+null,
+"Direct Debit"
+],
+[
+"p",
+null,
+"Set up a Direct Debit through your HM Revenue and Customs ( HMRC ) online account to make single payments for 31 January."
+],
+[
+"p",
+null,
+"You can also set up another Direct Debit if you need to make a payment on account ."
+],
+[
+"p",
+null,
+"If you want to make more than one payment before the deadline, you’ll need to set up single payments each time you want to pay by Direct Debit."
+],
+[
+"p",
+null,
+"To make weekly or monthly Direct Debit payments towards your next Self Assessment tax bill, set up a Budget Payment Plan ."
+],
+[
+"p",
+null,
+"If you’ve not used your Direct Debit for 2 years or more, check with your bank that it’s still set up."
+],
+[
+"p",
+null,
+"You cannot use Direct Debit for payments over £20 million. You must use another payment method."
+],
+[
+"h",
+null,
+"Find the reference number for your Direct Debit"
+],
+[
+"p",
+null,
+"You’ll need to use your 11-character payment reference. This is your 10-digit Unique Taxpayer Reference ( UTR ) followed by the letter ‘K’."
+],
+[
+"p",
+null,
+"You’ll find it either:"
+],
+[
+"li",
+1,
+"in your HMRC online account"
+],
+[
+"li",
+1,
+"on your paying-in slip, if you get paper statements"
+],
+[
+"p",
+null,
+"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Self Assessment general enquiries to ask for your payment to be moved."
+],
+[
+"p",
+null,
+"Allow 5 working days to process a Direct Debit the first time you set one up. It should take 3 working days the next time if you’re using the same bank details."
+]
+],
+"sha": "f326f8b34700"
+}

@@ -1,0 +1,850 @@
+{
+"url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part27",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "web",
+"title": "PART 27 – THE SMALL CLAIMS TRACK – Civil Procedure Rules – Justice UK",
+"blocks": [
+[
+"h",
+null,
+"PART 27 – THE SMALL CLAIMS TRACK"
+],
+[
+"p",
+null,
+"Contents of this Part"
+],
+[
+"p",
+null,
+"Title"
+],
+[
+"p",
+null,
+"Number"
+],
+[
+"p",
+null,
+"Scope of this Part"
+],
+[
+"p",
+null,
+"Rule 27.1"
+],
+[
+"p",
+null,
+"Extent to which other Parts apply"
+],
+[
+"p",
+null,
+"Rule 27.2"
+],
+[
+"p",
+null,
+"Court’s power to grant a final remedy"
+],
+[
+"p",
+null,
+"Rule 27.3"
+],
+[
+"p",
+null,
+"Preparation for the hearing"
+],
+[
+"p",
+null,
+"Rule 27.4"
+],
+[
+"p",
+null,
+"Experts"
+],
+[
+"p",
+null,
+"Rule 27.5"
+],
+[
+"p",
+null,
+"Preliminary hearing"
+],
+[
+"p",
+null,
+"Rule 27.6"
+],
+[
+"p",
+null,
+"Power of court to add to, vary or revoke directions"
+],
+[
+"p",
+null,
+"Rule 27.7"
+],
+[
+"p",
+null,
+"Conduct of the hearing"
+],
+[
+"p",
+null,
+"Rule 27.8"
+],
+[
+"p",
+null,
+"Non-attendance of parties at a final hearing"
+],
+[
+"p",
+null,
+"Rule 27.9"
+],
+[
+"p",
+null,
+"Disposal without a hearing"
+],
+[
+"p",
+null,
+"Rule 27.10"
+],
+[
+"p",
+null,
+"Setting judgment aside and re-hearing"
+],
+[
+"p",
+null,
+"Rule 27.11"
+],
+[
+"p",
+null,
+"Costs on the small claims track"
+],
+[
+"p",
+null,
+"Rule 27.14"
+],
+[
+"p",
+null,
+"Claim re-allocated from the small claims track to another track"
+],
+[
+"p",
+null,
+"Rule 27.15"
+],
+[
+"h",
+null,
+"Scope of this Part"
+],
+[
+"p",
+null,
+"27.1"
+],
+[
+"p",
+null,
+"(1) This Part –"
+],
+[
+"p",
+null,
+"(a) sets out the special procedure for dealing with claims which have been allocated to the small claims track under Part 26; and"
+],
+[
+"p",
+null,
+"(b) limits the amount of costs that can be recovered in respect of a claim which has been allocated to the small claims track."
+],
+[
+"p",
+null,
+"(Rule 27.14 deals with costs on the small claims track)"
+],
+[
+"p",
+null,
+"(2) A claim being dealt with under this Part is called a small claim."
+],
+[
+"p",
+null,
+"(Rule 26.9 provides for the scope of the small claims track. A claim for a remedy for harassment or unlawful eviction relating, in either case, to residential premises or to a dwelling where the claim is under the Renting Homes (Wales) Act 2016 shall not be allocated to the small claims track whatever the financial value of the claim. Otherwise, the small claims track will be the normal track for –"
+],
+[
+"li",
+1,
+"any claim which has a financial value of not more than £10,000 subject to the special provisions about claims for personal injuries and housing disrepair claims;"
+],
+[
+"li",
+1,
+"any claim for personal injuries which has a financial value of not more than £10,000 where the claim for damages for personal injuries is not more than the relevant value specified in rule 26.9(1)(a)(ii)(aa), (bb) or (cc), being £5,000, £1,000 or £1,500, respectively; and"
+],
+[
+"li",
+1,
+"any claim which includes a claim by a tenant of residential premises against his landlord for repairs or other work to the premises where the estimated cost of the repairs or other work is not more than £1,000 and the financial value of any other claim for damages is not more than £1,000);"
+],
+[
+"li",
+1,
+"any claim which includes a claim under the Renting Home (Wales) Act 2016 by a contract-holder of a dwelling against their landlord for repairs or other work to the dwelling where the estimated cost of the repairs or other work is not more than £1,000 and the financial value of any other claim for damages is not more than £1,000)."
+],
+[
+"h",
+null,
+"Extent to which other Parts apply"
+],
+[
+"p",
+null,
+"27.2"
+],
+[
+"p",
+null,
+"(1) The following Parts of these Rules do not apply to small claims –"
+],
+[
+"p",
+null,
+"(a) Part 25 (interim remedies) except as it relates to interim injunctions (GL) ;"
+],
+[
+"p",
+null,
+"(b) Part 31 (disclosure and inspection);"
+],
+[
+"p",
+null,
+"(c) Part 32 (evidence) except rule 32.1 (power of court to control evidence);"
+],
+[
+"p",
+null,
+"(d) Part 33 (miscellaneous rules about evidence);"
+],
+[
+"p",
+null,
+"(e) Part 35 (experts and assessors) except rules 35.1 (duty to restrict expert evidence), 35.3 (experts – overriding duty to the court), 35.7 (court’s power to direct that evidence is to be given by single joint expert) and 35.8 (instructions to a single joint expert);"
+],
+[
+"p",
+null,
+"(f) Subject to paragraph (3), Part 18 (further information);"
+],
+[
+"p",
+null,
+"(g) Part 36 (offers to settle); and"
+],
+[
+"p",
+null,
+"(h) Part 39 (hearings) except rule 39.2 (general rule– hearing to be in public) , rule 39.8 (communications with the court) and rule 39.9 (recording and transcription of proceedings."
+],
+[
+"p",
+null,
+"(2) The other Parts of these Rules apply to small claims except to the extent that a rule or a practice direction under this Part limits such application."
+],
+[
+"p",
+null,
+"(2A) A rule or practice direction may, in relation to a specified type of small claim—"
+],
+[
+"p",
+null,
+"(a) require or permit the use of the procedure set out in this Part; and"
+],
+[
+"p",
+null,
+"(b) disapply or modify any of the rules set out in this Part."
+],
+[
+"p",
+null,
+"(3) The court of its own initiative may order a party to provide further information if it considers it appropriate to do so."
+],
+[
+"h",
+null,
+"Court’s power to grant a final remedy"
+],
+[
+"p",
+null,
+"27.3 The court may grant any final remedy in relation to a small claim which it could grant if the proceedings were on the fast track, the intermediate track or the multi-track."
+],
+[
+"h",
+null,
+"Preparation for the hearing"
+],
+[
+"p",
+null,
+"27.4"
+],
+[
+"p",
+null,
+"(1) After allocation the court will –"
+],
+[
+"p",
+null,
+"(a) give standard directions and fix a date for the final hearing;"
+],
+[
+"p",
+null,
+"(b) give special directions and fix a date for the final hearing;"
+],
+[
+"p",
+null,
+"(c) give special directions and direct that the court will consider what further directions are to be given no later than 28 days after the date the special directions were given;"
+],
+[
+"p",
+null,
+"(d) fix a date for a preliminary hearing under rule 27.6; or"
+],
+[
+"p",
+null,
+"(e) give notice that it proposes to deal with the claim without a hearing under rule 27.10 and invite the parties to notify the court by a specified date if they agree the proposal."
+],
+[
+"p",
+null,
+"(2) The court will –"
+],
+[
+"p",
+null,
+"(a) give the parties at least 21 days’ notice of the date fixed for the final hearing, unless the parties agree to accept less notice; and"
+],
+[
+"p",
+null,
+"(b) inform them of the amount of time allowed for the final hearing."
+],
+[
+"p",
+null,
+"(3) In this rule –"
+],
+[
+"p",
+null,
+"(a) ‘standard directions’ means –"
+],
+[
+"p",
+null,
+"(i) a direction that each party shall, at least 14 days before the date fixed for the final hearing, file and serve on every other party copies of all documents (including any expert’s report) on which he intends to rely at the hearing; and"
+],
+[
+"p",
+null,
+"(ii) any other standard directions set out in Practice Direction 27A; and"
+],
+[
+"p",
+null,
+"(b) ‘special directions’ means directions given in addition to or instead of the standard directions."
+],
+[
+"h",
+null,
+"Experts"
+],
+[
+"p",
+null,
+"27.5 No expert may give evidence, whether written or oral, at a hearing without the permission of the court."
+],
+[
+"p",
+null,
+"( Rule 27.14(3)(d) provides for the payment of an expert’s fees)"
+],
+[
+"h",
+null,
+"Preliminary hearing"
+],
+[
+"p",
+null,
+"27.6"
+],
+[
+"p",
+null,
+"(1) The court may hold a preliminary hearing for the consideration of the claim, but only –"
+],
+[
+"p",
+null,
+"(a) where –"
+],
+[
+"p",
+null,
+"(i) it considers that special directions, as defined in rule 27.4, are needed to ensure a fair hearing; and"
+],
+[
+"p",
+null,
+"(ii) it appears necessary for a party to attend at court to ensure that he understands what he must do to comply with the special directions; or"
+],
+[
+"p",
+null,
+"(b) to enable it to dispose of the claim on the basis that one or other of the parties has no real prospect of success at a final hearing; or"
+],
+[
+"p",
+null,
+"(c) to enable it to strike out (GL) a statement of case or part of a statement of case on the basis that the statement of case, or the part to be struck out, discloses no reasonable grounds for bringing or defending the claim."
+],
+[
+"p",
+null,
+"(2) When considering whether or not to hold a preliminary hearing, the court must have regard to the desirability of limiting the expense to the parties of attending court."
+],
+[
+"p",
+null,
+"(3) Where the court decides to hold a preliminary hearing, it will give the parties at least 14 days’ notice of the date of the hearing."
+],
+[
+"p",
+null,
+"(4) The court may treat the preliminary hearing as the final hearing of the claim if all the parties agree."
+],
+[
+"p",
+null,
+"(5) At or after the preliminary hearing the court will–"
+],
+[
+"p",
+null,
+"(a) fix the date of the final hearing (if it has not been fixed already) and give the parties at least 21 days’ notice of the date fixed unless the parties agree to accept less notice;"
+],
+[
+"p",
+null,
+"(b) inform them of the amount of time allowed for the final hearing; and"
+],
+[
+"p",
+null,
+"(c) give any appropriate directions."
+],
+[
+"h",
+null,
+"Power of court to add to, vary or revoke directions"
+],
+[
+"p",
+null,
+"27.7 The court may add to, vary or revoke directions."
+],
+[
+"h",
+null,
+"Conduct of the hearing"
+],
+[
+"p",
+null,
+"27.8"
+],
+[
+"p",
+null,
+"(1) The court may adopt any method of proceeding at a hearing that it considers to be fair."
+],
+[
+"p",
+null,
+"(2) Hearings will be informal."
+],
+[
+"p",
+null,
+"(3) The strict rules of evidence do not apply."
+],
+[
+"p",
+null,
+"(4) The court need not take evidence on oath."
+],
+[
+"p",
+null,
+"(5) The court may limit cross-examination (GL) ."
+],
+[
+"p",
+null,
+"(6) The court must give reasons for its decision."
+],
+[
+"h",
+null,
+"Non-attendance of parties at a final hearing"
+],
+[
+"p",
+null,
+"27.9"
+],
+[
+"p",
+null,
+"(1) If a party who does not attend a final hearing–"
+],
+[
+"p",
+null,
+"(a) has given written notice to the court and the other party at least 7 days before the hearing date that he will not attend;"
+],
+[
+"p",
+null,
+"(b) has served on the other party at least 7 days before the hearing date any other documents which he has filed with the court; and"
+],
+[
+"p",
+null,
+"(c) has, in his written notice, requested the court to decide the claim in his absence and has confirmed his compliance with paragraphs (a) and (b) above,"
+],
+[
+"p",
+null,
+"the court will take into account that party’s statement of case and any other documents he has filed and served when it decides the claim."
+],
+[
+"p",
+null,
+"(2) If a claimant does not –"
+],
+[
+"p",
+null,
+"(a) attend the hearing; and"
+],
+[
+"p",
+null,
+"(b) give the notice referred to in paragraph (1),"
+],
+[
+"p",
+null,
+"the court may strike out (GL) the claim."
+],
+[
+"p",
+null,
+"(3) If –"
+],
+[
+"p",
+null,
+"(a) a defendant does not –"
+],
+[
+"p",
+null,
+"(i) attend the hearing; or"
+],
+[
+"p",
+null,
+"(ii) give the notice referred to in paragraph (1); and"
+],
+[
+"p",
+null,
+"(b) the claimant either –"
+],
+[
+"p",
+null,
+"(i) does attend the hearing; or"
+],
+[
+"p",
+null,
+"(ii) gives the notice referred to in paragraph (1),"
+],
+[
+"p",
+null,
+"the court may decide the claim on the basis of the evidence of the claimant alone."
+],
+[
+"p",
+null,
+"(4) If neither party attends or gives the notice referred to in paragraph (1), the court may strike out the claim and any defence and counterclaim."
+],
+[
+"h",
+null,
+"Disposal without a hearing"
+],
+[
+"p",
+null,
+"27.10 The court may, if all parties agree, deal with the claim without a hearing."
+],
+[
+"h",
+null,
+"Setting judgment aside and re-hearing"
+],
+[
+"p",
+null,
+"27.11"
+],
+[
+"p",
+null,
+"(1) A party –"
+],
+[
+"p",
+null,
+"(a) who was neither present nor represented at the hearing of the claim; and"
+],
+[
+"p",
+null,
+"(b) who has not given written notice to the court under rule 27.9(1),"
+],
+[
+"p",
+null,
+"may apply for an order that a judgment under this Part shall be set aside (GL) and the claim re-heard."
+],
+[
+"p",
+null,
+"(2) A party who applies for an order setting aside a judgment under this rule must make the application not more than 14 days after the day on which notice of the judgment was served on him."
+],
+[
+"p",
+null,
+"(3) The court may grant an application under paragraph (2) only if the applicant –"
+],
+[
+"p",
+null,
+"(a) had a good reason for not attending or being represented at the hearing or giving written notice to the court under rule 27.9(1); and"
+],
+[
+"p",
+null,
+"(b) has a reasonable prospect of success at the hearing."
+],
+[
+"p",
+null,
+"(4) If a judgment is set aside –"
+],
+[
+"p",
+null,
+"(a) the court must fix a new hearing for the claim; and"
+],
+[
+"p",
+null,
+"(b) the hearing may take place immediately after the hearing of the application to set the judgment aside and may be dealt with by the judge who set aside the judgment."
+],
+[
+"p",
+null,
+"(5) A party may not apply to set aside a judgment under this rule if the court dealt with the claim without a hearing under rule 27.10."
+],
+[
+"p",
+null,
+"Rules 27.12 and 27.13 are revoked."
+],
+[
+"h",
+null,
+"Costs on the small claims track"
+],
+[
+"p",
+null,
+"27.14"
+],
+[
+"p",
+null,
+"(1) This rule applies to any case which has been allocated to the small claims track unless paragraph (5) applies"
+],
+[
+"p",
+null,
+"(Rule 46.13 makes provision in relation to orders for costs made before a claim has been allocated to the small claims track)"
+],
+[
+"p",
+null,
+"(2) The court may not order a party to pay a sum to another party in respect of that other party’s costs, fees and expenses, including those relating to an appeal, except –"
+],
+[
+"p",
+null,
+"(a) the fixed costs attributable to issuing the claim, calculated in accordance with Table 2 in Practice Direction 45;"
+],
+[
+"p",
+null,
+"(b) in proceedings which included a claim for an injunction or an order for specific performance a sum not exceeding the amount specified in Practice Direction 27A for legal advice and assistance relating to that claim;"
+],
+[
+"p",
+null,
+"(c) any court fees paid by that other party;"
+],
+[
+"p",
+null,
+"(d) expenses which a party or witness has reasonably incurred in travelling to and from a hearing or in staying away from home for the purposes of attending a hearing;"
+],
+[
+"p",
+null,
+"(e) a sum not exceeding the amount specified in Practice Direction 27A for any loss of earnings or loss of leave by a party or witness due to attending a hearing or to staying away from home for the purposes of attending a hearing;"
+],
+[
+"p",
+null,
+"(f) a sum not exceeding the amount specified in Practice Direction 27A for an expert’s fees;"
+],
+[
+"p",
+null,
+"(g) such further costs as the court may assess by the summary procedure and order to be paid by a party who has behaved unreasonably; and"
+],
+[
+"p",
+null,
+"(h) the applicable Stage 1 and, where relevant, the Stage 2 fixed costs in Table 10 and Table 11 in Practice Direction 45 where –"
+],
+[
+"p",
+null,
+"(i) the claim was within the scope of the Pre-Action Protocol for Low Value Personal Injury Claims in Road Traffic Accidents (‘the RTA Protocol’) or the Pre-action Protocol for Low Value Personal Injury (Employers’ Liability and Public Liability) Claims (‘the EL/PL Protocol’);"
+],
+[
+"p",
+null,
+"(ii) the claimant reasonably believed that the claim was valued at more than the small claims track limit in accordance with paragraph 4.1(4) of the relevant Protocol; and"
+],
+[
+"p",
+null,
+"(iii) the defendant admitted liability under the process set out in the relevant Protocol; but"
+],
+[
+"p",
+null,
+"(iv) the defendant did not pay those Stage 1 and, where relevant, Stage 2 fixed costs; and"
+],
+[
+"p",
+null,
+"(i) in an appeal, the cost of any approved transcript reasonably incurred."
+],
+[
+"p",
+null,
+"(3) A party’s rejection of an offer in settlement will not of itself constitute unreasonable behaviour under paragraph (2)(g) but the court may take it into consideration when it is applying the unreasonableness test."
+],
+[
+"p",
+null,
+"(4) The limits on costs imposed by this rule also apply to any fee or reward for acting on behalf of a party to the proceedings charged by a person exercising a right of audience by virtue of an order under section 11 of the Courts and Legal Services Act 1990 1 (a lay representative)."
+],
+[
+"h",
+null,
+"Claim re-allocated from the small claims track to another track"
+],
+[
+"p",
+null,
+"27.15"
+],
+[
+"p",
+null,
+"(1) Where a claim is allocated to the small claims track and subsequently re-allocated to another track, the costs which may be allowed are those applicable to the track to which the claim is reallocated, as if the claim been allocated to that track at the outset."
+],
+[
+"p",
+null,
+"(2) Where a claim is reallocated to the small claims track from the multi-track, rule 27.14 shall apply to the period before, as well as after, reallocation, except where a court order or a rule or practice direction provides otherwise."
+],
+[
+"h",
+null,
+"Footnotes"
+],
+[
+"li",
+2,
+"1990 c.41. Back to text"
+],
+[
+"p",
+null,
+"Updated: Sunday, 1 October 2023"
+]
+],
+"sha": "59e1d24ab49d"
+}

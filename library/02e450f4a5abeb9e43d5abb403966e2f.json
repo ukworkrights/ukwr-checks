@@ -1,0 +1,60 @@
+{
+"url": "https://www.gov.uk/apply-direct-payments",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk local_transaction",
+"title": "Apply for direct payments",
+"blocks": [
+[
+"p",
+null,
+"If you or someone you care for get help from social services, you can apply for direct payments. These let you choose and buy the services you need yourself, instead of getting them from your council."
+],
+[
+"p",
+null,
+"You may become an employer if you pay someone to care for you ."
+],
+[
+"p",
+null,
+"You can only get direct payments if you’ve been assessed by social services as needing care and support services."
+],
+[
+"p",
+null,
+"Direct payments can be made to:"
+],
+[
+"li",
+1,
+"disabled people aged 16 or over (with short or long-term needs)"
+],
+[
+"li",
+1,
+"disabled parents for children’s services"
+],
+[
+"li",
+1,
+"carers aged 16 or over (including people with parental responsibility for a disabled child)"
+],
+[
+"li",
+1,
+"elderly people who need community care services"
+],
+[
+"li",
+2,
+"Available in England, Scotland and Wales. If you live in Scotland or Wales, contact your council directly"
+],
+[
+"li",
+2,
+"You must be over 16"
+]
+],
+"sha": "6450b8f4db55"
+}

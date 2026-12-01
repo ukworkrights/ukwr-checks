@@ -1,0 +1,300 @@
+{
+"url": "https://www.gov.uk/payroll-errors/correcting-pay-or-deductions",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Fix problems with running payroll",
+"blocks": [
+[
+"h",
+null,
+"You paid your employee the wrong amount or made incorrect deductions"
+],
+[
+"p",
+null,
+"You can correct a mistake with an employee’s pay or deductions by updating the year-to-date figures in your next regular Full Payment Submission ( FPS )."
+],
+[
+"p",
+null,
+"You can also correct it by sending an additional FPS before your next regular FPS is due. You need to:"
+],
+[
+"li",
+1,
+"update the ‘this pay period’ figures with the difference between what you originally reported and the correct figures"
+],
+[
+"li",
+1,
+"correct the year-to-date figures"
+],
+[
+"li",
+1,
+"put the same payment date as the original FPS"
+],
+[
+"li",
+1,
+"put the same pay frequency as the original FPS"
+],
+[
+"li",
+1,
+"put ‘H - Correction to earlier submission’ in the ‘Late reporting reason’ field"
+],
+[
+"h",
+null,
+"Correct a pension death benefit or flexibility payment"
+],
+[
+"p",
+null,
+"If you’re a pension administrator who needs to correct a flexibility payment or death benefit payment, you must:"
+],
+[
+"li",
+2,
+"select the ‘pension flexibility payment’ or ‘pension death benefit payment’ indicator"
+],
+[
+"li",
+2,
+"update the ‘pensions drawdown taxable payment’ or ’pensions drawdown non-taxable payment’ fields (or both) with the difference between what you originally reported and the correct figures"
+],
+[
+"h",
+null,
+"If you underpaid your employee"
+],
+[
+"p",
+null,
+"Pay your employee the amount you underpaid them. On or before the day of this payment, send an additional FPS with:"
+],
+[
+"li",
+3,
+"the difference between what you originally reported and the correct amount in the ‘In this pay period’ field"
+],
+[
+"li",
+3,
+"updated year-to-date figures"
+],
+[
+"li",
+3,
+"‘H - Correction to earlier submission’ in the ‘Late reporting reason’ field"
+],
+[
+"h",
+null,
+"Correct an employee’s National Insurance deductions"
+],
+[
+"p",
+null,
+"What you need to do depends on when you made the mistake."
+],
+[
+"h",
+null,
+"If the mistake was in this tax year"
+],
+[
+"p",
+null,
+"Repay or deduct the balance from your employee. Update the year-to-date figures to the corrected amount in your next regular FPS or send an additional FPS ."
+],
+[
+"p",
+null,
+"If you deducted too little, you cannot recover more than the employee’s National Insurance contribution due that month."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You deducted £100 too little in January. In February, your software calculates an £80 National Insurance deduction, which means you can recover up to £80 towards the underpayment that month (a £160 deduction in total)."
+],
+[
+"p",
+null,
+"Recover the remaining £20 in another month."
+],
+[
+"h",
+null,
+"If the mistake was in the tax years between 6 April 2020 and 5 April 2026"
+],
+[
+"p",
+null,
+"Send an FPS with the amount you should have deducted."
+],
+[
+"p",
+null,
+"You’ll need to write to HMRC if both the following apply:"
+],
+[
+"li",
+4,
+"the difference is negative because you deducted or reported too much National Insurance"
+],
+[
+"li",
+4,
+"you still owe your employee a refund, for example because they’ve left your employment"
+],
+[
+"p",
+null,
+"In the letter you’ll need to include:"
+],
+[
+"li",
+5,
+"the reference ‘Overpaid NI contributions’"
+],
+[
+"li",
+5,
+"your employee’s name, date of birth and National Insurance number"
+],
+[
+"li",
+5,
+"why you overpaid National Insurance contributions"
+],
+[
+"li",
+5,
+"which tax years you overpaid in"
+],
+[
+"li",
+5,
+"how much National Insurance you overpaid"
+],
+[
+"li",
+5,
+"why you are unable to make the payment to the employee"
+],
+[
+"p",
+null,
+"For a claim for one employee, send the letter to:"
+],
+[
+"p",
+null,
+"HM Revenue and Customs National Insurance Contributions and Employer Office BX9 1AN"
+],
+[
+"p",
+null,
+"For a claim for more than one employee, send the letter to:"
+],
+[
+"p",
+null,
+"HM Revenue and Customs National Insurance Contributions and Employer Office BX9 1BX"
+],
+[
+"h",
+null,
+"If there’s an underpayment"
+],
+[
+"p",
+null,
+"If you deducted too little National Insurance, pay HMRC the underpayment straight away. You can then recover the amount from your employee by making deductions from their pay."
+],
+[
+"p",
+null,
+"You cannot recover more than the amount of National Insurance the employee owes in a month (so the employee pays no more than double their normal contribution). Carry over the difference to later months - you can only make deductions in the tax year when you made the mistake and the year after."
+],
+[
+"h",
+null,
+"Correct an employee’s student loan repayments"
+],
+[
+"p",
+null,
+"What you need to do depends on when you made the mistake."
+],
+[
+"h",
+null,
+"If the mistake was in this tax year"
+],
+[
+"p",
+null,
+"Repay or deduct the balance from your employee. Update the year-to-date figures to the corrected amount in your next regular FPS or send an additional FPS ."
+],
+[
+"p",
+null,
+"If you deducted too little, you cannot recover more than the student loan repayment due that month."
+],
+[
+"p",
+null,
+"Example"
+],
+[
+"p",
+null,
+"You deducted £50 too little in June. In July, your software calculates a £30 student loan deduction, which means you can recover up to £30 towards the underpayment that month (a £60 deduction in total)."
+],
+[
+"p",
+null,
+"Recover the remaining £20 in another month."
+],
+[
+"h",
+null,
+"If the mistake was in previous tax years"
+],
+[
+"p",
+null,
+"You do not need to take any action if either of the following apply:"
+],
+[
+"li",
+6,
+"you’ve deducted too little"
+],
+[
+"li",
+6,
+"you’ve already submitted your final FPS for that year"
+],
+[
+"p",
+null,
+"Your employee should contact the Student Loans Company to find out how it affects them."
+],
+[
+"p",
+null,
+"If you have deducted too much, and you have not sent your final FPS for that year, you can repay your employee. Send an FPS with the correct ‘student loan repayment year to date’ figure as of 5 April for the previous tax year."
+]
+],
+"sha": "3cf1f0bcffd2"
+}

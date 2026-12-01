@@ -1,0 +1,100 @@
+{
+"url": "https://www.gov.uk/pay-p800-tax-calculation/pay-by-cheque",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay if your tax calculation (P800) says you owe tax",
+"blocks": [
+[
+"h",
+null,
+"Pay by cheque"
+],
+[
+"p",
+null,
+"You can pay by cheque through the post."
+],
+[
+"p",
+null,
+"You’ll need to write a 17-character payment reference number on the back of the cheque. You’ll need your P800 letter to create your reference number."
+],
+[
+"p",
+null,
+"If you’ve had more than one P800 letter, use the most recent letter. You only need to make one payment, even if it covers more than one tax year."
+],
+[
+"h",
+null,
+"Create your payment reference number"
+],
+[
+"p",
+null,
+"Create your reference number by putting the following in order:"
+],
+[
+"li",
+1,
+"your full National Insurance number"
+],
+[
+"li",
+1,
+"the characters: P800"
+],
+[
+"li",
+1,
+"the first year of the tax year that’s shown on your P800 letter"
+],
+[
+"p",
+null,
+"Do not put any spaces in your reference number."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"If your National Insurance number is ‘AB123456C’ and your P800 letter is for the 2025 to 2026 tax year, your reference number will be: AB123456CP8002025"
+],
+[
+"h",
+null,
+"If you use the wrong reference number"
+],
+[
+"p",
+null,
+"Your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, you can contact Income Tax enquiries to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"Where to send your cheque"
+],
+[
+"p",
+null,
+"Make the cheque payable to ‘HM Revenue and Customs only’ and send it to:"
+],
+[
+"p",
+null,
+"HMRC Direct BX5 5BD"
+],
+[
+"p",
+null,
+"You can include a letter with your payment to ask HMRC for a receipt."
+]
+],
+"sha": "eef298352b5e"
+}

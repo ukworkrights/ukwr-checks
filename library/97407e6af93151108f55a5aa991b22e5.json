@@ -1,0 +1,1930 @@
+{
+"url": "https://www.gov.uk/guidance/calculating-the-minimum-wage/calculating-the-minimum-wage",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk manual_section",
+"title": "Calculating the minimum wage",
+"blocks": [
+[
+"p",
+null,
+"To check that minimum wage has been paid for a worker you need to take the following steps:"
+],
+[
+"li",
+1,
+"Ensure you are paying the individual in the correct way for the work that they do. The 4 different ‘types’ of work are covered in Types of work ."
+],
+[
+"li",
+1,
+"Identify the particular period for which the worker is paid. See Pay counted during a pay reference period for the purposes of the minimum wage ."
+],
+[
+"li",
+1,
+"Work out the average hourly rate of pay for the pay reference period. To do this: – calculate the pay for the period (in accordance with minimum wage rules on what counts as pay, minus any deductions) – calculate the hours worked in the period (in accordance with minimum wage rules on what count as hours of work) – divide the pay for the period by the number of hours worked in the period, to give an average hourly rate for the period"
+],
+[
+"li",
+1,
+"Identify the minimum wage rate that applies to the worker."
+],
+[
+"li",
+1,
+"Check that the average hourly rate of pay for the period is not less than the relevant minimum wage rate. If it is less, you need to pay the worker an extra amount so that at least minimum wage has been paid."
+],
+[
+"li",
+2,
+"Back to Index"
+],
+[
+"li",
+2,
+"Previous section: Eligibility for the minimum wage"
+],
+[
+"li",
+2,
+"Next section: Working hours for which the minimum wage must be paid"
+],
+[
+"h",
+null,
+"Pay counted during a pay reference period for the purposes of the minimum wage"
+],
+[
+"p",
+null,
+"For minimum wage purposes, a pay reference period is the period of time for which someone is paid. It can cover any period of time up to 1 calendar month, but never more than that. For example, for someone paid weekly the pay reference period is 1 week, and for someone paid every 2 weeks the pay reference period is 2 weeks. The actual date of payment does not affect the pay reference period – it is simply the period of time covered by the payment."
+],
+[
+"p",
+null,
+"You must ensure all workers are paid at least the minimum wage for the hours worked in each pay reference period."
+],
+[
+"p",
+null,
+"You may pay more in one pay reference period to make up for paying less than the minimum wage in the period immediately preceding – as long as the extra pay relates directly to the underpaid amount."
+],
+[
+"p",
+null,
+"An example of when this would occur is when it is not possible to calculate pay accurately (for example, in relation to overtime or additional hours worked after payroll cut off dates) in time to be included in the pay reference period to which the earnings relate."
+],
+[
+"p",
+null,
+"When the minimum wage rates change, the increase applies to the first pay reference period starting on or after the date of any change. For example, if the annual minimum wage increase takes effect on 1 April and a worker’s pay reference period also starts on 1 April, the increase applies with immediate effect. However, if the worker’s pay reference period starts on, say, 16th of the month, they will be eligible for the old rate 16 March to 15 April and for the new rate with effect from 16 April, at the start of the new pay reference period."
+],
+[
+"p",
+null,
+"The same approach applies when a worker reaches a birthday that makes them eligible for a higher minimum wage rate."
+],
+[
+"h",
+null,
+"Deferred pay"
+],
+[
+"p",
+null,
+"For minimum wage purposes, the pay allocated to a pay reference period is any pay, either:"
+],
+[
+"li",
+3,
+"received by the worker during that period (unless it is pay for the previous period)"
+],
+[
+"li",
+3,
+"earned in that period but not received until the next pay reference period"
+],
+[
+"p",
+null,
+"For example, if a worker earns commission towards the end of one pay reference period it may not be possible to calculate their earnings in time to be included in their pay for that period. If you pay the commission to them in the next pay reference period, the amount will still count towards the previous period in which they earned it."
+],
+[
+"p",
+null,
+"However, if you delay payment by more than one pay reference period you can’t usually count the amount towards the period in which the worker earned it. Instead it counts towards the period in which it is paid."
+],
+[
+"p",
+null,
+"Where payment is not made in the period in which it is earned, you will not be able to calculate the worker’s minimum wage rate for the original pay reference period until the end of the next pay reference period."
+],
+[
+"p",
+null,
+"You can’t count the same pay against more than one pay reference period. So if you pay an amount in one pay reference period which is actually for the previous pay reference period, it only counts for the previous period, and not also for the one in which it is paid."
+],
+[
+"h",
+null,
+"Allocating annual bonuses"
+],
+[
+"p",
+null,
+"Most of an annual bonus received in a pay reference period will count towards the minimum wage only in that period. However, a proportion of the bonus can count towards pay received in the previous pay reference period."
+],
+[
+"h",
+null,
+"Example calculation"
+],
+[
+"p",
+null,
+"(This example uses 2025/2026 rates)."
+],
+[
+"p",
+null,
+"If you pay an annual bonus in December and the pay reference period is 1 month, you can count one-twelfth of the bonus towards minimum wage pay in November. The rest of the bonus counts towards minimum wage pay in December."
+],
+[
+"p",
+null,
+"You pay £1,831.50 per month to a 21-year-old worker who works 150 hours each month. You pay them a bonus in December of £500 for work performance in the 12 months ending on 31 December."
+],
+[
+"p",
+null,
+"None of the annual bonus can count towards the January to October periods, their hourly rate calculation remains as:"
+],
+[
+"p",
+null,
+"£1,831.50 ÷ 150 hours = £12.21 per hour."
+],
+[
+"p",
+null,
+"For the November pay reference period you can use a twelfth of the bonus towards minimum wage pay:"
+],
+[
+"li",
+4,
+"the proportion is that which relates to that pay reference period: £500 ÷ 12 months = £41.67"
+],
+[
+"li",
+4,
+"the worker’s total minimum wage payment for November is: £1,831.50 + £41.67 = £1,873.17"
+],
+[
+"li",
+4,
+"the hourly payment for November is: £1,873.17 ÷ 150 hours = £12.49"
+],
+[
+"p",
+null,
+"For the December pay reference period you can include the remaining total of the bonus: £500 – £41.67 = £458.33."
+],
+[
+"li",
+5,
+"the total minimum wage pay is £1,831.50 + £458.33 = £2,289.83"
+],
+[
+"p",
+null,
+"The hourly pay for December is: £2,289.83 ÷ 150 hours = £15.27"
+],
+[
+"p",
+null,
+"In both pay reference periods, the worker is being paid above the minimum wage of £12.21 per hour."
+],
+[
+"h",
+null,
+"Allocating pay based on timesheets"
+],
+[
+"p",
+null,
+"Some workers, typically agency workers, record the time they have worked during a pay reference period on timesheets, and are not entitled to be paid until they have submitted the timesheets to their employer (or the agency)."
+],
+[
+"p",
+null,
+"Hours recorded on a timesheet will count towards the minimum wage for the pay reference period in which the worker worked the hours. You must pay the worker for those hours either in that pay reference period or the next pay reference period."
+],
+[
+"p",
+null,
+"However, if a worker submits their timesheet late (which means less than 4 working days before the end of the pay reference period after the period in which they did the work) then a special rule applies (set out in Reg 9(2)(c) of NMW Regulations 2015). In these circumstances, for the purposes of calculating minimum wage, you have until the end of the pay reference period after the period in which the timesheet was submitted to pay the worker. In this case, the pay will still count for the pay reference period in which the hours were originally worked. (This example only considers the requirements of the minimum wage rules. Other requirements may apply, for example under regulation 12 of the Conduct of Employment Agencies and Employment Businesses Regulations 2003.)"
+],
+[
+"p",
+null,
+"For example, you pay a worker with a monthly pay reference period at the end of each month. To be able to count pay towards the hours recorded on their time sheet as worked in May then you must pay the worker for those hours in either May or June."
+],
+[
+"p",
+null,
+"However, if the worker gives you their timesheet 2 days before the end of June (which is late), then you may pay the worker for those hours in either June or July."
+],
+[
+"h",
+null,
+"What counts as pay for minimum wage purposes"
+],
+[
+"p",
+null,
+"A worker’s pay for minimum wage purposes must be calculated in a particular way. Some elements of pay do not count for minimum wage purposes. Wrongly including an element of pay that doesn’t count – for example an extra premium for overtime – can result in it appearing that the minimum wage is being paid when in fact it is not. See Overtime and shift premia for more detail."
+],
+[
+"p",
+null,
+"The starting point is the worker’s gross pay before any deductions are made."
+],
+[
+"p",
+null,
+"See further guidance on Deductions from pay and payments by workers that do not reduce minimum wage pay and Salaried-hours work ."
+],
+[
+"h",
+null,
+"Incentive pay"
+],
+[
+"p",
+null,
+"Incentive payments count towards minimum wage pay if they relate solely to the performance of a worker, such as payments made as part of an incentive, sales commission, merit or any performance-related pay scheme."
+],
+[
+"h",
+null,
+"Bonuses"
+],
+[
+"p",
+null,
+"Bonus payments count towards minimum wage pay. See Allocating annual bonuses ."
+],
+[
+"h",
+null,
+"What does not count as pay for minimum wage purposes"
+],
+[
+"p",
+null,
+"The following payments, or elements of a worker’s pay, made by an employer do not count towards minimum wage pay:"
+],
+[
+"li",
+6,
+"tips, gratuities, service charges and cover charges"
+],
+[
+"li",
+6,
+"overtime and shift premia"
+],
+[
+"li",
+6,
+"allowances"
+],
+[
+"li",
+6,
+"payments by an employer to reimburse a worker’s expenses"
+],
+[
+"li",
+6,
+"benefits in kind"
+],
+[
+"li",
+6,
+"loans"
+],
+[
+"li",
+6,
+"advances of wages"
+],
+[
+"li",
+6,
+"pension payments"
+],
+[
+"li",
+6,
+"lump sums on retirement"
+],
+[
+"li",
+6,
+"redundancy payments"
+],
+[
+"li",
+6,
+"rewards under staff suggestions schemes"
+],
+[
+"li",
+6,
+"shares and share options"
+],
+[
+"p",
+null,
+"The treatment of some of these elements of pay for minimum wage purposes is explained in more detail below."
+],
+[
+"h",
+null,
+"Tips, gratuities, service charges and cover charges from customers"
+],
+[
+"p",
+null,
+"Tips, gratuities, service charges and cover charges do not count towards minimum wage pay. This is regardless of whether they are paid through your payroll or are given direct to workers by customers or a tronc master. For detailed guidance see National Minimum Wage: code of best practice on service charges, tips, gratuities and cover charges ."
+],
+[
+"h",
+null,
+"Overtime and shift premia"
+],
+[
+"p",
+null,
+"You may pay a worker at a higher rate than their standard pay rate for some of the work they do – for example for working:"
+],
+[
+"li",
+7,
+"overtime, weekend or night shifts"
+],
+[
+"li",
+7,
+"on bank holidays"
+],
+[
+"li",
+7,
+"longer than a certain number of hours"
+],
+[
+"p",
+null,
+"If you do, the premium element of pay – that is, the amount by which the higher pay rate exceeds the worker’s basic rate – does not count towards minimum wage pay. This only applies to time work and output work ; it does not apply to salaried hours work or unmeasured work ."
+],
+[
+"p",
+null,
+"To calculate the premium element where the same basic rate applies to all the work done by a worker in a pay reference period:"
+],
+[
+"li",
+8,
+"Calculate the amount that the worker has been paid above their basic rate (amount of additional rate × number of hours worked at additional rate)."
+],
+[
+"li",
+8,
+"Calculate the worker’s minimum wage pay by subtracting the premium element calculated above."
+],
+[
+"li",
+8,
+"Divide the minimum wage pay by the number of hours worked in the pay reference period."
+],
+[
+"p",
+null,
+"The remainder (the premium element) does not count towards minimum wage pay."
+],
+[
+"h",
+null,
+"Example calculations"
+],
+[
+"p",
+null,
+"(Examples use 2025/2026 rates)."
+],
+[
+"h",
+null,
+"Example 1 – Shift allowance"
+],
+[
+"p",
+null,
+"A 25-year-old worker works 20 hours per week and receives a total pay of £252. This implies that on average they are paid £12.60 per hour (£252 ÷ 20 = £12.60). However, they work 10 hours per week Monday to Friday at their basic rate, and the remaining 10 hours they work on Saturday and Sunday attracts a shift premium of £0.90 per hour."
+],
+[
+"p",
+null,
+"Their minimum wage pay is calculated as follows:"
+],
+[
+"p",
+null,
+"1. Work out the amount they have been paid above their basic rate:"
+],
+[
+"p",
+null,
+"£0.90 (shift premium per hour) × 10 = £9 premium for the Saturday and Sunday work"
+],
+[
+"p",
+null,
+"2. Work out the minimum wage pay by taking away the premium element from the total pay:"
+],
+[
+"p",
+null,
+"£252 (total pay) – £9 (the premium element) = £243 (total minimum wage pay)"
+],
+[
+"p",
+null,
+"This gives an average hourly rate of £12.15 (£243 ÷ 20 = £12.15). This is below the National Living Wage rate of £12.21 an hour, so does not comply with the minimum wage and the worker is underpaid."
+],
+[
+"h",
+null,
+"Example 2 – Increased overtime rate"
+],
+[
+"p",
+null,
+"A 30-year-old worker works a total of 40 hours in a week. 30 of these hours are paid at the basic rate of £12.10 per hour and 10 hours are overtime paid at £13.00 an hour. Their total pay for the week is £493, and this therefore implies that on average they are paid £12.33 per hour (£493 ÷ 40)."
+],
+[
+"p",
+null,
+"To calculate minimum wage pay:"
+],
+[
+"p",
+null,
+"1. Work out the amount the worker has been paid above their basic rate (the premium element):"
+],
+[
+"p",
+null,
+"£13.00 – £12.10 = £0.90 × 10 hours = £9.00"
+],
+[
+"p",
+null,
+"2. Find the minimum wage pay by taking away the premium element from the total pay:"
+],
+[
+"p",
+null,
+"£493 – £9 = £484"
+],
+[
+"p",
+null,
+"3. Divide the minimum wage pay by the hours worked:"
+],
+[
+"p",
+null,
+"£484 ÷ 40 = £12.10"
+],
+[
+"p",
+null,
+"This does not comply with the minimum wage as the worker is entitled to the National Living Wage rate of £12.21 an hour and is underpaid."
+],
+[
+"h",
+null,
+"Other considerations"
+],
+[
+"h",
+null,
+"Different pay rates for different jobs"
+],
+[
+"p",
+null,
+"If you pay a worker doing time work or output work different basic rates for different jobs or different duties – rather than premium rates for the same job – then the whole of each rate can be included in the calculation of minimum wage pay."
+],
+[
+"h",
+null,
+"Example scenario"
+],
+[
+"p",
+null,
+"(This example uses 2025/2026 rates)."
+],
+[
+"p",
+null,
+"A worker works 10 hours per week doing semi-skilled work on a machine in the factory and is paid £12.05 an hour for this duty. They also work 10 hours per week helping to clean the factory and are paid £12.80 an hour. This would equate to £12.43 per hour (£248.50 ÷ 20) overall, which is above the National Living Wage."
+],
+[
+"p",
+null,
+"The worker must be paid, on average, at least the minimum wage for all hours worked within a pay reference period. When carrying out different duties for differing pay rates – the key is that the total pay for the total number of hours in the pay period is equal to, or above, minimum wage rates."
+],
+[
+"p",
+null,
+"There is no premium to subtract in this case."
+],
+[
+"h",
+null,
+"Allowances"
+],
+[
+"p",
+null,
+"Some employers pay workers special allowances over and above standard pay. For example, if the worker:"
+],
+[
+"li",
+9,
+"works in dangerous conditions"
+],
+[
+"li",
+9,
+"works unsocial hours"
+],
+[
+"li",
+9,
+"works in a particular area, for example, London Weighting"
+],
+[
+"li",
+9,
+"performs special duties over and above a worker’s normal duties"
+],
+[
+"li",
+9,
+"attends work punctually"
+],
+[
+"li",
+9,
+"is on call for work"
+],
+[
+"p",
+null,
+"These allowances don’t count towards minimum wage pay unless you consolidate them into the worker’s standard pay or they relate to the worker’s performance. Note that where payments are consolidated, they may still not count for minimum wage pay to the extent that they comprise a premium element, such as for overtime or unsocial hours. See Overtime and shift premia ."
+],
+[
+"p",
+null,
+"There is no definition to determine when an allowance is consolidated into standard pay. A view has to be taken as to whether the allowance is amalgamated into the overall pay arrangement. Indications that an allowance is consolidated into standard pay can include (but is not restricted to) circumstances when the allowance is:"
+],
+[
+"li",
+10,
+"treated in line with the overall pay package, such as being treated the same with regard to annual pay increases or decreases, and/or"
+],
+[
+"li",
+10,
+"included in pensionable pay, and/or"
+],
+[
+"li",
+10,
+"included when calculating any overtime rate"
+],
+[
+"h",
+null,
+"Payments by an employer to reimburse a worker’s expenses"
+],
+[
+"p",
+null,
+"If you reimburse a worker for money which the worker has spent on something to do with their job, the reimbursement does not count as minimum wage pay. The refund is a reimbursement of the payment made by the worker and therefore there is no overall effect on minimum wage pay."
+],
+[
+"p",
+null,
+"However, if a worker spends money on something connected with their employment – for example, tools or equipment – and is not repaid by you then that amount will reduce their pay for minimum wage purposes. See Deductions from pay and payments by workers that reduce minimum wage pay ."
+],
+[
+"h",
+null,
+"Benefits in kind"
+],
+[
+"p",
+null,
+"Benefits in kind do not count towards minimum wage pay, even if they have a monetary value. However, there are special rules where you provide a worker with accommodation. See Benefits in kind and Living accommodation ."
+],
+[
+"p",
+null,
+"Employers that provide salary sacrifice flexible benefit schemes must ensure that the salary sacrifice does not cause a worker’s pay to drop below minimum wage rates."
+],
+[
+"p",
+null,
+"In a genuine salary sacrifice, a worker gives up a portion of their pay in return for a non-cash benefit. As this amount is ‘sacrificed’ by the worker, it reduces their pay and so cannot be used as part of their pay for minimum wage purposes."
+],
+[
+"h",
+null,
+"Deductions from pay and payments by workers that reduce minimum wage pay"
+],
+[
+"p",
+null,
+"Certain deductions made by you from a worker’s pay, or payments made by the worker to you, reduce pay for minimum wage purposes. Certain other deductions or payments do not reduce minimum wage pay."
+],
+[
+"p",
+null,
+"A deduction, or payment from a worker to an employer, becomes a minimum wage issue when it risks reducing the worker’s pay below their minimum legal entitlement."
+],
+[
+"p",
+null,
+"If a transaction reduces a worker’s minimum wage pay, it does so in the pay reference period in which it is made, even if it actually relates to another pay period."
+],
+[
+"p",
+null,
+"This continues to be the case after employment ends. If a deduction is made from a worker’s final payments, it will still be considered in the normal way to assess whether or not the worker is receiving minimum wage pay. For example, if an employer makes a deduction from a worker in their final pay for mandatory training undertaken throughout the employment, the deduction will still be considered in the same way as in any other pay reference period. If the deducted amount reduces the worker’s pay below minimum wage rates for that pay period, the worker will be underpaid."
+],
+[
+"h",
+null,
+"Deductions or payments for the employer’s own use and benefit"
+],
+[
+"p",
+null,
+"A deduction by the employer, or a payment from the worker to the employer, is considered to be for an employer’s ‘own use and benefit’ where they are free to use that money in any way they wish."
+],
+[
+"p",
+null,
+"It does not matter whether or not:"
+],
+[
+"li",
+11,
+"the employer makes profit from the transaction"
+],
+[
+"li",
+11,
+"the deduction is made from gross or net pay"
+],
+[
+"li",
+11,
+"the worker agrees to the deduction/payment"
+],
+[
+"li",
+11,
+"the worker benefits from the arrangement"
+],
+[
+"p",
+null,
+"For example, if you provide transport for your workers at a loss, any deductions you make from wages for providing it help to reduce your loss. The amount you gain by making the deductions is for your own use and benefit."
+],
+[
+"p",
+null,
+"However, some deductions and payments, despite being for the employer’s own use and benefit, do not reduce a worker’s pay for minimum wage pay purposes. These are:"
+],
+[
+"li",
+12,
+"deductions or payments in respect of the worker’s conduct or any other event where the worker is contractually liable (for example, a restaurant worker breaks a glass and their wages are docked to pay for the breakage)"
+],
+[
+"li",
+12,
+"deductions or payments in respect of an agreed loan or advance of wages"
+],
+[
+"li",
+12,
+"deductions or payments in respect of an accidental overpayment of wages"
+],
+[
+"li",
+12,
+"deductions or payments in respect of the purchase by the worker of shares, stocks, bonds, share options, or a share in a partnership"
+],
+[
+"li",
+12,
+"payments (but not deductions) where the worker has purchased goods or services from the employer (unless this purchase is made to comply with a requirement imposed by the employer in connection with the employment and is not reimbursed by the employer)"
+],
+[
+"li",
+12,
+"certain deductions or payments made in respect of living accommodation"
+],
+[
+"p",
+null,
+"It should be noted that deductions made to reflect a worker’s purchase of goods or services from the employer are not included in this list, as they would still be deemed to reduce a worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"If a worker chooses to purchase goods or services – from their employer – that are not in respect of an expense incurred in connection with their employment or a requirement imposed on the worker by the employer, then the effect it will have on minimum wage pay will depend on the way any cost for this is covered."
+],
+[
+"p",
+null,
+"If a worker chooses to pay for the purchase via a payment from the worker to the employer (that is, the worker pays for the goods after they have been paid their wages), the payment will not reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"If the same purchase is paid for via a deduction from wages then this will reduce pay for minimum wage purposes. It makes no difference if the worker freely chooses to make the purchase and/or signs their agreement to the purchase."
+],
+[
+"p",
+null,
+"See Deductions from pay and payments by workers that do not reduce minimum wage ."
+],
+[
+"h",
+null,
+"Uniforms"
+],
+[
+"p",
+null,
+"Employers often require workers to wear specific uniforms, work wear or items of clothing in connection to the job – a dress code."
+],
+[
+"p",
+null,
+"If you do not supply uniforms but require workers to wear specific items in connection with their job then any deductions for those items will always reduce minimum wage pay regardless of whether the purchase is made from you or a third party."
+],
+[
+"p",
+null,
+"It does not matter whether the requirement is written into their contract or is imposed as the result of local practice or their personal circumstances, the deduction will always reduce minimum wage pay."
+],
+[
+"p",
+null,
+"Where the worker instead pays for the work wear by making a purchase either from you or a third party, then this will also reduce minimum wage pay unless you reimburse, or intend to reimburse, the cost."
+],
+[
+"p",
+null,
+"Note that the definition of uniform for tax purposes is narrower than this. See Expenses and benefits: clothing ."
+],
+[
+"p",
+null,
+"Where a worker is expected to source generic clothing (such as a plain black t-shirt and black trousers, but not from any specified retailer) as a requirement of their employment, and where the costs incurred by the workers vary, an employer may consider providing a reasonable limit for workers to spend on uniform that will be reimbursed. What is a ‘reasonable limit’ will differ on a case by case basis."
+],
+[
+"p",
+null,
+"If you provide workers with a uniform, any reasonable, additional charges incurred through ordinary wear and tear of the uniform, such as cleaning, laundry or repair charges, will again reduce the workers’ pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"However, if the worker negligently damages the uniform, loses it or does not return it at the end of their employment, any reasonable charge will not reduce minimum wage pay providing it is a contractual requirement and as a result of the worker’s misconduct."
+],
+[
+"p",
+null,
+"Apart from in these circumstances, if the worker bears the cost of any replacements throughout their employment it will reduce their minimum wage pay. This might be the case where the uniform becomes worn through reasonable wear and tear over time, or where the worker stores the uniform at work in a designated place provided by you for that purpose and it is stolen or damaged whilst kept there."
+],
+[
+"p",
+null,
+"See Deductions from pay which are not connected to a worker’s employment or for the employer’s own benefit ."
+],
+[
+"h",
+null,
+"Administrative charges and fees"
+],
+[
+"p",
+null,
+"Employers are entitled to make certain deductions which will not reduce a worker’s pay for minimum wage purposes, for example, sums owed to a third party by the worker under an Attachment of Earnings Order . However, any administration charges or fees applied by the employer for handling these transactions will reduce the worker’s pay for minimum wage purposes. These fees or charges are deemed to be for the use and benefit of the employer. This continues to be the case even where you are legally ordered to make the deduction which is to be paid to the third party (such as where there is an attachment of earnings order made by a court)."
+],
+[
+"p",
+null,
+"You may still deduct £1 in connection with an attachment of earnings order if it takes your worker’s pay below their protected earnings rate (this is the amount of money that an employee or a worker has to take home even when subject to a court order; it is separate to minimum wage) but not if it takes their pay below the minimum wage. See Deductions for a priority order ."
+],
+[
+"p",
+null,
+"If the worker was provided to you by an agency or an umbrella company any administrative charge imposed on you is your own liability. (An umbrella company is a company that employs agency contractors who work on temporary contract assignments, usually through a recruitment agency.) You cannot pass on this charge to the worker without reducing the worker’s pay for minimum wage purposes."
+],
+[
+"h",
+null,
+"Work related fees, registrations, licences and charges for payslips"
+],
+[
+"p",
+null,
+"Some employers need workers to be registered or licensed before they can legally perform their work. This may result in deductions or payments being made."
+],
+[
+"p",
+null,
+"If you facilitate the cost of the fee which is the purely personal liability of the worker on their behalf to a third party, then the deduction or payment you process will not reduce pay for minimum wage purposes. However, if the obligation to pay a fee is imposed on the worker by the contractual arrangement, then any deduction or payment you process will reduce minimum wage pay as it will be a cost in connection with the worker’s employment."
+],
+[
+"p",
+null,
+"In these instances what matters is whether the fee, registration or licence is either:"
+],
+[
+"li",
+13,
+"a pre-requisite placed on the worker to enable them to take up employment in a particular type of work/field"
+],
+[
+"li",
+13,
+"imposed by the employer to enable the worker to perform the duties of that particular employment"
+],
+[
+"p",
+null,
+"If the charge or fee is required as a pre-requisite of obtaining the employment in the first place, then it will not reduce the worker’s pay for minimum wage purposes. Such charges could, for example, include the cost of Disclosure and Barring Service ( DBS ) checks."
+],
+[
+"h",
+null,
+"Example scenario"
+],
+[
+"p",
+null,
+"Some nurses have to register with the Nursing and Midwifery Council before they can work as a nurse in the NHS or private health care sector. There is a fee for registration and payment of the fee is the liability of the worker. Registration is a pre-requisite for securing employment so therefore payment of the fee does not reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"If the charge or fee is imposed by the employer for that particular role, it will reduce the worker’s pay for minimum wage purposes."
+],
+[
+"h",
+null,
+"Example scenario"
+],
+[
+"p",
+null,
+"Employers in the meat preparation industry have a legal responsibility to take steps to ensure their workers do not carry specific diseases, such as tuberculosis."
+],
+[
+"p",
+null,
+"In order to prove this, the employer insists that all staff produce a medical certificate. The cost of this medical check and certificate is incurred in the course of the employment and is an expense. Any deduction or payment to the employer in respect of this amount will reduce the worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Where you impose a handling or administration fee in connection with any licence or registration, or charges for a payslip where a contract of employment is in place, the worker’s pay will be reduced for minimum wage purposes. This is because these amounts are always connected with the employment and imposed by you."
+],
+[
+"h",
+null,
+"Expenses in connection with the employment"
+],
+[
+"p",
+null,
+"Any deduction from a worker’s pay by you in respect of specific expenses that are actually incurred in connection with their employment will always reduce pay for minimum wage purposes. Where the expense is incurred by the worker making a payment, either to you or a third party, this will reduce pay for minimum wage purposes unless you reimburse the worker. Reimbursements should be made within a reasonable period of time."
+],
+[
+"p",
+null,
+"An expense includes any requirement imposed on the worker by you – contractually or otherwise."
+],
+[
+"h",
+null,
+"Personal Protective Equipment ( PPE ) and other equipment an employer must legally provide"
+],
+[
+"p",
+null,
+"Deductions or unreimbursed payments made by a worker for any Personal Protective Equipment, or any other required equipment, will reduce the worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"PPE is any equipment which you are legally obliged to provide to a worker under the PPE at Work Regulations 1992 – for example, safety helmets, gloves and eye protection."
+],
+[
+"p",
+null,
+"The value of the equipment cannot be regarded as payment for minimum wage purposes, nor does it matter if the worker is allowed to retain the equipment. Any deductions or unreimbursed payments from the worker will still reduce their pay for minimum wage purposes."
+],
+[
+"h",
+null,
+"Meals"
+],
+[
+"p",
+null,
+"If you provide meals to workers, any deductions for these may reduce a worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Even if the worker asks for, opts in to or agrees to deductions for meals directly from their pay, it may still reduce their pay for minimum wage purposes. The onus here is on you to ensure any deductions do not bring the worker’s pay below minimum wage rates."
+],
+[
+"p",
+null,
+"If a worker makes a payment for food from a staff canteen and pays for this after they have been paid (i.e. their wages are not being deducted) this would not reduce their pay for minimum wage purposes."
+],
+[
+"h",
+null,
+"Example scenarios"
+],
+[
+"p",
+null,
+"Example 1"
+],
+[
+"p",
+null,
+"An employer has a contract with the catering company to provide services, and deductions are made from workers’ pay to the catering company. This enables the employer to meet part of their liability to the catering company and counts as a deduction for the employer’s own use and benefit, which will reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Example 2"
+],
+[
+"p",
+null,
+"If an employer doesn’t have any liability to the caterer, and just takes deductions for administrative ease at workers’ request to pay over to the caterer, then this would not reduce pay for minimum wage purposes. If the worker paid for their food at the canteen directly (i.e. not via a deduction), then this also would not reduce pay for National Minimum Wage purposes."
+],
+[
+"h",
+null,
+"Transport payments and deductions for travel to and from work"
+],
+[
+"p",
+null,
+"Where a deduction is made from a worker’s pay for transport, the amount deducted will always reduce the worker’s pay for minimum wage purposes unless it is an amount owed by the worker to a third party (such as to a transport company)."
+],
+[
+"p",
+null,
+"If the liability is to a third party, the worker must be paying their own costs and not simply meeting the employer’s liability to the third party."
+],
+[
+"p",
+null,
+"If you have contracted the third party to provide transport for workers – then the liability is yours and any deductions will be for your own use and benefit. This will lead to the amount reducing the workers’ pay for minimum wage purposes."
+],
+[
+"h",
+null,
+"Example scenarios of travel deductions"
+],
+[
+"p",
+null,
+"Example 1"
+],
+[
+"p",
+null,
+"An employer contracts with a third-party bus company to provide a transport to work service for their workers. The employer deducts a transport charge from the worker, which is then paid over to the third party."
+],
+[
+"p",
+null,
+"The deduction will reduce the worker’s National Minimum Wage pay."
+],
+[
+"p",
+null,
+"This is because the arrangement is between the employer and the third-party (as the employer is purchasing the service from the third party). The employer is liable to pay the bus company and the deduction from the worker is being used for the employer’s own use and benefit to meet their liability to the bus company."
+],
+[
+"p",
+null,
+"Whilst the employer may be immediately paying the monies deducted over to the third party, the fact remains that the employer will be free to use the monies for any purposes they so wish and will not need to use their other funds to pay the bus company. This situation applies even if the employer is making a loss in providing the service to the workers."
+],
+[
+"p",
+null,
+"Example 2"
+],
+[
+"p",
+null,
+"The workers choose to pay a weekly fee to use a home to work bus service provided to them by a third party."
+],
+[
+"p",
+null,
+"The employer is authorised by the workers to deduct an amount from their pay and pass it directly to the third party on their behalf."
+],
+[
+"p",
+null,
+"The amount deducted would not reduce the calculation of minimum wage pay, provided that the arrangement is not an expense of the employment, a contractual requirement or any other requirement imposed by the employer on the worker."
+],
+[
+"p",
+null,
+"This is because the agreement with the third party is the workers’ liability – not the employer’s."
+],
+[
+"p",
+null,
+"If a worker is required (whether contractually or by any other imposed requirement by you) to make a payment related to transport, this will reduce the worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"However, if you enter into a contract with a third party company and offer a transport service to pick up workers and take them to work, where costs can be paid via standing order after workers receive their wage, workers’ pay will not be reduced."
+],
+[
+"p",
+null,
+"The key factors here are that the payment is not imposed by you, the expenditure is not for transport in connection with the employment and the amount is not deducted from pay."
+],
+[
+"h",
+null,
+"Example scenarios of travel payments"
+],
+[
+"p",
+null,
+"Example 1"
+],
+[
+"p",
+null,
+"Connor’s contract states that he must pay his employer for home to work transport (perhaps because there is no alternative transport). The payment will reduce pay for minimum wage purposes as it is the result of a contractual requirement."
+],
+[
+"p",
+null,
+"Example 2"
+],
+[
+"p",
+null,
+"Dami’s contract states that she must bear her own transport costs for getting to and from work. Her employer puts on a bus service. She pays for this weekly, after she has been paid (meaning it is not deducted from her wages). This arrangement does not reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Example 3"
+],
+[
+"p",
+null,
+"Jacob must report to one site in the morning and during the course of his working day is required to visit another site ten miles away. The employer provides a train ticket for the journey but requires a payment from the worker to cover the cost. The payment is expenditure in connection with the employment and therefore reduces the worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Example 4"
+],
+[
+"p",
+null,
+"An employer runs a bus service to pick up staff near their homes and take them to work. The workers make a weekly cash payment to the employer for the service. Provided the payment is voluntary and not a contractual or other requirement imposed on the worker by the employer and the expenditure is not for transport in connection with the employment, the payment will not reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Example 5"
+],
+[
+"p",
+null,
+"An employer enters into a contract with a bus company to pick up workers and take them to work. The workers pay the employer for the service via a standing order. Provided the payment is not a contractual or other requirement imposed on the worker by the employer and the expenditure is not for transport in connection with the employment, the payment will not reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Example 6"
+],
+[
+"p",
+null,
+"An employer runs a bus service to transfer workers from different work sites during the day. The cost is deducted from their pay at the end of the month. This will reduce their pay for National Minimum Wage because the cost is deducted, is imposed on them and is in connection with their employment."
+],
+[
+"h",
+null,
+"Training costs"
+],
+[
+"p",
+null,
+"Costs associated with training are sometimes deducted from a worker’s pay or paid by workers in a number of ways."
+],
+[
+"p",
+null,
+"If the training is a requirement of the employment or imposed by you, any charge made – whether a deduction or unreimbursed payment – will always reduce a worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"The same applies for any examination costs or assessments undertaken by the worker. If these are in connection with the employment or are required by the employer then any deductions or unreimbursed payments imposed by the employer on the worker will reduce the worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"It does not matter whether the deduction is made in the pay reference period where the training or examination took place, or if it is – for instance – deducted from the worker’s final pay upon leaving employment. If the training or associated activity is connected with the employment, the deduction will always reduce pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"However, if a worker enters into a contract to take a college course which is not a requirement of their employment, but something the worker wishes to undertake entirely voluntarily for their own development, then, provided any deductions are paid by you directly to the third party training provider, the worker’s minimum wage pay will not be reduced. This is the case as the liability is the worker’s, the cost is not in connection with their employment and the deduction is not for your own use and benefit."
+],
+[
+"h",
+null,
+"Salary sacrifice"
+],
+[
+"p",
+null,
+"A salary sacrifice is a general term used to describe an arrangement where a worker gives up their contractual entitlement to a portion of their salary, in exchange for some form of benefit. Salary sacrifice schemes involve a reduction in pay rather than a deduction from pay. Examples of salary sacrifice schemes can include:"
+],
+[
+"li",
+14,
+"company cars"
+],
+[
+"li",
+14,
+"childcare vouchers"
+],
+[
+"li",
+14,
+"work-related training"
+],
+[
+"li",
+14,
+"cycle to work schemes"
+],
+[
+"li",
+14,
+"car parking near the workplace"
+],
+[
+"li",
+14,
+"additional pension contributions"
+],
+[
+"p",
+null,
+"Where a salary sacrifice is in place, the worker no longer has entitlement to that amount of pay under their contract. Therefore, their pay for minimum wage purposes is reduced accordingly."
+],
+[
+"p",
+null,
+"Where there is more than one arrangement, each additional salary sacrifice arrangement will further reduce a worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"In practice employers describe and label a variety of differing arrangements as ‘salary sacrifice’ including those where deductions are being taken from pay. The position for minimum wage purposes will be based on the actual arrangements themselves and not on the description or labels used."
+],
+[
+"p",
+null,
+"For example, where an arrangement is a deduction from pay it will be considered under normal ‘deductions from pay and payments by workers’ rules for minimum wage."
+],
+[
+"h",
+null,
+"Example scenario"
+],
+[
+"p",
+null,
+"An employer provides childcare vouchers as a salary sacrifice."
+],
+[
+"p",
+null,
+"There is a salary sacrifice arrangement in place and the contract of employment details that the worker earns £16,800 per year and has agreed to sacrifice £1,200, giving a remainder of £15,600."
+],
+[
+"p",
+null,
+"This means that the worker’s annual pay is reduced by the agreed amount before monthly pay, tax and national insurance deductions are made. Details of the arrangement should be contained as part of the worker’s contract of employment and is likely to be described in associated documentation agreed by the worker/employer."
+],
+[
+"h",
+null,
+"Saving schemes"
+],
+[
+"p",
+null,
+"Deductions made by employers for savings schemes such as Christmas clubs where the money is held by the employer, will reduce the worker’s pay for minimum wage purposes."
+],
+[
+"p",
+null,
+"Even if the worker has voluntarily entered into the scheme and may benefit from being in the scheme, pay will still be reduced for minimum wage purposes if the amounts are held by you, to do with as you wish, meaning the deduction is for your own use and benefit."
+],
+[
+"p",
+null,
+"You should ensure deductions for any saving schemes do not bring a worker below the minimum wage before offering this service to workers, or you should make sure that the money is not for your own use or benefit by ensuring the savings are held on the workers’ behalf by an independent third party or a Trust."
+],
+[
+"p",
+null,
+"It is unlikely that minimum wage will be underpaid in the pay reference period in which ‘saving scheme’ money which initially reduced the worker’s pay is returned to the worker. For minimum wage purposes the returned savings will be added to any other pay in the pay reference period in which it is returned."
+],
+[
+"h",
+null,
+"Deductions from pay and payments by workers that do not reduce minimum wage pay"
+],
+[
+"p",
+null,
+"The following deductions by employers or payments by a worker will not reduce a worker’s pay for minimum wage purposes:"
+],
+[
+"li",
+15,
+"deductions for income tax and National Insurance contributions"
+],
+[
+"li",
+15,
+"deductions for student loans"
+],
+[
+"li",
+15,
+"deductions from pay allowed under the worker’s contract which relate to misconduct or a related matter such as negligence, or payment by the worker of a specific penalty or in respect of ‘any other event’ for which the worker is responsible and contractually liable. Where the deduction or payment is not in respect of the worker’s misconduct but for another matter, this matter must have some relationship to the voluntary conduct of the worker. If you amend a worker’s contract (which must be done lawfully) to include a previously omitted entry relating to misconduct – the new entry may only be applied to misconduct events taking place after the amendment was made."
+],
+[
+"li",
+15,
+"deductions from pay or payment by the worker because of an advance of wages or on account of an advance under an agreement for a loan"
+],
+[
+"li",
+15,
+"deductions from pay or payment by the worker for the purchase of shares, other securities or share option, or any share in a partnership"
+],
+[
+"li",
+15,
+"deduction from pay or payment by the worker to recover an accidental overpayment of wages"
+],
+[
+"li",
+15,
+"deductions from pay that are not for expenditure connected to the worker’s employment or for your own use and benefit (see below)"
+],
+[
+"li",
+15,
+"voluntary payments by the worker for the purchase of goods and services from you – for example payments for meals the worker has freely chosen to buy in the staff canteen (however, if you deduct money from the worker’s pay in these circumstances this will reduce minimum wage pay)"
+],
+[
+"li",
+15,
+"certain deductions from pay and payments by the worker for accommodation if the charge for the accommodation is at or below a certain level. See Benefits in kind and Living accommodation ."
+],
+[
+"h",
+null,
+"Example scenarios"
+],
+[
+"p",
+null,
+"Example 1"
+],
+[
+"p",
+null,
+"Tara works in a shop. She is contractually required to make up any shortfall from her till that is as a result of her negligence. Any deduction to meet the shortfall will not reduce her National Minimum Wage pay."
+],
+[
+"p",
+null,
+"Example 2"
+],
+[
+"p",
+null,
+"Leonardo is supplied with personal protective equipment free of charge by his employer."
+],
+[
+"p",
+null,
+"Leonardo’s contract stipulates that this must be returned in good condition (except for wear and tear) at the end of the employment otherwise the worker must bear the cost. Leonardo leaves the employment but does not return the equipment."
+],
+[
+"p",
+null,
+"The employer deducts an amount from Leonardo’s final pay, based on the value at the end of the employment of the unreturned equipment. Leonardo’s action in not returning the equipment is related to misconduct and therefore the contractual deduction for the equipment does not reduce his National Minimum Wage pay in the final pay reference period."
+],
+[
+"p",
+null,
+"Example 3"
+],
+[
+"p",
+null,
+"Tariq asks his employer for support in undertaking a Project Management degree."
+],
+[
+"p",
+null,
+"The employer agrees to fund the degree and provide study leave. The employer makes it a condition of their support that Tariq will repay them the full cost of the course if they leave the business before the course is completed – or to pay part of the cost if they leave within a year of its completion."
+],
+[
+"p",
+null,
+"Both parties sign an agreement to this effect."
+],
+[
+"p",
+null,
+"Six months after completing the degree Tariq resigns to take up another job. The employer makes a deduction for part of the cost of the course from their last pay – in accordance with the agreement."
+],
+[
+"p",
+null,
+"The decision to undertake the degree was a decision made voluntarily by Tariq and was not a requirement of employment. The decision to leave was also made voluntarily by him – so he is responsible for the circumstances leading to the deduction."
+],
+[
+"p",
+null,
+"This means that Tariq’s minimum wage pay will not be reduced by the deduction."
+],
+[
+"p",
+null,
+"If the employer had funded training which was a requirement of the employment and deducted the costs of training from Tariq when he chose to leave work, the deduction would reduce NMW pay (regardless of whether a clause was included in Tariq’s contract)."
+],
+[
+"h",
+null,
+"Deductions from pay which are not connected to a worker’s employment or for the employer’s own benefit"
+],
+[
+"p",
+null,
+"A worker may want you to deduct money from their pay that they are liable to pay to other people – for example, their trade union subscription or pension contribution."
+],
+[
+"p",
+null,
+"These deductions do not reduce minimum wage pay provided the amounts are not expenditure required in connection with the worker’s employment or for your own use and benefit. See Deductions from pay and payments by workers that reduce minimum wage pay ."
+],
+[
+"h",
+null,
+"Example scenario – Childcare costs (paid to a third party or payments made to employer)"
+],
+[
+"p",
+null,
+"If a worker has childcare costs deducted from pay where the employer pays the deducted amount to a third party (like a nursery) on the worker’s behalf, the worker’s pay will not be reduced for minimum wage purposes. This is because the payment is the worker’s liability and is passed by the employer to the third party."
+],
+[
+"p",
+null,
+"Additionally, if the worker is employed by the nursery and chooses to make payments directly to their employer for childcare – such as by direct debit or cheque – their minimum wage pay will not be reduced. This is provided the payment is not made in order to comply with a contractual requirement. In this situation, the worker is voluntarily purchasing a service from their employer after the worker has received their pay."
+],
+[
+"p",
+null,
+"However, if the worker is employed by the nursery, and the nursery makes deductions from the worker’s pay for childcare costs, this will reduce their minimum wage pay."
+],
+[
+"h",
+null,
+"Benefits in kind"
+],
+[
+"p",
+null,
+"Benefits in kind, except accommodation, do not count towards minimum wage pay. It makes no difference whether the benefits have a monetary value. Neither does it make any difference whether the benefit is taxable or not."
+],
+[
+"p",
+null,
+"If you offer such benefits to the worker, the value or notional value of the benefits can’t be counted towards minimum wage pay."
+],
+[
+"p",
+null,
+"Examples of benefits in kind that do not count towards minimum wage pay include:"
+],
+[
+"li",
+16,
+"meals"
+],
+[
+"li",
+16,
+"fuel"
+],
+[
+"li",
+16,
+"car"
+],
+[
+"li",
+16,
+"employer’s contribution to the worker’s pension fund"
+],
+[
+"li",
+16,
+"assistance with removals"
+],
+[
+"li",
+16,
+"medical insurance"
+],
+[
+"li",
+16,
+"luncheon vouchers"
+],
+[
+"li",
+16,
+"child-care vouchers"
+],
+[
+"h",
+null,
+"Living accommodation"
+],
+[
+"p",
+null,
+"Living accommodation provided by you to the worker is the only benefit in kind that can count towards a worker’s minimum wage pay, but only to a limited extent as explained below."
+],
+[
+"p",
+null,
+"For minimum wage purposes, living accommodation has to provide the worker with unrestricted access to accommodation suitable for day to day living."
+],
+[
+"p",
+null,
+"When you provide living accommodation you might choose to:"
+],
+[
+"li",
+17,
+"deduct rent from the worker’s pay"
+],
+[
+"li",
+17,
+"charge a specific amount once the worker has received their pay"
+],
+[
+"li",
+17,
+"provide living accommodation on an uncharged basis as part of a package"
+],
+[
+"p",
+null,
+"In all these cases, the rules allow only a notional daily amount to count towards minimum wage pay. See Accommodation rates for more information."
+],
+[
+"h",
+null,
+"Accommodation offset"
+],
+[
+"p",
+null,
+"If an employer provides a worker with free living accommodation a notional daily amount called the accommodation offset is counted towards minimum wage pay."
+],
+[
+"p",
+null,
+"This offset amount, which is expressed as either a daily or weekly rate, does not reflect market rates or the actual cost of renting the accommodation."
+],
+[
+"p",
+null,
+"The offset amount has been put in place to discourage employers from trying to recoup the minimum wage paid to workers by charging excessive accommodation charges."
+],
+[
+"p",
+null,
+"To view the current and historical accommodation offset rates see National Minimum Wage and Living Wage: accommodation ."
+],
+[
+"p",
+null,
+"Accommodation offset rates are set in April each year."
+],
+[
+"p",
+null,
+"Where you charge the worker for the living accommodation, either by making a deduction from the worker’s pay or by accepting a payment from the worker, the worker’s minimum wage pay will only be reduced if you charge more than the amount of the accommodation offset. By doing this there is a risk it will reduce the worker’s pay below the minimum wage. There are some limited exceptions applying to a Higher Education Institution, Further Education Institution, a 16 to 19 Academy, a local housing authority or a registered social landlord."
+],
+[
+"p",
+null,
+"The accommodation offset is intended to discourage employers from recouping the minimum wage paid to a worker by levying excessive accommodation charges."
+],
+[
+"p",
+null,
+"The accommodation offset rate doesn’t seek to reflect the actual cost to you or the actual value of renting accommodation for the worker. Allowing a market rate would not recognise the advantages to you of providing living accommodation. Also, the standard and types of accommodation and, consequently, the market value of accommodation can vary considerably."
+],
+[
+"h",
+null,
+"Additional charges, utilities, etc."
+],
+[
+"p",
+null,
+"Any charges the worker is obliged to pay as a condition of being provided with living accommodation, including amounts for gas, electricity, water and provision of furniture, must be regarded as a charge paid in respect of the provision of living accommodation."
+],
+[
+"p",
+null,
+"Such charges should be taken into account when determining the total charge for living accommodation, and when calculating the minimum wage under the accommodation offset rules."
+],
+[
+"h",
+null,
+"When is living accommodation provided by the employer?"
+],
+[
+"p",
+null,
+"The accommodation offset provisions apply whenever you provide living accommodation to a worker. You may provide living accommodation in a wide range of circumstances, not merely where you own the property occupied by the worker."
+],
+[
+"p",
+null,
+"You may offer living accommodation to workers where the employment is in a remote location, or it is unrealistic to expect workers to travel daily due to distances involved."
+],
+[
+"p",
+null,
+"You will be considered as providing living accommodation in the following circumstances, whether or not the accommodation is provided by you or a third party:"
+],
+[
+"li",
+18,
+"the accommodation is provided in connection with the worker’s contract of employment"
+],
+[
+"li",
+18,
+"the worker’s continued employment is dependent upon occupying particular accommodation"
+],
+[
+"li",
+18,
+"the worker’s occupation of accommodation is dependent on remaining in a particular job"
+],
+[
+"p",
+null,
+"Even where the provision of accommodation by you and the worker’s employment are not dependent upon each other, you may still be considered to be providing living accommodation if one of the following applies:"
+],
+[
+"li",
+19,
+"you are the worker’s landlord either because you own the property or because you are subletting the property"
+],
+[
+"li",
+19,
+"you and the landlord are part of the same group of companies or are companies trading in association"
+],
+[
+"li",
+19,
+"your and the landlord’s businesses have the same owner, or business partners, directors or shareholders in common"
+],
+[
+"li",
+19,
+"you or an owner, business partner, member, shareholder or director of your business receives a monetary payment and/or some other benefit from the third party acting as landlord to the workers"
+],
+[
+"p",
+null,
+"For the purposes of the accommodation offset rules, third parties will include:"
+],
+[
+"li",
+20,
+"businesses and companies, which are separate legal entities to you"
+],
+[
+"li",
+20,
+"individuals including those who are family members of a director, business partner, shareholder, member or owner of the employing business;"
+],
+[
+"li",
+20,
+"businesses or companies with a director, shareholder, member, owner or business partner who is a family member of a director, shareholder, owner or business partner of the employing business"
+],
+[
+"p",
+null,
+"The accommodation offset will apply whenever you are providing living accommodation, regardless of whether the worker can choose whether or not to occupy the accommodation. Even if the provision of living accommodation is optional, where the worker chooses to accept the offer, the accommodation offset will apply."
+],
+[
+"h",
+null,
+"Treatment of absences and time work"
+],
+[
+"p",
+null,
+"If a worker is paid solely according to the number of hours they work, the work is time work. When a time worker is absent from work, special rules about the accommodation offset may apply."
+],
+[
+"p",
+null,
+"These special rules apply when a time worker has been absent from work and the following all apply:"
+],
+[
+"li",
+21,
+"you are charging for living accommodation by making a deduction from the worker’s pay or accepting payment from the worker"
+],
+[
+"li",
+21,
+"the time worker has been absent from work for a day or more in a pay reference period, for example because they have been sick or taken holiday"
+],
+[
+"li",
+21,
+"the worker has been paid at least the minimum wage for the hours for which they have been absent"
+],
+[
+"li",
+21,
+"the hours the worker actually works are less than they would normally be in the pay reference period because of the absence"
+],
+[
+"li",
+21,
+"the deduction or charge you make for living accommodation does not increase because of the worker’s absence from work"
+],
+[
+"p",
+null,
+"If the above conditions apply, the deduction or payment for living accommodation has to be adjusted before applying the accommodation offset by:"
+],
+[
+"li",
+22,
+"multiplying the deduction or payment by the number of hours the worker actually worked"
+],
+[
+"li",
+22,
+"dividing that total by the total number of hours the worker would have worked, including any hours they actually worked, if they had not been absent"
+],
+[
+"p",
+null,
+"Only the amount of the adjusted deduction or payment which exceeds the accommodation offset will reduce the worker’s minimum wage pay."
+],
+[
+"h",
+null,
+"Example calculations"
+],
+[
+"p",
+null,
+"(Examples use 2025/2026 rates)."
+],
+[
+"h",
+null,
+"Example 1 – Accommodation for a time worker who has not been absent"
+],
+[
+"p",
+null,
+"A 26-year-old time worker is entitled to be paid at the National Living Wage rate (£12.21 per hour). You pay them £510 a week (£12.75 an hour for a 40-hour week). You provide living accommodation 5 days a week and deduct £100 per week from their wages for rent."
+],
+[
+"p",
+null,
+"To calculate their minimum wage pay:"
+],
+[
+"li",
+23,
+"identify the applicable offset: £10.66 × 5 = £53.30"
+],
+[
+"li",
+23,
+"subtract the amount charged for living accommodation in excess of the accommodation offset (£100 – £53.30 = £46.70) from the worker’s total pay to calculate their minimum wage pay in a normal week: £510 – £46.70 = £463.30."
+],
+[
+"li",
+23,
+"the worker’s hourly rate in a normal week is: £463.30 ÷ 40 = £11.58. The worker is not being paid the National Living Wage rate of £12.21 an hour and is therefore being underpaid."
+],
+[
+"h",
+null,
+"Example 2 – Absence with no reduction in pay"
+],
+[
+"p",
+null,
+"If the same time worker is absent for 2 days because they are sick and are still paid £510 for the week, special rules apply:"
+],
+[
+"li",
+24,
+"number of hours normally worked: 40 hours. Number of hours actually worked: 24 hours"
+],
+[
+"li",
+24,
+"weekly pay remains: £510. Worker’s pay for the time actually worked is: 24 × £12.75 = £306"
+],
+[
+"li",
+24,
+"rent charged remains: £100. The applicable offset remains: £53.30 (£10.66 × 5)"
+],
+[
+"p",
+null,
+"The amount charged for living accommodation in excess of the accommodation offset does not remain as £46.70. The following adjustment needs to be made:"
+],
+[
+"li",
+25,
+"multiply the rent charged by the number of hours the time worker actually worked and divide this by the number of hours they would have worked had they not been absent: (£100 × 24) ÷ 40 = £60"
+],
+[
+"li",
+25,
+"this adjusted figure is used in place of the rent actually charged to calculate the amount charged for living accommodation in excess of the accommodation offset: £60 – £53.30 = £6.70."
+],
+[
+"p",
+null,
+"To calculate the minimum wage pay:"
+],
+[
+"li",
+26,
+"a time worker’s pay for minimum wage purposes does not include pay they have received for the time when they have been absent from work. The worker’s pay for the time they actually worked is £306."
+],
+[
+"li",
+26,
+"subtract the adjusted figure in excess of the accommodation offset from pay for the time actually worked to calculate minimum wage pay in that week: £306 – £6.70 = £299.30"
+],
+[
+"li",
+26,
+"the worker’s hourly rate in the week they have been absent is: £299.30 ÷ 24 = £12.47."
+],
+[
+"p",
+null,
+"The worker is paid more than the National Living Wage rate of £12.21 an hour."
+],
+[
+"h",
+null,
+"Example 3 – Absence with a reduction in pay"
+],
+[
+"p",
+null,
+"If the worker is not paid for the 2 days they are absent, the special rules to adjust the amount of the accommodation charge will not apply."
+],
+[
+"p",
+null,
+"In these circumstances, the weekly pay is: £12.75 × 24 = £306, and the rent charged is: £100."
+],
+[
+"p",
+null,
+"To calculate the worker’s minimum wage pay:"
+],
+[
+"li",
+27,
+"identify the applicable offset: £10.66 × 5 = £53.30"
+],
+[
+"li",
+27,
+"subtract the amount charged for living accommodation in excess of the accommodation offset (£100 – £53.30 = £46.70) from the worker’s pay: £306 – £46.70 = £259.30"
+],
+[
+"li",
+27,
+"the worker’s hourly rate for the week is: £259.30 ÷ 24 = £10.80."
+],
+[
+"p",
+null,
+"For minimum wage purposes, the worker’s hourly rate is £10.80 per hour despite the worker actually being paid £12.75 per hour. The rent charged in excess of the accommodation offset brings the worker’s pay below the National Living Wage rate of £12.21 an hour. You must pay the worker more."
+],
+[
+"li",
+28,
+"Back to Index"
+],
+[
+"li",
+28,
+"Previous section: Eligibility for the minimum wage"
+],
+[
+"li",
+28,
+"Next section: Working hours for which the minimum wage must be paid"
+]
+],
+"sha": "f2aba54f2ced"
+}

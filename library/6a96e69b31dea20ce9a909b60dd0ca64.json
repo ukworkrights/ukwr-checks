@@ -1,0 +1,285 @@
+{
+"url": "https://www.gov.uk/register-for-vat",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Register for VAT",
+"blocks": [
+[
+"h",
+null,
+"When to register for VAT"
+],
+[
+"p",
+null,
+"You must register if either:"
+],
+[
+"li",
+1,
+"your total taxable turnover for the last 12 months goes over £90,000 (the VAT threshold)"
+],
+[
+"li",
+1,
+"you expect your taxable turnover to go over £90,000 in the next 30 days"
+],
+[
+"p",
+null,
+"This guide is also available in Welsh (Cymraeg) ."
+],
+[
+"p",
+null,
+"You must also register (regardless of taxable turnover) if all of the following are true:"
+],
+[
+"li",
+2,
+"you’re based outside the UK"
+],
+[
+"li",
+2,
+"your business is based outside the UK"
+],
+[
+"li",
+2,
+"you supply any goods or services to the UK (or expect to in the next 30 days)"
+],
+[
+"p",
+null,
+"If you’re not sure if this applies to you, read the guidance on non-established taxable persons ( NETPs ) - basic information in who should register for VAT - VAT notice 700/1."
+],
+[
+"p",
+null,
+"You can choose to register for VAT if your turnover is less than £90,000 (‘voluntary registration’)."
+],
+[
+"p",
+null,
+"You must pay HM Revenue and Customs ( HMRC ) any VAT you owe from the date they register you."
+],
+[
+"p",
+null,
+"You do not have to register if you only sell VAT exempt or ‘out of scope’ goods and services ."
+],
+[
+"p",
+null,
+"If you run a private school, find out if you need to register for VAT ."
+],
+[
+"h",
+null,
+"Calculate your turnover"
+],
+[
+"p",
+null,
+"Taxable turnover is the total value of everything you sell that is not VAT exempt or ‘out of scope’ goods and services ."
+],
+[
+"p",
+null,
+"It also includes:"
+],
+[
+"li",
+3,
+"zero-rated goods"
+],
+[
+"li",
+3,
+"reduced-rated goods"
+],
+[
+"li",
+3,
+"standard-rated goods"
+],
+[
+"li",
+3,
+"goods you hired or loaned to customers"
+],
+[
+"li",
+3,
+"business goods used for personal reasons"
+],
+[
+"li",
+3,
+"goods you bartered, part-exchanged or gave as gifts"
+],
+[
+"li",
+3,
+"services you received from businesses in other countries that you had to ‘reverse charge’"
+],
+[
+"li",
+3,
+"goods and services which are subject to the ‘domestic reverse charge’"
+],
+[
+"li",
+3,
+"building work over £100,000 your business did for itself"
+],
+[
+"h",
+null,
+"If you exceeded the threshold in the last 12 months"
+],
+[
+"p",
+null,
+"You must register if your total taxable turnover for the last 12 months goes over £90,000."
+],
+[
+"p",
+null,
+"You have to register within 30 days of the end of the month when you went over the threshold. Your effective date of registration is the first day of the second month after you go over the threshold."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"On 15 July your total taxable turnover for the last 12 months is £100,000. That’s the first time it has gone over the VAT threshold. You must register by 30 August. Your effective date of registration is 1 September."
+],
+[
+"h",
+null,
+"If you’re going to exceed the threshold in the next 30 days"
+],
+[
+"p",
+null,
+"You must register if you realise that your total taxable turnover is going to go over the £90,000 threshold in the next 30 days."
+],
+[
+"p",
+null,
+"You have to register by the end of that 30-day period. Your effective date of registration is the date you realised, not the date your turnover went over the threshold."
+],
+[
+"h",
+null,
+"Example"
+],
+[
+"p",
+null,
+"On 1 May, you arrange a £100,000 contract to provide services. You’ll be paid at the end of May. You must submit your VAT registration application by 30 May. Your effective date of registration will be 1 May."
+],
+[
+"h",
+null,
+"If you’re based in Northern Ireland and sell goods or services that are VAT exempt"
+],
+[
+"p",
+null,
+"You’ll need to register if you only sell VAT exempt or ‘out of scope’ goods and services but you buy goods for more than £90,000 in any 12 month period from EU VAT -registered suppliers to use in your business."
+],
+[
+"h",
+null,
+"If you take over a VAT -registered business"
+],
+[
+"p",
+null,
+"You must register for VAT if the combined taxable turnover of the new business and your existing business is over the threshold."
+],
+[
+"h",
+null,
+"Late registration"
+],
+[
+"p",
+null,
+"If you register late, you must pay VAT on any sales you’ve made since the date you should have registered."
+],
+[
+"p",
+null,
+"You might need to pay a penalty , depending on how much you owe and how late your registration is."
+],
+[
+"h",
+null,
+"If you go over the threshold temporarily"
+],
+[
+"p",
+null,
+"You can apply for a registration ‘exception’ if your taxable turnover goes over the threshold temporarily."
+],
+[
+"p",
+null,
+"HMRC will consider your exception and write to confirm if you get one. If not, they’ll register you for VAT ."
+],
+[
+"h",
+null,
+"Exemption from registration"
+],
+[
+"p",
+null,
+"If most of your taxable goods or services have a VAT rate of 0% (zero-rated supplies) you might not need to register for VAT . You’ll need to ask HMRC for permission - this is called an exemption from registration."
+],
+[
+"p",
+null,
+"If you’re a non-established taxable person, all of your taxable goods or services must be zero-rated in order to be eligible for exemption from registration."
+],
+[
+"p",
+null,
+"Apply for an exemption from registration either:"
+],
+[
+"li",
+4,
+"online using the register for VAT online service"
+],
+[
+"li",
+4,
+"by post - contact HMRC to request the VAT1 registration form"
+],
+[
+"p",
+null,
+"If you dispose of assets and have claimed a repayment of VAT on them, you will need to fill in form VAT1C and the VAT1 registration form ."
+],
+[
+"h",
+null,
+"What happens next"
+],
+[
+"p",
+null,
+"HMRC will write to you to let you know whether your exemption application has been approved. If your application is rejected, HMRC will register you for VAT ."
+]
+],
+"sha": "74a9af20e8e2"
+}

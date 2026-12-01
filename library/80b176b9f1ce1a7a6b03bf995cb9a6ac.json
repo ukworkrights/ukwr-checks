@@ -1,0 +1,30 @@
+{
+"url": "https://www.gov.uk/employee-tax-codes/new-tax-year",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Understanding your employees' tax codes",
+"blocks": [
+[
+"h",
+null,
+"Updating for the new tax year"
+],
+[
+"p",
+null,
+"HM Revenue and Customs ( HMRC ) will tell you between January and March about any new tax codes to use for employees in the new tax year. This starts on 6 April."
+],
+[
+"p",
+null,
+"If an employee’s tax code is not changing, HMRC will not contact you and you should carry forward the employee’s tax code to the new tax year."
+],
+[
+"p",
+null,
+"If your employee’s tax code ends with ‘M1’ or ‘W1’ (‘month 1’ or ‘week 1’), do not carry this part of the code into the new tax year."
+]
+],
+"sha": "c332c053f6a5"
+}

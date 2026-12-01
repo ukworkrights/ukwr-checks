@@ -1,0 +1,70 @@
+{
+"url": "https://www.gov.uk/what-to-do-when-an-employee-dies/paying-employee-died",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "What to do when an employee dies",
+"blocks": [
+[
+"h",
+null,
+"Paying an employee who has died"
+],
+[
+"p",
+null,
+"You must make all outstanding payments when an employee dies."
+],
+[
+"p",
+null,
+"Put the date they died into the ‘Date of leaving’ field in your next Full Payment Submission ( FPS ), and deduct tax using their existing tax code. Use category letter X so that you do not deduct National Insurance. Do not produce a P45."
+],
+[
+"p",
+null,
+"Payments to a person who has died are usually made to the personal representative or executor of that person’s estate."
+],
+[
+"h",
+null,
+"If you make a mistake"
+],
+[
+"p",
+null,
+"If an employee dies and you did not report it in the right FPS , follow the guidance for when an employee leaves ."
+],
+[
+"h",
+null,
+"Making a late payment"
+],
+[
+"p",
+null,
+"If you need to pay someone after you’ve sent an FPS with their ‘Date of leaving’ (the date they died):"
+],
+[
+"li",
+1,
+"use tax code 0T on a ‘week 1’ or ‘month 1’ basis"
+],
+[
+"li",
+1,
+"include their ‘Date of leaving’ and put ‘Yes’ in the ‘Payment after leaving indicator’ field in your FPS"
+],
+[
+"li",
+1,
+"choose ‘H - Correction to an earlier submission’ in the ‘Late payment reason’ field"
+],
+[
+"li",
+1,
+"update the year-to-date figures - or if it’s a new tax year, make sure the year-to-date figures only include the additional payment"
+]
+],
+"sha": "6315d630f4f5"
+}

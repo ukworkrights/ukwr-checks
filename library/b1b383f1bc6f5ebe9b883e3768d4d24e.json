@@ -1,0 +1,290 @@
+{
+"url": "https://www.gov.uk/pay-paye-tax/pay-using-another-payment-method",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay employers' PAYE",
+"blocks": [
+[
+"h",
+null,
+"Pay using another payment method"
+],
+[
+"p",
+null,
+"You’ll need to use your 13-character accounts office reference number as the payment reference, without spaces. You can find this:"
+],
+[
+"li",
+1,
+"in your HM Revenue and Customs ( HMRC ) online account if you’ve enrolled for PAYE online"
+],
+[
+"li",
+1,
+"on the letter HMRC sent you when you registered as an employer (or sent to your accountant or tax adviser if they registered on your behalf)"
+],
+[
+"p",
+null,
+"If you use the wrong reference number your payment may be delayed or used to pay a different tax bill that you owe. If your payment has paid the wrong tax bill, contact the HMRC employer helpline to ask for your payment to be moved."
+],
+[
+"h",
+null,
+"Pay your PAYE bill online"
+],
+[
+"p",
+null,
+"You can pay HMRC online by:"
+],
+[
+"li",
+2,
+"approving a payment through your bank account using your online banking details"
+],
+[
+"li",
+2,
+"debit or corporate credit card"
+],
+[
+"p",
+null,
+"You’ll need your online banking details or your card ready before you start."
+],
+[
+"p",
+null,
+"Pay now"
+],
+[
+"h",
+null,
+"If you approve the payment using your online bank account"
+],
+[
+"p",
+null,
+"You can select a date to pay, as long as it’s before your payment is due."
+],
+[
+"p",
+null,
+"Check your account to make sure that the payment has gone out on the correct day. If the payment has not gone out as expected, speak to your bank."
+],
+[
+"p",
+null,
+"The payment is usually instant but can take up to 2 hours to show in your bank account."
+],
+[
+"h",
+null,
+"If you pay by debit or corporate credit card"
+],
+[
+"p",
+null,
+"There’s a non-refundable fee if you pay by corporate credit card or corporate debit card. There’s no fee if you pay by personal debit card."
+],
+[
+"p",
+null,
+"You cannot pay by personal credit card."
+],
+[
+"p",
+null,
+"HMRC will accept your payment on the date you make it (even on bank holidays and weekends) - not the date it reaches their account."
+],
+[
+"p",
+null,
+"If you’re unable to pay your employers’ PAYE bill in full by card, you should use another payment method like a bank transfer."
+],
+[
+"h",
+null,
+"Making an online or telephone bank transfer"
+],
+[
+"p",
+null,
+"You can make a bank transfer using Faster Payments, CHAPS or Bacs :"
+],
+[
+"li",
+3,
+"from your online bank account"
+],
+[
+"li",
+3,
+"by phoning your bank"
+],
+[
+"p",
+null,
+"You need to add 4 extra numbers to your 13-character accounts office reference number if you’re making an early or late payment."
+],
+[
+"h",
+null,
+"Paying from a UK bank account"
+],
+[
+"p",
+null,
+"You must pay into this HMRC account:"
+],
+[
+"li",
+4,
+"sort code - 08 32 10"
+],
+[
+"li",
+4,
+"account number - 12001039"
+],
+[
+"li",
+4,
+"account name - HMRC Cumbernauld"
+],
+[
+"h",
+null,
+"Paying from an overseas bank account"
+],
+[
+"p",
+null,
+"You can make a transfer from your overseas bank account by CHAPS ."
+],
+[
+"p",
+null,
+"You must pay into this HMRC account:"
+],
+[
+"li",
+5,
+"account number (IBAN) - GB62 BARC 2011 4770 2976 90"
+],
+[
+"li",
+5,
+"Business Identifier Code (BIC) - BARCGB22"
+],
+[
+"li",
+5,
+"account name - HMRC Cumbernauld"
+],
+[
+"p",
+null,
+"Overseas payments should be in sterling and your bank may charge you if you use any other currency."
+],
+[
+"h",
+null,
+"How long it takes"
+],
+[
+"p",
+null,
+"Check your bank’s transaction limits and processing times before making a payment."
+],
+[
+"p",
+null,
+"Faster Payments (online or telephone banking) usually reach HMRC on the same or next day, including weekends and bank holidays."
+],
+[
+"p",
+null,
+"CHAPS payments usually reach HMRC the same working day if you pay within your bank’s processing times."
+],
+[
+"p",
+null,
+"Bacs payments usually take 3 working days."
+],
+[
+"h",
+null,
+"Multiple PAYE schemes"
+],
+[
+"p",
+null,
+"Send an online CHAPS enquiry form if you want to make a single payment via CHAPS for multiple PAYE schemes."
+],
+[
+"p",
+null,
+"HMRC ’s banking address is:"
+],
+[
+"p",
+null,
+"Barclays Bank PLC 1 Churchill Place London United Kingdom E14 5HP"
+],
+[
+"h",
+null,
+"Paying by cheque through the post"
+],
+[
+"p",
+null,
+"You can send a cheque by post to HM Revenue and Customs ( HMRC ) if you have fewer than 250 employees."
+],
+[
+"p",
+null,
+"HMRC Direct BX5 5BD"
+],
+[
+"p",
+null,
+"You do not need to include a street name, city name or PO box with this address."
+],
+[
+"p",
+null,
+"You must make sure your payment reaches HMRC by the 19th of the month deadline."
+],
+[
+"h",
+null,
+"What to include"
+],
+[
+"p",
+null,
+"Make your cheque payable to ‘HM Revenue and Customs only’."
+],
+[
+"p",
+null,
+"You’ll need to write your 13-character accounts office reference number on the back of the cheque."
+],
+[
+"p",
+null,
+"You’ll also need to add 4 extra numbers to your 13-character accounts office reference number if you’re making an early or late payment."
+],
+[
+"p",
+null,
+"You can include a letter with your payment to ask HMRC for a receipt."
+]
+],
+"sha": "1faf7588bc7d"
+}

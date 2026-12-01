@@ -1,0 +1,135 @@
+{
+"url": "https://www.gov.uk/new-employee/student-loans",
+"read_at": "2026-12-01T04:10:08+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Tell HMRC about a new employee",
+"blocks": [
+[
+"h",
+null,
+"Student loan repayments"
+],
+[
+"p",
+null,
+"You should make student loan deductions if any of the following apply:"
+],
+[
+"li",
+1,
+"your new employee’s P45 shows that deductions should continue"
+],
+[
+"li",
+1,
+"your new employee tells you they’re repaying a student loan or a postgraduate loan, for example on a starter checklist"
+],
+[
+"li",
+1,
+"HM Revenue and Customs ( HMRC ) sends you form SL1 or form PGL1 and your employee earns over the income threshold for their loan"
+],
+[
+"h",
+null,
+"What you need to do"
+],
+[
+"p",
+null,
+"You should follow these steps even if your employee has a P45 from their last job."
+],
+[
+"p",
+null,
+"Ask your new employee if they have a student loan or a postgraduate loan - they may have both. If they finished their studies after 6 April in the current tax year, they will not start to repay their loan until the next tax year."
+],
+[
+"p",
+null,
+"Record their answer in your payroll software. You do not need to calculate their loan recovery repayments - your payroll software will do this for you."
+],
+[
+"p",
+null,
+"If your employee has a student loan, ask them to sign in to their repayment account and check which plan to use for deductions. They can contact the Student Loans Company if they’re still not sure."
+],
+[
+"p",
+null,
+"If they cannot tell you, use Plan 5 in your payroll software until you get a student loan start notice (SL1)."
+],
+[
+"p",
+null,
+"If your employee tells you they have more than one plan, and you do not know which one is in repayment, start deductions for the plan with the lowest recovery threshold until you get an SL1."
+],
+[
+"p",
+null,
+"You can only deduct one student loan plan type at a time, however you can deduct a postgraduate loan at the same time as a student loan."
+],
+[
+"p",
+null,
+"Check the student loan recovery thresholds."
+],
+[
+"p",
+null,
+"Report these deductions to HMRC when you pay your employee."
+],
+[
+"h",
+null,
+"Special rules"
+],
+[
+"p",
+null,
+"In some cases there are special rules for making student loan deductions. Examples include:"
+],
+[
+"li",
+2,
+"you’re sent a court order to collect a debt directly from your employee’s earnings"
+],
+[
+"li",
+2,
+"you change how often you pay your employee, such as from weekly to monthly"
+],
+[
+"li",
+2,
+"the employee has more than one job with you and you need to add together (‘aggregate’) earnings"
+],
+[
+"h",
+null,
+"Stopping deductions"
+],
+[
+"p",
+null,
+"HMRC will tell you if you need to stop making loan deductions from your employees’ pay. They’ll send you:"
+],
+[
+"li",
+3,
+"form SL2 for student loans"
+],
+[
+"li",
+3,
+"form PGL2 for postgraduate loans"
+],
+[
+"p",
+null,
+"Do not stop making deductions if an employee asks you to."
+]
+],
+"sha": "72ea6ef8aa0d"
+}
