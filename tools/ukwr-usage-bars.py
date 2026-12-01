@@ -7,7 +7,8 @@ day (last 31), week (last 13, Monday to Sunday) and month (last 12), London time
 Each bar: Claude usage units (measured runs, plus estimates for runs that could only give minutes), runs, GitHub script
 runs (free), deploys (Netlify credits), and, once two quiet Settings readings have been logged for the current plan,
 the % of the weekly limit and the GBP share of the plan that upkeep used. Other bills (Netlify, domains) are spread
-evenly per hour. Never guesses a figure it has no data for: missing values are null.
+evenly per hour. 'unlogged' lists Claude runs from the last 7 days that should have logged a line and did not
+(a check with findings that wakes a task, the daily update). Never guesses a figure it has no data for: missing values are null.
 
   python3 tools/ukwr-usage-bars.py STATUS_DIR OUT_DIR [--save]
         STATUS_DIR = a clone of the status branch. Writes OUT_DIR/bars.json and OUT_DIR/gh-hours.json.
@@ -66,6 +67,37 @@ def calibrate(cfg, rows, readings, tz):
     for name, (u, dp, n) in acc.items():
         out[name] = {'unitsPerPercent': round(u / dp), 'pairs': n}
     return out
+
+def unlogged(status_dir, cfg, rows, now, start, tz):
+    """Runs that should have logged a cost line but did not (1 Dec 2026, owner's yes 11:08): a GitHub check with
+    findings wakes a Claude task, and the daily update runs every morning. A run is flagged when no line from that
+    task is in the log within the grace window. The after publish task is started from the private site repo, which
+    this public repo can't see, so the daily update catches up its runs instead."""
+    wake = cfg.get('wakes', {})
+    grace = datetime.timedelta(hours=cfg.get('unloggedGraceHours', 3))
+    since = max(start, now - datetime.timedelta(days=7))
+    by_who = {}
+    for r in rows: by_who.setdefault(r['who'], []).append(parse(r['started']) if r.get('started') else r['_at'])
+    def logged(who, a, b): return any(a - datetime.timedelta(minutes=10) <= t <= b for t in by_who.get(who, []))
+    out = []
+    for g in jsonl(os.path.join(status_dir, 'status', 'runs.jsonl')):
+        who = wake.get(g.get('job'))
+        if not who or g.get('result') != 'findings': continue
+        try: t = parse(g['ran_at'])
+        except Exception: continue
+        if t < since or t + grace > now: continue
+        if not logged(who, t, t + grace):
+            out.append({'who': who, 'expectedAt': iso(t), 'why': '%s found something at %s' % (g['job'], t.astimezone(tz).strftime('%a %d %b %H:%M'))})
+    du = cfg.get('dailyUpdate')
+    if du:
+        hh, mm = map(int, du['time'].split(':'))
+        loc = since.astimezone(tz).replace(hour=0, minute=0, second=0, microsecond=0)
+        while loc <= now:
+            a = loc.replace(hour=hh, minute=mm)
+            if a >= since and a + grace <= now and not logged(du['who'], a, a + grace):
+                out.append({'who': du['who'], 'expectedAt': iso(a), 'why': 'daily run on ' + a.strftime('%a %d %b')})
+            loc = (loc + datetime.timedelta(days=1, hours=2)).replace(hour=0)
+    return sorted(out, key=lambda x: x['expectedAt'])
 
 def build(status_dir, cfg, now=None):
     tz = ZoneInfo(cfg.get('tz', 'Europe/London'))
@@ -198,7 +230,8 @@ def build(status_dir, cfg, now=None):
            'latestReading': rd_last[0],
            'hourly': hours, 'daily': days, 'weekly': weeks, 'monthly': months,
            'thisMonthByTask': sorted(per_who.values(), key=lambda s: -s['units']),
-           'loggedRunsTotal': len(rows)}
+           'loggedRunsTotal': len(rows),
+           'unlogged': unlogged(status_dir, cfg, rows, now, start, tz)}
     return out, gh
 
 def save(path, content, msg):
@@ -230,8 +263,8 @@ def main(argv):
     open(os.path.join(argv[2], 'bars.json'), 'w').write(bj)
     open(os.path.join(argv[2], 'gh-hours.json'), 'w').write(gj)
     m = out['monthly'][-1] if out['monthly'] else {}
-    print('bars: %d logged runs since %s; this month %s units, %s runs, %s GitHub runs; calibrated: %s'
-          % (out['loggedRunsTotal'], out['start'][:10], m.get('units'), m.get('runs'), m.get('githubRuns'), bool(out['calibration'])))
+    print('bars: %d logged runs since %s; this month %s units, %s runs, %s GitHub runs; calibrated: %s; did not log (7 days): %d'
+          % (out['loggedRunsTotal'], out['start'][:10], m.get('units'), m.get('runs'), m.get('githubRuns'), bool(out['calibration']), len(out['unlogged'])))
     if '--save' in argv:
         ok = save('usage/gh-hours.json', gj, 'usage: GitHub run hours') and save('usage/bars.json', bj, 'usage: bars')
         print('saved to the status branch' if ok else 'NOT SAVED to the status branch'); return 0 if ok else 1

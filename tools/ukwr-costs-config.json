@@ -14,5 +14,8 @@
     {"name": "GitHub", "gbpPerMonth": 0, "kind": "given", "note": "public checks repo: free minutes"}
   ],
   "netlifyCreditsPerDeploy": 15,
-  "deployWho": "after publish"
+  "deployWho": "after publish",
+  "wakes": {"govuk-quick": "UKWR build from GitHub finding (API)", "page-watch": "UKWR build from GitHub finding (API)", "quote-check": "UKWR build from GitHub finding (API)", "law-box-check": "UKWR site and law findings (API)", "site-pages": "UKWR site and law findings (API)"},
+  "dailyUpdate": {"who": "UKWR daily update (emails, previews, anything that needs you)", "time": "07:24"},
+  "unloggedGraceHours": 3
 }
