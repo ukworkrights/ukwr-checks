@@ -11,6 +11,9 @@ Boxes under the same heading with the same source are taken together (a list may
 quoted items all belong to another list we quote in full is not counted (two lists sharing an item).
 Owner's rule (29 Nov 2026): a LONG list (definitions, classes) may give its opening line plus only the items the section
 needs: those findings are marked "long list" so they can be sorted, never hidden.
+v2 (1 Dec 2026, owner: "I don't want loads of repeats of guides but I want the full copy, the header doesn't really matter"):
+a box piece counts as a part-quote only when it starts a sentence in the official paragraph (or is 120+ letters), and
+words quoted under ANY heading of the same guide count as covered (no repeats); pointer sentences still count.
 Findings checked by hand and fine go in tools/ukwr-whole-passage-ok.json (key -> reason) and are left out next time.
 Writes OUT_DIR/report.json. Prints counts only. Looks only: never changes a guide."""
 import re, sys, os, json, glob, html, hashlib, unicodedata
@@ -40,6 +43,7 @@ except Exception: pass
 
 # 1. the boxes, by guide heading and source
 groups = {}
+GUIDE = {}   # all box text on each guide (owner 1 Dec 2026: no repeats; words quoted under any heading of the guide count)
 for f in sorted(glob.glob(P + '/guide-*.html')):
     s = open(f, encoding='utf-8', errors='ignore').read(); g = os.path.basename(f)
     heads = [(m.start(), html.unescape(re.sub('<[^>]+>', '', m.group(1)))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>', s, re.S)]
@@ -56,6 +60,7 @@ for f in sorted(glob.glob(P + '/guide-*.html')):
         allt = norm(strip(raw))
         parts = re.sub(r'(?i)</?(?:li|p|ul|ol|table|div|h[1-6]|dt|dd|t[dhr]|thead|tbody|caption|details)\b[^>]*>|<br\s*/?>', '\x00', raw)
         pieces = [norm(x) for x in re.split(r'\x00|\.\.\.|…', strip(parts))]
+        GUIDE[g] = GUIDE.get(g, '') + allt
         e = groups.setdefault((g, hd, urls[0]), {'all': '', 'pieces': []})
         e['all'] += allt; e['pieces'] += [x for x in pieces if len(x) >= 30]
 
@@ -69,12 +74,22 @@ def source(u):
         try: r = json.load(open(L + '/' + i['file'], encoding='utf-8'))
         except Exception: r = None
     if r:
-        paras = [(norm(b[2]), b[2]) for b in r['blocks'] if b[0] == 'p' and len(norm(b[2])) >= 40]
+        paras = [(norm(b[2]), b[2], starts(b[2])) for b in r['blocks'] if b[0] == 'p' and len(norm(b[2])) >= 40]
         lists = {}
         for b in r['blocks']:
             if b[0] == 'li' and len(norm(b[2])) >= 4: lists.setdefault(b[1], []).append((norm(b[2]), b[2]))
         r = (paras, [v for v in lists.values() if len(v) >= 2])
     cache[u] = r; return r
+
+
+def starts(t):
+    """Where each sentence of an official paragraph starts, counted in norm() letters (v2, 1 Dec 2026): a box piece
+    counts as a partial quote of a paragraph only when it starts a sentence there, so a short list item ("at work",
+    "on an approved training scheme") found in the middle of an unrelated paragraph is not a finding."""
+    out, n = {0}, 0
+    for sen in re.split(r'(?<=[.;:!?])\s+', t):
+        n += len(norm(sen)); out.add(n)
+    return out
 
 
 def key(g, hd, u, kind, text):
@@ -87,12 +102,14 @@ for (g, hd, u), e in sorted(groups.items()):
     src = source(u)
     if src is None: rep['unread'] += 1; continue
     rep['headings'] += 1; paras, lists = src; allt = e['all']; bad = False
+    gt = GUIDE.get(g, '')
     def inbox(x): return x in allt or near(x, allt, False)
+    def covered(x): return inbox(x) or x in gt
     cand = []
     for items in lists:
         hit = [it for it in items if len(it[0]) >= 15 and inbox(it[0])]
         if not (len(hit) >= 2 or (hit and len(hit[0][0]) >= 60)): continue
-        cand.append((items, {h[0] for h in hit}, [it for it in items if not inbox(it[0])]))
+        cand.append((items, {h[0] for h in hit}, [it for it in items if not covered(it[0])]))
     full = [h for items, h, miss in cand if not miss]
     for items, hit, miss in cand:
         if not miss or any(hit <= fh for fh in full): continue
@@ -101,9 +118,9 @@ for (g, hd, u), e in sorted(groups.items()):
         bad = True
         rep['list'].append(dict(key=k, guide=g, heading=hd, url=u, quoted=len(items) - len(miss), of=len(items),
                                 long_list=len(items) > LONG, left_out=[m[1] for m in miss]))
-    for pn, pt in paras:
-        if inbox(pn): continue
-        part = [x for x in e['pieces'] if x in pn and len(pn) - len(x) >= 25]
+    for pn, pt, st in paras:
+        if covered(pn) or all(covered(norm(x)) for x in re.split(r'(?<=[.;:!?])\s+', pt) if len(norm(x)) >= 4): continue
+        part = [x for x in e['pieces'] if x in pn and len(pn) - len(x) >= 25 and (pn.find(x) in st or len(x) >= 120)]
         if not part: continue
         k = key(g, hd, u, 'paragraph', pn)
         if k in OK: rep['ok_skipped'] += 1; continue
