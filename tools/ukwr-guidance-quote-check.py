@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""UKWR guidance quote check v3 (29 Nov 2026: honest checker name; lists where the words were found). Usage: ukwr-guidance-quote-check.py PAGES_DIR|live OUT_DIR [max_urls]
+"""UKWR guidance quote check v4 (1 Dec 2026: footnote numbers and footnotes at page breaks never count; v3 29 Nov: honest checker name, where the words were found). Usage: ukwr-guidance-quote-check.py PAGES_DIR|live OUT_DIR [max_urls]
 Reads guide-*.html in PAGES_DIR ("live" = download the guides named in the live sitemap first). Checks every quote box
 whose source is NOT covered by the law watch against today's official page: every piece of the box (list items, lines,
 parts either side of "..." or of our own " and " joins) must be on the page, word for word, with spacing, case and
@@ -51,6 +51,7 @@ def pdftext(fn):
         for p in pages:
             for l in set(x.strip() for x in p.split('\n')): c[l]+=1
         out.append('\n'.join(l for p in pages for l in p.split('\n') if not (c[l.strip()]>=3 or re.fullmatch(r'\s*(page\s*)?\d+(\s*of\s*\d+)?\s*',l,re.I))))
+        out.append(nofoot(t))   # v4 (1 Dec 2026): without the footnotes at the bottom of each page
     return '\n'.join(out)
 def fetch(u):
     fn=O+'/cache/'+hashlib.md5(u.encode()).hexdigest()
@@ -98,9 +99,13 @@ def fetch(u):
     if not why.startswith('__HTTP_000') and why!='__ERR': open(fn,'w',encoding='utf-8').write(txt)
     return txt
 MARK=re.compile(r'(?:footnote)?\d{1,3}|[a-z]|[ivx]{1,4}')
+FOOTNUM=re.compile(r'\d{1,3}')
 def near(f,t,pdf):
     """The words are all there in order; the page only has footnote numbers or list letters between them
-    (or, in a PDF, short page headers and footers)."""
+    (or, in a PDF, short page headers and footers).
+    v4 (1 Dec 2026, owner: footnotes and page breaks should not count): a footnote number stuck straight after a word is
+    skipped even when the next one comes soon after ('Regulations95 and must96 be'); never after a digit, so 5 and 56
+    still differ. A footnote number inside the first words ('An attendance contract11 is') is found from a shorter start."""
     G=600 if pdf else 12   # 29 Nov 2026 (owner W24): was 3,000, which let sentences a page apart count as one quote
     def longest(r,lo_i,hi_i):
         lo,hi=0,len(r)
@@ -111,23 +116,46 @@ def near(f,t,pdf):
         return lo
     p=longest(f,0,None)
     if p<(8 if pdf else 15): return False
-    a=min(p,25); i=t.find(f[:a]); tries=0
-    while i>=0 and tries<30:
-        tries+=1; cur=i+a; rest=f[a:]; good=True; breaks=0
+    def tryat(i,a):
+        cur=i+a; rest=f[a:]; breaks=0
         while rest:
             n=0; m=min(len(rest),len(t)-cur)          # first carry straight on from where we are
             while n<m and rest[n]==t[cur+n]: n+=1
             cur+=n; rest=rest[n:]
             if not rest: break
+            fn_=FOOTNUM.match(t,cur)                  # a footnote number stuck to the word before it
+            if fn_ and cur>0 and t[cur-1].isalpha() and not rest[0].isdigit():
+                e=fn_.end(); q=0; L=min(len(rest),len(t)-e)
+                while q<L and rest[q]==t[e+q]: q+=1
+                if q>=min(6,len(rest)):
+                    cur=e; breaks+=1
+                    if breaks>3+len(f)//60: return False
+                    continue
             k=longest(rest,cur,cur+G)                 # then allow one short gap
-            if k<min(15,len(rest)): good=False; break
+            if k<min(15,len(rest)): return False
             j=t.find(rest[:k],cur,cur+G+k); gap=t[cur:j]
-            if not gap or (not pdf and not MARK.fullmatch(gap)): good=False; break
+            if not gap or (not pdf and not MARK.fullmatch(gap)): return False
             cur=j+k; rest=rest[k:]; breaks+=1
-            if breaks>3+len(f)//60: good=False; break
-        if good: return True
-        i=t.find(f[:a],i+1)
+            if breaks>3+len(f)//60: return False
+        return True
+    for a,cap in ((min(p,25),30),(min(10,p),1000)):   # v4: then a shorter start, for a footnote number in the first words
+        i=t.find(f[:a]); tries=0
+        while i>=0 and tries<cap:
+            tries+=1
+            if tryat(i,a): return True
+            i=t.find(f[:a],i+1)
     return False
+def nofoot(t):
+    """v4 (1 Dec 2026): the same PDF text without the footnotes at the bottom of each page (from the first line in the lower
+    part of a page that starts with a footnote number, to the end of that page), so a sentence split by a page break joins
+    up. Only ever ADDED as an extra copy: it can help a box be found, never stop one being found."""
+    out=[]
+    for pg in t.split('\f'):
+        ls=pg.split('\n'); cut=len(ls)
+        for i in range(int(len(ls)*0.4),len(ls)):
+            if re.match(r'\s*\d{1,3}\s+[A-Za-z(\u201c"\u2018\']',ls[i]) or (re.fullmatch(r'\s*\d{1,3}\s*',ls[i]) and i+1<len(ls) and re.match(r'\s*[A-Z(\u201c"\u2018\']',ls[i+1])): cut=i; break   # '54 Text' or '54' then 'Text'
+        out.append('\n'.join(ls[:cut]))
+    return '\f'.join(out)
 def extras(u):
     """Second look for a page whose box did not match: GOV.UK publication attachments, gov.scot publication pages."""
     fn=O+'/cache/'+hashlib.md5(u.encode()).hexdigest()+'.x'

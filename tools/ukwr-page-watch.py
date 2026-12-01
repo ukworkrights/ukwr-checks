@@ -52,11 +52,15 @@ def pieces(bqh):
     raw=re.sub(r'(?i)(?:["\u201d]|</(?:ul|ol|table|p|div)>)\s*and\s*(?:["\u201c]|(?=<(?:ul|ol|table|p|div)\b))|</?(?:li|p|ul|ol|table|div|h[1-6]|dt|dd|t[dhr]|thead|tbody|caption|details)\b[^>]*>|<br\s*/?>','\x00',raw)
     rp=[' '.join(x.split()) for x in re.split(r'\x00|\.\.\.|\u2026',re.sub(r'(?s)<[^>]+>',' ',raw))]
     return [(norm(x),x) for x in rp if len(norm(x))>=20]
-# near() and MARK copied word for word from ukwr-guidance-quote-check.py (29 Nov 2026), so both checks agree
+# near(), MARK, FOOTNUM and nofoot() copied word for word from ukwr-guidance-quote-check.py (v4, 1 Dec 2026), so both checks agree
 MARK=re.compile(r'(?:footnote)?\d{1,3}|[a-z]|[ivx]{1,4}')
+FOOTNUM=re.compile(r'\d{1,3}')
 def near(f,t,pdf):
     """The words are all there in order; the page only has footnote numbers or list letters between them
-    (or, in a PDF, short page headers and footers)."""
+    (or, in a PDF, short page headers and footers).
+    v4 (1 Dec 2026, owner: footnotes and page breaks should not count): a footnote number stuck straight after a word is
+    skipped even when the next one comes soon after ('Regulations95 and must96 be'); never after a digit, so 5 and 56
+    still differ. A footnote number inside the first words ('An attendance contract11 is') is found from a shorter start."""
     G=600 if pdf else 12   # 29 Nov 2026 (owner W24): was 3,000, which let sentences a page apart count as one quote
     def longest(r,lo_i,hi_i):
         lo,hi=0,len(r)
@@ -67,23 +71,46 @@ def near(f,t,pdf):
         return lo
     p=longest(f,0,None)
     if p<(8 if pdf else 15): return False
-    a=min(p,25); i=t.find(f[:a]); tries=0
-    while i>=0 and tries<30:
-        tries+=1; cur=i+a; rest=f[a:]; good=True; breaks=0
+    def tryat(i,a):
+        cur=i+a; rest=f[a:]; breaks=0
         while rest:
             n=0; m=min(len(rest),len(t)-cur)          # first carry straight on from where we are
             while n<m and rest[n]==t[cur+n]: n+=1
             cur+=n; rest=rest[n:]
             if not rest: break
+            fn_=FOOTNUM.match(t,cur)                  # a footnote number stuck to the word before it
+            if fn_ and cur>0 and t[cur-1].isalpha() and not rest[0].isdigit():
+                e=fn_.end(); q=0; L=min(len(rest),len(t)-e)
+                while q<L and rest[q]==t[e+q]: q+=1
+                if q>=min(6,len(rest)):
+                    cur=e; breaks+=1
+                    if breaks>3+len(f)//60: return False
+                    continue
             k=longest(rest,cur,cur+G)                 # then allow one short gap
-            if k<min(15,len(rest)): good=False; break
+            if k<min(15,len(rest)): return False
             j=t.find(rest[:k],cur,cur+G+k); gap=t[cur:j]
-            if not gap or (not pdf and not MARK.fullmatch(gap)): good=False; break
+            if not gap or (not pdf and not MARK.fullmatch(gap)): return False
             cur=j+k; rest=rest[k:]; breaks+=1
-            if breaks>3+len(f)//60: good=False; break
-        if good: return True
-        i=t.find(f[:a],i+1)
+            if breaks>3+len(f)//60: return False
+        return True
+    for a,cap in ((min(p,25),30),(min(10,p),1000)):   # v4: then a shorter start, for a footnote number in the first words
+        i=t.find(f[:a]); tries=0
+        while i>=0 and tries<cap:
+            tries+=1
+            if tryat(i,a): return True
+            i=t.find(f[:a],i+1)
     return False
+def nofoot(t):
+    """v4 (1 Dec 2026): the same PDF text without the footnotes at the bottom of each page (from the first line in the lower
+    part of a page that starts with a footnote number, to the end of that page), so a sentence split by a page break joins
+    up. Only ever ADDED as an extra copy: it can help a box be found, never stop one being found."""
+    out=[]
+    for pg in t.split('\f'):
+        ls=pg.split('\n'); cut=len(ls)
+        for i in range(int(len(ls)*0.4),len(ls)):
+            if re.match(r'\s*\d{1,3}\s+[A-Za-z(\u201c"\u2018\']',ls[i]) or (re.fullmatch(r'\s*\d{1,3}\s*',ls[i]) and i+1<len(ls) and re.match(r'\s*[A-Z(\u201c"\u2018\']',ls[i+1])): cut=i; break   # '54 Text' or '54' then 'Text'
+        out.append('\n'.join(ls[:cut]))
+    return '\f'.join(out)
 def hp(x): return hashlib.sha1(x.encode()).hexdigest()[:10]
 def found(x,t,pdf): return x in t or near(x,t,pdf)
 # 1. the guides
@@ -146,7 +173,7 @@ def fp(u):
             else: text=strip(b.decode('utf-8','ignore'))
         ps=paras(text)
         if len(ps)<3: return u,{'status':'empty'}
-        return u,{'status':'200','updated':upd,'txt':norm(text),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps},'full':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:norm(p) for p in ps}}
+        return u,{'status':'200','updated':upd,'txt':norm(text+'\n'+(nofoot(text) if u.lower().endswith('.pdf') or '\f' in text else '')),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps},'full':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:norm(p) for p in ps}}
     except Exception as e: return u,{'status':'error'}
 urls=sorted(src)
 with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp,urls))
