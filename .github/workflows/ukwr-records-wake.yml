@@ -8,6 +8,7 @@ name: UKWR records wake
 on:
   schedule:
     - cron: '52 7 * * *'   # 07:52 UTC every day (07:52 London in winter, 08:52 in summer): after the 07:24 daily update
+    - cron: '52 13 * * *'   # 13:52 UTC (2 Dec 2026, owner's yes E3): after the 13:35 inbox task saves the afternoon Brief
   workflow_dispatch: {}
 
 permissions:
