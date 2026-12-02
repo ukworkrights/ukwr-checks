@@ -1,0 +1,43 @@
+# UKWR dates check (2 Dec 2026, owner's yes to the dated lines plan). Every morning: reads every quote box on the live guides
+# and lists every date in the official words that is today or later (status branch, dated-lines/report-latest.json), for the
+# "Dates" section on the admin Checks tab. The Netlify watcher buzzes the phone 7 days before a date. On the day it opens an
+# issue and wakes the build from finding task to read those official pages today. It only LOOKS: it cannot edit, build or
+# publish the website.
+name: UKWR dates check
+
+on:
+  schedule:
+    - cron: '7 6 * * *'   # every day, 06:07 UTC (before the 07:00 phone quiet hours end)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ukwr-dated-lines
+  cancel-in-progress: false
+
+jobs:
+  dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (for the list so far)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Dates check
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-dated-lines.py live /tmp/dl /tmp/st-read > /tmp/dl.log 2>&1
+          RC=$?; tail -20 /tmp/dl.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch
+        if: always()
+        run: bash tools/ukwr-status-save.sh dated-lines /tmp/dl "${{ steps.run.outputs.rc || 1 }}" 1 none

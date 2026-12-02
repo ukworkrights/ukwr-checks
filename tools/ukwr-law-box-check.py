@@ -107,6 +107,11 @@ except Exception: pass
 urls = sorted({b['url'] for b in boxes})
 after = state.get('after', '')
 todo = [u for u in urls if u > after] or urls           # carry on after last night's last link; at the end, start again
+# 2 Dec 2026 (owner's yes, dated lines plan): law boxes whose quoted words hold a date from 3 days ago to tomorrow (the dates
+# check's law_soon list) are read first tonight, outside the round, so a law that starts on a date is looked at that night.
+try: soon = [u for u in json.load(open(os.path.join(ST, 'dated-lines', 'report-latest.json'), encoding='utf-8')).get('law_soon', []) if u in set(urls)]
+except Exception: soon = []
+todo = soon + [u for u in todo if u not in set(soon)]
 requests = 0; stopped = ''; checked = []; fails = 0
 def get(url):
     global requests
@@ -206,7 +211,8 @@ for f_ in found:
     if f_['key'] not in seen: new.append(f_)
 rounds = int(state.get('rounds', 0))                        # whole trips through the list so far
 baseline = rounds == 0                                      # tonight is part of the first trip (even if it finishes it)
-if stopped or requests >= MAXR: nxt = checked[-1] if checked else after     # carry on from here tomorrow
+reg = [u for u in checked if u not in set(soon)]           # the round carries on from the last link read in its own order
+if stopped or requests >= MAXR: nxt = reg[-1] if reg else after     # carry on from here tomorrow
 else: nxt = ''; rounds += 1                                 # reached the end of the list: start again tomorrow
 state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds}
 json.dump(state, open(O + '/state.json', 'w'), ensure_ascii=False)
@@ -214,6 +220,6 @@ kinds = {}
 for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
 rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_tonight': len(checked), 'requests': requests,
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
-       'kinds': kinds, 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
+       'kinds': kinds, 'read_first_for_dates': len(soon), 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
 json.dump(rep, open(O + '/report.json', 'w'), ensure_ascii=False, indent=1)
 print('law box check: boxes', len(boxes), 'links', len(urls), 'read tonight', len(checked), 'requests', requests, 'new', len(new), 'open', len(keep), kinds, stopped)

@@ -5,7 +5,7 @@ Never touches main. Never publishes anything. Prints one line.
 
 Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
 
-JOB          page-watch | quote-check | govuk-quick | coming-up | site-up | site-links | site-seo | law-box-check | site-pages | whole-passage
+JOB          page-watch | quote-check | govuk-quick | coming-up | dated-lines | site-up | site-links | site-seo | law-box-check | site-pages | whole-passage
 OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
 STATUS_DIR   a checkout of the status branch
 EXIT_CODE    the check script's exit code
@@ -212,6 +212,17 @@ elif job == 'coming-up':
         result = 'check looks broken'; why = 'more than half the official lists could not be read'
     elif now.weekday() == 0 and rep['new_7d']:
         result = 'heads-up'
+elif job == 'dated-lines':
+    # 2 Dec 2026 (owner's yes, dated lines plan D1 D2): every date in a quote box that is today or later. A finding only on the day
+    # (or for a date a missed run never reached): the build from finding task is woken to check those official pages today.
+    counts = dict(rep.get('counts') or {})
+    if counts.get('guides', 0) < 100 or counts.get('boxes', 0) < 5000:
+        result = 'check looks broken'; why = 'fewer than 100 guides or 5,000 boxes read'
+    elif rep.get('due'):
+        result = 'findings'
+        why = '%d dated line%s in our quote boxes reached today' % (len(rep['due']), '' if len(rep['due']) == 1 else 's')
+    elif counts.get('next'):
+        why = 'next date %s; %d in the next 7 days' % (counts['next'], counts.get('next_7_days', 0))
 elif job == 'law-box-check':
     counts = {'boxes': rep['boxes'], 'links': rep['links'], 'checked_tonight': rep['checked_tonight'], 'requests': rep['requests'],
               'left_this_round': rep['left_this_round'], 'open': rep['open'], 'changed': rep['new_count'], 'kinds': rep['kinds'], 'baseline': rep['baseline']}
