@@ -1,7 +1,7 @@
 {
- "headings": 13028,
- "complete": 12824,
- "unread": 236,
+ "headings": 13153,
+ "complete": 12982,
+ "unread": 67,
  "list": [
   {
    "key": "8ec73c571185",
@@ -313,54 +313,6 @@
    ]
   },
   {
-   "key": "637478fa0fda",
-   "guide": "guide-cqc-compliance-england.html",
-   "heading": "Can the CQC prosecute us?",
-   "url": "https://www.cqc.org.uk/guidance-regulation/enforcement/enforcement-policy/holding-registered-persons-individuals-account",
-   "quoted": 1,
-   "of": 2,
-   "long_list": false,
-   "left_out": [
-    "We have sufficient evidence so there is a realistic prospect of conviction."
-   ]
-  },
-  {
-   "key": "07039fd3984e",
-   "guide": "guide-cqc-compliance-england.html",
-   "heading": "How do ratings and draft reports work?",
-   "url": "https://www.cqc.org.uk/guidance-regulation/providers/enforcement/notices-proposal-notices-decision-and-urgent-cancellation-orders/representations-and-appeals",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "any supporting evidence submitted."
-   ]
-  },
-  {
-   "key": "26ead0ff2d5a",
-   "guide": "guide-cqc-compliance-england.html",
-   "heading": "What if the CQC wants to add conditions, suspend or cancel our registration?",
-   "url": "https://www.cqc.org.uk/guidance-regulation/providers/enforcement/notices-proposal-notices-decision-and-urgent-cancellation-orders/representations-and-appeals",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "any supporting evidence submitted."
-   ]
-  },
-  {
-   "key": "396c824820b7",
-   "guide": "guide-cqc-compliance-england.html",
-   "heading": "What must we notify the CQC about?",
-   "url": "https://www.cqc.org.uk/guidance-regulation/providers/enforcement/offences",
-   "quoted": 1,
-   "of": 2,
-   "long_list": false,
-   "left_out": [
-    "The Health and Social Care Act 2008 (Regulated Activities) (Amendment) Regulations 2015"
-   ]
-  },
-  {
    "key": "00bae51ab10a",
    "guide": "guide-cqc-compliance-england.html",
    "heading": "What must we notify the CQC about?",
@@ -413,20 +365,6 @@
    ]
   },
   {
-   "key": "a4bd35f756c0",
-   "guide": "guide-discrimination-at-work-gb.html",
-   "heading": "What is positive action?",
-   "url": "https://www.gov.uk/government/publications/positive-action-in-the-workplace-guidance-for-employers/positive-action-in-the-workplace",
-   "quoted": 4,
-   "of": 7,
-   "long_list": false,
-   "left_out": [
-    "disability (see also where positive action is not needed )",
-    "race (including ethnic or national origins, colour and nationality)",
-    "religion or belief (including lack of belief)"
-   ]
-  },
-  {
    "key": "573813a5e995",
    "guide": "guide-domestic-abuse-court-orders-northern-ireland.html",
    "heading": "What do I do if I am in danger now?",
@@ -474,6 +412,18 @@
    "long_list": false,
    "left_out": [
     "Land & Property Services - offices"
+   ]
+  },
+  {
+   "key": "d7395af5e3cb",
+   "guide": "guide-domestic-rates-northern-ireland.html",
+   "heading": "How do I complain about Land & Property Services?",
+   "url": "https://www.nidirect.gov.uk/articles/complaining-land-property-services",
+   "quoted": 3,
+   "of": 4,
+   "long_list": false,
+   "left_out": [
+    "your complaint to be resolved within five working days. A response may be provided by telephone, email or letter depending on the circumstances. For more complex cases, it may take up to 10 working days to complete our enquiries"
    ]
   },
   {
@@ -605,66 +555,27 @@
    ]
   },
   {
-   "key": "0a98f30aa1f2",
+   "key": "f4881a825546",
    "guide": "guide-fair-work-standards-gb.html",
    "heading": "How do I complain?",
    "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 2,
+   "quoted": 7,
    "of": 8,
    "long_list": false,
    "left_out": [
-    "If workers suspect they are being underpaid, they can visit gov.uk/checkyourpay to find out more about what they can do.",
-    "Workers and employers can visit the Acas website for free, impartial and confidential advice or complain they have been underpaid at Pay and work rights helpline and complaints. Workers and employers in Northern Ireland can contact the Labour Relations Agency .",
-    "Educational bulletin for employers: Round 24 Educational Bulletin ( MS Word Document , 203 KB )",
-    "Employers should always carry out the necessary checks – see the guidance: Calculating the Minimum Wage",
-    "HM Revenue and Customs (HMRC) enforces the minimum wage on behalf of the Fair Work Agency.",
     "National Living Wage and National Minimum Wage rates:"
    ]
   },
   {
-   "key": "7c9340f17340",
+   "key": "de7a9d4f2a5b",
    "guide": "guide-fair-work-standards-gb.html",
    "heading": "What are the minimum wage rates?",
    "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 2,
+   "quoted": 7,
    "of": 8,
    "long_list": false,
    "left_out": [
-    "If workers suspect they are being underpaid, they can visit gov.uk/checkyourpay to find out more about what they can do.",
-    "Workers and employers can visit the Acas website for free, impartial and confidential advice or complain they have been underpaid at Pay and work rights helpline and complaints. Workers and employers in Northern Ireland can contact the Labour Relations Agency .",
-    "Educational bulletin for employers: Round 24 Educational Bulletin ( MS Word Document , 203 KB )",
-    "Employers should always carry out the necessary checks – see the guidance: Calculating the Minimum Wage",
-    "HM Revenue and Customs (HMRC) enforces the minimum wage on behalf of the Fair Work Agency.",
     "National Living Wage and National Minimum Wage rates:"
-   ]
-  },
-  {
-   "key": "7c6578b38f8c",
-   "guide": "guide-fair-work-standards-northern-ireland.html",
-   "heading": "What if I am not being paid the minimum wage?",
-   "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 6,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "Educational bulletin for employers: Round 24 Educational Bulletin ( MS Word Document , 203 KB )",
-    "National Living Wage and National Minimum Wage rates:"
-   ]
-  },
-  {
-   "key": "587aeb1f8659",
-   "guide": "guide-family-elderly-benefits.html",
-   "heading": "What can I do if I disagree with a decision?",
-   "url": "https://www.gov.uk/mandatory-reconsideration",
-   "quoted": 14,
-   "of": 19,
-   "long_list": true,
-   "left_out": [
-    "child maintenance (sometimes known as ‘child support’)",
-    "Compensation Recovery Scheme (including NHS recovery claims)",
-    "Diffuse Mesothelioma Payment Scheme",
-    "Funeral Expenses Payment",
-    "Universal Credit (including advance payments)"
    ]
   },
   {
@@ -701,18 +612,6 @@
    "long_list": false,
    "left_out": [
     "Knowledge base"
-   ]
-  },
-  {
-   "key": "c5864fb647c3",
-   "guide": "guide-farm-workers-scotland.html",
-   "heading": "What holidays do I get?",
-   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/5/",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "Holiday entitlement depends on the number of days that an employee would be expected to work in the course of a regular working week (see table below). In addition, two special holidays are set. Details of these dates can be found on page 6 (article 11). Holiday Entitlement No of days worked per week No of days holiday per year 1 8 2 13 3 18 4 23 5 28 6 33 7 38"
    ]
   },
   {
@@ -965,18 +864,6 @@
    ]
   },
   {
-   "key": "fa53e54bf591",
-   "guide": "guide-housing-complaints-england.html",
-   "heading": "What can the Housing Ombudsman do?",
-   "url": "https://www.gov.uk/guidance/regulator-of-social-housing-and-housing-ombudsman-service-factsheet",
-   "quoted": 3,
-   "of": 4,
-   "long_list": false,
-   "left_out": [
-    "The Regulator cannot help to resolve individual tenant complaints but can consider whether individual complaints are evidence of systemic failings by the landlord. As noted above, this is supported by its close working with the Ombudsman, who can refer issues to the Regulator when it finds evidence to suggest individual cases are indicative of wider failings. Following the Social Housing (Regulation) Act, from April 2024, the Regulator is introducing a new integrated regulatory approach, with proactive regulation of the consumer standards."
-   ]
-  },
-  {
    "key": "15208dd8b8d1",
    "guide": "guide-industrial-injuries-benefit-northern-ireland.html",
    "heading": "What is on the official list of prescribed diseases?",
@@ -1036,18 +923,6 @@
    "long_list": false,
    "left_out": [
     "Checking your home is fit to live in"
-   ]
-  },
-  {
-   "key": "5d871e8aa193",
-   "guide": "guide-maternity-pay-leave-gb.html",
-   "heading": "Maternity leave: who gets it, and how long is it?",
-   "url": "https://www.acas.org.uk/statutory-maternity-leave-and-pay",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "other types of leave, for example shared parental or neonatal care leave"
    ]
   },
   {
@@ -1171,42 +1046,6 @@
    ]
   },
   {
-   "key": "31658188a939",
-   "guide": "guide-nhs-complaints-northern-ireland.html",
-   "heading": "What does the Ombudsman (NIPSO) do?",
-   "url": "https://www.nidirect.gov.uk/articles/how-complain-or-raise-concerns-about-health-services",
-   "quoted": 4,
-   "of": 5,
-   "long_list": false,
-   "left_out": [
-    "website: Northern Ireland Public Services Ombudsman"
-   ]
-  },
-  {
-   "key": "a9eac746e501",
-   "guide": "guide-nhs-complaints-northern-ireland.html",
-   "heading": "Where can I get free help?",
-   "url": "https://www.nidirect.gov.uk/articles/how-complain-or-raise-concerns-about-health-services",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "website: Health and Social Care Online"
-   ]
-  },
-  {
-   "key": "121b9867c776",
-   "guide": "guide-nhs-complaints-northern-ireland.html",
-   "heading": "Where can I get free help?",
-   "url": "https://www.nidirect.gov.uk/articles/how-complain-or-raise-concerns-about-health-services",
-   "quoted": 3,
-   "of": 4,
-   "long_list": false,
-   "left_out": [
-    "website: Patient and Client Council"
-   ]
-  },
-  {
    "key": "7b444bf890dd",
    "guide": "guide-nhs-complaints-scotland.html",
    "heading": "What is Stage 2: investigation?",
@@ -1317,31 +1156,6 @@
    ]
   },
   {
-   "key": "aab7fc5a4587",
-   "guide": "guide-planning-permission-homes-wales.html",
-   "heading": "Do I need planning permission to change a house into a small HMO?",
-   "url": "https://www.gov.wales/planning-permission-use-classes-change-use",
-   "quoted": 2,
-   "of": 16,
-   "long_list": true,
-   "left_out": [
-    "A1 Shops - Shops, hairdressers, undertakers, travel and ticket agencies, post offices (but not sorting offices), pet shops, sandwich bars, showrooms, domestic hire shops, dry cleaners and funeral directors.",
-    "A2 Financial and professional services - Financial services such as banks and building societies, professional services (other than health and medical services) including estate and employment agencies (excludes betting offices).",
-    "A3 Food and drink - For the sale of food and drink for consumption on the premises - restaurants, snack bars and cafes, drinking establishments and take-aways.",
-    "B1 Business - Offices (other than those that fall within A2), research and development of products and processes, light industry appropriate in a residential area.",
-    "B2 General industrial - Use for industrial process other than one falling within class B1 (excluding incineration purposes, chemical treatment or landfill or hazardous waste).",
-    "B8 Storage or distribution - Use for storage or as a distribution centre. This class includes open air storage.",
-    "C1 Hotels - Hotels, boarding and guest houses where no significant element of care is provided (excludes hostels).",
-    "C2 Residential institutions - Residential care homes, hospitals, nursing homes, boarding schools, residential colleges and training centres.",
-    "C2A Secure Residential Institution - Use for a provision of secure residential accommodation, including use as a prison, young offenders institution, detention centre, secure training centre, custody centre, short term holding centre, secure hospital, secure local authority accommodation or use as a military barracks.",
-    "C5 Dwellinghouses, used otherwise than as sole or main residences – Dwellinghouses used otherwise than as a sole or main residence and occupied for 183 days or fewer.",
-    "C6 Short term lets – Dwellinghouses used for commercial short-term letting not longer than 31 days for each period of occupation.",
-    "D1 Non-residential institutions - Clinics, health centres, crèches, day nurseries, day centres, schools, art galleries (other than for sale or hire), museums, libraries, halls, places of worship, church halls, law court, non residential education and training centres.",
-    "D2 Assembly and leisure - Cinemas, music and concert halls, casinos, bingo and dance halls, swimming baths, skating rinks, gymnasiums or area for indoor or outdoor sports and recreation (except for motor sports, or where firearms are used).",
-    "Unique Use - Certain uses do not fall within any use class and are considered a 'unique use'. Such uses include: theatres, hostels, scrap yards, petrol filling stations and shops selling and/or displaying motor vehicles, launderettes, taxi businesses, amusement centres and betting offices."
-   ]
-  },
-  {
    "key": "4b15ee78e310",
    "guide": "guide-police-pay-leave-pensions-scotland.html",
    "heading": "Can a pregnant officer take time off for antenatal care?",
@@ -1351,22 +1165,6 @@
    "long_list": false,
    "left_out": [
     "Subject to paragraph (3), the chief constable is not required by virtue of this determination to permit a constable to take special leave from duty to keep an appointment unless, if the chief constable requests her to do so, she produces for his or her inspection- a) b) a certificate from a registered medical practitioner, registered midwife or registered health visitor stating that she is pregnant, and an appointment card or other document showing that the appointment has been made."
-   ]
-  },
-  {
-   "key": "85e37ff26c79",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "Can an officer take a career break?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/career-breaks-annex-20/career-breaks-annex-20/govscot%3Adocument/Career%2Bbreaks%2B-%2Bannex%2B20.pdf",
-   "quoted": 16,
-   "of": 21,
-   "long_list": true,
-   "left_out": [
-    "The constable must inform the chief constable during the career break of any circumstances which may affect the objectives or timescales of the career break.",
-    "During the career break the constable must not undertake full-time education or activities for which they are paid or reimbursed expenses or which involve them in the sale of goods or services, by way of business, except with the prior agreement of the chief constable.",
-    "Except as provided for in paragraph (6) the chief constable must not require the constable to return from the career break earlier than the agreed date.",
-    "On the agreed return date, the constable is entitled to return to duty with the same determined hours as before the start of the career break.",
-    "During the career break the constable remains a constable of his police force for the purposes of the Regulations and the Scottish Ministers determinations thereunder other than, subject to (11), the regulations and determinations of the Scottish Ministers under Part 4 (Pay), Part 5 (Leave) and Part 6 (Allowances and Expenses)."
    ]
   },
   {
@@ -1403,33 +1201,6 @@
    "long_list": false,
    "left_out": [
     "ROSTERED REST DAYS AND PUBLIC HOLIDAYS"
-   ]
-  },
-  {
-   "key": "600bee2b26e5",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "What are the rules on rest days and public holidays?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/public-holidays-and-rest-days-annex-8/public-holidays-and-rest-days-annex-8/govscot%3Adocument/Public%2Bholidays%2Band%2Brest%2Bdays%2B-%2Bannex%2B8.pdf",
-   "quoted": 4,
-   "of": 20,
-   "long_list": true,
-   "left_out": [
-    "Any entitlement of a constable to an allowance for rest day, public holiday or free day working in respect of any day is in addition to any payments due to that constable for that day in accordance with regulation 16 (pay) and the determination thereunder.",
-    "For the purposes of regulation 16(1)(pay) and the determination thereunder:",
-    "a day’s leave allowed under paragraph (3)(a)(i) of the determination under regulation 14 and a day off granted under paragraph (1)(d) above or under paragraph (3)(j) below in respect of a public holiday each count as a period of duty of 8 hours multiplied by the appropriate factor, and",
-    "so much of any time off granted under sub-paragraph (h) or paragraph (1)(f) above as exceeds the time spent on duty on the public holiday, rest day or free day counts as time spent on duty.",
-    "A constable of the Police Service of Scotland who is paid a dog handler’s allowance shall not be treated as required to do duty by reason only of the constable being required to care for the dog;",
-    "“a day’s pay” means a week’s pay at the rate at which the constable was paid on the day in question divided by five;",
-    "“the appropriate rate” for a full-time constable or sergeant means a sixteenth of a day’s pay for each completed 15 minutes of duty done on a public holiday;",
-    "“the appropriate rate” for a part-time constable or sergeant is, for each completed 15 minutes of duty done on a public holiday, one half of the constable’s hourly rate of pay calculated in accordance with regulation 16 and the determination thereunder;",
-    "In this paragraph, “day” in relation to constables of the Police Service of Scotland, means a period of 24 hours commencing at such time or times as the chief constable shall fix and the chief constable may fix different times in relation to different groups of constables;",
-    "a reference to a day which is a public holiday is to be construed, in relation to the constable concerned as a reference to a day commencing at any time on the calendar date of the public holiday in question;",
-    "“week” means a period of 7 days beginning with such day as is fixed by the chief constable;",
-    "where a constable is required to do duty on a public holiday or on a rostered rest day or, for a part-time constable, a free day, the constable’s period of duty includes (except for the purposes of sub-paragraph (h) above) the time occupied by the constable in going to and returning from their place of duty, not exceeding such reasonable limit as may be fixed by the chief constable, save that, for the purposes of this sub-paragraph, there shall be disregarded any period of time so occupied:",
-    "which together with the constable’s period of duty exceeds 6 hours, or",
-    "which is treated as a period of duty under regulation 14 (travelling time treated as duty).",
-    "the determined hours are the number of hours which the chief constable has determined as the constable’s normal period of duty in a relevant period (as provided for in Annex 5 paragraph (6)(ii) or paragraph (6)(v) as applicable),",
-    "a relevant period is a period for which a duty roster relating to the constable has effect for the time being under paragraph 3 of Annex 5 (Duty), and the appropriate factor is A/B, where"
    ]
   },
   {
@@ -1513,18 +1284,6 @@
    ]
   },
   {
-   "key": "0eef3bfcbdaf",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "What pay does an officer get on promotion or when acting up in a higher rank?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/pay-annex-6/pay-annex-6/govscot%3Adocument/Pay%2B-%2Bannex%2B6.pdf",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "Constables promoted from the rank of constable and inspector to sergeant and chief inspector respectively, and who were in receipt of a competence related threshold payment when promoted to the higher rank, will receive a guaranteed minimum increase in salary on promotion of £450 per annum."
-   ]
-  },
-  {
    "key": "435c771251f7",
    "guide": "guide-police-pay-leave-pensions-scotland.html",
    "heading": "What travel expenses can police officers claim?",
@@ -1534,29 +1293,6 @@
    "long_list": false,
    "left_out": [
     "FOOD AND ACCOMMODATION EXPENSES"
-   ]
-  },
-  {
-   "key": "2396fb63b8b4",
-   "guide": "guide-professional-drivers-gb.html",
-   "heading": "What are the tachograph rules?",
-   "url": "https://www.gov.uk/guidance/drivers-hours-goods-vehicles/4-tachograph-rules",
-   "quoted": 2,
-   "of": 14,
-   "long_list": true,
-   "left_out": [
-    "verify, before using the tachograph, that it is correctly calibrated via the attached plaques and ensure that the time displayed is set to the official time of the country in which the vehicle is registered",
-    "ensure that the correct type of chart is being used for the specific model of tachograph in use",
-    "carry enough charts for the whole journey, including spare charts in case any become damaged or dirty",
-    "enter centrefield details at the first use of the chart, when changing vehicles and when completing the use of the chart (see ‘Centrefield entries’ section)",
-    "correctly operate the mode switch in order to record their activities accurately see Common rules",
-    "use a second chart if a chart is damaged while in use and attach this one to the first chart on completion - there are other occasions when use of a second chart in a 24-hour period is unavoidable, namely when a driver changes to a vehicle with an incompatible tachograph to the chart in use or they change vehicle so many times that all the details cannot be accommodated on one chart",
-    "make manual entries on the chart in respect of their activities away from the vehicle (see ‘Manual entries’ section), where the rules have been departed from for an unforeseen event, or to correct a recording",
-    "make manual entries when the equipment malfunctions and report any such malfunctions to the operator",
-    "not use a chart to cover a period longer than 24 hours",
-    "not remove the chart from the tachograph before the end of their duty period unless authorised to do so. The rules do not specify who can authorise removal of the chart, but cases where charts can be removed include:",
-    "return used charts to the operator within 42 days. This requirement must be complied with even when a driver changes employer",
-    "permit a DVSA examiner or police officer to examine the tachograph and inspect charts"
    ]
   },
   {
@@ -1979,30 +1715,6 @@
    ]
   },
   {
-   "key": "67c702467bf8",
-   "guide": "guide-subject-access-requests.html",
-   "heading": "How much must they search, and what can they hold back?",
-   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "regulatory functions relating to legal services, the health service and children’s services; and"
-   ]
-  },
-  {
-   "key": "a7e3b15373df",
-   "guide": "guide-tax-codes.html",
-   "heading": "Do I have to use Making Tax Digital for Income Tax?",
-   "url": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "if you may be exempt"
-   ]
-  },
-  {
    "key": "39334200463f",
    "guide": "guide-teachers-northern-ireland.html",
    "heading": "What about pensions?",
@@ -2169,19 +1881,6 @@
    ]
   },
   {
-   "key": "25595868d2fe",
-   "guide": "guide-unemployed-claims-northern-ireland.html",
-   "heading": "How do I claim Universal Credit?",
-   "url": "https://www.nidirect.gov.uk/articles/how-you-make-claim-universal-credit",
-   "quoted": 2,
-   "of": 4,
-   "long_list": false,
-   "left_out": [
-    "you have a disability or an illness that prevented you from claiming",
-    "you could not claim online because the Universal Credit online service was not working"
-   ]
-  },
-  {
    "key": "ba773fa739d2",
    "guide": "guide-vehicle-tax-mot-gb.html",
    "heading": "How do disabled people claim vehicle tax exemption or a reduction?",
@@ -2196,28 +1895,14 @@
    ]
   },
   {
-   "key": "f132ab2a4de2",
+   "key": "cf82ef621646",
    "guide": "guide-volunteer-rights-gb.html",
    "heading": "What are the minimum wage rates if I am a worker?",
    "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 6,
+   "quoted": 7,
    "of": 8,
    "long_list": false,
    "left_out": [
-    "Educational bulletin for employers: Round 24 Educational Bulletin ( MS Word Document , 203 KB )",
-    "National Living Wage and National Minimum Wage rates:"
-   ]
-  },
-  {
-   "key": "c3c700d297a3",
-   "guide": "guide-volunteer-rights-northern-ireland.html",
-   "heading": "What are the minimum wage rates if I am a worker?",
-   "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 6,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "Educational bulletin for employers: Round 24 Educational Bulletin ( MS Word Document , 203 KB )",
     "National Living Wage and National Minimum Wage rates:"
    ]
   },
@@ -2403,20 +2088,6 @@
    "whole": "Call the Universal Credit helpline if you need help applying for an advance payment."
   },
   {
-   "key": "194233f122f2",
-   "guide": "guide-benefits-scotland.html",
-   "heading": "Can I get an advance on my Universal Credit?",
-   "url": "https://www.gov.uk/universal-credit-advance-hardship-payment/first-payment",
-   "whole": "Call the Universal Credit helpline if you need help applying for an advance payment."
-  },
-  {
-   "key": "d05502a8e472",
-   "guide": "guide-benefits-scotland.html",
-   "heading": "What can I do if a decision is wrong?",
-   "url": "https://www.mygov.scot/disagree-decision/request-redetermination-or-appeal",
-   "whole": "You can request a re-determination or an appeal by contacting the Text Relay Service: 18001 +0300 244 4000 for the hard of hearing."
-  },
-  {
    "key": "d41ff53f3b41",
    "guide": "guide-care-needs-assessment-northern-ireland.html",
    "heading": "Will I have to pay for a care home?",
@@ -2431,39 +2102,11 @@
    "whole": "1.1 By entering into a DPA a person, whose property is taken into account in their financial assessment, can defer or delay paying some or all of the costs payable for their care home placement (including any additional cost due under the Accommodation Regulations) (“care costs”) until a later date so as to not be required to sell their property immediately upon entering a care home. Deferring payment of these costs can help a person to delay the need to sell their home at a time that can be challenging (or even a crisis point) for them and their family as they make the transition into residential care."
   },
   {
-   "key": "707f0651b444",
-   "guide": "guide-crime-justice-northern-ireland.html",
-   "heading": "How do I complain about the police?",
-   "url": "https://www.nidirect.gov.uk/articles/complaints-about-police",
-   "whole": "The Police Ombudsman investigates complaints about police conduct and makes recommendations on criminal, disciplinary and misconduct matters. They also:"
-  },
-  {
-   "key": "dfc92ea51f43",
-   "guide": "guide-disability-illness.html",
-   "heading": "Can my child get Disability Living Allowance?",
-   "url": "https://www.gov.uk/disability-living-allowance-children/how-to-claim",
-   "whole": "Disability Living Allowance helpline Telephone: 0800 121 4600 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 121 4600 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 9am to 5pm Find out about call charges"
-  },
-  {
-   "key": "9310a5b3e808",
-   "guide": "guide-disability-illness.html",
-   "heading": "What is Personal Independence Payment (PIP)?",
-   "url": "https://www.gov.uk/pip/change-of-circumstances",
-   "whole": "PIP enquiry line Telephone: 0800 121 4433 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 121 4433 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 9am to 5pm Find out about call charges"
-  },
-  {
    "key": "a62d9542ff06",
    "guide": "guide-domestic-abuse.html",
    "heading": "Where to get help",
    "url": "https://www.gov.wales/live-fear-free/contact-live-fear-free",
    "whole": "Croesawir galwadau yn Gymraeg / Calls are welcomed in Welsh. Available 24 hours a day 7 days a week. About the helpline"
-  },
-  {
-   "key": "33066819c45b",
-   "guide": "guide-domestic-rates-northern-ireland.html",
-   "heading": "Do I pay rates on an empty home?",
-   "url": "https://www.nidirect.gov.uk/articles/rating-empty-homes",
-   "whole": "It is important that you tell Land & Property Services (LPS) about any change in circumstances at the empty property, for example the property is sold or becomes occupied. To tell LPS about changes, go to:"
   },
   {
    "key": "f3908dec77f7",
@@ -2473,53 +2116,11 @@
    "whole": "Contact information for the LRA - LRA will provide you with an Early Conciliation Reference Number. If conciliation is unsuccessful, you must lodge a claim to an industrial tribunal to obtain a judgement against your former employer."
   },
   {
-   "key": "4afd104ed713",
-   "guide": "guide-energy-bill-disputes-northern-ireland.html",
-   "heading": "What is a catch-up bill (back bill)?",
-   "url": "https://www.uregni.gov.uk/news-centre/utility-regulators-back-billing-decision-welcomed-by-consumer-council",
-   "whole": "Under the new rules, which go live on 1 October 2020, energy companies may only back date consumers 13 months for outstanding amounts where there has been a supplier fault in calculating the correct amount the consumer has to pay. This is often caused when a meter is not read and an estimate is used. Currently, suppliers can go back up to six years and request payment to settle outstanding amounts for previous energy use."
-  },
-  {
    "key": "97c0afce63c7",
    "guide": "guide-fair-work-standards-gb.html",
    "heading": "What is the Fair Work Agency?",
    "url": "https://assets.publishing.service.gov.uk/media/6a4cfa79e50f952c9b89e6b4/fair-work-agency-framework-agreement-2026.pdf",
    "whole": "5.4 The FWA’s functions and duties are to: enforce employment and labour market legislation to protect workers’ rights provide a single point of contact for workers and employers on relevant employment rights promote compliance through education and engagement activities investigate employers for non-compliance with employment rights legislation provide state regulation of the Recruitment Sector apply appropriate and proportionate sanctions to non-compliant employers prevent perpetrators from exploiting workers and deter exploiters from reoffending act as a First Responder Organisation for the purpose of referring potential victims of modern slavery into the National Referral Mechanism support vulnerable workers in enforcing their rights conduct intelligence-led operations in high-risk sectors and where high-risk intelligence is received on cases falling outside of high-risk sectors recover unpaid wages and entitlements for workers lead strategic thinking and insight on labour market enforcement using stakeholder engagement including through the Advisory Board develop and implement strategic enforcement priorities through annual planning report to Parliament on enforcement activities and compliance trends collaborate with other government agencies on cross-cutting prevention, compliance and compliance and enforcement issues"
-  },
-  {
-   "key": "da554bf04f60",
-   "guide": "guide-fair-work-standards-northern-ireland.html",
-   "heading": "What are the minimum wage rates?",
-   "url": "https://www.nidirect.gov.uk/articles/national-minimum-wage-and-living-wage",
-   "whole": "Apprentices under the age of 19 years old or aged 19 years old or over and in the first year of their apprenticeship are entitled to a minimum hourly rate of £7.55 per hour. This rate does not apply to Higher Level Apprenticeships."
-  },
-  {
-   "key": "63b505347ec6",
-   "guide": "guide-family-elderly-benefits.html",
-   "heading": "Can I get Attendance Allowance?",
-   "url": "https://www.gov.uk/attendance-allowance/how-to-claim",
-   "whole": "Attendance Allowance helpline Telephone: 0800 731 0122 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 731 0122 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 8am to 6pm Find out about call charges"
-  },
-  {
-   "key": "eb50454c3493",
-   "guide": "guide-family-elderly-benefits.html",
-   "heading": "Can I get Pension Credit?",
-   "url": "https://www.gov.uk/pension-credit/change-of-circumstances",
-   "whole": "Pension Service helpline Telephone: 0800 731 0469 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 731 0469 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 8am to 6pm (except public holidays) Find out about call charges"
-  },
-  {
-   "key": "600e9c9c9367",
-   "guide": "guide-family-elderly-benefits.html",
-   "heading": "Can I get a Winter Fuel Payment?",
-   "url": "https://www.gov.uk/winter-fuel-payment/how-to-claim",
-   "whole": "Winter Fuel Payment Centre Telephone: 0800 731 0160 Textphone: contact Relay UK on 18001 then 0800 731 0160 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 8am to 6pm Find out about call charges"
-  },
-  {
-   "key": "854f4b8b8815",
-   "guide": "guide-family-elderly-benefits.html",
-   "heading": "Can I get help if I am pregnant or have a young child?",
-   "url": "https://www.gov.uk/sure-start-maternity-grant/how-to-claim",
-   "whole": "Sure Start Maternity Grant helpline Telephone: 0800 169 0140 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 169 0140 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 10am to 3pm Welsh language: 0800 169 0240 Monday to Friday, 10am to 3pm Find out about call charges"
   },
   {
    "key": "dd424196d7f3",
@@ -2543,13 +2144,6 @@
    "whole": "Agricultural workers who start employment part of the way through the Annual Leave Year If a worker starts partway through the annual leave year, their annual leave builds up at a rate of 1/52nd of the annual leave entitlement specified in Table 7 for each full week worked."
   },
   {
-   "key": "a1af91302c41",
-   "guide": "guide-foster-carers-england.html",
-   "heading": "Can my foster child get free childcare?",
-   "url": "https://www.gov.uk/government/publications/early-years-entitlements-for-foster-children-and-nrpf-families/30-hours-childcare-for-children-aged-9-months-and-older-in-foster-care-assessing-eligibility",
-   "whole": "The foster parent completes an application form. Local authorities can download an editable DfE template and add local information such as their logo and contact details. However, the information requested from foster parents should not be altered, as this is needed to ensure parity with the working-parent entitlement for other children and compliance with the regulations, and to generate the child’s eligibility code."
-  },
-  {
    "key": "928f9ba5e37f",
    "guide": "guide-foster-carers-scotland.html",
    "heading": "What is the Scottish Recommended Allowance for kinship carers?",
@@ -2571,11 +2165,11 @@
    "whole": "171. Hasty or immediate placements should be avoided. However, there will be occasions where a child must be placed in an emergency or on a temporary basis. The CPPCR Regulations allow a local authority, in an emergency, to place a child with an approved foster carer, for a period of no more than 6 working days, even if the terms of their approval are not consistent with the placement. When the 6 working days expire, the local authority must terminate the placement unless the terms of the foster carer’s approval have been amended to be consistent with the placement. These powers are intended to be used exceptionally and in unforeseen circumstances, and are not intended to be used in situations where appropriate contingency plans could have been made. Where the local authority has made an emergency placement, and wishes to amend the terms of approval to enable the child to remain with the foster carer, the fostering panel must ensure that it is satisfied that the carer has the capacity to meet the child’s needs, taking into account the needs and feelings of any other children in the household."
   },
   {
-   "key": "ee57ddebe5d3",
-   "guide": "guide-homelessness-wales.html",
-   "heading": "Am I eligible for help if I have come to the UK from abroad?",
-   "url": "https://www.gov.wales/addendum-additional-eligibility-classes-html",
-   "whole": "The amending Regulations came into force on 30 March 2026 and are available here: Rheoliadau Dyrannu Tai a Digartrefedd (Cymhwystra) (Cymru) (Diwygio) 2026 The Allocation of Housing and Homelessness (Eligibility) (Wales) (Amendment) Regulations 2026"
+   "key": "91651e67ab58",
+   "guide": "guide-health-social-care-staff-northern-ireland.html",
+   "heading": "What are the pay scales?",
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2025-12/HE1%2025%20379860%20%20HSC%20%28AfC%29%20%286%29%202025%20-%20Agenda%20for%20Change%20Pay%20Arrangements%202025-26.pdf",
+   "whole": "Increases to national salary scales from 1 April 2025 1. Salary Scales for Agenda for Change staff have a 3.6% consolidated increase on top of the pay scales for Agenda for Change Pay Arrangements 2024-25 as i set out in circular HSC (AFC) 4 2025 effective from 1 April 2025 as per the NHSPRB recommendation."
   },
   {
    "key": "fd22d651cb3d",
@@ -2590,20 +2184,6 @@
    "heading": "What happens at the medical assessment?",
    "url": "https://www.gov.uk/government/publications/industrial-injuries-disablement-benefits-technical-guidance/industrial-injuries-disablement-benefits-technical-guidance",
    "whole": "Your medical examination will be carried out by one or possibly two experienced medical practitioners. These doctors are specially trained in industrial injuries disablement matters."
-  },
-  {
-   "key": "e4d40bd6517c",
-   "guide": "guide-landlord-obligations-wales.html",
-   "heading": "Does the Renters' Rights Act apply in Wales?",
-   "url": "https://www.gov.wales/renting-homes-frequently-asked-questions-landlords",
-   "whole": "From the 1 June 2026 your occupation contract will contain two new fundamental terms. These new fundamental terms will have the effect of preventing a landlord from discriminating against a contract-holder who has children or who is in receipt of welfare benefits. For more information see: Renting Homes (Miscellaneous Amendments) (Wales) Regulations 2026: guidance for landlords | GOV.WALES"
-  },
-  {
-   "key": "b94cfeb40e47",
-   "guide": "guide-older-tenancies-scotland.html",
-   "heading": "Does the emergency rent cap still apply?",
-   "url": "https://www.gov.scot/publications/about-rent-service-scotland/",
-   "whole": "Rent Pressure Zones no longer exist in Scotland. This means there is no cap on how much a private landlord can increase an existing tenant's rent by. Read more: Rent Pressure Zones"
   },
   {
    "key": "bdd91c5a6530",

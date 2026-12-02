@@ -1,9 +1,65 @@
 {
 "url": "https://www.mygov.scot/tenement-repairs-common-areas/insurance",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Insurance for tenement common areas - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You must have insurance that covers your share of common areas. For example, through your building insurance."
+],
+[
+"p",
+null,
+"This means that if the tenement needs to be rebuilt, you can contribute."
+],
+[
+"p",
+null,
+"You are only properly insured if every other owner in the tenement has the correct insurance too."
+],
+[
+"h",
+null,
+"Checking if other owners are insured"
+],
+[
+"p",
+null,
+"You have the legal right to ask other owners for evidence that:"
+],
+[
+"li",
+1,
+"they’re insured to the full reinstatement value, meaning the cost of rebuilding the tenement"
+],
+[
+"li",
+1,
+"all their premiums are fully paid"
+],
+[
+"p",
+null,
+"You must request this in writing. The owner must give you evidence within 14 days."
+],
+[
+"h",
+null,
+"If an owner is not fully insured"
+],
+[
+"p",
+null,
+"If an owner is not properly insured, you can apply to the sheriff court to force the owner to get insurance."
+],
+[
+"p",
+null,
+"Get legal advice from a solicitor to help you do this."
+]
+],
+"sha": "55235b9a6040"
 }

@@ -1,9 +1,140 @@
 {
 "url": "https://www.mygov.scot/tenant-deposits/get-deposit-back",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Getting your tenancy deposit back when you move out - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Once you move out, your landlord must tell the tenancy deposit scheme that the tenancy has ended."
+],
+[
+"p",
+null,
+"You do not need to wait for them to do this. You can tell the scheme that your tenancy has ended and you’d like your deposit returned."
+],
+[
+"p",
+null,
+"If your landlord wants to make deductions from the deposit, they should discuss these with you to see if you agree or not."
+],
+[
+"h",
+null,
+"Deductions from your deposit"
+],
+[
+"p",
+null,
+"If they decide to make any deductions, your landlord must tell the scheme."
+],
+[
+"p",
+null,
+"The scheme will contact you and ask if you agree with the deductions. You have 30 working days to confirm if you agree or not."
+],
+[
+"p",
+null,
+"If you do not reply, your share of the deposit will stay in the scheme. The landlord will get the deductions they ask for."
+],
+[
+"p",
+null,
+"If there’s no deductions, the scheme will return your deposit in full."
+],
+[
+"h",
+null,
+"Challenging deductions from your deposit"
+],
+[
+"p",
+null,
+"You can challenge deductions if you disagree."
+],
+[
+"p",
+null,
+"All 3 schemes offer a free dispute resolution service."
+],
+[
+"p",
+null,
+"An independent adjudicator will:"
+],
+[
+"li",
+1,
+"look at the dispute, including evidence from you and the landlord"
+],
+[
+"li",
+1,
+"decide how much deposit you should get back"
+],
+[
+"p",
+null,
+"If the landlord cannot prove why they should make deductions, you’ll get the full deposit back."
+],
+[
+"h",
+null,
+"If your landlord does not contact the scheme"
+],
+[
+"p",
+null,
+"You can contact the scheme yourself and ask them to return the money."
+],
+[
+"p",
+null,
+"The scheme will return your deposit in full within 30 days unless the landlord contacts the scheme and wants to make deductions."
+],
+[
+"h",
+null,
+"Check which scheme your deposit is protected with"
+],
+[
+"p",
+null,
+"You can check if your deposit is protected with a scheme on their website:"
+],
+[
+"li",
+2,
+"Letting Protection Service Scotland deposit checker"
+],
+[
+"li",
+2,
+"mydeposits Scotland deposit checker"
+],
+[
+"li",
+2,
+"SafeDeposits Scotland deposit checker"
+],
+[
+"h",
+null,
+"If your landlord did not protect your deposit in a scheme"
+],
+[
+"p",
+null,
+"Most landlords must protect the deposit with a scheme."
+],
+[
+"p",
+null,
+"Check how to get compensation for an unprotected deposit ."
+]
+],
+"sha": "c1d8c1f27d2f"
 }

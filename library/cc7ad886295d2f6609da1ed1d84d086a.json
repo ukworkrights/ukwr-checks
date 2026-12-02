@@ -1,9 +1,515 @@
 {
 "url": "https://www.mygov.scot/social-housing-rights/repairs",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Repairs in council or housing association homes - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Your home must meet a set of standards so that it’s safe and secure for you to live in."
+],
+[
+"p",
+null,
+"These standards are called:"
+],
+[
+"li",
+1,
+"the tolerable standard"
+],
+[
+"li",
+1,
+"the Scottish Housing Quality Standard"
+],
+[
+"p",
+null,
+"The council or housing association is responsible for meeting these standards."
+],
+[
+"h",
+null,
+"Standards for council or housing association homes"
+],
+[
+"p",
+null,
+"The following list summarises the main requirements."
+],
+[
+"h",
+null,
+"The building and exterior"
+],
+[
+"p",
+null,
+"The property must:"
+],
+[
+"li",
+2,
+"be structurally stable"
+],
+[
+"li",
+2,
+"be well insulated"
+],
+[
+"li",
+2,
+"have no signs of rising damp"
+],
+[
+"li",
+2,
+"have no substantive penetrating damp"
+],
+[
+"li",
+2,
+"have a proper entrance and enough access to outside doors"
+],
+[
+"li",
+2,
+"have enough ventilation, light, heating and insulation"
+],
+[
+"li",
+2,
+"have any walls and roof in reasonable condition"
+],
+[
+"p",
+null,
+"All walls, windows, doors, internal floors, stairs and the roof must be in a good state of repair."
+],
+[
+"p",
+null,
+"There must be secure locks for any entrances to your home."
+],
+[
+"p",
+null,
+"The windows must have external noise insulation. This can be double or triple glazing if needed."
+],
+[
+"h",
+null,
+"Water and sewerage systems"
+],
+[
+"p",
+null,
+"The property must have a working:"
+],
+[
+"li",
+3,
+"water supply that’s safe to use"
+],
+[
+"li",
+3,
+"toilet"
+],
+[
+"li",
+3,
+"drainage and sewerage system"
+],
+[
+"p",
+null,
+"There must be a sink, a bath or shower and a wash basin. These must be in good condition, including fittings. They all must have a supply of hot and cold water that is in good condition."
+],
+[
+"p",
+null,
+"All pipes supplying hot and cold water within the property must be lead free."
+],
+[
+"h",
+null,
+"Food and cooking"
+],
+[
+"p",
+null,
+"The kitchen must be in good condition and must have:"
+],
+[
+"li",
+4,
+"a safe working layout"
+],
+[
+"li",
+4,
+"cooking facilities or somewhere you can install your own"
+],
+[
+"li",
+4,
+"cabinets and worktops in good condition"
+],
+[
+"li",
+4,
+"at least 6 electrical sockets"
+],
+[
+"li",
+4,
+"adequate storage for food"
+],
+[
+"h",
+null,
+"Power, heating and fittings"
+],
+[
+"p",
+null,
+"The property must have:"
+],
+[
+"li",
+5,
+"an electrical system that’s safe to use, for example sockets and light fittings"
+],
+[
+"li",
+5,
+"a full central heating system that’s energy efficient"
+],
+[
+"li",
+5,
+"mechanical ventilation in the bathroom and kitchen, if there’s more than 5% damp in either room"
+],
+[
+"h",
+null,
+"Fire safety"
+],
+[
+"p",
+null,
+"The property must have:"
+],
+[
+"li",
+6,
+"interlinked smoke alarms in the living room and every hallway and landing"
+],
+[
+"li",
+6,
+"a heat alarm in the kitchen"
+],
+[
+"li",
+6,
+"a carbon monoxide detector in all spaces where there is a carbon fuelled appliance, such as a heater or boiler"
+],
+[
+"p",
+null,
+"If you’re deaf or hard of hearing, the council or housing association must also install specialist smoke and fire alarms."
+],
+[
+"p",
+null,
+"Get detailed guidance on fire and smoke alarm standards on gov.scot ."
+],
+[
+"h",
+null,
+"Energy efficiency"
+],
+[
+"p",
+null,
+"Your home must meet:"
+],
+[
+"li",
+7,
+"Energy Performance Certificate band C, if you live in a gas or electric heated home"
+],
+[
+"li",
+7,
+"Energy Performance Certificate band D, if you live in an oil heated home"
+],
+[
+"h",
+null,
+"Communal areas"
+],
+[
+"p",
+null,
+"You must be able to access and use any communal areas safely."
+],
+[
+"p",
+null,
+"There must be safe paths and paving outside. The bin store must be safe to use."
+],
+[
+"p",
+null,
+"The following must all be in a good state of repair:"
+],
+[
+"li",
+8,
+"decks or galleries"
+],
+[
+"li",
+8,
+"communal stairs and landings"
+],
+[
+"li",
+8,
+"communal windows and roof lights"
+],
+[
+"li",
+8,
+"any public lighting"
+],
+[
+"p",
+null,
+"Any of the following must be safe and secure:"
+],
+[
+"li",
+9,
+"front door entry system"
+],
+[
+"li",
+9,
+"front and rear access doors"
+],
+[
+"li",
+9,
+"lobbies, halls and passages"
+],
+[
+"li",
+9,
+"refuse chutes and chambers"
+],
+[
+"li",
+9,
+"lift car"
+],
+[
+"h",
+null,
+"Reporting repairs to the council or housing association"
+],
+[
+"p",
+null,
+"You must report repairs needing done to the council or housing association."
+],
+[
+"p",
+null,
+"They can send someone to inspect the property before repairs are done."
+],
+[
+"p",
+null,
+"The council or housing association must pay for repair work, unless you specifically caused the damage."
+],
+[
+"p",
+null,
+"Most repair work should be completed in a reasonable amount of time, unless it’s under the ‘right to repair’ scheme."
+],
+[
+"h",
+null,
+"Right to repair in council or housing association homes"
+],
+[
+"p",
+null,
+"The right to repair scheme means that some small, urgent repairs must be fixed within a certain number of days."
+],
+[
+"p",
+null,
+"Only some repairs qualify. This includes:"
+],
+[
+"li",
+10,
+"no water, heating, gas or electricity"
+],
+[
+"li",
+10,
+"blockages, leaks or flooding"
+],
+[
+"li",
+10,
+"some safety issues, including loose power sockets or unsafe flooring"
+],
+[
+"li",
+10,
+"damp or mould, which has strict timescales for repair"
+],
+[
+"p",
+null,
+"When you report a repair needing done, you can check with the council or housing association if it qualifies for the right to repair scheme."
+],
+[
+"p",
+null,
+"If it does qualify, the council or housing association should tell you:"
+],
+[
+"li",
+11,
+"when they must do the repair work by"
+],
+[
+"li",
+11,
+"how the scheme works"
+],
+[
+"li",
+11,
+"what will happen next"
+],
+[
+"p",
+null,
+"You can get more detailed guidance on the right to repair scheme on gov.scot ."
+],
+[
+"h",
+null,
+"Getting damp or mould repaired"
+],
+[
+"p",
+null,
+"If you have damp or mould in your home, report it to the council or housing association."
+],
+[
+"p",
+null,
+"Damp and mould can affect your health."
+],
+[
+"p",
+null,
+"The council or housing association must:"
+],
+[
+"li",
+12,
+"inspect the issue within 10 working days"
+],
+[
+"li",
+12,
+"send you a written summary of what they found within 3 working days of finishing the inspection"
+],
+[
+"p",
+null,
+"If they find substantial damp or mould in your home, they must:"
+],
+[
+"li",
+13,
+"start repairs within 5 working days of finishing the inspection"
+],
+[
+"li",
+13,
+"complete repairs within 20 working days of starting the work"
+],
+[
+"li",
+13,
+"make sure your home stays free from serious damp and mould"
+],
+[
+"h",
+null,
+"If the council or housing association cannot inspect and repair in time"
+],
+[
+"p",
+null,
+"If the council or housing association cannot meet these deadlines, they must tell you:"
+],
+[
+"li",
+14,
+"why they cannot inspect or repair the issue"
+],
+[
+"li",
+14,
+"when they expect to inspect or repair it"
+],
+[
+"p",
+null,
+"They must also do what they can to reduce the damp and mould until they can inspect and repair it."
+],
+[
+"p",
+null,
+"Get detailed guidance on getting damp and mould repaired on gov.scot ."
+],
+[
+"p",
+null,
+"Read the easy read version on gov.scot ."
+],
+[
+"h",
+null,
+"If repairs are not done or not completed"
+],
+[
+"p",
+null,
+"You should report this to the council or housing association so they can put it right."
+],
+[
+"p",
+null,
+"If this does not work, you can make a complaint ."
+]
+],
+"sha": "2f1d61e3ea01"
 }

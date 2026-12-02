@@ -1,9 +1,95 @@
 {
 "url": "https://www.mygov.scot/time-to-pay-debt/after-you-apply",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "After you apply - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"When you apply for Time to Pay the court sends the creditor a copy of your application form. The creditor will consider your payment offer."
+],
+[
+"h",
+null,
+"If the creditor agrees"
+],
+[
+"p",
+null,
+"You'll get a letter telling you when you need to make the instalments or pay the full amount. The letter may come from the court or the creditor's solicitor."
+],
+[
+"h",
+null,
+"If the creditor refuses"
+],
+[
+"p",
+null,
+"The creditor can refuse your payment offer. If they do, the court will decide what to do next."
+],
+[
+"h",
+null,
+"Making a decision"
+],
+[
+"p",
+null,
+"The law says the court should agree to Time to Pay if it’s ‘reasonable in the circumstances’."
+],
+[
+"p",
+null,
+"The court will consider different things such as:"
+],
+[
+"li",
+1,
+"your financial situation"
+],
+[
+"li",
+1,
+"any other debts you have"
+],
+[
+"li",
+1,
+"how reasonable your payment offer is"
+],
+[
+"li",
+1,
+"if it would be reasonable for the creditor not to accept your offer"
+],
+[
+"h",
+null,
+"Getting a decision"
+],
+[
+"p",
+null,
+"The court will write to you with their decision."
+],
+[
+"h",
+null,
+"If your application is refused"
+],
+[
+"p",
+null,
+"If your application is refused but your circumstances change you can reapply for Time to Pay."
+],
+[
+"p",
+null,
+"You cannot get a second Time to Pay if you’ve had a previous agreement and have fallen behind on the payments ordered by the court."
+]
+],
+"sha": "bf2d1e08a796"
 }

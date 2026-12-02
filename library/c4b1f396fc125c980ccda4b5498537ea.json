@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/universal-credit/how-to-claim",
-"read_at": "2026-12-02T01:45:42+00:00",
+"read_at": "2026-12-02T22:43:07+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Universal Credit",
@@ -193,11 +193,6 @@ null,
 [
 "p",
 null,
-"This service is currently unavailable. To apply for Universal Credit, contact the Universal Credit helpline. If you cannot get through, you can apply online when the service is available again and have your claim backdated."
-],
-[
-"p",
-null,
 "Apply now"
 ],
 [
@@ -366,5 +361,5 @@ null,
 "You can challenge a decision about your claim. This is called asking for mandatory reconsideration."
 ]
 ],
-"sha": "abdc908f545b"
+"sha": "353fd392ca0e"
 }

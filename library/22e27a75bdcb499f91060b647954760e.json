@@ -1,9 +1,280 @@
 {
 "url": "https://www.mygov.scot/report-crime",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Report a crime - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"(Or press Esc key)"
+],
+[
+"h",
+null,
+"Report an emergency"
+],
+[
+"p",
+null,
+"Call 999 if you or someone else is in immediate danger, or if the crime is in progress."
+],
+[
+"p",
+null,
+"If you're deaf, deafened, hard of hearing or have a speech-impairment, a text phone is available on 18000."
+],
+[
+"p",
+null,
+"If you've registered with emergencySMS – and you have no other option – you can send a text message to 999."
+],
+[
+"h",
+null,
+"When to call 999"
+],
+[
+"p",
+null,
+"In an emergency, call 999 if:"
+],
+[
+"li",
+1,
+"there's a risk of personal injury or loss of life"
+],
+[
+"li",
+1,
+"a crime is happening now"
+],
+[
+"li",
+1,
+"someone suspected of a crime is nearby"
+],
+[
+"h",
+null,
+"Report a non-emergency"
+],
+[
+"p",
+null,
+"Call 101 to contact the police if the crime is not an emergency."
+],
+[
+"p",
+null,
+"If you're deaf, deafened, hard of hearing or have a speech-impairment, a text phone is available on 18001 101."
+],
+[
+"p",
+null,
+"Examples of crimes that do not need an emergency response include:"
+],
+[
+"li",
+2,
+"your car has been stolen"
+],
+[
+"li",
+2,
+"your property has been damaged"
+],
+[
+"li",
+2,
+"you suspect drug use or dealing"
+],
+[
+"li",
+2,
+"you want to report a minor traffic collision"
+],
+[
+"li",
+2,
+"you want to give the police information about crime in your area"
+],
+[
+"h",
+null,
+"Report a crime online"
+],
+[
+"p",
+null,
+"In a non-emergency, you can report the following crimes on the Police Scotland website:"
+],
+[
+"li",
+3,
+"domestic abuse"
+],
+[
+"li",
+3,
+"hate crime"
+],
+[
+"li",
+3,
+"stalking"
+],
+[
+"li",
+3,
+"harassment"
+],
+[
+"p",
+null,
+"You can also fill out the Crimestoppers online form if you want to report a crime anonymously."
+],
+[
+"h",
+null,
+"Report a crime anonymously"
+],
+[
+"p",
+null,
+"Contact Crimestoppers to report a crime anonymously. They'll pass the information about the crime to the police."
+],
+[
+"p",
+null,
+"Crimestoppers Telephone: 0800 555 111 Find out about call charges Online: fill in the Crimestoppers online form"
+],
+[
+"p",
+null,
+"You can report hate crime through a third party reporting centre – like a housing association or victim support office. Trained staff can help you submit a report to the police (if that's what you want), or they can do it on your behalf."
+],
+[
+"h",
+null,
+"Report a crime at a police station"
+],
+[
+"p",
+null,
+"In a non-emergency, you can report a crime at a police station."
+],
+[
+"p",
+null,
+"Find your local police station on the Police Scotland website."
+],
+[
+"p",
+null,
+"The opening hours of police stations are liable to change. You can call 101 before visiting to make sure a member of staff will be there to help you."
+],
+[
+"p",
+null,
+"If you're a visitor to Scotland, it might also be worth contacting your embassy or consulate website to see if they can give you help and advice."
+],
+[
+"h",
+null,
+"Getting support after reporting a crime"
+],
+[
+"p",
+null,
+"If you give permission when you report a crime, your details may be passed on to Victim Support Scotland."
+],
+[
+"p",
+null,
+"Victim Support Scotland gives free and confidential support to victims, witnesses and others affected by crime, including:"
+],
+[
+"li",
+4,
+"emotional support"
+],
+[
+"li",
+4,
+"practical help, like help filling in forms for insurance and compensation and assisting with home and personal security"
+],
+[
+"li",
+4,
+"liaison with other organisations on behalf of victims and witnesses"
+],
+[
+"p",
+null,
+"Victim Support Scotland Telephone: 0800 160 1985 Find out about call charges Email: info@victimsupportsco.org.uk"
+],
+[
+"p",
+null,
+"There are also people and organisations that can help you if you need specialist support for crimes like domestic abuse, stalking and rape and sexual assault."
+],
+[
+"h",
+null,
+"Your rights as a victim or witness"
+],
+[
+"p",
+null,
+"As a victim or witness of crime, you're entitled to receive a certain level of information and support from the organisations you come in to contact with in the criminal justice system."
+],
+[
+"p",
+null,
+"In particular, you're entitled to certain information about what's happening with your case, and you should be able to access appropriate support during and after the investigation and proceedings."
+],
+[
+"p",
+null,
+"The Victims' Code for Scotland sets out your rights and who to contact for help and advice."
+],
+[
+"h",
+null,
+"Compensation"
+],
+[
+"p",
+null,
+"You might be eligible to apply to the Criminal Injuries Compensation Authority (CICA) ."
+],
+[
+"p",
+null,
+"This government fund:"
+],
+[
+"li",
+5,
+"is available to blameless victims of violent crime who can't get compensation elsewhere"
+],
+[
+"li",
+5,
+"can take a long time for a claim to be investigated and compensation paid"
+],
+[
+"li",
+5,
+"isn't for emergencies"
+],
+[
+"p",
+null,
+"You'll also need to report the crime if you want to make an insurance claim."
+]
+],
+"sha": "89018e1a6506"
 }

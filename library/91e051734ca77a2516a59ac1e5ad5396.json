@@ -1,9 +1,95 @@
 {
 "url": "https://www.mygov.scot/property-factors/fees",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Property factor fees - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Your property factor sets its own fees. These are not set or approved by the Scottish Government."
+],
+[
+"p",
+null,
+"Costs will depend on:"
+],
+[
+"li",
+1,
+"your building"
+],
+[
+"li",
+1,
+"the services in your written statement"
+],
+[
+"li",
+1,
+"contractor costs"
+],
+[
+"p",
+null,
+"Factors usually charge:"
+],
+[
+"li",
+2,
+"a regular management fee"
+],
+[
+"li",
+2,
+"a float for routine repairs"
+],
+[
+"li",
+2,
+"a maintenance fund for bigger repairs"
+],
+[
+"p",
+null,
+"At least once a year, your factor must give you a financial statement showing what was spent and what work was done."
+],
+[
+"h",
+null,
+"If you’re concerned about fees"
+],
+[
+"p",
+null,
+"Speak to your factor and ask for an explanation."
+],
+[
+"p",
+null,
+"You can make a complaint, then apply to the tribunal if you believe:"
+],
+[
+"li",
+3,
+"you were charged for services that the factor did not provided"
+],
+[
+"li",
+3,
+"the fees differ from the written statement"
+],
+[
+"li",
+3,
+"the fees go against your title deeds"
+],
+[
+"p",
+null,
+"Check how to make a complaint about a factor ."
+]
+],
+"sha": "a61bc2e68172"
 }

@@ -1,9 +1,45 @@
 {
 "url": "https://www.mygov.scot/time-to-pay-debt/missed-payments",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Missed payments or change of circumstances - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"Missing payments"
+],
+[
+"p",
+null,
+"Missing payments could mean your Time to Pay is cancelled."
+],
+[
+"p",
+null,
+"If you miss payments and the agreement is cancelled you cannot reapply for Time to Pay for the same debt."
+],
+[
+"h",
+null,
+"Change of circumstances"
+],
+[
+"p",
+null,
+"If your circumstances change and it affects you making payments you can apply to have your agreement ‘varied’. This means the court may agree to change the amount you pay."
+],
+[
+"p",
+null,
+"To do this, ask your local Sheriff Court to send you the form. The court will then write to you with a decision."
+],
+[
+"p",
+null,
+"Contact your local Sheriff Court"
+]
+],
+"sha": "8633491f234f"
 }

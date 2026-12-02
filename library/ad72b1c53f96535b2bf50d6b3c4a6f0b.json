@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/victim-witness-care-unit-vwcu",
-"read_at": "2026-12-02T01:45:42+00:00",
+"read_at": "2026-12-02T22:43:07+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Victim Witness Care Unit (VWCU)",
@@ -164,6 +164,11 @@ null,
 "h",
 null,
 "Contact the VWCU"
+],
+[
+"p",
+null,
+"Our services will close from 18 December 2026 to 4 January 2027. Our team will respond to any enquiries made during this closure within 5 working days of our return on 4 January 2027. If you require urgent advice, you can contact the support line provided by Victim Support on 0808 1689 111. Victim Support operate 24/7 on every day of the year, including Christmas."
 ],
 [
 "p",
@@ -456,5 +461,5 @@ null,
 "Armed Forces Compensation Scheme"
 ]
 ],
-"sha": "845484c7a51f"
+"sha": "84613ebbdedd"
 }

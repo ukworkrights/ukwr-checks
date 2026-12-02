@@ -1,9 +1,100 @@
 {
 "url": "https://www.mygov.scot/tenant-rent-increase/assured",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Rent increases if you have an assured tenancy - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you have an assured tenancy, your landlord cannot increase the rent during your fixed term unless either:"
+],
+[
+"li",
+1,
+"your tenancy agreement says it can increase"
+],
+[
+"li",
+1,
+"you agree to a rent increase"
+],
+[
+"p",
+null,
+"If your landlord wants to increase the rent at the end of the fixed term, they must give you at least one rent period's notice. This means giving one month notice if you pay rent monthly, or one week notice if you pay weekly."
+],
+[
+"p",
+null,
+"Your landlord can only increase the rent once in a 12-month period."
+],
+[
+"h",
+null,
+"Rent increase form your landlord must use"
+],
+[
+"p",
+null,
+"Your landlord must send you an AT2 form to say they want to increase the rent."
+],
+[
+"p",
+null,
+"See what an AT2 form looks like on gov.scot ."
+],
+[
+"p",
+null,
+"You must return part 3 of the form to them, to say whether you:"
+],
+[
+"li",
+2,
+"accept the rent increase"
+],
+[
+"li",
+2,
+"do not accept the rent increase"
+],
+[
+"h",
+null,
+"If you do not accept the rent increase"
+],
+[
+"p",
+null,
+"If you do not accept a rent increase, you can take your landlord to a tribunal. The tribunal is called the First-tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"p",
+null,
+"The tribunal will decide if the rent increase is too high."
+],
+[
+"h",
+null,
+"How to apply to the tribunal"
+],
+[
+"p",
+null,
+"Complete a AT4 form and send it to the tribunal. Get an AT4 form on gov.scot ."
+],
+[
+"p",
+null,
+"There’s no cost to apply to the tribunal."
+],
+[
+"p",
+null,
+"You must apply to the tribunal before the new rent takes effect."
+]
+],
+"sha": "eebfa60f960d"
 }

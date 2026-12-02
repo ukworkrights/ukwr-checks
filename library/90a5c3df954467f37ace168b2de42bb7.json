@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/government/publications/energy-performance-certificates-for-the-construction-sale-and-let-of-dwellings/a-guide-to-energy-performance-certificates-for-the-marketing-sale-and-let-of-dwellings",
-"read_at": "2026-12-02T01:45:42+00:00",
+"read_at": "2026-12-02T22:43:07+00:00",
 "status": "200",
 "kind": "gov.uk html_publication",
 "title": "A guide to Energy Performance Certificates for the marketing, sale and let of dwellings",
@@ -648,26 +648,6 @@ null,
 [
 "h",
 null,
-"Assessment of similar buildings"
-],
-[
-"p",
-null,
-"In certain circumstances, a team of people working under the supervision of an accredited energy assessor can gather data to assist with the production of EPCs for a portfolio of buildings. Multiple production techniques can be used for large amounts of similar stock in both the private and social sectors. These include sampling and cloning techniques and the use of existing data where a landlord may already hold extensive energy performance data about a portfolio of buildings."
-],
-[
-"p",
-null,
-"However, the energy assessor must be in a position to verify the data and to supervise how and by whom it is collected and must inspect a sample of the buildings to verify the accuracy and currency of the data held."
-],
-[
-"p",
-null,
-"Data gatherers must not be used to conduct assessments to produce an EPC for individual buildings."
-],
-[
-"h",
-null,
 "How the EPC and recommendation report is produced"
 ],
 [
@@ -1231,5 +1211,5 @@ null,
 "Standard Assessment Procedure or Reduced Standard Assessment Procedure software. ↩"
 ]
 ],
-"sha": "0e2712f24d82"
+"sha": "7a7f73fbbe9a"
 }

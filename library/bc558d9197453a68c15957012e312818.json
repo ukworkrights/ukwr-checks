@@ -1,9 +1,60 @@
 {
 "url": "https://www.mygov.scot/tenant-rent-increase/regulated",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Rent increases if you have a regulated tenancy - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you have a regulated tenancy, your landlord can only increase the rent if you agree to it in writing."
+],
+[
+"p",
+null,
+"If you do not agree, your landlord must apply to have the rent registered as a fair rent."
+],
+[
+"p",
+null,
+"They can only register a new fair rent for the property once every 3 years."
+],
+[
+"p",
+null,
+"You can check the register of fair rents for regulated tenancies ."
+],
+[
+"h",
+null,
+"If you do not accept the fair rent"
+],
+[
+"p",
+null,
+"If you do not accept the fair rent, you can take your landlord to a tribunal. The tribunal is called the First-tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"p",
+null,
+"The tribunal will decide if the fair rent is too high."
+],
+[
+"h",
+null,
+"How to apply to the tribunal"
+],
+[
+"p",
+null,
+"Complete form G and send it to the tribunal. Get form G and notes for completing it on the tribunal's website ."
+],
+[
+"p",
+null,
+"There’s no cost to apply to the tribunal."
+]
+],
+"sha": "de553e8e7fc0"
 }

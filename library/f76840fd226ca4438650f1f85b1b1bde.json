@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/claim-tax-refund",
-"read_at": "2026-12-02T01:45:42+00:00",
+"read_at": "2026-12-02T22:43:07+00:00",
 "status": "200",
 "kind": "gov.uk simple_smart_answer",
 "title": "Check how to claim a tax refund",
@@ -99,11 +99,6 @@ null,
 "li",
 2,
 "Incapacity Benefit (if you’ve been getting it for more than 28 weeks)."
-],
-[
-"p",
-null,
-"Check if you must send a Self Assessment return if you’re not sure."
 ],
 [
 "p",
@@ -568,171 +563,6 @@ null,
 [
 "p",
 null,
-"You can claim a refund through your HM Revenue and Customs ( HMRC ) online account. The way you claim depends on the type of account you have."
-],
-[
-"p",
-null,
-"You may not get a refund if you have tax due in the next 45 days (for example, for a payment on account ). Instead, HMRC will deduct the money from the tax you owe."
-],
-[
-"p",
-null,
-"HMRC will only pay refunds into UK bank accounts. If you do not have a bank account, you can sign into your tax account and nominate someone else to receive the money or cheque."
-],
-[
-"p",
-null,
-"HMRC does not send details of tax refunds by email. You can report suspicious emails to them."
-],
-[
-"h",
-null,
-"If you file Self Assessment online"
-],
-[
-"li",
-15,
-"Sign in to your Self Assessment account to see if you’re owed a refund."
-],
-[
-"li",
-15,
-"Choose ‘Request a Repayment’ and follow the instructions."
-],
-[
-"h",
-null,
-"If you have a personal tax account"
-],
-[
-"li",
-16,
-"Sign in to your personal tax account to see if you’re owed a refund."
-],
-[
-"li",
-16,
-"Choose ‘Claim a tax refund’ and follow the instructions."
-],
-[
-"h",
-null,
-"If you have a business tax account"
-],
-[
-"li",
-17,
-"Sign in to your business tax account to see if you’re owed a refund."
-],
-[
-"li",
-17,
-"Choose ‘Claim a tax refund’ and follow the instructions."
-],
-[
-"h",
-null,
-"When you’ll get your refund"
-],
-[
-"p",
-null,
-"You’ll usually get your refund within 2 weeks of making your claim."
-],
-[
-"p",
-null,
-"While HMRC processes your refund, it may still show as available credit in your account. If you got a submission reference, do not request the refund again. This could cause a delay."
-],
-[
-"h",
-null,
-"If you do not get your refund within 2 weeks"
-],
-[
-"p",
-null,
-"Security measures may cause a delay of up to 12 more weeks. Contact HMRC if you have not got your refund after waiting 14 weeks in total."
-],
-[
-"h",
-null,
-"If you do not have an online account"
-],
-[
-"p",
-null,
-"You can either:"
-],
-[
-"li",
-18,
-"set up an online account"
-],
-[
-"li",
-18,
-"contact HMRC"
-],
-[
-"p",
-null,
-"HM Revenue and Customs ( HMRC ) will usually pay your refund to the account on your tax return. They can only pay refunds into UK bank accounts."
-],
-[
-"p",
-null,
-"If you paid by card, HMRC will always try to refund to that card first, even if you’ve provided other bank or building society details in your return. This is for security reasons."
-],
-[
-"p",
-null,
-"HMRC does not send details of tax refunds by email. You can report suspicious emails to them."
-],
-[
-"h",
-null,
-"When you’ll get your refund"
-],
-[
-"p",
-null,
-"This will depend on how you sent your Self Assessment return."
-],
-[
-"p",
-null,
-"If you’re due a refund, you’ll usually get it within 2 weeks of:"
-],
-[
-"li",
-19,
-"when you sent your return online"
-],
-[
-"li",
-19,
-"the date on your tax calculation letter (SA302) , if you sent a paper return"
-],
-[
-"p",
-null,
-"While HMRC processes your refund, it may still show as available credit in your account. If you got a submission reference, do not request the refund again. This could cause a delay."
-],
-[
-"h",
-null,
-"If you do not get your refund within 2 weeks"
-],
-[
-"p",
-null,
-"Security measures may cause a delay of up to 12 more weeks. Contact HMRC if you have not got your refund after waiting 14 weeks in total."
-],
-[
-"p",
-null,
 "If your annual income is less than £17,570, you can fill in form R40 to claim a refund on tax deducted from any of your savings or PPI interest."
 ],
 [
@@ -752,22 +582,22 @@ null,
 ],
 [
 "li",
-20,
+15,
 "you paid for them with your own money"
 ],
 [
 "li",
-20,
+15,
 "you only use those things for your work"
 ],
 [
 "li",
-20,
+15,
 "your employer has not given back all the money you spent"
 ],
 [
 "li",
-20,
+15,
 "you paid tax in the year you’re claiming for"
 ],
 [
@@ -787,32 +617,32 @@ null,
 ],
 [
 "li",
-21,
+16,
 "if you work from home"
 ],
 [
 "li",
-21,
+16,
 "for uniforms, work clothing and tools"
 ],
 [
 "li",
-21,
+16,
 "for vehicles you use for work"
 ],
 [
 "li",
-21,
+16,
 "for professional fees and subscriptions"
 ],
 [
 "li",
-21,
+16,
 "for travel and overnight expenses"
 ],
 [
 "li",
-21,
+16,
 "for buying other equipment"
 ],
 [
@@ -857,12 +687,12 @@ null,
 ],
 [
 "li",
-22,
+17,
 "been paid for the final time from your last employer"
 ],
 [
 "li",
-22,
+17,
 "finished your last paid job more than 4 weeks ago"
 ],
 [
@@ -928,46 +758,16 @@ null,
 [
 "p",
 null,
-"If you submitted your return online, sign in to your online account and check if you completed the section ‘If you have paid too much tax’. Check the same section if you sent a paper return."
-],
-[
-"p",
-null,
-"If you completed the section, you’ll usually get a refund automatically ."
-],
-[
-"p",
-null,
-"If not, you’ll need to claim a refund through your online account ."
-],
-[
-"p",
-null,
-"If you do not have an online account you can either:"
-],
-[
-"li",
-23,
-"set up an online account"
-],
-[
-"li",
-23,
-"contact HMRC"
-],
-[
-"p",
-null,
 "You can claim a tax refund by completing form P85 if you’ve been working in the UK and you:"
 ],
 [
 "li",
-24,
+18,
 "have now left and may not be coming back"
 ],
 [
 "li",
-24,
+18,
 "are working abroad full-time for at least one full tax year"
 ],
 [
@@ -984,7 +784,42 @@ null,
 "p",
 null,
 "If you intend to leave the UK but have not left yet, you’ll need to download and complete a paper copy of form P85 and send it to HMRC by post."
+],
+[
+"p",
+null,
+"The way you get a refund depends on whether you asked for a refund on your tax return."
+],
+[
+"p",
+null,
+"You may have done this by completing the ‘Overpaid tax’ or ‘If you have paid too much tax’ section."
+],
+[
+"p",
+null,
+"If you asked for a refund, you’ll usually get one automatically."
+],
+[
+"p",
+null,
+"If you did not ask for a refund, you need to claim a refund through your HMRC online account ."
+],
+[
+"p",
+null,
+"If you’re not sure, check your tax return. If you sent it online, you can do this in your HMRC online account . If you sent it by post, check your records or contact HMRC to ask for a copy."
+],
+[
+"p",
+null,
+"Find out more about getting a Self Assessment tax refund ."
+],
+[
+"p",
+null,
+"There’s a different way to get a refund if you’ve ever used Making Tax Digital for Income Tax ."
 ]
 ],
-"sha": "9d558723bcac"
+"sha": "17cb705df132"
 }

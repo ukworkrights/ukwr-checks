@@ -1,9 +1,235 @@
 {
 "url": "https://www.mygov.scot/summary-warrants",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Summary warrants and council tax arrears - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"What is a summary warrant"
+],
+[
+"p",
+null,
+"A ‘summary warrant’ is a type of court order used to collect certain types of unpaid debt ('arrears')."
+],
+[
+"p",
+null,
+"It’s mostly used by local councils to collect council tax arrears."
+],
+[
+"p",
+null,
+"It can also be used for money owed:"
+],
+[
+"li",
+1,
+"to HMRC"
+],
+[
+"li",
+1,
+"for some other local council services (such as business rates and water charges)"
+],
+[
+"p",
+null,
+"Local councils cannot apply for a summary warrant to collect rent arrears."
+],
+[
+"p",
+null,
+"Unlike other court orders for debt, summary warrants do not involve:"
+],
+[
+"li",
+2,
+"a court hearing"
+],
+[
+"li",
+2,
+"being able to ‘defend’ not paying the debt"
+],
+[
+"h",
+null,
+"10% added charge"
+],
+[
+"p",
+null,
+"The summary warrant tells you how much you owe. It’s the debt you owe plus a charge equal to 10% of the amount."
+],
+[
+"p",
+null,
+"You may also be charged sheriff officer fees which are also added to the total debt."
+],
+[
+"h",
+null,
+"Getting a ‘summary warrant’"
+],
+[
+"p",
+null,
+"If you do not pay money you owe to creditors, they can apply to the court for a summary warrant."
+],
+[
+"p",
+null,
+"If the court approves it a sheriff officer delivers a summary warrant to your home."
+],
+[
+"p",
+null,
+"If you’re not home they can put the warrant through your letter box."
+],
+[
+"h",
+null,
+"Your rights if you get a 'summary warrant'"
+],
+[
+"h",
+null,
+"1. Charge for Payment"
+],
+[
+"p",
+null,
+"The creditor must send you a ‘Charge for Payment’ first."
+],
+[
+"p",
+null,
+"This gives you 14 days to pay the debt in full before they can take further action."
+],
+[
+"h",
+null,
+"2. Asking for 'Time to Pay'"
+],
+[
+"p",
+null,
+"You have the right to ask the court for a ‘Time to Pay’ direction."
+],
+[
+"p",
+null,
+"You must do this before the 14 days is up to stop further action."
+],
+[
+"h",
+null,
+"If you owe money to HMRC"
+],
+[
+"p",
+null,
+"You cannot ask for a 'Time to Pay' direction if you owe money to HMRC."
+],
+[
+"p",
+null,
+"For help with HMRC debt you should contact a money adviser."
+],
+[
+"p",
+null,
+"Check where to get free debt and money advice ."
+],
+[
+"h",
+null,
+"If you do not pay within 14 days"
+],
+[
+"p",
+null,
+"If you do not pay within 14 days or do not respond to the warrant, the council or HMRC can take further action."
+],
+[
+"p",
+null,
+"This could include:"
+],
+[
+"li",
+3,
+"arresting your bank account"
+],
+[
+"li",
+3,
+"arresting your wages"
+],
+[
+"li",
+3,
+"sending sheriff officers to take things you own"
+],
+[
+"p",
+null,
+"A 'creditor' is a company or person you owe money to. For example, this includes the local council or HMRC."
+],
+[
+"h",
+null,
+"Summary warrants and your credit file"
+],
+[
+"p",
+null,
+"A summary warrant does not usually show on your credit file."
+],
+[
+"h",
+null,
+"Where to go if you need further help"
+],
+[
+"p",
+null,
+"The Scottish Government helps to fund organisation to give you free debt and money advice."
+],
+[
+"p",
+null,
+"They can help with things like:"
+],
+[
+"li",
+4,
+"summary warrants and asking for 'time to pay'"
+],
+[
+"li",
+4,
+"council tax arrears - including checking if you’re due any discounts"
+],
+[
+"li",
+4,
+"general debt and money advice – including checking you’re getting everything you’re entitled to"
+],
+[
+"p",
+null,
+"Check where to get free debt and money advice ."
+],
+[
+"p",
+null,
+"Check what to do if you cannot pay your council tax"
+]
+],
+"sha": "22f4d2c18129"
 }

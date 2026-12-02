@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/how-much-universal-credit-you-get-and-how-youre-paid",
-"read_at": "2026-12-02T01:45:42+00:00",
+"read_at": "2026-12-02T22:43:07+00:00",
 "status": "200",
 "kind": "web",
 "title": "How much Universal Credit you get and how you're paid | nidirect",
@@ -44,6 +44,11 @@ null,
 "p",
 null,
 "In Northern Ireland Universal Credit is normally paid to a household twice a month. A household can be a single person, a couple or a family."
+],
+[
+"p",
+null,
+"If you get Universal Credit, you'll earn Class 3 National Insurance credits , which count towards your State Pension."
 ],
 [
 "h",
@@ -521,5 +526,5 @@ null,
 "What will affect your Universal Credit payments"
 ]
 ],
-"sha": "8c419c83ada0"
+"sha": "55ff45e69b0e"
 }

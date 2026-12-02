@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/when-is-permission-required",
-"read_at": "2026-12-02T01:45:42+00:00",
+"read_at": "2026-12-02T22:43:07+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "When is permission required?",
@@ -863,27 +863,117 @@ null,
 [
 "p",
 null,
-"Full planning permission is not usually required for smaller, on-farm reservoirs, where the waste material excavated to develop a reservoir remains on the farm. These may be developed under existing agricultural permitted development rights, such as Class A of Part 6 of Schedule 2 to the Town and Country Planning (General Permitted Development) (England) Order 2015 , which set out the thresholds for excavation and mineral working where reasonably necessary for agricultural purposes. However, prior approval will be required from the local planning authority."
+"On larger farms of 5 hectares or more, a planning application is not usually required for on-farm reservoirs and ponds, where they are reasonably necessary for agricultural purposes and the waste material excavated to develop a reservoir or pond remains on the farm. These may be developed under an agricultural permitted development right – Class A of Part 6 of Schedule 2 to the Town and Country Planning (General Permitted Development) (England) Order 2015 – which sets out the thresholds for excavation and associated mineral working and other relevant conditions and limitations."
 ],
 [
 "p",
 null,
-"In considering either a prior approval application or a full planning application for the development of on-farm reservoirs, planning authorities should have regard to the increasing need for sustainability, importantly including the careful management of water, the benefits water storage adds in the sustainability of the farming activity and the contribution that it can also make to flood alleviation."
+"There is no maximum ground area size limit or storage volume that applies to an on-farm reservoir or pond developed under Class A. However, it is important to be aware of the following when considering the installation of an on-farm reservoir or pond:"
 ],
 [
 "p",
 null,
-"Mineral planning authorities should consider any applications for mineral extraction, which are submitted in order to dispose waste material excavated to develop reservoirs, in the wider context of the reasons for the development, such as to improve a farm’s sustainability and to protect water sources. Therefore mineral planning authorities should not refuse applications for mineral extraction, which have been submitted as a by-product of the need to develop an on-farm reservoir, solely on the basis that this would exceed their local minerals’ supply. In submitting any application there should be a clear explanation of why the extracted material cannot remain on the farm that can be considered by the mineral planning authority."
+"a) Prior approval of the local planning authority will be required where the area of proposed excavation exceeds 0.5 hectares (see ‘What does prior approval for an on-farm reservoir or pond involve?’ below for further details); and"
 ],
 [
 "p",
 null,
-"Paragraph: 114 Reference ID: 13-114-20180615"
+"b) An environmental impact assessment may be required, for example where the area of works exceeds 1 hectare (see ‘How does the Class A Part 6 permitted development right interact with the Town and Country Planning (Environmental Impact Assessment) Regulations 2017?’ below for further details)."
 ],
 [
 "p",
 null,
-"Revision date: 15 06 2018 See previous version"
+"The following flowchart illustrates elements of the processes and considerations relevant to the use of Class A to secure planning permission for an on-farm reservoir or pond."
+],
+[
+"p",
+null,
+"Accessible version of the flowchart: 1. Has the Class A permitted development right been removed from the farm via a planning condition or Article 4 direction? - Yes – Go to 7a (development cannot proceed under Class A). - No – Go to question 2. 2. Does the proposed reservoir or pond adhere to the relevant conditions and limitations set out within Class A? - Yes – Go to question 3. - No – Go to 7a (development cannot proceed under Class A). 3. Is the development Schedule 1 development, as set out in the Town and Country Planning (Environmental Impact Assessment) Regulations 2017? - Yes – Go to 7a (development cannot proceed under Class A). - No – Go to question 4. 4. Does the development require screening as Schedule 2 development under the Town and Country Planning (Environmental Impact Assessment) Regulations 2017? - Yes – Go to 4a. - No – Go to question 5. 4a. Seek screening opinion from the local planning authority. Does the development require an Environmental Impact Assessment? - Yes – Go to 7a (development cannot proceed under Class A). - No – Go to question 5. 5. Will the development result in there being more than 0.5 hectares of cumulative excavations or waste deposits on the farm? - Yes – Go to 5a. - No – Go to question 6. 5a. Submit an application to the local planning authority for prior approval as to the siting of the excavation or deposit. Have the local planning authority determined that prior approval is either (a) not required or (b) given, or have 28 days expired since the local planning authority's receipt of the application with no determination as to prior approval? - Yes – Go to question 6. - No – Go to 7a (development cannot proceed under Class A). 6. Does the development comply with regulations 75 – 78 of the Conservation of Habitats and Species Regulations 2017? - Yes – Go to 7. - No – Go to 7a (development cannot proceed under Class A). 7. Development granted planning permission under Class A. Note, ensure other relevant regulations (such as the Reservoirs Act 1975) have been adhered to, and permissions (such as land drainage consent) have been granted before commencing development. 7a. Development cannot proceed under Class A."
+],
+[
+"h",
+null,
+"What does prior approval for an on-farm reservoir or pond involve?"
+],
+[
+"p",
+null,
+"Should the area of a proposed excavation together with all other areas of existing excavations and waste deposits on the farm exceed 0.5 hectares, prior approval will be required from the local planning authority for the siting of the excavation. In most cases, a reservoir is likely to require more than 0.5 hectares of excavation or waste deposits. Prior approval is a process, where the type of development is considered acceptable in principle, but some specific planning issues still require local consideration. Local planning authorities can only consider the specified matters when determining an application for prior approval. The specified matters are, in this case, the siting of the excavation or reservoir. If the local planning authority does not respond to the prior approval application within 28 days of its receipt, prior approval is deemed to have been given."
+],
+[
+"h",
+null,
+"How does the Class A Part 6 permitted development right interact with the Town and Country Planning (Environmental Impact Assessment) Regulations 2017?"
+],
+[
+"p",
+null,
+"Generally, development requiring an Environmental Impact Assessment under the Town and Country Planning (Environmental Impact Assessment) Regulations 2017 cannot be carried out under permitted development rights. An Environmental Impact Assessment is required for projects likely to have significant environmental effects due to their size, nature, or location with these thresholds set out in Schedule 1 and Schedule 2: the Town and Country Planning (Environmental Impact Assessment) Regulations 2017 . Before proceeding with development under permitted development rights, it is important to consider whether an Environmental Impact Assessment is required, either because the development is Schedule 1 development or Schedule 2 development requiring screening under the 2017 Regulations. For example, a water management project for agriculture with an area of works exceeding 1 hectare falls under Schedule 2 of these Regulations."
+],
+[
+"p",
+null,
+"Where classed as Schedule 2 development, a screening opinion will be required to determine whether an Environmental Impact Assessment is required. Schedule 2 development may proceed under permitted development rights where the screening concludes that an Environmental Impact Assessment is not required. See paragraph 019 ‘Are there limitations to permitted development rights?’ of this Guidance for further details."
+],
+[
+"p",
+null,
+"In summary, this means that on larger farms of 5 hectares or more, a reservoir covering any ground area can be developed under Class A, but:"
+],
+[
+"p",
+null,
+"a) prior approval is required when cumulative excavations and deposits exceed 0.5 hectares, and"
+],
+[
+"p",
+null,
+"b) if development requires an Environmental Impact Assessment under the Town and Country Planning (Environmental Impact Assessment) Regulations 2017 (for example, due to its size), development cannot proceed under Class A. Development can however proceed under Class A where it falls under Schedule 2 of the Environmental Impact Regulations and the local planning authority, or Secretary of State, has issued a screening opinion that an Environmental Impact Assessment is not required."
+],
+[
+"h",
+null,
+"What other matters should be considered when proposing to develop an on-farm reservoir or pond?"
+],
+[
+"p",
+null,
+"In considering a planning application for the development of on-farm reservoirs, local planning authorities should take into account the policies set out in the National Planning Policy Framework which are relevant to the individual case. In considering a prior approval application for the development of on-farm reservoirs, local planning authorities should only take into account policies set out in the National Planning Policy Framework that are relevant to the subject matters of the prior approval (in this case, the siting of the excavation or deposit)."
+],
+[
+"p",
+null,
+"Where proposals would result in the creation of a large raised reservoir, these will also be regulated under the Reservoirs Act 1975. Local planning authorities should assume that this regulatory regime will operate effectively and should not seek to duplicate these controls through the planning application or prior approval process, unless there is clear evidence to the contrary. If permission is sought via a planning application, local planning authorities should consider whether the proposed development is an appropriate use of land, and may exercise additional controls to further mitigate risks where necessary."
+],
+[
+"p",
+null,
+"Class A does not permit excavated minerals to be removed from the farm. Where excavated material is to be moved off a farm to develop reservoirs and ponds, a planning application will need to be submitted to the relevant planning authorities, which may include the local planning authority and minerals and waste planning authority, depending on the specifics of each development. In considering these applications, planning authorities should take into account relevant national planning policy. In submitting any application there should be a clear explanation of why the extracted material cannot remain on the farm."
+],
+[
+"h",
+null,
+"What is meant by “reasonably necessary for the purposes of agriculture”?"
+],
+[
+"p",
+null,
+"The Town and Country Planning Act 1990 defines “agriculture” as including horticulture, fruit growing, seed growing, dairy farming, the breeding and keeping of livestock (including any creature kept for the production of food, wool, skins or fur, or for the purpose of its use in the farming of land), the use of land as grazing land, meadow land, osier land, market gardens and nursery grounds, and the use of land for woodlands where that use is ancillary to the farming of land for other agricultural purposes."
+],
+[
+"p",
+null,
+"Whether development is “reasonably necessary for the purposes of agriculture” will be a matter of fact and degree, based on the individual circumstances of each case. When considering whether the works are reasonably necessary for the purposes of agriculture, Class A is concerned with what is reasonably necessary for the purposes within that agricultural unit (“farm”). The fact that a reservoir or pond may also serve other purposes within the farm (such as also providing benefits for wildlife or wildfire suppression) does not, of itself, prevent it from being reasonably necessary for the purposes of agriculture within that farm. If you are unsure whether a proposed development is reasonably necessary for the purposes of agriculture, you should contact your local planning authority."
+],
+[
+"p",
+null,
+"Paragraph: 114 Reference ID: 13-114-20261202"
+],
+[
+"p",
+null,
+"Revision date: 02 12 2026 See previous version"
 ],
 [
 "h",
@@ -3901,5 +3991,5 @@ null,
 "Revision date: 06 03 2014"
 ]
 ],
-"sha": "968cda1de21d"
+"sha": "5c7cf21f4f42"
 }

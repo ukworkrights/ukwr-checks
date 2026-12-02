@@ -1,9 +1,55 @@
 {
 "url": "https://www.mygov.scot/scottish-welfare-fund",
-"read_at": "2026-12-02T01:45:42+00:00",
-"status": "202",
+"read_at": "2026-12-02T22:43:07+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Scottish Welfare Fund - help with living costs - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"The Scottish Welfare Fund is made up of 2 different grants."
+],
+[
+"p",
+null,
+"To apply for a grant from the Scottish Welfare Fund you must be:"
+],
+[
+"li",
+1,
+"16 or older"
+],
+[
+"li",
+1,
+"on a low income or getting certain benefits"
+],
+[
+"p",
+null,
+"You can only apply through your local council. You cannot apply through the Scottish Government."
+],
+[
+"p",
+null,
+"There are different grants you can apply for depending on your circumstances. You do not need to pay these grants back."
+],
+[
+"p",
+null,
+"You can apply for a:"
+],
+[
+"li",
+2,
+"Crisis Grant – to help with an unexpected emergency like a fire, flood or losing your job"
+],
+[
+"li",
+2,
+"Community Care Grant – to help you or someone you care for live independently"
+]
+],
+"sha": "f8ea83c5c5f6"
 }
