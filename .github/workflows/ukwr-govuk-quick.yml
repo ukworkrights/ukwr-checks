@@ -1,4 +1,4 @@
-# UKWR GOV.UK quick check (28 Nov 2026). Every hour: reads GOV.UK's own list of changed pages (a few seconds) and matches it
+# UKWR GOV.UK quick check (28 Nov 2026). Every 15 minutes since 2 Dec 2026 (owner's yes, E1; was hourly): reads GOV.UK's own list of changed pages (a few seconds) and matches it
 # against the GOV.UK pages our guides quote, then checks our boxes on those pages word for word. Saves to the "status"
 # branch and opens an issue only when one of our quoted boxes no longer matches, or a page has gone.
 # It only LOOKS: it cannot edit, build or publish the website.
@@ -6,7 +6,7 @@ name: UKWR GOV.UK quick check
 
 on:
   schedule:
-    - cron: '23 * */1 * *'   # every hour at 23 minutes past
+    - cron: '8,23,38,53 * * * *'   # every 15 minutes (2 Dec 2026, E1): still one small "what changed since" request to GOV.UK
   workflow_dispatch:
     inputs:
       since_hours:
@@ -46,4 +46,4 @@ jobs:
           RC=$?; cat /tmp/gq.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
       - name: Save to the status branch
         if: always()
-        run: bash tools/ukwr-status-save.sh govuk-quick /tmp/gq "${{ steps.run.outputs.rc || 1 }}" 0.125 none
+        run: bash tools/ukwr-status-save.sh govuk-quick /tmp/gq "${{ steps.run.outputs.rc || 1 }}" 0.05 none

@@ -27,6 +27,12 @@ if job == 'page-watch':
 elif job == 'govuk-quick':
     title = 'GOV.UK quick check %s: %d of our boxes no longer match, %d pages gone' % (row['ran_at'][:16].replace('T', ' '), c.get('changed', 0), c.get('gone', 0))
     lines = ['GOV.UK changed %d of our source pages since %s. Their boxes were checked word for word: %d checked, %d no longer match, %d pages gone.' % (c.get('our_pages_changed', 0), c.get('since', ''), c.get('boxes_checked', 0), c.get('changed', 0), c.get('gone', 0))]
+elif job == 'dated-lines':
+    title = 'Dates check %s: %d dated line%s in our quote boxes reached today' % (day, c.get('changed', 0), '' if c.get('changed', 0) == 1 else 's')
+    try: _dr = json.load(open(os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json'), encoding='utf-8'))
+    except Exception: _dr = {}
+    lines = ['These quote boxes have a date that is today (or one a missed run did not reach). Each official page should be read today to see whether its words have changed.']
+    lines += ['- %s: %s, "%s" (%s). %s' % (x.get('date', ''), x.get('guide', ''), x.get('box_title') or x.get('heading', ''), x.get('url', ''), x.get('words', '')[:220]) for x in (_dr.get('due') or [])[:20]]
 elif job == 'site-up':
     title = 'Site up %s: the site did not answer twice in a row' % row['ran_at'][:16].replace('T', ' ')
     lines = [row.get('why', '')]
@@ -85,6 +91,8 @@ body = '\n\n'.join(lines + [
      'or sends you a wording file. If you hear nothing within an hour, say "look at the site check" in a UKWR chat.' if job.startswith('site-') else
      'What happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. '
      'If you hear nothing within an hour, say "look at the law box check" in a UKWR chat.' if job == 'law-box-check' else
+     'What happens next: Claude has been asked to check these official pages today (the build from finding task). If the words changed it sends you '
+     'a preview to merge or a wording file; if nothing changed it closes this as a pass. If you hear nothing within an hour, say "check the dates" in a UKWR chat.' if job == 'dated-lines' else
      'What happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, '
      'gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. '
      'If you hear nothing within an hour, say "build the %s findings" in a UKWR chat.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' '))),
@@ -93,7 +101,7 @@ body = '\n\n'.join(lines + [
 # Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
 # as a comment (GitHub tells the owner) and the wake step below runs.
 PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links',
-          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check'}.get(job, job)
+          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check', 'dated-lines': 'Dates check'}.get(job, job)
 try: r
 except NameError: r = {}
 try:
@@ -154,7 +162,7 @@ tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
 fire_url = os.environ.get('ROUTINE_FIRE_URL', '').strip()
 if not fire_url.startswith('https://api.anthropic.com/v1/claude_code/routines/'):
     tok = ''
-if tok and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
+if tok and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
     wake = urllib.request.Request(fire_url, method='POST',
         data=json.dumps({'text': '%s found something: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
             PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig)}).encode(),
@@ -164,7 +172,7 @@ if tok and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage') 
             print('notify: Claude woken', json.load(r).get('claude_code_session_url', ''))
     except Exception as e:
         print('notify: could not wake Claude', str(e)[:120])
-elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage'):
+elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines'):
     print('notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken')
 
 # 30 Nov 2026 (owner's yes): the law box check and the site pages check wake their own Claude Code task "UKWR site and law
