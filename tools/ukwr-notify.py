@@ -5,7 +5,7 @@ Stand-in until the website management page sends its own phone notifications (au
 Usage: ukwr-notify.py JOB STATUS_ROW_JSON
 Opens an issue only for result "findings". Failed or broken runs go red, and GitHub emails about those itself.
 Needs GITHUB_TOKEN and GITHUB_REPOSITORY. Never fails the run (exit 0 always)."""
-import sys, os, json, hashlib, urllib.request
+import sys, os, json, hashlib, re, urllib.request
 
 job, row_path = sys.argv[1], sys.argv[2]
 try:
@@ -79,9 +79,15 @@ except Exception as e:
     print('notify: no AI summary', str(e)[:80])
 body = '\n\n'.join(lines + [
     'Report: ' + report, 'Run: ' + row.get('run_url', ''),
-    ('To act on it: in a UKWR chat say "look at the site check". Claude finds the cause and sends you a preview to merge if a fix is needed.' if job.startswith('site-') else
-    'To act on it: in a UKWR chat say "build the %s findings". Claude checks each one, builds, gets the independent check, '
-    'and sends you a preview to merge. Nothing is live until you merge.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' '))),
+    # 2 Dec 2026 (owner: "when the first message came to me ... it's being looked into ... be in the first message? So I know it's
+    # being worked on"): new findings wake a Claude task straight away (below), so the first message says so; the chat phrase is the backup.
+    ('What happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, '
+     'or sends you a wording file. If you hear nothing within an hour, say "look at the site check" in a UKWR chat.' if job.startswith('site-') else
+     'What happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. '
+     'If you hear nothing within an hour, say "look at the law box check" in a UKWR chat.' if job == 'law-box-check' else
+     'What happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, '
+     'gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. '
+     'If you hear nothing within an hour, say "build the %s findings" in a UKWR chat.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' '))),
     'Close this issue once it is dealt with.'])
 # 29 Nov 2026 (audit fix 5): one open issue per check, but a NEW finding is never hidden behind an old open issue.
 # Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
@@ -111,6 +117,7 @@ sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()
 # 30 Nov 2026 (owner's yes, review leftover 2): a law box check or site pages run that wakes nobody (baseline) says so, so the
 # backup wake in watch the watcher leaves it alone.
 if job in ('law-box-check', 'site-pages', 'whole-passage') and c.get('baseline'):
+    body = re.sub(r'What happens next: [^\n]*', 'What happens next: this is a baseline run, so no Claude task is woken.', body)
     body += '\n\nBaseline run: no Claude task is woken for these.'
 body += '\n\nFindings mark: ' + sig
 def gh(path, data=None):
