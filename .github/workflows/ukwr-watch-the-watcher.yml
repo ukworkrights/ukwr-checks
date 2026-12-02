@@ -131,3 +131,38 @@ jobs:
               except Exception as e: print('backup: record not saved', str(e)[:120])
           print('backup: woke %d' % len(woke))
           PY
+      # 2 Dec 2026 (owner's yes, 17:57): write a status row like the other checks (status/watch-the-watcher.json), so the
+      # daily update and the Control room show this check as running instead of missing. Runs even if a step above failed.
+      - name: Write the status row
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, datetime, base64
+          repo = os.environ['GITHUB_REPOSITORY']; tok = os.environ['GITHUB_TOKEN']
+          def gh(path, data=None, method=None):
+              rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method=method or ('PUT' if data else 'GET'),
+                  data=json.dumps(data).encode() if data else None,
+                  headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+              with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
+          now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+          age = None
+          try:
+              with urllib.request.urlopen('https://raw.githubusercontent.com/%s/status/status/site-up.json' % repo, timeout=30) as r:
+                  age = (now - datetime.datetime.fromisoformat(json.load(r)['ran_at'])).total_seconds() / 3600
+          except Exception as e:
+              print('Site up row not read:', str(e)[:80])
+          result = 'ok' if age is not None and age <= 3 else 'findings'
+          row = {'job': 'watch-the-watcher', 'ran_at': now.isoformat(), 'result': result,
+                 'counts': {'site_up_age_hours': None if age is None else round(age, 1)},
+                 'run_url': '%s/%s/actions/runs/%s' % (os.environ.get('GITHUB_SERVER_URL', 'https://github.com'), repo, os.environ.get('GITHUB_RUN_ID', '')),
+                 'due_again_by': (now + datetime.timedelta(hours=7)).isoformat()}
+          path = '/contents/status/watch-the-watcher.json'
+          sha = None
+          try: sha = gh(path + '?ref=status').get('sha')
+          except Exception: pass
+          data = {'message': 'watch the watcher ' + now.strftime('%Y-%m-%d %H:%M'), 'branch': 'status',
+                  'content': base64.b64encode((json.dumps(row, indent=1) + '\n').encode()).decode()}
+          if sha: data['sha'] = sha
+          try: gh(path, data); print('status row written:', result)
+          except Exception as e: print('status row not written:', str(e)[:120])
+          PY
