@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/changes-you-need-report-universal-credit",
-"read_at": "2026-12-01T04:10:08+00:00",
+"read_at": "2026-12-02T01:45:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Changes you need to report to Universal Credit | nidirect",
@@ -243,7 +243,7 @@ null,
 [
 "h",
 null,
-"If you and your partner move in together"
+"Moving in with your partner may affect your benefits"
 ],
 [
 "p",
@@ -278,7 +278,7 @@ null,
 [
 "p",
 null,
-"However if one of the following applies, you’ll continue to be entitled to Pension Credit or pension age Housing Benefit:"
+"However, if one of the following applies, you’ll continue to be entitled to Pension Credit or pension age Housing Benefit:"
 ],
 [
 "li",
@@ -328,7 +328,12 @@ null,
 [
 "p",
 null,
-"You must tell Universal Credit about this change of circumstances. Neither you nor your partner will need to make a new claim, and both of you will keep your existing assessment period and payment dates."
+"You must tell Universal Credit about this change of circumstances."
+],
+[
+"p",
+null,
+"Neither you nor your partner will need to make a new claim, and both of you will keep your existing assessment period and payment dates."
 ],
 [
 "p",
@@ -363,7 +368,7 @@ null,
 [
 "p",
 null,
-"When you have given this information your payment will be adjusted and continue uninterrupted. Your former partner also needs to fill in a declaration or their payment may be interrupted."
+"When you have given this information your payment will be adjusted and continue uninterrupted. Your former partner also needs to fill in a declaration, or their payment may be interrupted."
 ],
 [
 "p",
@@ -503,7 +508,7 @@ null,
 [
 "p",
 null,
-"You can contact your work coach through your online account, or arrange an interview by phoning your local Jobs & Benefits office ."
+"You can contact your work coach through your online account or arrange an interview by phoning your local Jobs & Benefits office ."
 ],
 [
 "p",
@@ -576,5 +581,5 @@ null,
 "Home to school transport"
 ]
 ],
-"sha": "e0e72fb4d0f3"
+"sha": "29ca5fafdd22"
 }

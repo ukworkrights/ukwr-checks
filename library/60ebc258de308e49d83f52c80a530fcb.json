@@ -1,9 +1,55 @@
 {
 "url": "https://www.education-ni.gov.uk/articles/elective-home-education",
-"read_at": "2026-12-01T04:10:08+00:00",
-"status": "429",
+"read_at": "2026-12-02T01:45:42+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Elective home education | Department of Education",
+"blocks": [
+[
+"h",
+null,
+"Elective home education"
+],
+[
+"li",
+1,
+"Support and development ,"
+],
+[
+"li",
+1,
+"Education otherwise than at school"
+],
+[
+"p",
+null,
+"The law requires parents to ensure their children receive efficient full time education. This should be suitable to age, ability and aptitude and to any special educational needs he/she may have."
+],
+[
+"h",
+null,
+"Home education"
+],
+[
+"p",
+null,
+"Article 45 (1) of the Education and Libraries (NI) Order 1986 requires that"
+],
+[
+"li",
+2,
+"the parent of every child of compulsory school age should ensure their child receives efficient full-time education"
+],
+[
+"li",
+2,
+"this should be suitable to age, ability and aptitude and to any special educational needs he/she may have"
+],
+[
+"li",
+2,
+"this should be by regular attendance at school or otherwise, and includes elective home education"
+]
+],
+"sha": "93c3a3691d00"
 }

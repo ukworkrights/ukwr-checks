@@ -1,9 +1,1145 @@
 {
 "url": "https://www.economy-ni.gov.uk/department-economy-equality",
-"read_at": "2026-12-01T04:10:08+00:00",
-"status": "429",
+"read_at": "2026-12-02T01:45:42+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Department for the Economy Equality | Department for the Economy",
+"blocks": [
+[
+"h",
+null,
+"Department for the Economy Equality"
+],
+[
+"li",
+1,
+"About us"
+],
+[
+"p",
+null,
+"Information on Equality"
+],
+[
+"p",
+null,
+"Section 75 of the Northern Ireland Act 1998 (the Act) requires a public authority, in carrying out its functions relating to Northern Ireland, to have due regard to the need to promote equality of opportunity between:"
+],
+[
+"li",
+2,
+"persons of different religious belief, political opinion, racial group, age, marital status or sexual orientation"
+],
+[
+"li",
+2,
+"men and women generally"
+],
+[
+"li",
+2,
+"persons with a disability and persons without"
+],
+[
+"li",
+2,
+"persons with dependants and persons without"
+],
+[
+"p",
+null,
+"The Department for the Economy (DfE) will endeavour to ensure that the necessary resources, in terms of people, time and money, are in place to meet the Section 75 duties and to mainstream equality."
+],
+[
+"p",
+null,
+"The department has had a specialist Equality Unit since 1995 and had already developed considerable equality research, evaluation and statistical expertise to inform policy development. Awareness raising and training have also been constant features of the Department’s efforts to ensure the mainstreaming of equality."
+],
+[
+"p",
+null,
+"Without prejudice to these obligations, a public authority is also required, in carrying out its functions, to have regard to the desirability of promoting good relations between persons of different religious belief, political opinion or racial group."
+],
+[
+"p",
+null,
+"Schedule 9 of the Act requires each public authority to produce an Equality Scheme stating how it proposes to fulfill the duties."
+],
+[
+"p",
+null,
+"New reports and screening documents for DfE will be added as they become available. The documents below relate to the Department for Enterprise, Trade and Investment (DETI) and the Department for Employment and Learning (DEL) which merged functions to become DfE."
+],
+[
+"h",
+null,
+"Annual reports to the Equality Commissioner"
+],
+[
+"p",
+null,
+"Annual progress reports on section 75 of the NI Act 1998 and section 49A of the Disability Discrimination (Northern Ireland) Order 2006."
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2024"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2023"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2022"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2021"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2020"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2019"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2018"
+],
+[
+"li",
+3,
+"Annual Report to the Equality Commission 2017"
+],
+[
+"h",
+null,
+"Disability action plan"
+],
+[
+"p",
+null,
+"Under Section 49B of the Disability Discrimination Act 1995, the department is required to submit to the Equality Commission a disability action plan showing how it proposes to fulfill its equality duties."
+],
+[
+"li",
+4,
+"Disability Action Plan 2022-2027"
+],
+[
+"h",
+null,
+"Audit of inequalities"
+],
+[
+"p",
+null,
+"Section 75 guidance issued by the Equality Commission for Northern recommends that public authorities undertake an audit of inequalities to identify inequalities, across the 9 Section 75 categories, relevant to its functions and to inform the development of an action plan to promote equality of opportunity and good relations."
+],
+[
+"li",
+5,
+"Audit of Inequalities 2022-2027"
+],
+[
+"h",
+null,
+"Equality scheme"
+],
+[
+"p",
+null,
+"In our equality scheme we set out how the Department proposes to fulfil the Section 75 statutory duties."
+],
+[
+"li",
+6,
+"DfE Equality Scheme"
+],
+[
+"h",
+null,
+"Equality screening"
+],
+[
+"p",
+null,
+"The purpose of policy scoping is to help prepare the background and context and set out the aims and objectives for the policy, being screened. At this stage, scoping the policy will help identify potential constraints as well as opportunities and will help the policy maker work through the screening process on a step by step basis."
+],
+[
+"p",
+null,
+"Public authorities should remember that the Section 75 statutory duties apply to internal policies (relating to people who work for the authority), as well as external policies (relating to those who are, or could be, served by the authority)."
+],
+[
+"h",
+null,
+"DfE policies screened during 2026"
+],
+[
+"li",
+7,
+"Draft Domestic Energy Efficiency and Low Carbon Heat Programme (DEEHP)"
+],
+[
+"li",
+7,
+"Employment protections: Northern Ireland (NI) offshore workers in the low carbon and renewable energy sector"
+],
+[
+"li",
+7,
+"Framework for the Development of Purpose Built Student Accommodation (PBSA) at Ulster University's Magee Campus"
+],
+[
+"li",
+7,
+"Public Interest Disclosure (Prescribed Persons) (Amendment) Order (Northern Ireland) 2026"
+],
+[
+"li",
+7,
+"Heat Networks Operational Regulations for Northern Ireland"
+],
+[
+"li",
+7,
+"Sporting Events Bill"
+],
+[
+"li",
+7,
+"The Education (Student Support) (Amendment) Regulations (Northern Ireland) 2026"
+],
+[
+"li",
+7,
+"Maintenance of alignment of the Education (Student Loans) (Repayment) Regulations (Northern Ireland) 2009 with HMRC’s Making Tax Digital penalty framework introduced under the Finance Act 2021"
+],
+[
+"li",
+7,
+"Uplift of the maximum Northern Ireland Postgraduate Tuition Fee Loan under the Education (Student Support) (No.2) Regulations (Northern Ireland) 2009"
+],
+[
+"li",
+7,
+"Non-domestic flood protection pilot scheme"
+],
+[
+"li",
+7,
+"Utility Regulator (Support for Decarbonisation Preparation) Bill"
+],
+[
+"li",
+7,
+"Geothermal Policy for Northern Ireland"
+],
+[
+"li",
+7,
+"Forbairt Dréachtbheartais Gaeilge RG"
+],
+[
+"li",
+7,
+"Development of DfE Draft Irish Language Policy"
+],
+[
+"li",
+7,
+"English for Speakers of other languages (ESOL) Policy for Further Education colleges in Northern Ireland"
+],
+[
+"li",
+7,
+"Enhancement of Parental Leave and Pay - Miscarriage criterion, and \"day-one\" right to Statutory Parental Bereavement Pay | Department for the Economy"
+],
+[
+"h",
+null,
+"DfE policies screened during 2025"
+],
+[
+"li",
+8,
+"Addition of HE Student Support eligibility category for those persons granted leave under the Afghanistan Response Route (ARR) and their family members"
+],
+[
+"li",
+8,
+"Uplift to the maximum level of Disabled Student Allowance (DSA) support available to eligible students, from £25,000 to £27,500 annually, from Academic Year 2026/27"
+],
+[
+"li",
+8,
+"An increase in the student support maintenance grant and loan products by the predicted RPIx rate of inflation figure of 2.7% for academic year 2026/27"
+],
+[
+"li",
+8,
+"North Belfast Business Development Project"
+],
+[
+"li",
+8,
+"Increasing the basic and higher amounts of tuition fees that may be charged to full-time undergraduates in respect of an academic year beginning on or after 1st September 2026 | Department for the Economy"
+],
+[
+"li",
+8,
+"Collaborative Innovation Plan for Northern Ireland"
+],
+[
+"li",
+8,
+"Changes to the DfE Postgraduate Award (PGA) Scheme Student Terms and Conditions (T&Cs) for Academic Year 2025/26"
+],
+[
+"li",
+8,
+"Review of the Northern Ireland Postgraduate Tuition Fee"
+],
+[
+"li",
+8,
+"Proposed increase to Higher Education Maintenance Loans for academic year 2025/26"
+],
+[
+"li",
+8,
+"The Department for the Economy’s (DfE) Resource DEL (RDEL) and Capital Budget 2025/26 Internal Allocations"
+],
+[
+"li",
+8,
+"Change of Accounting Date in Further Education Colleges"
+],
+[
+"li",
+8,
+"Credit Union (Modernisation and Reform)"
+],
+[
+"li",
+8,
+"ApprenticeshipsNI 2025 (Apps25)"
+],
+[
+"li",
+8,
+"Green Skills Action Plan"
+],
+[
+"li",
+8,
+"Department for the Economy (DfE)/Department of Education, Careers Action Plan (DfE Actions)"
+],
+[
+"li",
+8,
+"The Further Education (Student Support) (Eligibility) (Amendment) Regulations (Northern Ireland) 2025"
+],
+[
+"li",
+8,
+"Offshore Renewable Energy Action Plan (OREAP): Consultation on the Strategic Environmental Assessment (SEA) Environmental Report and Report to Inform Appropriate Assessment (RIAA)Ireland"
+],
+[
+"h",
+null,
+"DfE policies screened during 2024"
+],
+[
+"li",
+9,
+"Student Fees (Amounts)(Amendments) - Increasing the basic and higher amounts of tuition fees that may be charged to full-time undergraduates in respect of an academic year beginning on or after 1st September 2025"
+],
+[
+"li",
+9,
+"Addition of a Termination provision for the long residence category for students, applicable from AY 25/26"
+],
+[
+"li",
+9,
+"Student Loans Repayment Amendment Regulations 2024 - Increase to fixed instalment rates for overseas borrowers"
+],
+[
+"li",
+9,
+"Additional PhDs in STEM subjects and/or CAST - the Postgraduate Award (PGA) Scheme"
+],
+[
+"li",
+9,
+"Provision of funding of £1.5M to Northern Ireland Science Park Foundation Limited (trading as Catalyst)"
+],
+[
+"li",
+9,
+"Design plan for the roll-out of smart electricity meters"
+],
+[
+"li",
+9,
+"Postgraduate Award (PGA) Scheme"
+],
+[
+"li",
+9,
+"Implementation of Great British Energy Bill in North of Ireland"
+],
+[
+"li",
+9,
+"Amendment of the Industrial Tribunals and Fair Employment Tribunal (Constitution and Rules of Procedure) Regulations (Northern Ireland) 2020"
+],
+[
+"li",
+9,
+"The Companies (Disqualification Orders) (Amendment) Regulations (Northern Ireland) 2024"
+],
+[
+"li",
+9,
+"Apprenticeship Inclusion Challenge Fund"
+],
+[
+"li",
+9,
+"Social Enterprise Strategic Action Plan"
+],
+[
+"li",
+9,
+"Three Yearly Review of DfE Careers Service Safeguarding Policy and Procedures for Children, Young People and Adults"
+],
+[
+"li",
+9,
+"Increasing the basic and higher amounts of tuition fees that may be charged to full-time undergraduates in respect of an academic year beginning on or after 1st September 2025"
+],
+[
+"li",
+9,
+"Policy development with regards to providing support for consumers to transition from fossil fuel heating systems to low or zero carbon heating systems"
+],
+[
+"li",
+9,
+"Extension of funding attributed to additional 893 students for Financial Years 2024/2025-2027/2028 at the Magee campus"
+],
+[
+"li",
+9,
+"Utility Regulator (Support for Decarbonisation Preparation) Bill"
+],
+[
+"li",
+9,
+"Amendments to higher education student support policy to reflect changes to the Immigration Rules to introduce a designated route of entry to the UK for persons who have been abandoned overseas due to domestic violence"
+],
+[
+"li",
+9,
+"Domestic Abuse (Safe Leave)"
+],
+[
+"li",
+9,
+"Proposal to reform existing rights and entitlements of employees to flexible working"
+],
+[
+"li",
+9,
+"Proposal for the introduction of Carer’s Leave"
+],
+[
+"li",
+9,
+"Protection from Redundancy (Pregnancy and Family Leave)"
+],
+[
+"li",
+9,
+"Proposed amendments to NI Paternity Leave entitlement"
+],
+[
+"li",
+9,
+"Employment Rights Bill"
+],
+[
+"li",
+9,
+"Proposals for the introduction of a New Employment Right to Neonatal Care Leave & Pay"
+],
+[
+"li",
+9,
+"Review of the Postgraduate Award (PGA) Scheme"
+],
+[
+"li",
+9,
+"Developing biomethane production in Northern Ireland"
+],
+[
+"li",
+9,
+"Onshore Petroleum Licensing Policy"
+],
+[
+"li",
+9,
+"The Further Education - Student Support - Eligibility - Amendment etc Regulations (Northern Ireland) 2024"
+],
+[
+"li",
+9,
+"Extension of Student Support Funding (£1m)"
+],
+[
+"li",
+9,
+"Flood Damage Business Grant Scheme"
+],
+[
+"li",
+9,
+"Amendments to higher education student support policy to reflect changes in immigration statuses and fee support for family members of ‘settled persons’"
+],
+[
+"h",
+null,
+"DfE policies screened during 2023"
+],
+[
+"li",
+10,
+"Design Considerations for the development of A Smart Systems and Flexibility Plan (SSFP)"
+],
+[
+"li",
+10,
+"Equality screening - Flood damage Business Grant Scheme"
+],
+[
+"li",
+10,
+"Equality screening - Draft Offshore Renewable Energy Installations Policy"
+],
+[
+"li",
+10,
+"Equality screening - US Ireland Research and Development Partnership Programme - proposed change"
+],
+[
+"li",
+10,
+"Draft Tourism Strategy for Northern Ireland: 10 Year Plan"
+],
+[
+"li",
+10,
+"Project Gigabit"
+],
+[
+"li",
+10,
+"Northern Ireland Sustainable Energy Programme (NISEP) additional £1m funding package (£0.9m capital grant funding and £0.1m resource funding)"
+],
+[
+"li",
+10,
+"Invest NI Review Action Plan"
+],
+[
+"li",
+10,
+"Development of Approach to 10X Technology and Cluster workstream"
+],
+[
+"li",
+10,
+"Tourism - The Grading Inspection of Certified Tourist Establishments (Fees) Regulations (Northern Ireland) 2023"
+],
+[
+"li",
+10,
+"Period Poverty Pilot Programme Year 3"
+],
+[
+"li",
+10,
+"Phase 2 Ignite Your Skills pilot - eight months"
+],
+[
+"li",
+10,
+"Ignite Your Skills - six week pilot"
+],
+[
+"li",
+10,
+"Connect and Grow pilot programme"
+],
+[
+"li",
+10,
+"Renewable Electricity Support Scheme"
+],
+[
+"li",
+10,
+"DfE Resource Budget 2022-2023 Equality Screening"
+],
+[
+"li",
+10,
+"Circular Economy Strategy for Northern Ireland"
+],
+[
+"h",
+null,
+"DfE policies screened during 2022"
+],
+[
+"li",
+11,
+"The Education (Student Support, etc.) (Amendment) (No.2) Regulations (Northern Ireland) 2022"
+],
+[
+"li",
+11,
+"Proposed replacement of ‘Drop In’ Service with a client booking system at Orchard House, Careers Resource Centre, Derry/Londonderry"
+],
+[
+"li",
+11,
+"Draft Offshore Renewable Energy Action Plan"
+],
+[
+"li",
+11,
+"Principles for Vocational Qualifications in Northern Ireland"
+],
+[
+"li",
+11,
+"Review of Level 4 and 5 provision and higher education in further education (HE in FE )"
+],
+[
+"li",
+11,
+"Energy One Stop Shop Implementation Plan - consultation on policy option"
+],
+[
+"li",
+11,
+"Department for the Economy (DfE) - Proposed Closure of Careers Resource Centre, Ann Street, Belfast"
+],
+[
+"li",
+11,
+"Amendment of the Parental Bereavement (Leave and Pay) Regulations to include Miscarriage Leave and Pay entitlement"
+],
+[
+"li",
+11,
+"The Education (Student Fees (Amounts), Loan Repayment and Support etc.) (Amendment) Regulations (Northern Ireland) 2021"
+],
+[
+"li",
+11,
+"10X Performance Management Framework"
+],
+[
+"li",
+11,
+"Transition of Young People into Careers (14-19) Project - Framework"
+],
+[
+"li",
+11,
+"Revocation of EU Guarantees of Origin (GoOs) and Combined Heat and Power GoOs – public consultation"
+],
+[
+"li",
+11,
+"The Further Education (Student Support) (Eligibility) (Amendment etc) Regulations (Northern Ireland) 2022"
+],
+[
+"li",
+11,
+"The Assessment and Award of Vocational Qualifications and Essential Skills in Northern Ireland (NI) in response to the Covid 19 Pandemic – Commencing in March 2020 and remaining in place until no further contingency arrangements are required"
+],
+[
+"li",
+11,
+"The Education (Student Support, etc.) (Amendment) Regulations (Northern Ireland) 2022 (S.R. 2022 No. 75)"
+],
+[
+"li",
+11,
+"Relief for Energy Intensive Industries from the indirect costs of the Northern Ireland Renewables Obligation (NIRO) – public consultation on options for implementation"
+],
+[
+"h",
+null,
+"DfE policies screened during 2021"
+],
+[
+"li",
+12,
+"DFE Organisational Development and Transformation Programme"
+],
+[
+"li",
+12,
+"Heat Networks Market Framework"
+],
+[
+"li",
+12,
+"ApprenticeshipsNI 2021"
+],
+[
+"li",
+12,
+"Energy Strategy - the Path to Net Zero"
+],
+[
+"li",
+12,
+"The Insolvency (Monetary Limits) (Amendment) Order (Northern Ireland) 2022 and the Insolvency (Amendment) Rules 202 2"
+],
+[
+"li",
+12,
+"Department for the Economy (DfE) New Ways of Working (NWW)"
+],
+[
+"li",
+12,
+"​ Economic Recovery Master’s Degree Studentship Scheme"
+],
+[
+"li",
+12,
+"PGA Studentship Scheme"
+],
+[
+"li",
+12,
+"The Corporate Insolvency and Governance Act 2020 (Coronavirus) (Amendment of Schedule 11) Regulations (Northern Ireland) 2021"
+],
+[
+"li",
+12,
+"Turing Scheme (NI perspective)"
+],
+[
+"li",
+12,
+"High Street Scheme (HSS)"
+],
+[
+"li",
+12,
+"Higher education period poverty pilot programme"
+],
+[
+"li",
+12,
+"Skills Strategy for Northern Ireland - Skills for a 10x Economy"
+],
+[
+"li",
+12,
+"10x Economy: an economic vision for a decade of innovation"
+],
+[
+"li",
+12,
+"Provision of additional funding of £283,834 to Open University (OU) to support the expansion of Community Partnerships Projects (CPP)"
+],
+[
+"li",
+12,
+"The Further Education (Student Support) (Eligibility) (Amendment etc) (EU Exit) Regulations (Northern Ireland) 2021"
+],
+[
+"li",
+12,
+"Continuation of compensation payments to HEIs in AY 21/22 for students on residual full year Erasmus+ and Turing Scheme placements"
+],
+[
+"li",
+12,
+"Third call for applications to the NI European Social Fund Programme, 2014 - 2020"
+],
+[
+"li",
+12,
+"Legislative consent motion to amend Northern Ireland company director disqualification legislation"
+],
+[
+"li",
+12,
+"Renewables Obligation (Amendment) Order (Northern Ireland) 2021"
+],
+[
+"li",
+12,
+"Wet Pubs Business Support Scheme"
+],
+[
+"li",
+12,
+"Large Tourism and Hospitality Business Support Scheme (LTHBSS)"
+],
+[
+"li",
+12,
+"Employment Rights (NI) Order 1996 (Protection from Suffering Detriment in Health and Safety Cases) (Amendment) Order (Northern Ireland) 2021"
+],
+[
+"li",
+12,
+"Energy Strategy policy options consultation"
+],
+[
+"li",
+12,
+"Delivery of additional financial support to HE students in Northern Ireland who have been impacted by Covid-19"
+],
+[
+"li",
+12,
+"DfE Resource Departmental Expenditure Budget 2021/22 - equality screening"
+],
+[
+"li",
+12,
+"Existing Policy and a Revision of– The Education (Student Support) (No.2) Regulations (Northern Ireland) 2009/373 (The Student Support Regulations)"
+],
+[
+"li",
+12,
+"Amendment to Standards within the Local Government (Performance Indicators and Standards) Order (NI) 2015"
+],
+[
+"h",
+null,
+"DfE policies screened during 2020"
+],
+[
+"li",
+13,
+"Parental Bereavement Leave and Pay"
+],
+[
+"li",
+13,
+"Review of the NI Postgraduate Tuition Fee Loan consultation"
+],
+[
+"li",
+13,
+"Presbyterian Mutual Society (PMS)"
+],
+[
+"li",
+13,
+"Covid Restrictions Business Support Scheme Parts A and B"
+],
+[
+"li",
+13,
+"US-Ireland Research and Development (R&D) Partnership - change to eligibility criteria for NI applicants"
+],
+[
+"li",
+13,
+"Framework for the safe resumption of on-site educational provision and related activity"
+],
+[
+"li",
+13,
+"Challenge Fund incentive scheme"
+],
+[
+"li",
+13,
+"Recruit an apprentice incentive scheme"
+],
+[
+"li",
+13,
+"The Education (Student Fees and Support) (Amendment etc.) (EU Exit) Regulations (Northern Ireland) 2020"
+],
+[
+"li",
+13,
+"Transposition of the 2019 Electricity (Recast) Directive ((EU) 2019/944"
+],
+[
+"li",
+13,
+"The Posted Workers (Agency Workers) Order (Northern Ireland) 2020"
+],
+[
+"li",
+13,
+"Priority Dispatch Provisions of the 2019 Electricity (Recast) Regulation ((EU) 2019/943)"
+],
+[
+"li",
+13,
+"Northern Ireland Committee Irish Congress of Trades Unions - Employment Training Programme 2020/21"
+],
+[
+"li",
+13,
+"Costed postgraduate awards extensions"
+],
+[
+"li",
+13,
+"Framework for recommencing on-site educational delivery in FE colleges and non-statutory contractors"
+],
+[
+"li",
+13,
+"Legislative powers to close or direct FE and HE institutions in NI during Covid-19"
+],
+[
+"li",
+13,
+"COVID-19 supplier relief schemes"
+],
+[
+"li",
+13,
+"Provision of £126m Financial Transactions Capital (FTC) loan financing to Ulster University"
+],
+[
+"li",
+13,
+"Business Support Grant Schemes"
+],
+[
+"li",
+13,
+"EU Exit - Mutual Recognition of Professional Qualifications – miscellaneous provisions"
+],
+[
+"li",
+13,
+"The Electricity and Gas etc. (Amendment) (EU Exit) Regulations 2020"
+],
+[
+"li",
+13,
+"Mutual Recognition of Professional Qualifications – proportionality test"
+],
+[
+"li",
+13,
+"Science Foundation Ireland Covid-19 rapid response call"
+],
+[
+"li",
+13,
+"The Education (Student Support) (Amendment) (No 2) Regulations (Northern Ireland) 2020"
+],
+[
+"li",
+13,
+"The Student Fees (Amounts) (Amendment) Regulations (Northern Ireland) 2020"
+],
+[
+"li",
+13,
+"Insolvency and company legislation"
+],
+[
+"li",
+13,
+"Proposed Resource Departmental Expenditure Limit (RDEL) Budget 2020/21 Internal Allocations"
+],
+[
+"li",
+13,
+"2020/21 Resource Budget – Summary Equality Screening"
+],
+[
+"h",
+null,
+"DfE policies screened during 2019"
+],
+[
+"li",
+14,
+"Traineeship programme"
+],
+[
+"li",
+14,
+"Project Stratum (Confidence and Supply Broadband Project)"
+],
+[
+"li",
+14,
+"Early Conciliation (Employment Act (NI) 2016)"
+],
+[
+"li",
+14,
+"Developing modern, efficient and effective employment tribunals"
+],
+[
+"li",
+14,
+"The Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2019"
+],
+[
+"li",
+14,
+"The Student Fees (Amounts) and Education (Student Support (No.2)) (Amendment) Regulations (Northern Ireland) 2019"
+],
+[
+"li",
+14,
+"Higher and Further Education Collaboration Fund - Connected 4"
+],
+[
+"li",
+14,
+"Assured Skills pre-employment programme"
+],
+[
+"li",
+14,
+"Extension of the HE-EU Framework Support Fund"
+],
+[
+"li",
+14,
+"Future of the Northern Ireland non-domestic Renewable Heat Incentive scheme"
+],
+[
+"li",
+14,
+"The Education (Student Support) (NO. 2) Student Fees (Qualifying Courses and Persons) and Education (Student Loans) (Repayment) (Amendment) Regulations (Northern Ireland) 2019"
+],
+[
+"li",
+14,
+"Law Centre - employment rights project"
+],
+[
+"h",
+null,
+"DfE policies screened during 2018"
+],
+[
+"li",
+15,
+"Gas (Designation of Pipelines) Order (Northern Ireland) 2019"
+],
+[
+"li",
+15,
+"Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2018"
+],
+[
+"li",
+15,
+"Future of Northern Ireland non-domestic Renewable Heat Incentive Scheme"
+],
+[
+"li",
+15,
+"Funding Model for Higher Level Apprenticeships"
+],
+[
+"li",
+15,
+"The Education (Student Support) (Amendment) Regulations (Northern Ireland) 2018"
+],
+[
+"li",
+15,
+"Continuation of Northern Ireland Renewable Heat Incentive cost control measures"
+],
+[
+"h",
+null,
+"DfE policies screened during 2017"
+],
+[
+"li",
+16,
+"The Student Fees (Amounts) (Amendments) Regulations (Northern Ireland) 2017"
+],
+[
+"li",
+16,
+"Revocation of 2008 Offshore Electricity Development (EIA) Regulations"
+],
+[
+"li",
+16,
+"Proposed Interim Change in Funding Learning Unit (FLU) Unit of Resource (UoR)"
+],
+[
+"li",
+16,
+"Industrial Strategy Equality Screening"
+],
+[
+"li",
+16,
+"​ Applications by Gas Licence Holders for the Grant of Necessary Wayleaves- Proposed Guidance for Applicants and Landowners and/or Occupiers (note the Equality Screening Form is Annex B of the consultation document)"
+],
+[
+"h",
+null,
+"DfE policies screened during 2016"
+],
+[
+"li",
+17,
+"The EnergyWise Scheme"
+],
+[
+"li",
+17,
+"Removal of the Education Authority’s nomination right"
+],
+[
+"li",
+17,
+"ApprenticeshipsNI 2017"
+],
+[
+"li",
+17,
+"Training for Success 2017"
+]
+],
+"sha": "012b6ff19ffb"
 }

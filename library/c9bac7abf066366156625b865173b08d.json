@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/complaining-land-property-services",
-"read_at": "2026-12-01T04:10:08+00:00",
+"read_at": "2026-12-02T01:45:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Complaining to Land & Property Services | nidirect",
@@ -101,24 +101,89 @@ null,
 "Replying to your complaint"
 ],
 [
+"h",
+null,
+"Response times for complaints submitted before 1 December 2026"
+],
+[
 "p",
 null,
-"When you complain to LPS, they:"
+"When you send in a complaint, you should expect:"
 ],
 [
 "li",
 4,
-"usually confirm they have got your complaint in writing within two working days"
+"your complaint to be acknowledged in writing within two working days"
 ],
 [
 "li",
 4,
-"will send you a full response within 15 working days"
+"a full response will be issued to you within 15 working days"
 ],
 [
 "li",
 4,
-"will tell you if there is a delay in replying"
+"a written response to inform you if there is any delay in responding"
+],
+[
+"h",
+null,
+"Response times for complaints submitted from 1 December 2026"
+],
+[
+"h",
+null,
+"Stage One complaint"
+],
+[
+"p",
+null,
+"When you send in a Stage One complaint, you should expect:"
+],
+[
+"li",
+5,
+"your complaint to be acknowledged in writing within two working days"
+],
+[
+"li",
+5,
+"your complaint to be resolved within five working days, however depending on any complex issues raised, it could take up to 10 working days"
+],
+[
+"li",
+5,
+"a written response to tell you if there is any delay in responding"
+],
+[
+"li",
+5,
+"if a complaint can't be resolved within 10 working days, you have the option to raise your complaint to a Stage Two complaint"
+],
+[
+"h",
+null,
+"Stage Two complaint"
+],
+[
+"p",
+null,
+"When you send in a Stage Two complaint, you should expect:"
+],
+[
+"li",
+6,
+"your complaint to be acknowledged in writing within three working days"
+],
+[
+"li",
+6,
+"a full response within 20 working days"
+],
+[
+"li",
+6,
+"a written response to tell you if there is any delay in responding"
 ],
 [
 "h",
@@ -137,17 +202,17 @@ null,
 ],
 [
 "li",
-5,
+7,
 "telephone: 0300 200 7801"
 ],
 [
 "li",
-5,
+7,
 "text relay: 18001 0300 200 7801"
 ],
 [
 "li",
-5,
+7,
 "Valuation of domestic properties for rates"
 ],
 [
@@ -157,7 +222,7 @@ null,
 ],
 [
 "li",
-6,
+8,
 "Getting a rates refund"
 ],
 [
@@ -172,7 +237,7 @@ null,
 ],
 [
 "li",
-7,
+9,
 "Information Commissioner's Office"
 ],
 [
@@ -187,7 +252,7 @@ null,
 ],
 [
 "li",
-8,
+10,
 "Northern Ireland Public Services Ombudsman"
 ],
 [
@@ -197,14 +262,14 @@ null,
 ],
 [
 "li",
-9,
+11,
 "LPS privacy notice"
 ],
 [
 "li",
-9,
+11,
 "A guide to rates"
 ]
 ],
-"sha": "9d388f855f68"
+"sha": "f0b77d9d3920"
 }

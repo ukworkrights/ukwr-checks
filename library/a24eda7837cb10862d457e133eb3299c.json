@@ -1,9 +1,45 @@
 {
 "url": "https://www.economy-ni.gov.uk/articles/insolvency-registers-where-find-information",
-"read_at": "2026-12-01T04:10:08+00:00",
-"status": "429",
+"read_at": "2026-12-02T01:45:42+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Insolvency Registers - where to find information | Department for the Economy",
+"blocks": [
+[
+"h",
+null,
+"Insolvency Registers - where to find information"
+],
+[
+"li",
+1,
+"Insolvency Service ,"
+],
+[
+"li",
+1,
+"Insolvency and Partnerships"
+],
+[
+"p",
+null,
+"All EU Member States are required to maintain publicly available registers of the insolvency proceedings opened in their jurisdiction."
+],
+[
+"p",
+null,
+"Article 24 of the Recast EU Regulation on Insolvency (“the Regulation”) sets out what information must be published. It applies to all new proceedings opened after 26 June 2018."
+],
+[
+"h",
+null,
+"Northern Ireland"
+],
+[
+"p",
+null,
+"The register of corporate insolvency proceedings opened in Northern Ireland is maintained by Companies House. Personal insolvencies are recorded in a register which is maintained by the Northern Ireland Courts Service. Some insolvency notices are also published in the Gazette, which is the public record for the UK."
+]
+],
+"sha": "bd5434ab017f"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/how-you-make-claim-universal-credit",
-"read_at": "2026-12-01T04:10:08+00:00",
+"read_at": "2026-12-02T01:45:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "How you make a claim for Universal Credit | nidirect",
@@ -48,7 +48,12 @@ null,
 [
 "p",
 null,
-"Once you have created your Universal Credit account you can use it to find information about your claim, to contact Universal Credit and to provide information about your claim. Messages to your online account will be answered as soon as possible during business hours."
+"Once you have created your Universal Credit account you can use it to find information about your claim and to contact Universal Credit. You can also use it to provide information about your claim."
+],
+[
+"p",
+null,
+"Messages to your online account will be answered as soon as possible during business hours."
 ],
 [
 "h",
@@ -138,7 +143,7 @@ null,
 [
 "p",
 null,
-"You can get help to set up an email address at your local Jobs & Benefits office. Or for more information on how to get online visit your local library at Libraries NI for free IT events."
+"You can get help to set up an email address at your local Jobs & Benefits office. Or for more information on how to get online visit your local library for free IT events."
 ],
 [
 "p",
@@ -163,7 +168,12 @@ null,
 [
 "p",
 null,
-"If you do not have a National Insurance number, you will be asked to apply for one to complete your Universal Credit claim. If you have already been given a National Insurance number you can find it:"
+"If you do not have a National Insurance number, you will be asked to apply for one to complete your Universal Credit claim."
+],
+[
+"p",
+null,
+"If you've already been given a National Insurance number, you can find it:"
 ],
 [
 "li",
@@ -183,7 +193,22 @@ null,
 [
 "p",
 null,
-"If you need help with your claim, or cannot provide any of the information requested, you can contact Universal Credit through your Universal Credit online account , speak to a member of the team in your local Jobs & Benefits office or phone the Universal Credit Service Centre ."
+"If you need help with your claim, or cannot provide any of the information requested, you can:"
+],
+[
+"li",
+3,
+"sign in to your Universal Credit online account"
+],
+[
+"li",
+3,
+"visit your local Jobs & Benefits office"
+],
+[
+"li",
+3,
+"phone the Universal Credit Service Centre"
 ],
 [
 "p",
@@ -198,32 +223,32 @@ null,
 [
 "p",
 null,
-"If you were delayed in making a claim through no fault of your own, and you could not reasonably be expected to make it earlier, it may be possible to backdate your claim in certain circumstances."
+"You may be able to backdate your claim if you could not reasonably have claimed earlier. This means your claim starts from an earlier date."
 ],
 [
 "p",
 null,
-"Your claim may be backdated if:"
+"This could apply if:"
 ],
 [
 "li",
-3,
-"you have a disability or had an illness that prevented you making a claim"
+4,
+"you have a disability or an illness that prevented you from claiming"
 ],
 [
 "li",
-3,
+4,
 "you were getting another benefit and were not told it was going to stop"
 ],
 [
 "li",
-3,
+4,
 "you claimed as a couple, but your partner did not complete their claim and you are now claiming as a single person"
 ],
 [
-"p",
-null,
-"It may also be backdated if you were unable to claim online because the Universal Credit online service was not working."
+"li",
+4,
+"you could not claim online because the Universal Credit online service was not working"
 ],
 [
 "p",
@@ -238,7 +263,17 @@ null,
 [
 "p",
 null,
-"If you don’t have access to the internet or a digital device (for example a computer, laptop, tablet or smartphone) or if you need help to get online, your local Jobs & Benefits office can help."
+"Your local Jobs & Benefits office can help if you:"
+],
+[
+"li",
+5,
+"don’t have access to the internet or a digital device such as a computer, laptop, tablet or smartphone"
+],
+[
+"li",
+5,
+"need help to get online"
 ],
 [
 "p",
@@ -246,5 +281,5 @@ null,
 "Learn more about how to get extra help to make or maintain your Universal Credit claim ."
 ]
 ],
-"sha": "fe31fc024f18"
+"sha": "e3729c27ecc7"
 }

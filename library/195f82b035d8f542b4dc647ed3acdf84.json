@@ -1,9 +1,45 @@
 {
 "url": "https://www.economy-ni.gov.uk/contacts/employment-agency-inspectorate-contact-details",
-"read_at": "2026-12-01T04:10:08+00:00",
-"status": "429",
+"read_at": "2026-12-02T01:45:42+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Employment Agency Inspectorate contact details | Department for the Economy",
+"blocks": [
+[
+"h",
+null,
+"Employment Agency Inspectorate contact details"
+],
+[
+"li",
+1,
+"Employment rights ,"
+],
+[
+"li",
+1,
+"Employment Agency Inspectorate"
+],
+[
+"p",
+null,
+"Email: eai@economy-ni.gov.uk EAI Helpline – 028 9025 7796 (Monday to Friday 9.00 am to 4.00 pm) Text relay - 18001 028 9025 7796"
+],
+[
+"h",
+null,
+"Making a complaint"
+],
+[
+"p",
+null,
+"If you have a problem with an employment agency or business, you can use the Employment Agency Inspectorate complaint form ."
+],
+[
+"h",
+null,
+"Map location"
+]
+],
+"sha": "7759db5b8373"
 }

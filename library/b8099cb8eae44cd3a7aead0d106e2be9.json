@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/hmrc-subject-access-request",
-"read_at": "2026-12-01T04:10:08+00:00",
+"read_at": "2026-12-02T01:45:42+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Make a subject access request to HMRC",
@@ -33,17 +33,17 @@ null,
 [
 "p",
 null,
-"You can access a lot of the information we hold about you without making a subject access request. This includes information for the current tax year and the last 5 years. You can find this in:"
+"You can access a lot of the information we hold about you without making a subject access request. This includes information for the current tax year and the last 5 years. You can find this:"
 ],
 [
 "li",
 1,
-"your personal tax account"
+"in your personal tax account"
 ],
 [
 "li",
 1,
-"the HMRC app"
+"by downloading the HMRC app for iOS and Android devices."
 ],
 [
 "h",
@@ -271,5 +271,5 @@ null,
 "We will send you a letter to let you know if it’s going to take longer to reply."
 ]
 ],
-"sha": "6223001e0e68"
+"sha": "e95cd7da201b"
 }

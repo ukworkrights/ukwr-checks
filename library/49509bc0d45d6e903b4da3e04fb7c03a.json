@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/agree-your-universal-credit-commitment",
-"read_at": "2026-12-01T04:10:08+00:00",
+"read_at": "2026-12-02T01:45:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Agree your Universal Credit commitment | nidirect",
@@ -123,7 +123,12 @@ null,
 [
 "p",
 null,
-"If you have a health condition or disability you may need to have a work capability assessment to check what you can and can’t do. This assessment will work out whether you:"
+"If you have a health condition or disability you may need to have a work capability assessment to check what you can and can’t do."
+],
+[
+"p",
+null,
+"This assessment will work out whether you:"
 ],
 [
 "li",
@@ -148,7 +153,7 @@ null,
 [
 "p",
 null,
-"If you moved from Employment and Support Allowance (ESA) to Universal Credit and have already had a work capability assessment, the findings of that assessment will apply until a new work capability assessment is made."
+"If you moved from Employment and Support Allowance (ESA) to Universal Credit and have already had a work capability assessment, your results will still apply until you have a new assessment."
 ],
 [
 "p",
@@ -926,5 +931,5 @@ null,
 "If you work for an employer and are also self-employed you may not have to go to interviews with your work coach. This will depend on your earnings."
 ]
 ],
-"sha": "31efd4558273"
+"sha": "db95075af8b3"
 }

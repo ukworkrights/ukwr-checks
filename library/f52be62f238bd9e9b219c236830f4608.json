@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/attendance-allowance",
-"read_at": "2026-12-01T04:10:08+00:00",
+"read_at": "2026-12-02T01:45:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Attendance Allowance | nidirect",
@@ -238,12 +238,17 @@ null,
 [
 "h",
 null,
-"SMS messages when claiming Attendance Allowance"
+"Protect yourself from scams"
 ],
 [
 "p",
 null,
-"When claiming Attendance allowance you may receive text messages (SMS) about your claim. They will always be clearly marked from the Department for Communities (DfC). They will never ask you to give, or click a link to give, personal information or financial details by message or email."
+"When claiming Attendance allowance you may receive text messages (SMS) about your claim."
+],
+[
+"p",
+null,
+"Messages will always be clearly marked from the Department for Communities (DfC). They will never ask you to give, or click a link to give, personal information or financial details by message or email."
 ],
 [
 "p",
@@ -578,7 +583,7 @@ null,
 [
 "p",
 null,
-"You can check out further information on the payment of disability benefits in other European countries ."
+"Read how going abroad may affect your benefits."
 ],
 [
 "h",
@@ -688,12 +693,7 @@ null,
 [
 "p",
 null,
-"Disability benefits may be paid if you leave the UK to live in an EEA state or Switzerland"
-],
-[
-"li",
-22,
-"Payment of disability benefits in other European countries"
+"Disability benefits may be paid if you leave the UK to live in an EEA state or Switzerland. Read how going abroad may affect your benefits."
 ],
 [
 "h",
@@ -727,29 +727,29 @@ null,
 ],
 [
 "li",
-23,
+22,
 "Benefits: report a change in your circumstances"
 ],
 [
 "li",
-23,
+22,
 "The Common Travel Area and social security benefits"
 ],
 [
 "li",
-23,
+22,
 "Health and Social Care Trusts"
 ],
 [
 "li",
-23,
+22,
 "Unclaimed benefits"
 ],
 [
 "li",
-23,
+22,
 "Find health services in your area"
 ]
 ],
-"sha": "0a2e80e834d7"
+"sha": "cc70d23d28fb"
 }
