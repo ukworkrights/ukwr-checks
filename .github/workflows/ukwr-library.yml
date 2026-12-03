@@ -22,6 +22,7 @@ on:
 
 permissions:
   contents: write
+  issues: write            # 3 Dec 2026: opens the alert issue for new gaps (without it notify got HTTP 403, no issue, and the Checks tab row never cleared)
 
 concurrency:
   group: ukwr-library
