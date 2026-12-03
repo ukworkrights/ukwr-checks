@@ -6,7 +6,7 @@ name: UKWR coming up watch
 
 on:
   schedule:
-    - cron: '37 6 */1 * *'   # every day, 06:37 UTC (after the 07:00 quiet hours end in summer it lands at 07:37)
+    - cron: '37 6 * * 1'   # Mondays since 3 Dec 2026 (fix plan step 1, owner's yes; was every day), 06:37 UTC (after the 07:00 quiet hours end in summer it lands at 07:37)
   workflow_dispatch: {}
 
 permissions:
@@ -37,4 +37,4 @@ jobs:
           RC=$?; cat /tmp/cu.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
       - name: Save to the status branch
         if: always()
-        run: bash tools/ukwr-status-save.sh coming-up /tmp/cu "${{ steps.run.outputs.rc || 1 }}" 1 none
+        run: bash tools/ukwr-status-save.sh coming-up /tmp/cu "${{ steps.run.outputs.rc || 1 }}" 7 none

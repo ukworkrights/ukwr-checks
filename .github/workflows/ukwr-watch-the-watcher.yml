@@ -1,6 +1,6 @@
 # UKWR watch the watcher (29 Nov 2026). Every check is started by the Netlify watcher, because GitHub's own timetable has not
 # started a run so far. If that watcher stops, nothing runs and nothing says so. This workflow does not depend on Netlify:
-# every 6 hours it reads the Site up row (due every 30 minutes) and opens ONE issue if it is over 3 hours old.
+# every 6 hours it reads the Site up row (due every hour) and opens ONE issue if it is over 3 hours old.
 # GitHub then emails the owner. Free; it changes nothing.
 # 30 Nov 2026 (owner's yes, cost cuts): second step, the free backup for the Claude task "UKWR build from GitHub finding (API)".
 # It replaces the daily Chat backup task. For page watch, GOV.UK quick check and quote check: if the open alert issue's newest
@@ -54,7 +54,7 @@ jobs:
           title = 'Watcher: no check has run for over 3 hours'
           if any((i.get('title') or '').startswith('Watcher:') and not i.get('pull_request') for i in gh('/issues?state=open&per_page=50')):
               print('issue already open'); raise SystemExit(0)
-          body = ('The Site up check (due every 30 minutes) last ran %s hours ago. Every check is started by the Netlify watcher, so it may have stopped '
+          body = ('The Site up check (due every hour) last ran %s hours ago. Every check is started by the Netlify watcher, so it may have stopped '
                   '(Netlify function, or its GitHub key UKWR_GH_READ_TOKEN). To act on it: in a UKWR chat say "the watcher has stopped". '
                   'Close this issue once the checks run again.' % ('an unknown number of' if age is None else '%.1f' % age))
           print('issue opened', gh('/issues', {'title': title, 'body': body}).get('html_url'))
