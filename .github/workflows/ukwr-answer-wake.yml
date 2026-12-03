@@ -1,0 +1,50 @@
+# UKWR answer wake (3 Dec 2026, the owner's yes: "a button that can send it straight to a task that will build it").
+# Started only by the site's Netlify function (admin Checks tab, Questions card) after the owner answers a question.
+# The answer itself is saved on the PRIVATE site repo issue; only the issue number comes here, so nothing private is in this
+# public repo's logs. This job wakes the Claude Code task "UKWR build from GitHub finding (API)" (secrets ROUTINE_FIRE_URL and
+# ROUTINE_FIRE_TOKEN, the same ones ukwr-notify.py uses). The task builds a preview and stops: it never merges or publishes.
+# One try only: the endpoint has no idempotency key, so a retry could start two sessions.
+name: UKWR answer wake
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue:
+        description: 'Site repo issue number of the answered question'
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ukwr-answer-wake-${{ github.event.inputs.issue }}
+  cancel-in-progress: false
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Wake the build task (API)
+        env:
+          ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+          ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+          ISSUE: ${{ github.event.inputs.issue }}
+        shell: python
+        run: |
+          import json, os, re, urllib.request
+          n = os.environ.get('ISSUE', '').strip()
+          if not re.fullmatch(r'[1-9][0-9]{0,6}', n):
+              print('answer wake: bad issue number, nothing done'); raise SystemExit(1)
+          url = os.environ.get('ROUTINE_FIRE_URL', '').strip(); tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
+          if not url.startswith('https://api.anthropic.com/v1/claude_code/routines/') or not tok:
+              print('answer wake: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets, Claude not woken'); raise SystemExit(1)
+          text = ('Owner answered a question on the admin page: ukworkrights/ukworkrights-site issue #%s. '
+                  'Follow the OWNER ANSWERS section of your instructions.' % n)
+          rq = urllib.request.Request(url, method='POST', data=json.dumps({'text': text}).encode(),
+              headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
+          try:
+              with urllib.request.urlopen(rq, timeout=30) as r:
+                  print('answer wake: Claude woken', json.load(r).get('claude_code_session_url', ''))
+          except Exception as e:
+              print('answer wake: could not wake Claude', str(e)[:160]); raise SystemExit(1)
