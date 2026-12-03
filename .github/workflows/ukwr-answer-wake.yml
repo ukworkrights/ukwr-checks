@@ -14,7 +14,7 @@ on:
         required: true
 
 permissions:
-  contents: read
+  contents: write   # 3 Dec 2026: saves the build chat's link to the status branch (wakes/), nothing else
 
 concurrency:
   group: ukwr-answer-wake-${{ github.event.inputs.issue }}
@@ -45,6 +45,31 @@ jobs:
               headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
           try:
               with urllib.request.urlopen(rq, timeout=30) as r:
-                  print('answer wake: Claude woken', json.load(r).get('claude_code_session_url', ''))
+                  link = json.load(r).get('claude_code_session_url', '')
+                  print('answer wake: Claude woken', link)
+              if link.startswith('https://claude.ai/'):
+                  import datetime
+                  open('/tmp/wake.json', 'w').write(json.dumps({'issue': int(n), 'session_url': link, 'at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}))
           except Exception as e:
               print('answer wake: could not wake Claude', str(e)[:160]); raise SystemExit(1)
+      # 3 Dec 2026 (owner: "put a link to the chat so I can check there's nothing holding it back"): keep the build chat's link
+      # where the admin Checks tab can read it (status branch, wakes/last.json and wakes/<issue>.json). The link opens only for
+      # the owner's own Claude account. Same one-commit, no-history push as ukwr-status-save.sh; a failure here never fails the wake.
+      - name: Save the build chat link
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          [ -f /tmp/wake.json ] || { echo "no link to save"; exit 0; }
+          N=$(python3 -c "import json;print(json.load(open('/tmp/wake.json'))['issue'])")
+          REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          for TRY in 1 2 3; do
+            rm -rf /tmp/st && git clone -q --depth 1 --branch status --single-branch "$REMOTE" /tmp/st || exit 0
+            OLD=$(git -C /tmp/st rev-parse HEAD); mkdir -p /tmp/st/wakes
+            cp /tmp/wake.json /tmp/st/wakes/last.json; cp /tmp/wake.json "/tmp/st/wakes/$N.json"
+            cd /tmp/st && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A && TREE=$(git write-tree) && COMMIT=$(git commit-tree "$TREE" -m "status: answer wake link $N")
+            if git push -q --force-with-lease="refs/heads/status:${OLD}" origin "$COMMIT:refs/heads/status"; then echo "link saved"; exit 0; fi
+            cd - >/dev/null; sleep $((TRY*5))
+          done
+          echo "link not saved"; exit 0
