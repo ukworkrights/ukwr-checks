@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      EXPECTED_FINGERPRINT: 7fedb2349b5d   # 1 Dec 2026: near() v4 and footnote-free PDF copy, same as the quote check (owner)
+      EXPECTED_FINGERPRINT: 23ce1a49f111   # 3 Dec 2026: long boxes (q-text q-long) read too (owner: "I need all merge requests..."; replaces PR #10). Was 7fedb2349b5d (1 Dec 2026)
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}

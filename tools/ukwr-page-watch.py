@@ -136,7 +136,7 @@ for f in sorted(glob.glob(P+'/guide-*.html')):
         urls=re.findall(r'href="(https?://[^"]+)"',m.group(2))
         if not urls or any(k in urls[0] for k in SKIP): continue
         u=html.unescape(urls[0]).split('#')[0]
-        bq=re.search(r'<blockquote class="q-text">(.*?)</blockquote>',m.group(1),re.S)
+        bq=re.search(r'<blockquote class="q-text[^"]*">(.*?)</blockquote>',m.group(1),re.S)   # 3 Dec 2026: long boxes (class "q-text q-long", behind "Show the full text") too; they were skipped
         if not bq: continue
         first=' '.join(html.unescape(strip(bq.group(1))).split()[:12])
         src.setdefault(u,[]).append([g,first,pieces(bq.group(1))])   # v4: every piece of the box, as the quote check splits it
