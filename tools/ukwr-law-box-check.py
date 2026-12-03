@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""UKWR law box check v1 (29 Nov 2026). Runs every night on GitHub, free. It only LOOKS: it never changes the site.
+"""UKWR law box check v2 (29 Nov 2026; part_quote and long boxes 3 Dec 2026). Runs every night on GitHub, free. It only LOOKS: it never changes the site.
 Checks the quote boxes whose source is legislation.gov.uk (the boxes the guidance quote check and the page watch skip).
 Usage: ukwr-law-box-check.py PAGES_DIR|live OUT_DIR STATUS_DIR [max_requests]
 Every night, with no fetching (all law boxes):
@@ -13,6 +13,12 @@ the next night from where it stopped, so the whole list is covered about every 2
   prospective  the provision the words sit in (or a part it sits in) is marked Prospective
   extent       the provision the words sit in has an extent that leaves out the guide's nation
   outstanding  legislation.gov.uk lists a change to this provision not yet applied, and that change reaches the guide's nation
+  part_quote   (JOB 4, 3 Dec 2026) the box quotes only part of the subsection (or SI paragraph) its words sit in, and the missing
+               words are not in any other quote box on the same guide (owner's rules: whole subsection, numbered paragraphs
+               whole, no repeats). Provisions over 5,000 letters (long interpretation lists) are not flagged (long-list exception).
+               Findings are questions for the owner (wording file via task C), never an automatic change.
+Long boxes (class "q-text q-long", since v796) are read too (3 Dec 2026: v1 matched only class="q-text" and skipped them).
+part_quote findings, and any finding from a long box, stay quiet (open, no alert) until one whole trip after this change.
 A finding is NEW the first night it is seen. The run only counts as "findings" when there is a new one.
 The first trip through the whole list is a baseline: everything it finds goes in the report as a backlog, with no alert.
 Stops early, politely, if legislation.gov.uk asks it to slow down (429, 503, 403) or stops answering. Never retries a refusal.
@@ -64,9 +70,9 @@ for f in sorted(glob.glob(P + '/guide-*.html')):
     heads = [(m.start(), re.sub('<[^>]+>', '', m.group(1))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>', s, re.S)]
     for m in re.finditer(r'<div class="q-box[^"]*">(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>', s, re.S):
         a = re.search(r'<a\b[^>]*href="(https?://(?:www\.)?legislation\.gov\.uk/[^"]+)"[^>]*>(.*?)</a>', m.group(2), re.S)
-        bq = re.search(r'<blockquote class="q-text">(.*?)</blockquote>', m.group(1), re.S)
+        bq = re.search(r'<blockquote class="q-text( q-long)?">(.*?)</blockquote>', m.group(1), re.S)
         if not a or not bq: continue
-        raw = re.sub(r'(?is)<summary\b[^>]*>.*?</summary>', ' ', html.unescape(bq.group(1)))
+        raw = re.sub(r'(?is)<summary\b[^>]*>.*?</summary>', ' ', html.unescape(bq.group(2)))
         raw = re.sub(r'(?i)</?(?:li|p|ul|ol|table|div|h[1-6]|dt|dd|t[dhr]|thead|tbody|caption|details)\b[^>]*>|<br\s*/?>', '\x00', raw)
         rp = [' '.join(x.split()) for x in re.split(r'\x00|\.\.\.|…', strip(raw))]
         rp = [x for x in rp if len(norm(x)) >= 20]
@@ -75,14 +81,16 @@ for f in sorted(glob.glob(P + '/guide-*.html')):
         outside = ' '.join(strip(m.group(0).replace(bq.group(0), ' ')).split())
         boxes.append(dict(guide=g, heading=html.unescape(h2[-1]) if h2 else '', url=html.unescape(a.group(1)).split('#')[0].rstrip('/'),
                           name=' '.join(html.unescape(re.sub('<[^>]+>', '', a.group(2))).split()), rp=rp, frs=[norm(x) for x in rp],
-                          note=bool(NOTE.search(outside))))
+                          note=bool(NOTE.search(outside)), long=bool(bq.group(1))))
 print('law boxes', len(boxes), 'law links', len({b['url'] for b in boxes}))
 if len(boxes) < 1000: print('STOP: fewer than 1,000 law boxes found (guides not read?)'); sys.exit(1)
 
 found = []   # every finding: {key, kind, guide, heading, url, name, detail}
 def add(kind, b, detail, piece=''):
     found.append(dict(key='|'.join([kind, b['guide'], b['url'], norm(piece)[:40]]), kind=kind, guide=b['guide'], heading=b['heading'][:120],
-                      url=b['url'], name=b['name'][:160], detail=detail))
+                      url=b['url'], name=b['name'][:160], detail=detail, quiet=bool(b.get('long')) or kind == 'part_quote'))
+guide_pieces = {}                                           # every quoted piece on each guide (any source): "no repeats"
+for b in boxes: guide_pieces.setdefault(b['guide'], []).extend(b['frs'])
 
 # 3. checks with no fetching
 for b in boxes:
@@ -146,6 +154,37 @@ def where(root, piece):
         nxt = next((c for c in e if piece in nt(c)), None)
         if nxt is None: return status, extent
         e = nxt
+UNIT = ('P2', 'P1')
+def unit_of(root, piece):
+    """The smallest subsection (P2) or, failing that, section / SI paragraph (P1) that holds the piece."""
+    memo = {}
+    def nt(e):
+        if id(e) not in memo: memo[id(e)] = norm(''.join(e.itertext()))
+        return memo[id(e)]
+    best = None; e = root
+    while True:
+        tag = e.tag.rsplit('}', 1)[-1]
+        if tag in UNIT and (best is None or tag == 'P2'): best = e
+        nxt = next((c for c in e if piece in nt(c)), None)
+        if nxt is None: return best
+        e = nxt
+def uncovered(U, pieces):
+    """The longest run of U (normalised text of the unit) that no piece covers."""
+    mask = bytearray(len(U))
+    for p in set(pieces):
+        if len(p) < 12: continue
+        i = U.find(p)
+        while i >= 0:
+            mask[i:i + len(p)] = b'\x01' * len(p); i = U.find(p, i + 1)
+    best = (0, 0); i = 0
+    while i < len(U):
+        if not mask[i]:
+            j = i
+            while j < len(U) and not mask[j]: j += 1
+            if j - i > best[1] - best[0]: best = (i, j)
+            i = j
+        else: i += 1
+    return best
 by_url = {}
 for b in boxes: by_url.setdefault(b['url'], []).append(b)
 for u in todo:
@@ -186,6 +225,14 @@ for u in todo:
                 add('not_in_law', b, {'ours': shown[:300], 'as_made': as_made}, shown)
                 continue
             status, extent = where(root, piece)
+            un = unit_of(root, piece)
+            if un is not None:
+                U = norm(''.join(un.itertext()))
+                if 0 < len(U) <= 5000:
+                    a_, z_ = uncovered(U, guide_pieces.get(b['guide'], []))
+                    if z_ - a_ >= 40:
+                        add('part_quote', b, {'ours': shown[:160], 'missing_letters': z_ - a_, 'unit_letters': len(U),
+                                              'missing_starts': U[a_:a_ + 60]}, 'unit' + U[:40])   # one finding per unit
             if 'Prospective' in status: add('prospective', b, {'ours': shown[:160]}, shown)
             have = set(extent.replace(' ', '').split('+')) if extent else set()
             if need and have and not need <= have:
@@ -205,16 +252,19 @@ for k, day in seen.items():                                 # a finding on a lin
     kind, g, u = k.split('|')[:3]
     if kind in ('name_link', 'made_link') or u in done: continue
     keep[k] = day
+rounds = int(state.get('rounds', 0))                        # whole trips through the list so far
+pq_from = int(state.get('pq_from', rounds))                 # 3 Dec 2026: the trip during which part_quote and long boxes started
+pq_quiet = rounds < pq_from + 2                             # quiet until one whole trip after that trip
 new = []
 for f_ in found:
     f_['first_seen'] = seen.get(f_['key'], now.date().isoformat()); keep[f_['key']] = f_['first_seen']
-    if f_['key'] not in seen: new.append(f_)
-rounds = int(state.get('rounds', 0))                        # whole trips through the list so far
+    if f_['key'] not in seen and not (pq_quiet and f_.pop('quiet', False)): new.append(f_)
+    f_.pop('quiet', None)
 baseline = rounds == 0                                      # tonight is part of the first trip (even if it finishes it)
 reg = [u for u in checked if u not in set(soon)]           # the round carries on from the last link read in its own order
 if stopped or requests >= MAXR: nxt = reg[-1] if reg else after     # carry on from here tomorrow
 else: nxt = ''; rounds += 1                                 # reached the end of the list: start again tomorrow
-state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds}
+state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds, 'pq_from': pq_from}
 json.dump(state, open(O + '/state.json', 'w'), ensure_ascii=False)
 kinds = {}
 for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
