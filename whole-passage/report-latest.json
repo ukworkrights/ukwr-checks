@@ -1,7 +1,7 @@
 {
- "headings": 13153,
- "complete": 12982,
- "unread": 67,
+ "headings": 13212,
+ "complete": 13049,
+ "unread": 76,
  "list": [
   {
    "key": "8ec73c571185",
@@ -55,23 +55,6 @@
     "Opting Out",
     "Dispute and Complaints Resolution",
     "Further Information"
-   ]
-  },
-  {
-   "key": "229e728a5743",
-   "guide": "guide-asylum-support.html",
-   "heading": "When does my asylum support stop after a decision on my claim?",
-   "url": "https://www.gov.uk/government/publications/ceasing-asylum-support-instruction/ceasing-section-95-support-instruction-accessible",
-   "quoted": 2,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "Individual is served a refusal decision letter which will outline appeal rights, and that they remain an asylum seeker for the purposes of asylum support and therefore eligible for Section 95 support for a further 21 days.",
-    "The case is passed to the asylum support discontinuation team to undertake discontinuation action and cease support.",
-    "Caseworker conducts all the necessary checks to ensure they can be discontinued, including but not limited to whether the individual has appealed, and whether there is a dependant under the age of 18. If an appeal has been submitted, or there is a dependant under the age of 18 within the household, no further discontinuation action should be taken at this stage.",
-    "If a case is ready to be discontinued, caseworkers should calculate the end of support date. The end of support date should be calculated by:",
-    "At the same time, the caseworker should notify the accommodation provider via the Collaborative Business Portal to ensure the individual’s NTQ letter is sent at the correct time. Accommodation providers should issue the NTQ to the individual with a minimum of 7 days’ notice.",
-    "The caseworker should ensure copies of all correspondence are uploaded to the on-file Home Office case working system. A review should be set for the 4th day after the decision to refuse leave was received by the applicant to establish whether an appeal has been submitted. Where an appeal has been raised, support will be reinstated."
    ]
   },
   {
@@ -415,18 +398,6 @@
    ]
   },
   {
-   "key": "d7395af5e3cb",
-   "guide": "guide-domestic-rates-northern-ireland.html",
-   "heading": "How do I complain about Land & Property Services?",
-   "url": "https://www.nidirect.gov.uk/articles/complaining-land-property-services",
-   "quoted": 3,
-   "of": 4,
-   "long_list": false,
-   "left_out": [
-    "your complaint to be resolved within five working days. A response may be provided by telephone, email or letter depending on the circumstances. For more complex cases, it may take up to 10 working days to complete our enquiries"
-   ]
-  },
-  {
    "key": "fe1d25df27da",
    "guide": "guide-domestic-rates-northern-ireland.html",
    "heading": "What happens to the rates when a ratepayer dies?",
@@ -552,30 +523,6 @@
    "long_list": false,
    "left_out": [
     "NI Energy Advice - get in touch"
-   ]
-  },
-  {
-   "key": "f4881a825546",
-   "guide": "guide-fair-work-standards-gb.html",
-   "heading": "How do I complain?",
-   "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "National Living Wage and National Minimum Wage rates:"
-   ]
-  },
-  {
-   "key": "de7a9d4f2a5b",
-   "guide": "guide-fair-work-standards-gb.html",
-   "heading": "What are the minimum wage rates?",
-   "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "National Living Wage and National Minimum Wage rates:"
    ]
   },
   {
@@ -1895,18 +1842,6 @@
    ]
   },
   {
-   "key": "cf82ef621646",
-   "guide": "guide-volunteer-rights-gb.html",
-   "heading": "What are the minimum wage rates if I am a worker?",
-   "url": "https://www.gov.uk/government/news/short-changing-staff-isnt-a-shortcut-to-success-nearly-660-employers-announced-as-failing-to-pay-the-minimum-wage",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "National Living Wage and National Minimum Wage rates:"
-   ]
-  },
-  {
    "key": "30bf2270621c",
    "guide": "guide-volunteer-rights-northern-ireland.html",
    "heading": "When am I really a worker?",
@@ -1985,34 +1920,6 @@
    ]
   },
   {
-   "key": "982f039fe92f",
-   "guide": "guide-work-visas-sponsorship.html",
-   "heading": "What must a sponsor do?",
-   "url": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance-accessible",
-   "quoted": 2,
-   "of": 6,
-   "long_list": false,
-   "left_out": [
-    "reducing your certificate of sponsorship (CoS) allocation",
-    "downgrading your licence to a B-rating",
-    "cancelling the permission of your sponsored workers to remain in the UK",
-    "where we believe a criminal or civil offence has taken place, reporting this to the police or other relevant authorities"
-   ]
-  },
-  {
-   "key": "d40ce4aefb61",
-   "guide": "guide-work-visas-sponsorship.html",
-   "heading": "Who can get a Health and Care Worker visa?",
-   "url": "https://www.gov.uk/health-care-worker-visa/your-job",
-   "quoted": 8,
-   "of": 10,
-   "long_list": false,
-   "left_out": [
-    "1231: health care practice managers",
-    "3211: dispensing opticians"
-   ]
-  },
-  {
    "key": "481cfdb10673",
    "guide": "guide-worker-status-northern-ireland.html",
    "heading": "How does a tribunal decide my status?",
@@ -2086,13 +1993,6 @@
    "heading": "How is a Universal Credit advance paid back?",
    "url": "https://www.gov.uk/universal-credit-advance-hardship-payment/first-payment",
    "whole": "Call the Universal Credit helpline if you need help applying for an advance payment."
-  },
-  {
-   "key": "d41ff53f3b41",
-   "guide": "guide-care-needs-assessment-northern-ireland.html",
-   "heading": "Will I have to pay for a care home?",
-   "url": "https://www.nidirect.gov.uk/articles/paying-your-care-home-fees",
-   "whole": "When you pay towards your home fees, you must have £34.10 remaining a week to spend as you want. This is known as the Personal Expenses Allowance (PEA). If you get the mobility component of Disability Living Allowance, you will keep getting it."
   },
   {
    "key": "d7a997479f2e",
@@ -2389,5 +2289,5 @@
    "whole": "Workers who are concerned about wrongdoing or failures can make disclosures to a person or body which has been prescribed by the Public Interest Disclosure (Prescribed Persons) Order (Northern Ireland) 1999 8 for the purpose of receiving disclosures about the matters concerned. If a worker makes a qualifying disclosure to such persons or bodies, it will be a protected disclosure provided the worker: reasonably believes that the information, and any allegation it contains, is substantially true; and reasonably believes the disclosure is being made to the right ‘prescribed person’ (e.g. breaches of health and safety regulations can be brought to the attention of the Health and Safety Executive for Northern Ireland)."
   }
  ],
- "ok_skipped": 109
+ "ok_skipped": 108
 }

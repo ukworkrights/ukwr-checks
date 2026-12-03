@@ -1,9 +1,75 @@
 {
 "url": "https://www.mygov.scot/what-is-trust-deed/end-of-trust-deed",
-"read_at": "2026-12-02T22:43:07+00:00",
-"status": "202",
+"read_at": "2026-12-03T01:41:39+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "At the end of the trust deed - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"At the end of the trust deed, your trustee will decide if you can be discharged from the trust deed."
+],
+[
+"p",
+null,
+"To be discharged you must have met all the agreed conditions, such as making payments on time."
+],
+[
+"h",
+null,
+"If you are discharged from the trust deed"
+],
+[
+"p",
+null,
+"After you make your last payment, your trustee will apply to the Accountant in Bankruptcy (AiB) to discharge you. If it's approved, your creditors will not be able to chase you for money you owed them before you signed the trust deed."
+],
+[
+"p",
+null,
+"The discharge will be recorded in the Register of Insolvencies for 12 months after the date of the trustee discharge."
+],
+[
+"p",
+null,
+"Any unsecured debt left over will be written off as long as you have stuck to the agreed terms."
+],
+[
+"h",
+null,
+"If you are not discharged from the trust deed"
+],
+[
+"p",
+null,
+"If your trustee does not discharge you from your trust deed, you will continue to owe these debts."
+],
+[
+"p",
+null,
+"Your creditors can:"
+],
+[
+"li",
+1,
+"chase you for payments"
+],
+[
+"li",
+1,
+"take you to court to get back the money you owe"
+],
+[
+"li",
+1,
+"add further interest, fees or charges to your debts"
+],
+[
+"p",
+null,
+"If you disagree with the trustee for not discharging you, you can appeal to your local Sheriff."
+]
+],
+"sha": "125df471e585"
 }

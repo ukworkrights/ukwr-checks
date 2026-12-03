@@ -1,9 +1,85 @@
 {
 "url": "https://www.mygov.scot/what-is-das/who-can-apply-for-das",
-"read_at": "2026-12-02T22:43:07+00:00",
-"status": "202",
+"read_at": "2026-12-03T01:41:39+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Who can apply for a DAS? - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To apply for a DAS you need to:"
+],
+[
+"li",
+1,
+"live in Scotland"
+],
+[
+"li",
+1,
+"owe money to one or more creditors (any amount of money)"
+],
+[
+"li",
+1,
+"have disposable income (money left over after essential living costs)"
+],
+[
+"li",
+1,
+"be able to repay what you owe in a reasonable time"
+],
+[
+"p",
+null,
+"DAS lets you pay your debts through a debt payment programme (DPP)."
+],
+[
+"h",
+null,
+"Joint DPP"
+],
+[
+"p",
+null,
+"Both you and your partner need to qualify if you want a joint DPP."
+],
+[
+"h",
+null,
+"Who cannot apply for a DAS"
+],
+[
+"p",
+null,
+"You cannot apply for DAS if you:"
+],
+[
+"li",
+2,
+"have a protected trust deed"
+],
+[
+"li",
+2,
+"are bankrupt"
+],
+[
+"li",
+2,
+"have a Bankruptcy Restrictions Order"
+],
+[
+"li",
+2,
+"only have one debt and a court has given you more time to repay it (through a ‘time to pay direction’, ‘time to pay order’ or ‘time order’)"
+],
+[
+"p",
+null,
+"You may not be able to apply for a DAS if you're repaying money from your wages through a ‘conjoined arrestment order’ from a court. But there are some exceptions. You should speak to your money adviser about this."
+]
+],
+"sha": "a927e1bd3637"
 }

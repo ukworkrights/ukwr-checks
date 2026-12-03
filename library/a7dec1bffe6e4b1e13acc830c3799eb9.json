@@ -1,9 +1,145 @@
 {
 "url": "https://www.mygov.scot/what-is-trust-deed/debts",
-"read_at": "2026-12-02T22:43:07+00:00",
-"status": "202",
+"read_at": "2026-12-03T01:41:39+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Debts that can be included in a trust deed - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can include any unsecured debt such as:"
+],
+[
+"li",
+1,
+"bank account overdrafts"
+],
+[
+"li",
+1,
+"buy now, pay later credit"
+],
+[
+"li",
+1,
+"credit cards"
+],
+[
+"li",
+1,
+"missed payments (‘arrears’) for utilities, rent or council tax"
+],
+[
+"li",
+1,
+"payday loans"
+],
+[
+"li",
+1,
+"personal loans"
+],
+[
+"li",
+1,
+"store cards"
+],
+[
+"li",
+1,
+"unsecured car finance"
+],
+[
+"h",
+null,
+"Debts not written off"
+],
+[
+"p",
+null,
+"The following debts can be included in a trust deed but will not be written off at the end:"
+],
+[
+"li",
+2,
+"court fines"
+],
+[
+"li",
+2,
+"personal injury payments a court has told you to pay someone"
+],
+[
+"li",
+2,
+"secured loans (for example, mortgage arrears)"
+],
+[
+"li",
+2,
+"student loans"
+],
+[
+"p",
+null,
+"These creditors will get a payment from the trust deed but you will continue paying these debts at the end of the trust deed."
+],
+[
+"h",
+null,
+"Ongoing payments"
+],
+[
+"p",
+null,
+"You cannot include ongoing payments in a trust deed. This means things like:"
+],
+[
+"li",
+3,
+"council tax bills"
+],
+[
+"li",
+3,
+"child maintenance payments"
+],
+[
+"li",
+3,
+"insurance payments"
+],
+[
+"li",
+3,
+"rent or mortgage"
+],
+[
+"li",
+3,
+"utility bills such as gas, electricity and phone"
+],
+[
+"p",
+null,
+"You need to keep paying these separate to your trust deed."
+],
+[
+"p",
+null,
+"You can include missed payments (‘arrears’). But only if the missed payment happened before your trust deed was signed."
+],
+[
+"h",
+null,
+"Joint debts"
+],
+[
+"p",
+null,
+"If you share a debt with someone else and you sign a trust deed, the other person will become responsible for making payments towards the debt."
+]
+],
+"sha": "5b5a719c7b70"
 }
