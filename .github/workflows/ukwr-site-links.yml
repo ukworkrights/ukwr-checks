@@ -5,7 +5,15 @@ name: UKWR site links and PDFs
 on:
   schedule:
     - cron: '5 4 */1 * *'
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_fail:
+        # Fix plan step 4c (4 Dec 2026): the test switch. Ticked, the run stops with exit 1 before it writes its status row,
+        # so the Checks tab shows "Run failed" and the phone buzzes once. Used for the monthly test (fix plan step 12).
+        # Not on Site up: that is the heartbeat other jobs read.
+        description: 'Test switch: make this run fail on purpose (no status row is written)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -27,6 +35,11 @@ jobs:
           fetch-depth: 1
       - name: Status branch (for the run before)
         run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Test switch (fail on purpose)
+        if: ${{ inputs.test_fail == true }}
+        run: |
+          echo "Test switch is on: this run fails on purpose before the status row (fix plan step 4c)."
+          exit 1
       - name: Site check (links)
         id: run
         run: |
@@ -34,5 +47,5 @@ jobs:
           python3 tools/ukwr-site-health.py links /tmp/sh /tmp/st-read > /tmp/sh.log 2>&1
           RC=$?; cat /tmp/sh.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
       - name: Save to the status branch
-        if: always()
+        if: ${{ always() && inputs.test_fail != true }}
         run: bash tools/ukwr-status-save.sh site-links /tmp/sh "${{ steps.run.outputs.rc || 1 }}" 1 none
