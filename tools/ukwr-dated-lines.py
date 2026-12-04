@@ -32,7 +32,7 @@ if os.environ.get('UKWR_TODAY'): today = datetime.date.fromisoformat(os.environ[
 if P == 'live':
     P = O + '/pages'; os.makedirs(P, exist_ok=True)
     sm = subprocess.run(['curl', '-sL', '-m', '60', '-A', UA, 'https://ukworkrights.co.uk/sitemap.xml'], capture_output=True).stdout.decode('utf-8', 'ignore')
-    gl = sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/guide-[^<\s]+)', sm)))
+    gl = sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/(?:guide|letter)-[^<\s]+)', sm)))
     got = 0
     for u in gl:
         fn = P + '/' + u.rsplit('/', 1)[1]; fn = fn if fn.endswith('.html') else fn + '.html'
@@ -61,7 +61,7 @@ def kind_of(before):
     return best[0]
 
 items = []; boxes = 0; guides = 0
-for f in sorted(glob.glob(P + '/guide-*.html')):
+for f in sorted(glob.glob(P + '/guide-*.html') + glob.glob(P + '/letter-*.html')):
     s = open(f, encoding='utf-8', errors='ignore').read(); g = os.path.basename(f)
     if 'q-box' not in s: continue
     guides += 1

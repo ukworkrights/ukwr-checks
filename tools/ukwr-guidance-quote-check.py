@@ -16,7 +16,7 @@ KNOWN=set()  # boxes checked by hand and fine: (guide file name, first 40 letter
 if P=='live':
     P=O+'/pages'; os.makedirs(P,exist_ok=True)
     sm=subprocess.run(['curl','-sL','-m','60','-A',UA,'https://ukworkrights.co.uk/sitemap.xml'],capture_output=True).stdout.decode('utf-8',errors='ignore')
-    gl=sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/guide-[^<\s]+)',sm)))
+    gl=sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/(?:guide|letter)-[^<\s]+)',sm)))
     def dl(u):
         fn=P+'/'+u.rsplit('/',1)[1]; fn=fn if fn.endswith('.html') else fn+'.html'
         for a in range(3):
@@ -183,7 +183,7 @@ def extras(u):
     except Exception: pass
     t='\n'.join(out); open(fn,'w',encoding='utf-8').write(t); return t
 boxes=[]
-for f in sorted(glob.glob(P+'/guide-*.html')):
+for f in sorted(glob.glob(P+'/guide-*.html')+glob.glob(P+'/letter-*.html')):
     s=open(f,encoding='utf-8').read(); g=os.path.basename(f)
     heads=[(m.start(),re.sub('<[^>]+>','',m.group(1))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>',s,re.S)]
     last=None
