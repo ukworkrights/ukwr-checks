@@ -68,7 +68,7 @@ boxes = []
 for f in sorted(glob.glob(P + '/guide-*.html')):
     s = open(f, encoding='utf-8').read(); g = os.path.basename(f)
     heads = [(m.start(), re.sub('<[^>]+>', '', m.group(1))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>', s, re.S)]
-    for m in re.finditer(r'<div class="q-box[^"]*">(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>', s, re.S):
+    for m in re.finditer(r'<div class="q-box[^"]*"[^>]*>(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>', s, re.S):
         a = re.search(r'<a\b[^>]*href="(https?://(?:www\.)?legislation\.gov\.uk/[^"]+)"[^>]*>(.*?)</a>', m.group(2), re.S)
         bq = re.search(r'<blockquote class="q-text( q-long)?">(.*?)</blockquote>', m.group(1), re.S)
         if not a or not bq: continue

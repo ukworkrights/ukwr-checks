@@ -67,7 +67,7 @@ for f in sorted(glob.glob(P + '/guide-*.html')):
     guides += 1
     t = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S); gt = clean(t.group(1)) if t else g
     heads = [(m.start(), m.group(1), clean(m.group(2))) for m in re.finditer(r'<(h2|h3)[^>]*>(.*?)</h\1>', s, re.S)]
-    for m in re.finditer(r'<div class="q-box[^"]*">(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>', s, re.S):
+    for m in re.finditer(r'<div class="q-box[^"]*"[^>]*>(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>', s, re.S):
         bq = re.search(r'<blockquote class="q-text[^"]*">(.*?)</blockquote>', m.group(1), re.S)
         if not bq: continue
         boxes += 1

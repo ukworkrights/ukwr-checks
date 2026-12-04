@@ -132,7 +132,7 @@ if P=='live':
 src={}
 for f in sorted(glob.glob(P+'/guide-*.html')):
     s=open(f,encoding='utf-8').read(); g=os.path.basename(f)
-    for m in re.finditer(r'<div class="q-box[^"]*">(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>',s,re.S):
+    for m in re.finditer(r'<div class="q-box[^"]*"[^>]*>(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>',s,re.S):
         urls=re.findall(r'href="(https?://[^"]+)"',m.group(2))
         if not urls or any(k in urls[0] for k in SKIP): continue
         u=html.unescape(urls[0]).split('#')[0]
