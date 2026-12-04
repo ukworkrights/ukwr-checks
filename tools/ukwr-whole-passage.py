@@ -20,7 +20,7 @@ import re, sys, os, json, glob, html, hashlib, unicodedata
 
 P, L, O = sys.argv[1], sys.argv[2], sys.argv[3]; os.makedirs(O, exist_ok=True)
 HERE = os.path.dirname(os.path.abspath(__file__))
-SKIP = ('legislation.gov.uk', 'caa.co.uk', 'niassembly.gov.uk')
+SKIP = ('legislation.gov.uk', 'caa.co.uk', 'niassembly.gov.uk', 'nhsemployers.org')   # nhsemployers.org: 4 Dec 2026, Matt D6, until NHS Employers answers about public copies
 LONG = 12   # a list of more than this many items counts as a long list
 
 

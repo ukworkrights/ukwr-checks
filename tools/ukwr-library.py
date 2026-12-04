@@ -18,7 +18,7 @@ from bs4 import BeautifulSoup
 O = sys.argv[1]; MAXU = int(sys.argv[2]) if len(sys.argv) > 2 else 10**9
 LIB = O + '/library'; os.makedirs(LIB, exist_ok=True); os.makedirs(O + '/pages', exist_ok=True)
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
-SKIP = ('legislation.gov.uk', 'caa.co.uk', 'niassembly.gov.uk')
+SKIP = ('legislation.gov.uk', 'caa.co.uk', 'niassembly.gov.uk', 'nhsemployers.org')   # nhsemployers.org: 4 Dec 2026, Matt D6, until NHS Employers answers about public copies
 NOW = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
 BULLET = re.compile(r'^\s*(?:[•●▪■‣⁃∙➢–—\-\*o](?=\s)|\(?[a-z]\)|\(?[ivx]{1,5}\)|\d{1,2}[.)](?=\s))\s*')
 
