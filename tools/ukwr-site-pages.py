@@ -108,7 +108,7 @@ for u, s in pages.items():
             add('box_no_source', u, ' '.join(html.unescape(re.sub('<[^>]+>', ' ', seg)).split())[:120])
     if 'class="q-licence"' not in s: add('no_licence', u, 'no licence line')
     if 'class="guide-disclaimer"' not in s: add('no_disclaimer', u, 'no disclaimer')
-    for bq in re.findall(r'<blockquote class="q-text">(.*?)</blockquote>', s, re.S):
+    for bq in re.findall(r'<blockquote class="q-text[^"]*">(.*?)</blockquote>', s, re.S):   # 4 Dec 2026: long boxes read too
         t = ' '.join(html.unescape(re.sub('<[^>]+>', ' ', bq)).split())
         for m in re.finditer(r'(?i)\b(?:will|is due to|are due to|is expected to|are expected to|plans? to|is planned to|is set to)\b[^.;:(]{0,90}?\b(?:on|from|by|in force on|into effect on|into force on)\s+(\d{1,2})(?:st|nd|rd|th)? (%s) (20\d\d)' % '|'.join(MON), t):
             try: d = datetime.date(int(m.group(3)), MON.index(m.group(2).lower()) + 1, int(m.group(1)))

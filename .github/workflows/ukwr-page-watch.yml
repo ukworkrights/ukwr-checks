@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
-      EXPECTED_FINGERPRINT: 23ce1a49f111   # 3 Dec 2026: long boxes (q-text q-long) read too (owner: "I need all merge requests..."; replaces PR #10). Was 7fedb2349b5d (1 Dec 2026)
+      EXPECTED_FINGERPRINT: e034e0fddaba   # 4 Dec 2026: fingerprint brought in line with the script (PR #49 changed it without this; long boxes read in quote check and site pages). Was 23ce1a49f111
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
