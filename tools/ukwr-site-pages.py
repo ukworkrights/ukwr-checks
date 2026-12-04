@@ -101,7 +101,7 @@ for u, s in pages.items():
         if h.startswith(('mailto:', 'tel:', 'javascript:', 'data:')) or re.search(r"['+\s{}<>]", h): continue
         full = urllib.parse.urljoin(u, h)
         if full.startswith(SITE + '/') and '/api/' not in full and '/.netlify/' not in full: internal.setdefault(full, name)
-    if not name.startswith('guide-'): continue
+    if not name.startswith(('guide-', 'letter-')): continue   # step 8-0 (4 Dec 2026): letter guide pages hold boxes too
     for seg in re.split(r'(?=<div class="q-box)', s)[1:]:    # each box runs to the next box or heading
         seg = re.split(r'<h2\b', seg)[0]
         if '<blockquote' in seg and not re.search(r'<p class="q-src[^"]*">(?:(?!</p>).)*?<a\b[^>]*href="https?://', seg, re.S):

@@ -27,7 +27,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: f374c5d03470   # 4 Dec 2026: fingerprint brought in line with the script (PR #49 changed it without this; long boxes read in quote check and site pages). Was 4a8ada47a5e1
+      EXPECTED_FINGERPRINT: 53684f5bf6ac   # 4 Dec 2026 (fix plan step 8-0): letter-*.html pages read as well as guide-*.html. Was f374c5d03470
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4

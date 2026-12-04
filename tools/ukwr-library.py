@@ -181,7 +181,7 @@ def read(u):
 def main():
     # 1. the guides and their sources
     code, sm = get('https://ukworkrights.co.uk/sitemap.xml')
-    gl = sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/guide-[^<\s]+)', sm)))
+    gl = sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/(?:guide|letter)-[^<\s]+)', sm)))
     def dl(u):
         fn = O + '/pages/' + u.rsplit('/', 1)[1]; fn = fn if fn.endswith('.html') else fn + '.html'
         for a in range(3):
@@ -193,7 +193,7 @@ def main():
     print('guides in sitemap', len(gl), 'downloaded', got)
     if got < len(gl) * 0.95: print('STOP: could not download the guides'); sys.exit(1)
     urls = set()
-    for f in glob.glob(O + '/pages/guide-*.html'):
+    for f in glob.glob(O + '/pages/guide-*.html') + glob.glob(O + '/pages/letter-*.html'):
         s = open(f, encoding='utf-8', errors='ignore').read()
         for m in re.finditer(r'<p class="q-src[^"]*">(.*?)</p>', s, re.S):
             for x in re.findall(r'href="(https?://[^"]+)"', m.group(1)):

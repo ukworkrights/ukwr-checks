@@ -44,7 +44,7 @@ except Exception: pass
 # 1. the boxes, by guide heading and source
 groups = {}
 GUIDE = {}   # all box text on each guide (owner 1 Dec 2026: no repeats; words quoted under any heading of the guide count)
-for f in sorted(glob.glob(P + '/guide-*.html')):
+for f in sorted(glob.glob(P + '/guide-*.html') + glob.glob(P + '/letter-*.html')):
     s = open(f, encoding='utf-8', errors='ignore').read(); g = os.path.basename(f)
     heads = [(m.start(), html.unescape(re.sub('<[^>]+>', '', m.group(1)))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>', s, re.S)]
     last = None

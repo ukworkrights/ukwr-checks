@@ -117,7 +117,7 @@ def found(x,t,pdf): return x in t or near(x,t,pdf)
 if P=='live':
     P=O+'/pages'; os.makedirs(P,exist_ok=True)
     code,sm=get('https://ukworkrights.co.uk/sitemap.xml'); sm=sm.decode('utf-8','ignore')
-    gl=sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/guide-[^<\s]+)',sm)))
+    gl=sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/(?:guide|letter)-[^<\s]+)',sm)))
     def dl(u):
         fn=P+'/'+u.rsplit('/',1)[1]; fn=fn if fn.endswith('.html') else fn+'.html'
         for a in range(3):
@@ -130,7 +130,7 @@ if P=='live':
     if got<len(gl)*0.95: print('STOP: could not download the guides'); sys.exit(1)
 # 2. the source pages and our boxes on each
 src={}
-for f in sorted(glob.glob(P+'/guide-*.html')):
+for f in sorted(glob.glob(P+'/guide-*.html')+glob.glob(P+'/letter-*.html')):
     s=open(f,encoding='utf-8').read(); g=os.path.basename(f)
     for m in re.finditer(r'<div class="q-box[^"]*"[^>]*>(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>',s,re.S):
         urls=re.findall(r'href="(https?://[^"]+)"',m.group(2))
