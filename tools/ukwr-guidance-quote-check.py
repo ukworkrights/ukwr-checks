@@ -187,7 +187,7 @@ for f in sorted(glob.glob(P+'/guide-*.html')):
     s=open(f,encoding='utf-8').read(); g=os.path.basename(f)
     heads=[(m.start(),re.sub('<[^>]+>','',m.group(1))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>',s,re.S)]
     last=None
-    for m in re.finditer(r'<div class="q-box[^"]*">(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>',s,re.S):
+    for m in re.finditer(r'<div class="q-box[^"]*"[^>]*>(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>',s,re.S):
         bq=re.search(r'<blockquote class="q-text">(.*?)</blockquote>',m.group(1),re.S)
         if not bq: continue
         urls=re.findall(r'href="(https?://[^"]+)"',m.group(2))
