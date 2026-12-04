@@ -188,7 +188,7 @@ for f in sorted(glob.glob(P+'/guide-*.html')):
     heads=[(m.start(),re.sub('<[^>]+>','',m.group(1))) for m in re.finditer(r'<h2[^>]*>(.*?)</h2>',s,re.S)]
     last=None
     for m in re.finditer(r'<div class="q-box[^"]*"[^>]*>(.*?)<p class="q-src(?! q-commence)[^"]*">(.*?)</p>',s,re.S):
-        bq=re.search(r'<blockquote class="q-text">(.*?)</blockquote>',m.group(1),re.S)
+        bq=re.search(r'<blockquote class="q-text[^"]*">(.*?)</blockquote>',m.group(1),re.S)   # 4 Dec 2026: long boxes (q-text q-long) read too; they were skipped
         if not bq: continue
         urls=re.findall(r'href="(https?://[^"]+)"',m.group(2))
         if not urls: urls=last or []

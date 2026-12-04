@@ -23,7 +23,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: e31721cf98bf   # 2 Dec 2026: reviewed list (tools/ukwr-site-pages-ok.json), "made before <date>" skipped, junk_title check (owner 1 Dec 23:28)
+      EXPECTED_FINGERPRINT: 27fbc6d3ec88   # 4 Dec 2026: fingerprint brought in line with the script (PR #49 changed it without this; long boxes read in quote check and site pages). Was e31721cf98bf
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4

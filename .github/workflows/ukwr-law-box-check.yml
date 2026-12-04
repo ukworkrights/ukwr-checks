@@ -27,7 +27,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: 4a8ada47a5e1   # 3 Dec 2026: v2, part_quote (JOB 4) and long boxes (was 48937701b8f3)
+      EXPECTED_FINGERPRINT: f374c5d03470   # 4 Dec 2026: fingerprint brought in line with the script (PR #49 changed it without this; long boxes read in quote check and site pages). Was 4a8ada47a5e1
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
