@@ -24,6 +24,7 @@ jobs:
       EXPECTED_FINGERPRINT: 4b29c008a66c   # 5 Dec 2026 (phone-first plan part 9): the help pages are watched too, reported apart, never an alert. Was ac533047ee9f
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
       ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
     steps:

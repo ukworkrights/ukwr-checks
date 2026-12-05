@@ -151,7 +151,7 @@ def ai_check(it):
         return True
     j = ukwr_ai.ask_json('UK Work Rights is a free site of UK rights guides. Its guides (address slugs): ' + ', '.join(GUIDES[:400]) +
         '\n\nA new official item: ' + it['kind'] + ': "' + it['title'] + '" (' + it['source'] + ').\n'
-        'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 400)
+        'Could this change what one of these guides says, now or later? Reply as {"relevant": true or false, "guides": [up to 3 slugs from the list], "why": "at most 15 plain words"}.', 400, tag=it['title'])
     ai_calls += 1
     if j is None:
         return True
@@ -178,6 +178,9 @@ week = (now - datetime.timedelta(days=7)).date().isoformat()
 bad = [k for k, v in sources.items() if v.startswith('error')]
 rep = {'at': now.isoformat(), 'items': lst, 'added_today': added, 'new_7d': sum(1 for i in lst if i['first_seen'] > week),
        'sources': sources, 'sources_failed': len(bad), 'sources_total': len(sources), 'ai_checked': ai_calls, 'ai_dropped': ai_dropped, 'ai_usage': ukwr_ai.USAGE}
+if ukwr_ai.SHADOW:   # 5 Dec 2026: free model shadow run (comparison only, never used)
+    rep['ai_shadow'] = dict(ukwr_ai.shadow_summary('relevant'), rows=ukwr_ai.SHADOW)
+    print('ai shadow:', json.dumps({k: v for k, v in rep['ai_shadow'].items() if k != 'rows'}))
 json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
 print('coming up: read', len(items), 'items, on our topics', len(lst), 'new today', added, 'new in 7 days', rep['new_7d'], 'sources failed', len(bad), bad[:5])
 if len(bad) == len(sources): sys.exit(1)
