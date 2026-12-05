@@ -1,0 +1,43 @@
+# UKWR free second check (5 Dec 2026, owner's yes). SHADOW ONLY. Every day at 02:17 UTC a free AI model (Groq, repo secret
+# GROQ_API_KEY) reads the "In short" answer lines on the live site against the quote boxes they link to and says whether
+# each line says only what the official words say. Each line is read once, and again only when its words or its box change.
+# It only looks and counts: it never changes the site, never opens an issue, never wakes a Claude task and never messages
+# the owner. The flags stay in its report on the status branch (second-check/report-latest.json) for a later read, to see
+# how many are real before anything acts on them. Only public words from our own live pages are sent to the model.
+# Undo: delete this file, or the GROQ_API_KEY secret (then it reads nothing and says so).
+name: UKWR free second check (shadow)
+
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+
+concurrency:
+  group: ukwr-second-check
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (the lines read so far)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Second check
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-second-check.py live /tmp/sc /tmp/st-read > /tmp/sc.log 2>&1
+          RC=$?; tail -3 /tmp/sc.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: always()
+        run: bash tools/ukwr-status-save.sh second-check /tmp/sc "${{ steps.run.outputs.rc || 1 }}" 1 none
