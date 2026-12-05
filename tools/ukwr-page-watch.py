@@ -194,6 +194,12 @@ def fp(u):
                 # once, so a page could be read as another page's PDF (47 false 'box gone' alerts on 28 Nov). No -layout:
                 # columns came out interleaved and boxes could not be found.
                 text=subprocess.run(['pdftotext','-','-'],input=b,capture_output=True).stdout.decode('utf-8','ignore')
+            elif u.lower().split('?')[0].endswith('.docx') and b[:2]==b'PK':
+                # 5 Dec 2026 (owner's card #229): a box can quote an official Word download (Acas templates). Read its words,
+                # one line per paragraph, as the quote check and the library already do. The download watch watches the file too.
+                import zipfile,io
+                try: text=strip(re.sub(r'</w:p>','\n',zipfile.ZipFile(io.BytesIO(b)).read('word/document.xml').decode('utf-8','ignore')))
+                except Exception: text=''
             else: text=strip(b.decode('utf-8','ignore'))
         ps=paras(text)
         if len(ps)<3: return u,{'status':'empty'}

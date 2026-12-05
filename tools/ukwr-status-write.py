@@ -6,7 +6,7 @@ Never touches main. Never publishes anything. Prints one line.
 Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
 
 JOB          page-watch | quote-check | govuk-quick | coming-up | dated-lines | site-up | site-links | site-seo | law-box-check | site-pages | whole-passage
-             | inbox-look | law-applied | part-quote-count (5 Dec 2026: these three write result, why and counts into report.json themselves)
+             | inbox-look | law-applied | part-quote-count | download-watch (5 Dec 2026: these write result, why and counts into report.json themselves)
 OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
 STATUS_DIR   a checkout of the status branch
 EXIT_CODE    the check script's exit code
@@ -14,7 +14,7 @@ RUN_URL      link to this GitHub Actions run
 DUE_DAYS     days until the job is due again (7 for weekly; +1 day grace is added)
 Exit code: 0 = ran (with or without findings), 1 = the check failed or looks broken (so GitHub marks the run red).
 """
-import sys, os, json, gzip, shutil, datetime, glob
+import sys, os, re, json, gzip, shutil, datetime, glob
 
 job, out, st, rc, run_url, due_days, fpr = sys.argv[1:8]
 rc = int(rc); due_days = float(due_days)   # days; may be a fraction for hourly jobs
@@ -261,7 +261,7 @@ elif job == 'whole-passage':
     if counts['headings'] < 5000: result = 'check looks broken'; why = 'fewer than 5,000 guide headings checked'
     elif baseline: result = 'baseline'
     elif new: result = 'findings'
-elif job in ('inbox-look', 'law-applied', 'part-quote-count'):
+elif job in ('inbox-look', 'law-applied', 'part-quote-count', 'download-watch'):
     # 5 Dec 2026 (owner's yes, phone-first plan parts 5 and 7): these looks decide their own result (they know whether a Claude
     # task was woken, whether a law change has been applied, or that a count is only a count) and write result, why and counts
     # into report.json. "failed" and "check looks broken" turn the run red like any other check.
@@ -340,6 +340,12 @@ if rep is not None:
 fp_new = os.path.join(out, 'fingerprints.json.gz')
 if job == 'page-watch' and rep is not None and os.path.exists(fp_new):
     shutil.copy(fp_new, os.path.join(st, job, 'fingerprints.json.gz'))
+# 5 Dec 2026 (owner's answer to card #229): the download watch saves the official files it read today, and their words, so a
+# changed file's new document is ready to update the guide from (download-watch/files/<id>.docx and .txt).
+if job == 'download-watch' and rep is not None and os.path.isdir(os.path.join(out, 'files')):
+    os.makedirs(os.path.join(st, job, 'files'), exist_ok=True)
+    for f in os.listdir(os.path.join(out, 'files')):
+        if re.match(r'^[a-z0-9-]+\.(docx|txt)$', f): shutil.copy(os.path.join(out, 'files', f), os.path.join(st, job, 'files', f))
 sf = os.path.join(out, 'state.json')       # 29 Nov 2026: the two new checks carry on from where they stopped
 if job in ('law-box-check', 'site-pages') and rep is not None and os.path.exists(sf) and result not in ('failed', 'check looks broken'):
     shutil.copy(sf, os.path.join(st, job, 'state.json'))

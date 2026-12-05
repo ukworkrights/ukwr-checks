@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """UKWR looks test (5 Dec 2026). Offline tests for the free looks added in the phone-first plan (parts 5, 7a, 7b):
 the inbox look's no-secrets path, the 30 Nov law changes check against canned pages (a fake curl on PATH), the part-quote
-count against a tiny status branch, and the status writer's handling of their rows. Run by the smoke test. Needs no network.
+count against a tiny status branch, the download watch against canned Word files, and the status writer's handling of their rows. Run by the smoke test. Needs no network.
 Usage: ukwr-looks-test.py        (exit 0 = all passed)"""
 import os, sys, json, subprocess, tempfile, shutil, stat
 
@@ -93,6 +93,56 @@ try:
     rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-status-write.py'), 'inbox-look', os.path.join(tmp, 'il'), stw, '1', 'local', '1', 'test'])
     row = json.load(open(os.path.join(stw, 'status', 'inbox-look.json')))
     check('status writer: a failed inbox look turns the row red (exit 1)', rc == 1 and row['result'] == 'failed')
+    # 4. the download watch (5 Dec 2026, card #229) against canned files: a copy of the script with a test table, a binary-safe fake curl
+    import zipfile, io
+    def docx(lines):
+        b = io.BytesIO(); z = zipfile.ZipFile(b, 'w')
+        z.writestr('word/document.xml', '<w:document><w:body>' + ''.join('<w:p><w:r><w:t>%s</w:t></w:r></w:p>' % l for l in lines) + '</w:body></w:document>')
+        z.close(); return b.getvalue()
+    dt = os.path.join(tmp, 'dwt'); os.makedirs(os.path.join(dt, 'ukwr-download-watch'))
+    shutil.copy(os.path.join(HERE, 'ukwr-download-watch.py'), dt)
+    dp = os.path.join(tmp, 'dwpages'); os.makedirs(dp)
+    def put(name, data): open(os.path.join(dp, name), 'wb').write(data if isinstance(data, bytes) else data.encode())
+    put('templates', '<a href="/files/2026-07/Letter-template.docx">Word</a> <a href="/files/Form_2.docx">Word</a>')
+    put('files_2026-07_Letter-template.docx', docx(['Dear [name],', 'I am writing to appeal.']))
+    put('files_Form_2.docx', docx(['Form one']))
+    json.dump({'items': [{'id': 'letter', 'name': 'Letter', 'page': 'https://ex.gov/templates', 'file': 'https://ex.gov/files/2026-07/Letter-template.docx', 'stem': 'lettertemplate', 'words_sha256': '', 'pages': ['letter-x.html']},
+                         {'id': 'form', 'name': 'Form', 'page': 'https://ex.gov/templates', 'file': 'https://ex.gov/files/Form_2.docx', 'stem': 'form', 'words_sha256': '', 'pages': []}]},
+              open(os.path.join(dt, 'ukwr-download-watch.json'), 'w'))
+    dcurl = os.path.join(tmp, 'dbin'); os.makedirs(dcurl)
+    open(os.path.join(dcurl, 'curl'), 'w').write('#!/usr/bin/env python3\nimport sys,os,re\nargs=sys.argv[1:]\nurl=[a for a in args if a.startswith("http")][-1]\n'
+        'name=re.sub(r"^https?://[^/]+/","",url).rstrip("/").replace("/","_")\np=os.path.join(%r,name)\nw="\\n%%{http_code}" in " ".join(args)\n'
+        'if os.path.exists(p):\n    sys.stdout.buffer.write(open(p,"rb").read()+(b"\\n200" if w else b""))\nelse:\n    sys.stdout.write("\\n404" if w else "")\n' % dp)
+    os.chmod(os.path.join(dcurl, 'curl'), 0o755)
+    denv = {'PATH': dcurl + os.pathsep + os.environ.get('PATH', ''), 'UKWR_PAUSE': '0'}
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), '--rebase', 'all'], env=denv)
+    check('download watch: --rebase writes the words and sha256', rc == 0 and os.path.exists(os.path.join(dt, 'ukwr-download-watch', 'letter.txt')) and json.load(open(os.path.join(dt, 'ukwr-download-watch.json')))['items'][0]['words_sha256'], log[-200:])
+    out = os.path.join(tmp, 'dw')
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
+    rep = json.load(open(os.path.join(out, 'report.json')))
+    check('download watch: same words is ok, and today\'s files are saved', rc == 0 and rep['result'] == 'ok' and rep['counts']['same'] == 2 and os.path.exists(os.path.join(out, 'files', 'letter.docx')), log[-200:])
+    put('files_2026-07_Letter-template.docx', docx(['Dear [name],', 'I am writing to formally appeal.']))
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
+    rep = json.load(open(os.path.join(out, 'report.json'))); x = [i for i in rep['items'] if i['id'] == 'letter'][0]
+    check('download watch: changed words are a finding with the lines added and taken out', rep['result'] == 'findings' and x['state'] == 'changed' and x['added'] == ['I am writing to formally appeal.'] and x['taken_out'] == ['I am writing to appeal.'], json.dumps(x)[:300])
+    check('download watch: task A only for a file a page quotes', rep['woken'] == ['dry run: 1 for task A, nobody woken'], json.dumps(rep['woken']))
+    put('templates', '<a href="/files/2026-12/Letter-template.docx">Word</a> <a href="/files/Form_2.docx">Word</a>')
+    put('files_2026-12_Letter-template.docx', docx(['Dear [name],', 'I am writing to appeal.']))
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
+    rep = json.load(open(os.path.join(out, 'report.json'))); x = [i for i in rep['items'] if i['id'] == 'letter'][0]
+    check('download watch: a new upload with the same words is moved', x['state'] == 'moved' and '2026-12' in x['file_now'], json.dumps(x)[:300])
+    put('templates', '<p>no links</p>')
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
+    rep = json.load(open(os.path.join(out, 'report.json'))); x = [i for i in rep['items'] if i['id'] == 'form'][0]
+    check('download watch: page no longer linking the file is link_gone', x['state'] == 'link_gone', json.dumps(x)[:300])
+    stw2 = os.path.join(tmp, 'stw2'); os.makedirs(stw2)
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-status-write.py'), 'download-watch', out, stw2, '0', 'local', '1', 'test'])
+    row = json.load(open(os.path.join(stw2, 'status', 'download-watch.json')))
+    check('status writer: download watch row is findings and the files are on the status branch', row['result'] == 'findings' and os.path.exists(os.path.join(stw2, 'download-watch', 'files', 'letter.docx')), log[-200:])
+    shutil.rmtree(dp); os.makedirs(dp)
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
+    rep = json.load(open(os.path.join(out, 'report.json')))
+    check('download watch: nothing readable is check looks broken and exit 1', rc == 1 and rep['result'] == 'check looks broken')
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
 print('%d checks, %d failed' % (len(fails) + 0 if False else 0, len(fails)) if False else ('looks test: %s' % ('all passed' if not fails else '%d failed: %s' % (len(fails), '; '.join(fails)))))
