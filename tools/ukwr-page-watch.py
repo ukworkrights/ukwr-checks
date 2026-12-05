@@ -10,6 +10,9 @@ v4 (30 Nov 2026): a box is checked whole, every piece (list items, lines, parts 
 joins), not only its longest piece's first 60 letters (v3 named 3 of the 8 changed boxes on the housing protocol, 30 Nov).
 A box whose words are all still there is also named when a new paragraph on the page holds its words plus more (6.4 on
 30 Nov: "proceedings." became "proceedings (but also see paragraph 1.6).").
+5 Dec 2026 (phone-first plan part 9): the official pages our help entries link to (helplines.html and each guide's "Where to get
+help" section) are watched as well, with no boxes: a change or a gone page is listed under help_changed / help_gone in the
+report for the monthly help line check to read. Never an alert, never a wake.
 Footnote numbers and list letters between words are allowed, as in the quote check. A piece only counts as gone if it was on
 the page at the last run, so a piece that never matched here (the quote check owns those) cannot raise a false alert.
 Writes OUT_DIR/fingerprints.json.gz (keep it for next week) and OUT_DIR/report.json. Prints counts only.
@@ -118,6 +121,7 @@ if P=='live':
     P=O+'/pages'; os.makedirs(P,exist_ok=True)
     code,sm=get('https://ukworkrights.co.uk/sitemap.xml'); sm=sm.decode('utf-8','ignore')
     gl=sorted(set(re.findall(r'<loc>\s*(https://ukworkrights\.co\.uk/(?:guide|letter)-[^<\s]+)',sm)))
+    gl.append('https://ukworkrights.co.uk/helplines.html')   # 5 Dec 2026: the help line pages are watched too (help pages, no boxes)
     def dl(u):
         fn=P+'/'+u.rsplit('/',1)[1]; fn=fn if fn.endswith('.html') else fn+'.html'
         for a in range(3):
@@ -141,6 +145,26 @@ for f in sorted(glob.glob(P+'/guide-*.html')+glob.glob(P+'/letter-*.html')):
         first=' '.join(html.unescape(strip(bq.group(1))).split()[:12])
         src.setdefault(u,[]).append([g,first,pieces(bq.group(1))])   # v4: every piece of the box, as the quote check splits it
 print('source pages',len(src),'quote boxes',sum(len(v) for v in src.values()),'guides',len({b[0] for v in src.values() for b in v}))
+# 2b. 5 Dec 2026 (phone-first plan part 9; the monthly help line check reads page watch first): the official pages our help
+# entries link to are watched as well, with no boxes to check: helplines.html's outside links, and on each guide the links in
+# the "Where to get help" section (p.q-note and the ukwr-ways blocks). A change on one of these is never an alert and never
+# wakes a Claude task: it is listed under help_changed in the report, and the monthly help line check reads that.
+helpsrc={}
+def addhelp(u,g):
+    u=html.unescape(u).split('#')[0]
+    if u.startswith('https://ukworkrights.co.uk') or any(k in u for k in SKIP) or u in src: return
+    helpsrc.setdefault(u,set()).add(g)
+hl=P+'/helplines.html'
+if os.path.exists(hl):
+    for u in re.findall(r'href="(https?://[^"]+)"',open(hl,encoding='utf-8').read()): addhelp(u,'helplines.html')
+for f in sorted(glob.glob(P+'/guide-*.html')):
+    s=open(f,encoding='utf-8').read(); g=os.path.basename(f)
+    m=re.search(r'id="where-to-get-help".*?(?=<h2\b|<footer\b|$)',s,re.S)
+    if not m: continue
+    for u in re.findall(r'href="(https?://[^"]+)"',m.group(0)): addhelp(u,g)
+helpsrc={u:sorted(v) for u,v in helpsrc.items()}
+for u in helpsrc: src.setdefault(u,[])
+print('help pages',len(helpsrc),'(watched, no boxes)')
 if LIST: sys.exit(0)
 # 3. fingerprints
 def fp(u):
@@ -197,9 +221,14 @@ store={u:{'status':v['status'],'updated':v.get('updated',''),'h':sorted(v.get('p
 for u,v in old.items():
     if u in store and store[u]['status']!='200' and v.get('status')=='200': store[u]=dict(v,kept=True)
 json.dump(store,gzip.open(O+'/fingerprints.json.gz','wt',encoding='utf-8'))
-changed=[];gone=[];unread=[];new_pages=[]
+changed=[];gone=[];unread=[];new_pages=[];help_changed=[];help_gone=[]
 for u in urls:
     v=now[u]; o=old.get(u)
+    if u in helpsrc:   # 5 Dec 2026: a help page: changed or gone is recorded for the help line check, never an alert
+        if v['status'] in('404','410'): help_gone.append({'url':u,'status':v['status'],'guides':helpsrc[u]}); continue
+        if v['status']!='200' or not o or o.get('status')!='200' or o.get('v') not in(3,4): continue
+        if set(o['h'])!=set(v['paras']): help_changed.append({'url':u,'updated':v['updated'],'added_count':sum(1 for h in v['paras'] if h not in set(o['h'])),'removed_count':len(set(o['h'])-set(v['paras'])),'guides':helpsrc[u]})
+        continue
     if v['status'] in('404','410'): gone.append({'url':u,'status':v['status'],'boxes':src[u]}); continue
     if v['status']!='200': unread.append({'url':u,'status':v['status'],'boxes':len(src[u])}); continue
     if not o or o.get('status')!='200': new_pages.append(u); continue
@@ -220,6 +249,7 @@ for u in urls:
             grown=[r for x,r in ps if any(x in f and len(f)>len(x) for f in addn)]
             if grown: lost.append([g,first,0,len(ps),'still on the page, but its paragraph has new words: '+grown[0][:160]])
     changed.append({'url':u,'updated':v['updated'],'updated_before':o.get('updated',''),'added':added[:40],'added_count':len(added),'removed_count':removed,'boxes_no_longer_on_page':lost,'guides':sorted({b[0] for b in src[u]})})
-rep={'baseline':not old,'pages':len(urls),'read':sum(1 for v in now.values() if v['status']=='200'),'changed':changed,'gone':gone,'unread':unread,'new_pages':new_pages}
+rep={'baseline':not old,'pages':len(urls)-len(helpsrc),'read':sum(1 for u,v in now.items() if v['status']=='200' and u not in helpsrc),'changed':changed,'gone':gone,'unread':[x for x in unread if x['url'] not in helpsrc],'new_pages':[u for u in new_pages if u not in helpsrc],
+     'help_pages':len(helpsrc),'help_read':sum(1 for u in helpsrc if now[u]['status']=='200'),'help_changed':help_changed,'help_gone':help_gone}   # 5 Dec 2026: help pages reported apart
 json.dump(rep,open(O+'/report.json','w'),ensure_ascii=False,indent=1)
 print('pages',len(urls),'read',rep['read'],'baseline' if not old else 'compared','changed',len(changed),'with lost boxes',sum(1 for c in changed if c['boxes_no_longer_on_page']),'gone',len(gone),'unread',len(unread),'new',len(new_pages))
