@@ -31,10 +31,18 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Slot guard (5 Dec 2026, fix plan 11c; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
+        id: guard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ukwr-slot-guard.py quote-check 12
+
       - name: PDF reader
+        if: steps.guard.outputs.skip != 'true'
         run: sudo apt-get install -y -qq poppler-utils >/dev/null || echo "pdftotext missing, PDF sources will show as unread"
 
       - name: Script fingerprint
+        if: steps.guard.outputs.skip != 'true'
         id: fp
         run: |
           FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-guidance-quote-check.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
@@ -42,6 +50,7 @@ jobs:
           if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::quote check script fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
 
       - name: Guidance quote check (20 to 40 minutes)
+        if: steps.guard.outputs.skip != 'true'
         id: run
         run: |
           set +e
@@ -56,10 +65,10 @@ jobs:
           echo "rc=$RC" >> "$GITHUB_OUTPUT"
 
       - name: Save to the status branch (never main)
-        if: always() && steps.fp.outcome == 'success'
+        if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true'
         run: bash tools/ukwr-status-save.sh quote-check /tmp/qc/out "${{ steps.run.outputs.rc || 1 }}" 4 "${{ steps.fp.outputs.fp }}"
 
       - name: Summary
-        if: always()
+        if: (always()) && steps.guard.outputs.skip != 'true'
         run: |
           { echo "### UKWR guidance quote check"; echo '```'; tail -n 3 /tmp/qc/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

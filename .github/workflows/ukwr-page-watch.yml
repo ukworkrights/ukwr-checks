@@ -31,10 +31,18 @@ jobs:
         with:
           fetch-depth: 1
 
+      - name: Slot guard (5 Dec 2026, fix plan 11c; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
+        id: guard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ukwr-slot-guard.py page-watch 6
+
       - name: PDF reader
+        if: steps.guard.outputs.skip != 'true'
         run: sudo apt-get install -y -qq poppler-utils >/dev/null || echo "pdftotext missing, PDF sources will show as unread"
 
       - name: Script fingerprint
+        if: steps.guard.outputs.skip != 'true'
         id: fp
         run: |
           FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-page-watch.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
@@ -42,6 +50,7 @@ jobs:
           if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::page watch script fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
 
       - name: Last week's fingerprints from the status branch
+        if: steps.guard.outputs.skip != 'true'
         run: |
           mkdir -p /tmp/pw
           if git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/prev-status 2>/dev/null \
@@ -52,6 +61,7 @@ jobs:
           fi
 
       - name: Page watch (30 to 60 minutes)
+        if: steps.guard.outputs.skip != 'true'
         id: run
         run: |
           set +e
@@ -65,10 +75,10 @@ jobs:
           echo "rc=$RC" >> "$GITHUB_OUTPUT"
 
       - name: Save to the status branch (never main)
-        if: always() && steps.fp.outcome == 'success'
+        if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true'
         run: bash tools/ukwr-status-save.sh page-watch /tmp/pw/out "${{ steps.run.outputs.rc || 1 }}" 1 "${{ steps.fp.outputs.fp }}"
 
       - name: Summary
-        if: always()
+        if: (always()) && steps.guard.outputs.skip != 'true'
         run: |
           { echo "### UKWR page watch"; echo '```'; tail -n 3 /tmp/pw/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
