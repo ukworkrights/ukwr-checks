@@ -1,0 +1,41 @@
+{
+ "mode": "up",
+ "at": "2026-11-28T23:37:38+00:00",
+ "liveBuild": "v790",
+ "pages": [
+  {
+   "url": "https://ukworkrights.co.uk/",
+   "status": "200",
+   "ms": 279,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guides.html",
+   "status": "200",
+   "ms": 298,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guide-holiday-entitlement.html",
+   "status": "404",
+   "ms": 299,
+   "ok": false
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guide-statutory-sick-pay.html",
+   "status": "404",
+   "ms": 261,
+   "ok": false
+  },
+  {
+   "url": "https://ukworkrights.co.uk/ukwr-build.json",
+   "status": "200",
+   "ms": 157,
+   "ok": true
+  }
+ ],
+ "failed": [],
+ "failedBefore": 0,
+ "down": false,
+ "slowestMs": 299
+}

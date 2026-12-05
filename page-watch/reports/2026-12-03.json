@@ -1,0 +1,1187 @@
+{
+ "baseline": false,
+ "pages": 4810,
+ "read": 4604,
+ "changed": [
+  {
+   "url": "https://www.gov.uk/self-assessment-tax-returns/claiming-a-tax-refund",
+   "updated": "2024-11-05T16:46:12+00:00",
+   "updated_before": "2024-11-05T16:46:12+00:00",
+   "added": [
+    "If you’ve paid too much tax in Self Assessment, you can get a refund.",
+    "If you have Self Assessment tax that will be due in the next 45 days (for example a payment on account ), HM Revenue and Customs ( HMRC ) will pay that off first. You can get a refund of any amount that’s left over.",
+    "There’s a different way to get a refund if you’ve ever used Making Tax Digital for Income Tax .",
+    "The way you get a refund depends on whether you asked for a refund on your tax return.",
+    "You may have done this by completing the ‘Overpaid tax’ or ‘If you have paid too much tax’ section.",
+    "If you’re not sure, check your tax return. If you sent it online, you can do this in your HMRC online account . If you sent it by post, check your records or contact HMRC to ask for a copy.",
+    "HMRC does not send details of tax refunds by email. You can report suspicious emails to them.",
+    "If you asked for a refund in your tax return",
+    "HMRC will usually refund you automatically.",
+    "If you paid the tax by card, HMRC will always try to refund that card first.",
+    "If they cannot refund to the card you paid with, HMRC will use the details you gave on your tax return.",
+    "The amount may show as credit on your HMRC online account while your refund is being processed.",
+    "If you did not ask for a refund in your tax return",
+    "Any overpaid tax will show as credit on your HMRC online account. To get your refund, you’ll need to make a claim.",
+    "Sign in to your HMRC online account .",
+    "Check the Self Assessment section to see if you’re owed a refund.",
+    "Select ‘Claim a tax refund’ and follow the instructions.",
+    "After you make a claim, the amount may still show as available credit while HMRC processes your refund.",
+    "You can claim by post. Write to HMRC and tell them:",
+    "your National Insurance number",
+    "your Unique Taxpayer Reference ( UTR )",
+    "the name, account number and sort code for the bank account you want the refund paid to",
+    "You cannot start a new refund claim by phone.",
+    "You’ll usually get your refund within 2 weeks of:",
+    "when you sent your return, if you asked for a refund in an online tax return",
+    "the date on your tax calculation letter (SA302) , if you asked for a refund in a paper return",
+    "making a claim through your HMRC online account",
+    "If you claimed a refund by post, check when you can expect a reply from HMRC .",
+    "If you have not got your refund within 2 weeks",
+    "This means your refund is being checked manually and may take up to 12 more weeks.",
+    "If you have not got your refund after 14 weeks in total, contact HMRC ."
+   ],
+   "added_count": 31,
+   "removed_count": 5,
+   "guides": [
+    "guide-money-tax.html",
+    "guide-tax-codes.html"
+   ],
+   "carried": "2026-12-03T06:50:07+00:00",
+   "waiting_pr": 129,
+   "waiting_build": "v840",
+   "waiting_status": "waiting",
+   "boxes_no_longer_on_page_waiting": [
+    [
+     "guide-money-tax.html",
+     "You may be able to get a tax refund (also known as",
+     1,
+     1,
+     "You may be able to get a tax refund (also known as a ‘repayment’ or ‘rebate’) if you’ve paid too much tax. You can check how to claim a tax refund. You may not get a refund if you have tax due in the "
+    ],
+    [
+     "guide-money-tax.html",
+     "You can check when you can expect a reply from HMRC about",
+     1,
+     1,
+     "You can check when you can expect a reply from HMRC about your claim. The status of your refund may show as ‘pending’ in your online tax account. This means that the refund has been created but still "
+    ],
+    [
+     "guide-tax-codes.html",
+     "You may not get a refund if you have tax due in",
+     1,
+     1,
+     "You may not get a refund if you have tax due in the next 45 days (for example for a payment on account). Instead, the money will be deducted from the tax you owe."
+    ]
+   ]
+  }
+ ],
+ "gone": [],
+ "unread": [
+  {
+   "url": "https://inwo.spso.org.uk/",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/national-whistleblowing-standards",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/node/262",
+   "status": "403",
+   "boxes": 3
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-1-early-resolution",
+   "status": "403",
+   "boxes": 14
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-2-investigation",
+   "status": "403",
+   "boxes": 7
+  },
+  {
+   "url": "https://inwo.spso.org.uk/what-whistleblowing",
+   "status": "403",
+   "boxes": 6
+  },
+  {
+   "url": "https://inwo.spso.org.uk/your-complaint-ready-inwo",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/3/",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/4/",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/5/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/6/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/building-standards-procedural-handbook-third-edition-version-1-9/pages/2/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/building-standards-procedural-handbook-third-edition-version-1-9/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/2/",
+   "status": "202",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/3/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/1/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/2/",
+   "status": "202",
+   "boxes": 32
+  },
+  {
+   "url": "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/3/",
+   "status": "202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/4/",
+   "status": "202",
+   "boxes": 40
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/1/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/2/",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/3/",
+   "status": "202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/4/",
+   "status": "202",
+   "boxes": 51
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/5/",
+   "status": "202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/6/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/7/",
+   "status": "202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/8/",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/9/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/10/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/11/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/12/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/3/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/5/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/6/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/7/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/9/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/2/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/3/",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/4/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/5/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/6/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/7/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-exercise-constables-power-stop-search-person-scotland/pages/2/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/code-practice-exercise-constables-power-stop-search-person-scotland/pages/4/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/11/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/12/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/13/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/14/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/16/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/19/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/20/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/21/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/22/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/23/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/24/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/25/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/26/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/ending-destitution-together/pages/9/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificate-reform-updates/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/assessment-process/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/buildings-for-let/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/exceptions/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/how-to-get-an-epc/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/private-rented-buildings/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/requirements/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/fair-rent-registration-application-form/",
+   "status": "202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/fair-work-action-plan-impact-report-2026/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/fire-and-smoke-alarms-in-scottish-homes/pages/what-each-home-needs/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/fire-and-smoke-alarms-in-scottish-homes/pages/what-the-alarms-must-have/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/fire-rescue-framework-scotland-2022/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/foi-eir-section-60-code-practice/pages/1/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/foi-eir-section-60-code-practice/pages/2/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/foi-eir-section-60-code-practice/pages/3/",
+   "status": "202",
+   "boxes": 37
+  },
+  {
+   "url": "https://www.gov.scot/publications/foi-eir-section-60-code-practice/pages/4/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-education-children-unable-attend-school-due-ill-health/pages/2/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-on-local-connection-code-of-guidance-chapter-7/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-self-disclosure-previous-convictions-alternatives-prosecution-scotland-under-rehabilitation-offenders-act-1974/pages/1/",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-self-disclosure-previous-convictions-alternatives-prosecution-scotland-under-rehabilitation-offenders-act-1974/pages/2/",
+   "status": "202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-self-disclosure-previous-convictions-alternatives-prosecution-scotland-under-rehabilitation-offenders-act-1974/pages/3/",
+   "status": "202",
+   "boxes": 47
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-self-disclosure-previous-convictions-alternatives-prosecution-scotland-under-rehabilitation-offenders-act-1974/pages/4/",
+   "status": "202",
+   "boxes": 17
+  },
+  {
+   "url": "https://www.gov.scot/publications/guidance-self-disclosure-previous-convictions-alternatives-prosecution-scotland-under-rehabilitation-offenders-act-1974/pages/5/",
+   "status": "202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/guide-stop-search-scotland/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/high-hedges-scotland-act-2013-revised-guidance-local-authorities-2019/pages/3/",
+   "status": "202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/high-hedges-scotland-act-2013-revised-guidance-local-authorities-2019/pages/6/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/high-hedges-scotland-act-2013-revised-guidance-local-authorities-2019/pages/7/",
+   "status": "202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-education-guidance-2/pages/1/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-education-guidance-2/pages/10/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-education-guidance-2/pages/3/",
+   "status": "202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-education-guidance-2/pages/4/",
+   "status": "202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-education-guidance-2/pages/5/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-education-guidance-2/pages/6/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/home-owner-debtor-protection-scotland-act-2010-guidance-pre-action-requirements-creditors/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/4/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/5/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/6/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/7/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/1/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/10/",
+   "status": "202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/13/",
+   "status": "202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/2/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/7/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/8/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/9/",
+   "status": "202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/10/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/8/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/9/",
+   "status": "202",
+   "boxes": 28
+  },
+  {
+   "url": "https://www.gov.scot/publications/letting-agent-code-practice/pages/1/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/letting-agent-code-practice/pages/4/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/letting-agent-code-practice/pages/7/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/nhs-staff-pay/pages/agenda-for-change-staff/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/non-native-species-code-practice/pages/5/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/non-native-species-code-practice/pages/9/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/parenting-plan/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/2",
+   "status": "202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/2/",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/3",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/4",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/4/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/5",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/6",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/planning-circular-10-2009-planning-enforcement/pages/1/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/pnbs-circular-2026-05-maternity-adoption-pay/pages/1/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/pnbs-circular-2026-05-maternity-adoption-pay/pages/2/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/pnbs-circular-2026-06-carry-over-annual-leave/pages/2/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-circular-2022-01-double-lock-rest-day-compensation/pages/1/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2023-07-short-notice-rest-day-working-allowance/pages/1/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-06-parental-bereavement-leave/pages/2/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-07-maternity-adoption-support-leave/pages/1/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-07-maternity-adoption-support-leave/pages/2/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-08-family-friendly-provisions/pages/2/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/1/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/2/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/3/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/4/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/5/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/6/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-02-superintending-ranks-pay/pages/2/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-03-senior-officers-pay/pages/2/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-04-allowances/pages/1/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-04-allowances/pages/2/",
+   "status": "202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/4/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/6/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/7/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/8/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-residential-tenancies-landlords-guide/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-residential-tenancy-model-agreement/",
+   "status": "202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.gov.scot/publications/property-factors-scotland-act-2011-code-conduct-property-factors-2/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/regulation-letting-agents-monitoring-compliance-enforcement-framework-updated-2021/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/rental-discrimination-guidance-for-scotland/",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/10/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/11/",
+   "status": "202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/15/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/16/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/4/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/5/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/7/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/right-repair/",
+   "status": "202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/2/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/3/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/4/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/5/",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-social-housing-charter-november-2022/pages/2/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/10/",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/11/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/13/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/14/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/5/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/11/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/5/",
+   "status": "202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/8/",
+   "status": "202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/9/",
+   "status": "202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/5/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/6/",
+   "status": "202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/8/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/9/",
+   "status": "202",
+   "boxes": 34
+  },
+  {
+   "url": "https://www.gov.scot/publications/tenant-information-pack-revised-december-2016/pages/3",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/2/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/4/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/5/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/6/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/7/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/8/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/organisations/hm-revenue-customs/contact/income-tax-enquiries-for-individuals-pensioners-and-employees",
+   "status": "error",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/care-act-statutory-guidance/care-and-support-statutory-guidance",
+   "status": "error",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim52770",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/no/no/no/yes",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/no/no/yes",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/no/yes",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/yes/after-jul-2023/no",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/yes/after-jul-2023/yes",
+   "status": "empty",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.spso.org.uk/",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/complaintsprinciples",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/difficulties-and-delays-the-complaints-process",
+   "status": "403",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.spso.org.uk/how-to-complain-about-public-service",
+   "status": "403",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.spso.org.uk/how-we-handle-complaints",
+   "status": "403",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.spso.org.uk/sites/spso/files/csa/NHSPublicFacingGuideJan2021.pdf",
+   "status": "403",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.spso.org.uk/the-model-complaints-handling-procedures",
+   "status": "403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/time-limit-for-making-complaints-to-spso",
+   "status": "403",
+   "boxes": 8
+  }
+ ],
+ "new_pages": [],
+ "carried": 1,
+ "waiting": [
+  {
+   "url": "https://www.gov.uk/self-assessment-tax-returns/claiming-a-tax-refund",
+   "updated": "2024-11-05T16:46:12+00:00",
+   "updated_before": "2024-11-05T16:46:12+00:00",
+   "added": [
+    "If you’ve paid too much tax in Self Assessment, you can get a refund.",
+    "If you have Self Assessment tax that will be due in the next 45 days (for example a payment on account ), HM Revenue and Customs ( HMRC ) will pay that off first. You can get a refund of any amount that’s left over.",
+    "There’s a different way to get a refund if you’ve ever used Making Tax Digital for Income Tax .",
+    "The way you get a refund depends on whether you asked for a refund on your tax return.",
+    "You may have done this by completing the ‘Overpaid tax’ or ‘If you have paid too much tax’ section.",
+    "If you’re not sure, check your tax return. If you sent it online, you can do this in your HMRC online account . If you sent it by post, check your records or contact HMRC to ask for a copy.",
+    "HMRC does not send details of tax refunds by email. You can report suspicious emails to them.",
+    "If you asked for a refund in your tax return",
+    "HMRC will usually refund you automatically.",
+    "If you paid the tax by card, HMRC will always try to refund that card first.",
+    "If they cannot refund to the card you paid with, HMRC will use the details you gave on your tax return.",
+    "The amount may show as credit on your HMRC online account while your refund is being processed.",
+    "If you did not ask for a refund in your tax return",
+    "Any overpaid tax will show as credit on your HMRC online account. To get your refund, you’ll need to make a claim.",
+    "Sign in to your HMRC online account .",
+    "Check the Self Assessment section to see if you’re owed a refund.",
+    "Select ‘Claim a tax refund’ and follow the instructions.",
+    "After you make a claim, the amount may still show as available credit while HMRC processes your refund.",
+    "You can claim by post. Write to HMRC and tell them:",
+    "your National Insurance number",
+    "your Unique Taxpayer Reference ( UTR )",
+    "the name, account number and sort code for the bank account you want the refund paid to",
+    "You cannot start a new refund claim by phone.",
+    "You’ll usually get your refund within 2 weeks of:",
+    "when you sent your return, if you asked for a refund in an online tax return",
+    "the date on your tax calculation letter (SA302) , if you asked for a refund in a paper return",
+    "making a claim through your HMRC online account",
+    "If you claimed a refund by post, check when you can expect a reply from HMRC .",
+    "If you have not got your refund within 2 weeks",
+    "This means your refund is being checked manually and may take up to 12 more weeks.",
+    "If you have not got your refund after 14 weeks in total, contact HMRC ."
+   ],
+   "added_count": 31,
+   "removed_count": 5,
+   "guides": [
+    "guide-money-tax.html",
+    "guide-tax-codes.html"
+   ],
+   "carried": "2026-12-03T06:50:07+00:00",
+   "waiting_pr": 129,
+   "waiting_build": "v840",
+   "waiting_status": "waiting",
+   "boxes_no_longer_on_page_waiting": [
+    [
+     "guide-money-tax.html",
+     "You may be able to get a tax refund (also known as",
+     1,
+     1,
+     "You may be able to get a tax refund (also known as a ‘repayment’ or ‘rebate’) if you’ve paid too much tax. You can check how to claim a tax refund. You may not get a refund if you have tax due in the "
+    ],
+    [
+     "guide-money-tax.html",
+     "You can check when you can expect a reply from HMRC about",
+     1,
+     1,
+     "You can check when you can expect a reply from HMRC about your claim. The status of your refund may show as ‘pending’ in your online tax account. This means that the refund has been created but still "
+    ],
+    [
+     "guide-tax-codes.html",
+     "You may not get a refund if you have tax due in",
+     1,
+     1,
+     "You may not get a refund if you have tax due in the next 45 days (for example for a payment on account). Instead, the money will be deducted from the tax you owe."
+    ]
+   ]
+  }
+ ],
+ "turned_down": []
+}

@@ -1,0 +1,365 @@
+{
+ "boxes": 47152,
+ "urls": 4797,
+ "checked": 46768,
+ "ok": 46763,
+ "changed": [
+  {
+   "guide": "guide-money-tax.html",
+   "heading": "How long must I keep my records?",
+   "first": "You need to keep records if you have to send",
+   "url": "https://www.gov.uk/keeping-your-pay-tax-records",
+   "missing": 1,
+   "of": 1,
+   "ours": "You need to keep records if you have to send HM Revenue and Customs (HMRC) a Self Assessment tax return. You’ll need your records to fill in your tax return correctly. If HMRC checks your tax return, they may ask for the documents. You must also keep records for business income and outgoings if you’",
+   "now": "...C checks your tax return, they may ask for the documents.  >>> If you use Making Tax Digital for Income Tax, you need to create your records in a different way . You must also keep records for business income and outgoings if you’re self-employed or a landlord. How to keep your reco"
+  },
+  {
+   "guide": "guide-money-tax.html",
+   "heading": "How long must I keep my records?",
+   "first": "You must keep records about your business income and costs",
+   "url": "https://www.gov.uk/keeping-your-pay-tax-records/how-long-to-keep-your-records",
+   "missing": 1,
+   "of": 1,
+   "ours": "You must keep records about your business income and costs for longer if you’re self-employed. How long you should keep your records depends on whether you send your tax return before or after the deadline. HM Revenue and Customs (HMRC) may check your records to make sure you’re paying the right amo",
+   "now": "...ess income and costs for longer if you’re self-employed  >>> or a landlord. How long you should keep your records depends on whether you send your tax return before or after the deadline . HM Revenue and Customs ( HMRC ) may check your records to make sure you’re paying the right "
+  }
+ ],
+ "gone": [],
+ "unread": [
+  {
+   "url": "https://www.mygov.scot/how-to-go-bankrupt",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/how-to-get-trust-deed",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/who-should-apply",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/how-to-apply",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/after-you-apply",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/hospital-to-care-home",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.spso.org.uk/how-to-complain-about-public-service",
+   "why": "HTTP 403",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.spso.org.uk/time-limit-for-making-complaints-to-spso",
+   "why": "HTTP 403",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/11/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 26
+  },
+  {
+   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/7/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/home-owners-support-fund/who-can-apply",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/if-youre-homeless",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/10/",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/13/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/14/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/11/",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.spso.org.uk/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-social-housing-charter-november-2022/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/complaintsprinciples",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/the-model-complaints-handling-procedures",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/difficulties-and-delays-the-complaints-process",
+   "why": "HTTP 403",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.spso.org.uk/how-we-handle-complaints",
+   "why": "HTTP 403",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/human-trafficking-support",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.spso.org.uk/sites/spso/files/csa/NHSPublicFacingGuideJan2021.pdf",
+   "why": "HTTP 403",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://inwo.spso.org.uk/national-whistleblowing-standards",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-1-early-resolution",
+   "why": "HTTP 403",
+   "boxes": 14
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-2-investigation",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://inwo.spso.org.uk/node/262",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://inwo.spso.org.uk/your-complaint-ready-inwo",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/tenant-information-pack-revised-december-2016/pages/3",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/how-care-is-regulated",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://inwo.spso.org.uk/what-whistleblowing",
+   "why": "HTTP 403",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 34
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/7/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/",
+   "why": "HTTP 403",
+   "boxes": 1
+  }
+ ],
+ "not_on_linked_page": [],
+ "only_in_child_page": [],
+ "waiting": [
+  {
+   "guide": "guide-money-tax.html",
+   "heading": "How do I get a tax refund?",
+   "first": "You may be able to get a tax refund (also",
+   "url": "https://www.gov.uk/self-assessment-tax-returns/claiming-a-tax-refund",
+   "missing": 1,
+   "of": 1,
+   "ours": "You may be able to get a tax refund (also known as a ‘repayment’ or ‘rebate’) if you’ve paid too much tax. You can check how to claim a tax refund. You may not get a refund if you have tax due in the next 45 days (for example for a payment on account). Instead, the money will be deducted from the ta",
+   "now": "(start not found) ...Assessment, you can get a refund. If you have Self Assessment tax that will be due in the next 45 days (for example a payment on account ), HM Revenue and Customs ( HMRC ) will pay that off first. You can get a refund of any amount that’s left over. There’s a different way to get a refund if you’ve ",
+   "waiting_pr": 129,
+   "waiting_build": "v840",
+   "waiting_status": "waiting"
+  },
+  {
+   "guide": "guide-money-tax.html",
+   "heading": "How do I get a tax refund?",
+   "first": "You can check when you can expect a reply from",
+   "url": "https://www.gov.uk/self-assessment-tax-returns/claiming-a-tax-refund",
+   "missing": 1,
+   "of": 1,
+   "ours": "You can check when you can expect a reply from HMRC about your claim. The status of your refund may show as ‘pending’ in your online tax account. This means that the refund has been created but still needs to be approved and paid.",
+   "now": "...bill. You can check when you can expect a reply from HMRC .  >>> They’ll pay any refund directly into your bank account, as long as you include your bank details on your tax return. If you’ve missed the deadline to change your return If your return is incorrect and it’s more than 12 m",
+   "waiting_pr": 129,
+   "waiting_build": "v840",
+   "waiting_status": "waiting"
+  },
+  {
+   "guide": "guide-tax-codes.html",
+   "heading": "What are payments on account?",
+   "first": "You may not get a refund if you have tax",
+   "url": "https://www.gov.uk/self-assessment-tax-returns/claiming-a-tax-refund",
+   "missing": 1,
+   "of": 1,
+   "ours": "You may not get a refund if you have tax due in the next 45 days (for example for a payment on account). Instead, the money will be deducted from the tax you owe.",
+   "now": "NOT ON THE PAGE",
+   "waiting_pr": 129,
+   "waiting_build": "v840",
+   "waiting_status": "waiting"
+  }
+ ],
+ "turned_down": []
+}

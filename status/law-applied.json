@@ -1,0 +1,29 @@
+{
+ "job": "law-applied",
+ "ran_at": "2026-12-05T10:30:56+00:00",
+ "ran_at_london": "2026-12-05 10:30",
+ "result": "ok",
+ "why": "3 not yet applied, 0 done; nidirect unchanged",
+ "counts": {
+  "watched": 4,
+  "not_yet": 3,
+  "applied_todo": 0,
+  "done": 0,
+  "still_says": 1,
+  "changed_pages": 0,
+  "unread": 0,
+  "changed": 0,
+  "new_this_run": 0,
+  "requests": 4,
+  "states": {
+   "awaab-law-reg3": "not_yet",
+   "electrical-safety-reg3": "not_yet",
+   "gas-safety-ni-reg36": "not_yet",
+   "small-claims-ni-nidirect": "still_says"
+  }
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/47509733207",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-13T10:30:56+00:00",
+ "report": "law-applied/reports/2026-12-05.json"
+}

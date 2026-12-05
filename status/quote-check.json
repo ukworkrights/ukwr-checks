@@ -1,0 +1,27 @@
+{
+ "job": "quote-check",
+ "ran_at": "2026-12-04T12:42:27+00:00",
+ "ran_at_london": "2026-12-04 12:42",
+ "result": "findings",
+ "why": "",
+ "counts": {
+  "boxes": 48260,
+  "source_pages": 4902,
+  "checked": 47795,
+  "ok": 47750,
+  "changed": 45,
+  "changed_pages": 12,
+  "gone": 0,
+  "unread": 64,
+  "unread_boxes": 465,
+  "not_on_linked_page": 0,
+  "only_in_child_page": 0,
+  "new_not_on_linked_page": 0,
+  "waiting": 0,
+  "turned_down": 0
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/47324108251",
+ "script_fingerprint": "e3aa6d0499da",
+ "due_again_by": "2026-12-09T12:42:27+00:00",
+ "report": "quote-check/reports/2026-12-04.json"
+}

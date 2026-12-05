@@ -1,0 +1,1532 @@
+{
+ "at": "2026-12-04T11:19:14+00:00",
+ "boxes": 18486,
+ "links": 7808,
+ "checked_tonight": 270,
+ "requests": 300,
+ "left_this_round": 4954,
+ "stopped": "",
+ "kinds": {
+  "made_link": 28,
+  "part_quote": 30,
+  "not_in_law": 26
+ },
+ "read_first_for_dates": 0,
+ "open": 756,
+ "baseline": true,
+ "new": [
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-industrial-tribunal-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1|aaclaimorpartofaclaimasregardsliabilityr",
+   "kind": "not_in_law",
+   "guide": "guide-industrial-tribunal-appeals-northern-ireland.html",
+   "heading": "What is a judgment?",
+   "url": "https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1",
+   "name": "Industrial Tribunals and Fair Employment Tribunal (Constitution and Rules of Procedure) Regulations (Northern Ireland) 2020, Schedule 1, rule 1",
+   "detail": {
+    "ours": "(a) a claim, or part of a claim, as regards liability, remedy or costs (including preparation time and wasted costs); or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-industrial-tribunal-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1|banyissuewhichiscapableoffinallydisposin",
+   "kind": "not_in_law",
+   "guide": "guide-industrial-tribunal-appeals-northern-ireland.html",
+   "heading": "What is a judgment?",
+   "url": "https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1",
+   "name": "Industrial Tribunals and Fair Employment Tribunal (Constitution and Rules of Procedure) Regulations (Northern Ireland) 2020, Schedule 1, rule 1",
+   "detail": {
+    "ours": "(b) any issue which is capable of finally disposing of any claim, or part of a claim, even if it does not necessarily do so (for example, whether a claim should be struck out or a jurisdictional issue);",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisr/2023/156/regulation/5|anemployeemaychoosetotakeeitheroneortwow",
+   "kind": "not_in_law",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "How much leave can I take, and when?",
+   "url": "https://www.legislation.gov.uk/nisr/2023/156/regulation/5",
+   "name": "Parental Bereavement Leave (No. 2) Regulations (Northern Ireland) 2023, regulation 5(2) and (3)",
+   "detail": {
+    "ours": "\"An employee may choose to take either one or two weeks’ parental bereavement leave.\" and \"Where an employee chooses to take two weeks’ parental bereavement leave, the weeks need not be consecutive.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/1|theseregulationsapplytoaprivatetenancyfr",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/1",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulations 1(3) and 3(1)(c)",
+   "detail": {
+    "ours": "\"These regulations apply to a private tenancy from the date the first inspection and testing is carried out as provided for under Regulation 3(1)(c).\" and \"by 1st December 2025 in relation to an existing private tenancy.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/3|ensureeveryelectricalinstallationinthedw",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/3",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulation 3(1)(b) and (2)(a)",
+   "detail": {
+    "ours": "\"ensure every electrical installation in the dwelling-house is inspected and tested at regular intervals by a qualified person;\" and \"at intervals of no more than 5 years;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/3|supplyacopyofthatreporttoeachexistingten",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/3",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulation 3(3)(b) and (e)",
+   "detail": {
+    "ours": "\"supply a copy of that report to each existing tenant of the dwelling-house within 28 days beginning with the day on which the inspection and test is carried out;\" and \"any new tenant before they occupy the dwelling-house;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/1|employermeansapersonwhoisanemployerinthe",
+   "kind": "not_in_law",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "Who pays the levy?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/1",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 1(2)",
+   "detail": {
+    "ours": "\"“employer” means a person who is an employer in the construction industry at any time in the sixty second levy period\" and \"“sixty second levy period” means the year commencing on 1st September 2026.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/2|theamountofthelevyimposedonanemployerinr",
+   "kind": "not_in_law",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "How much do I pay?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/2",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 2(3)",
+   "detail": {
+    "ours": "\"the amount of the levy imposed on an employer in respect of a construction establishment shall be equal to 0.55 per cent. of the relevant earnings paid and payable to or in respect of all persons employed by the employer at or from that establishment\" and \"in the sixty second base period\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/4|aninstalmentofanassessmentshallnotbereco",
+   "kind": "not_in_law",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "When must I pay?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/4",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 4(3)",
+   "detail": {
+    "ours": "\"An instalment of an assessment shall not be recoverable by the Board until there has expired the time allowed for appealing against the assessment\" and \"where an appeal is brought, until the appeal is decided or withdrawn.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-employer-insolvency-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/57|thisordermaybecitedastheemploymentrights",
+   "kind": "not_in_law",
+   "guide": "guide-employer-insolvency-northern-ireland.html",
+   "heading": "What is the weekly limit?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/57",
+   "name": "The Employment Rights (Increase of Limits) Order (Northern Ireland) 2026",
+   "detail": {
+    "ours": "\"This Order may be cited as the Employment Rights (Increase of Limits) Order (Northern Ireland) 2026 and comes into operation on 6th April 2026.\" and \"The revocation in Article 2 and the substitutions made by Article 3 do not have effect in relation to a case where the appropriate date falls before ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-employee-rights-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/59/article/8|insection1531ofthecontributionsandbenefi",
+   "kind": "not_in_law",
+   "guide": "guide-employee-rights-northern-ireland.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/59/article/8",
+   "name": "Social Security Benefits Up-rating Order (Northern Ireland) 2026, articles 8 and 1(1)(d)",
+   "detail": {
+    "ours": "\"In section 153(1) of the Contributions and Benefits Act\" and \"(rate of payment)\" and \"substitute “£123.25”\" and \"Articles 5 and 8, at 00.01 on 6th April 2026\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-employer-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/59/article/8|insection1531ofthecontributionsandbenefi",
+   "kind": "not_in_law",
+   "guide": "guide-employer-obligations-northern-ireland.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/59/article/8",
+   "name": "Social Security Benefits Up-rating Order (Northern Ireland) 2026, articles 8 and 1(1)(d)",
+   "detail": {
+    "ours": "\"In section 153(1) of the Contributions and Benefits Act\" and \"(rate of payment)\" and \"substitute “£123.25”\" and \"Articles 5 and 8, at 00.01 on 6th April 2026\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/63|thewomanhasexperiencedspontaneouslossofa",
+   "kind": "not_in_law",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "What if I have had a miscarriage?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/63",
+   "name": "same Regulations, regulation 4A(2), inserted by the Parental Bereavement Leave and Pay (Miscarriage) Regulations (Northern Ireland) 2026",
+   "detail": {
+    "ours": "\"the woman has experienced spontaneous loss of a pregnancy before the completion of 24 weeks of gestation; or\" \"the woman has experienced the loss of a pregnancy because of a medical intervention following assessment by a medical professional, that was necessary to protect the physical or mental hea",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|athestateoftheelementsoftheenvironmentsu",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(a) the state of the elements of the environment, such as air and atmosphere, water, soil, land, landscape and natural sites including wetlands, coastal and marine areas, biological diversity and its components, including genetically modified organisms, and the interaction among these elements;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|bfactorssuchassubstancesenergynoiseradia",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(b) factors, such as substances, energy, noise, radiation or waste, including radioactive waste, emissions, discharges and other releases into the environment, affecting or likely to affect the elements of the environment referred to in paragraph (a);",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|cmeasuresincludingadministrativemeasures",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(c) measures (including administrative measures), such as policies, legislation, plans, programmes, environmental agreements, and activities affecting or likely to affect the elements and factors referred to in paragraphs (a) and (b) as well as measures or activities designed to protect those elemen",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|dreportsontheimplementationofenvironment",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(d) reports on the implementation of environmental legislation;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|ecostsbenefitandothereconomicanalysesand",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(e) costs benefit and other economic analyses and assumptions used within the framework of the measures and activities referred to in paragraph (c); and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|fthestateofhumanhealthandsafetyincluding",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(f) the state of human health and safety, including the contamination of the food chain, where relevant, conditions of human life, cultural sites and built structures inasmuch as they are or may be affected by the state of the elements of the environment referred to in paragraph (a) or, through thos",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-eviction-scotland.html|https://www.legislation.gov.uk/ssi/2011/176/regulation/3|alandlordwhohasreceivedatenancydepositin",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-scotland.html",
+   "heading": "What about my deposit?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/3",
+   "name": "The Tenancy Deposit Schemes (Scotland) Regulations 2011, regulation 3(1)",
+   "detail": {
+    "ours": "\"A landlord who has received a tenancy deposit in connection with a relevant tenancy must, within 30 working days of the beginning of the tenancy - \" and \"pay the deposit to the scheme administrator of an approved scheme; and\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6A|sendthecomplainantawrittenacknowledgemen",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 2: investigation?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6A",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6A(4)(b) and (c)",
+   "detail": {
+    "ours": "\"send the complainant a written acknowledgement of the complaint within 3 working days of the determination or, as the case may be, the notification\" and \"send the complainant a report of the investigation within 20 working days of the determination or, as the case may be, the notification.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6B|sendthecomplainantawrittenacknowledgemen",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 2: investigation?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6B",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6B(1)(c) and (d)",
+   "detail": {
+    "ours": "\"send the complainant a written acknowledgement of the complaint within 3 working days of the day on which the complaint is received\" and \"send the complainant a written report of the investigation within 20 working days of the day on which the complaint is received.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/7|acomplaintaboutwhichthecomplainanthascom",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "Which complaints does the procedure not deal with?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/7",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 7(2)(f) and (d)",
+   "detail": {
+    "ours": "\"a complaint about which the complainant has commenced legal proceedings (whether or not those proceedings have concluded)\" and \"a complaint which is being or has been investigated by the Scottish Public Services Ombudsman\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/7|indealingwithacomplaintspecifiedinregula",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "Which complaints does the procedure not deal with?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/7",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 7(1)",
+   "detail": {
+    "ours": "\"In dealing with a complaint specified in regulation 7(2), the responsible body must as soon as reasonably practicable notify the complainant in writing - \" and \"that such a complaint will not be investigated under the arrangements; and\" and \"of the procedures for raising such a complaint.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  }
+ ],
+ "new_count": 37,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-northern-ireland.html",
+   "heading": "What are the gas safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made",
+   "name": "Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026, regulation 2(4)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "Council and housing association homes: what is Awaab's Law?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "What about gas, electrics and alarms?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-industrial-tribunal-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1|unit1intheserulesagencymeansthelabourrel",
+   "kind": "part_quote",
+   "guide": "guide-industrial-tribunal-appeals-northern-ireland.html",
+   "heading": "What is a judgment?",
+   "url": "https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1",
+   "name": "Industrial Tribunals and Fair Employment Tribunal (Constitution and Rules of Procedure) Regulations (Northern Ireland) 2020, Schedule 1, rule 1",
+   "detail": {
+    "ours": "“judgment” means a decision made at any stage of the proceedings, but not including a decision under rule 12 or 17 (reconsideration of rejection), which finally",
+    "missing_letters": 2430,
+    "unit_letters": 4478,
+    "missing_starts": "1intheserulesagencymeansthelabourrelationsagencycasemanageme"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-industrial-tribunal-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1|aaclaimorpartofaclaimasregardsliabilityr",
+   "kind": "not_in_law",
+   "guide": "guide-industrial-tribunal-appeals-northern-ireland.html",
+   "heading": "What is a judgment?",
+   "url": "https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1",
+   "name": "Industrial Tribunals and Fair Employment Tribunal (Constitution and Rules of Procedure) Regulations (Northern Ireland) 2020, Schedule 1, rule 1",
+   "detail": {
+    "ours": "(a) a claim, or part of a claim, as regards liability, remedy or costs (including preparation time and wasted costs); or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-industrial-tribunal-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1|banyissuewhichiscapableoffinallydisposin",
+   "kind": "not_in_law",
+   "guide": "guide-industrial-tribunal-appeals-northern-ireland.html",
+   "heading": "What is a judgment?",
+   "url": "https://www.legislation.gov.uk/nisr/2020/3/schedule/1/paragraph/1",
+   "name": "Industrial Tribunals and Fair Employment Tribunal (Constitution and Rules of Procedure) Regulations (Northern Ireland) 2020, Schedule 1, rule 1",
+   "detail": {
+    "ours": "(b) any issue which is capable of finally disposing of any claim, or part of a claim, even if it does not necessarily do so (for example, whether a claim should be struck out or a jurisdictional issue);",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-pensions.html|https://www.legislation.gov.uk/nisr/2021/66/article/3|unit3forthepurposesofsections36b57band13",
+   "kind": "part_quote",
+   "guide": "guide-pensions.html",
+   "heading": "What are the rules in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nisr/2021/66/article/3",
+   "name": "The Automatic Enrolment (Earnings Trigger and Qualifying Earnings Band) Order (Northern Ireland) 2021, article 3",
+   "detail": {
+    "ours": "Column 4 Upper amount of qualifying earnings: rounded figure",
+    "missing_letters": 120,
+    "unit_letters": 856,
+    "missing_starts": "1week£192£120£9672weeks£384£240£19344weeks£768£480£38671mont"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-police-pay-leave-pensions-northern-ireland.html|https://www.legislation.gov.uk/nisr/2023/122/regulation/8|unit81adecisionanimmediatechoicedecision",
+   "kind": "part_quote",
+   "guide": "guide-police-pay-leave-pensions-northern-ireland.html",
+   "heading": "What choices do members have about remediable service in the pension scheme?",
+   "url": "https://www.legislation.gov.uk/nisr/2023/122/regulation/8",
+   "name": "Police Pensions (Remediable Service) Regulations (Northern Ireland) 2023, regulation 8",
+   "detail": {
+    "ours": "(4) An immediate choice decision may only be made before the end of the section 6 election period. (5) An immediate choice decision is irrevocable.",
+    "missing_letters": 1066,
+    "unit_letters": 1742,
+    "missing_starts": "6animmediatechoicedecisiontomakeasection6electiontakeseffect"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisr/2023/156/regulation/12|unit1anemployeeisentitledunderarticle70c",
+   "kind": "part_quote",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "What happens to my job while I am on leave?",
+   "url": "https://www.legislation.gov.uk/nisr/2023/156/regulation/12",
+   "name": "Parental Bereavement Leave (No. 2) Regulations (Northern Ireland) 2023, regulation 12(1)",
+   "detail": {
+    "ours": "(a) the employee took, sought to take, or made use of the benefits of, parental bereavement leave",
+    "missing_letters": 76,
+    "unit_letters": 286,
+    "missing_starts": "orbtheemployerbelievedthattheemployeewaslikelytotakeparental"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisr/2023/156/regulation/5|anemployeemaychoosetotakeeitheroneortwow",
+   "kind": "not_in_law",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "How much leave can I take, and when?",
+   "url": "https://www.legislation.gov.uk/nisr/2023/156/regulation/5",
+   "name": "Parental Bereavement Leave (No. 2) Regulations (Northern Ireland) 2023, regulation 5(2) and (3)",
+   "detail": {
+    "ours": "\"An employee may choose to take either one or two weeks’ parental bereavement leave.\" and \"Where an employee chooses to take two weeks’ parental bereavement leave, the weeks need not be consecutive.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/1|theseregulationsapplytoaprivatetenancyfr",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/1",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulations 1(3) and 3(1)(c)",
+   "detail": {
+    "ours": "\"These regulations apply to a private tenancy from the date the first inspection and testing is carried out as provided for under Regulation 3(1)(c).\" and \"by 1st December 2025 in relation to an existing private tenancy.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/11|unit111whereathereportunderregulation33a",
+   "kind": "part_quote",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/11",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulation 11(1)",
+   "detail": {
+    "ours": "the council may, with the consent of the tenant of the dwelling-house, arrange for an authorised person to take the urgent remedial action.",
+    "missing_letters": 1499,
+    "unit_letters": 1906,
+    "missing_starts": "2subjecttoparagraph5thepowerofthecounciltoarrangeremedialact"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/3|unit31alandlordwhograntsorintendstogrant",
+   "kind": "part_quote",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/3",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulation 3(5)",
+   "detail": {
+    "ours": "within 28 days of completion of the further investigative or remedial work.",
+    "missing_letters": 1018,
+    "unit_letters": 2930,
+    "missing_starts": "2forthepurposesofparagraph1batregularintervalsmeansaatinterv"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/3|ensureeveryelectricalinstallationinthedw",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/3",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulation 3(1)(b) and (2)(a)",
+   "detail": {
+    "ours": "\"ensure every electrical installation in the dwelling-house is inspected and tested at regular intervals by a qualified person;\" and \"at intervals of no more than 5 years;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-northern-ireland.html|https://www.legislation.gov.uk/nisr/2024/201/regulation/3|supplyacopyofthatreporttoeachexistingten",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-northern-ireland.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2024/201/regulation/3",
+   "name": "Electrical Safety Standards for Private Tenancies Regulations (Northern Ireland) 2024, regulation 3(3)(b) and (e)",
+   "detail": {
+    "ours": "\"supply a copy of that report to each existing tenant of the dwelling-house within 28 days beginning with the day on which the inspection and test is carried out;\" and \"any new tenant before they occupy the dwelling-house;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/1|employermeansapersonwhoisanemployerinthe",
+   "kind": "not_in_law",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "Who pays the levy?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/1",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 1(2)",
+   "detail": {
+    "ours": "\"“employer” means a person who is an employer in the construction industry at any time in the sixty second levy period\" and \"“sixty second levy period” means the year commencing on 1st September 2026.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/2|theamountofthelevyimposedonanemployerinr",
+   "kind": "not_in_law",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "How much do I pay?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/2",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 2(3)",
+   "detail": {
+    "ours": "\"the amount of the levy imposed on an employer in respect of a construction establishment shall be equal to 0.55 per cent. of the relevant earnings paid and payable to or in respect of all persons employed by the employer at or from that establishment\" and \"in the sixty second base period\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/4|aninstalmentofanassessmentshallnotbereco",
+   "kind": "not_in_law",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "When must I pay?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/4",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 4(3)",
+   "detail": {
+    "ours": "\"An instalment of an assessment shall not be recoverable by the Board until there has expired the time allowed for appealing against the assessment\" and \"where an appeal is brought, until the appeal is decided or withdrawn.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/6|unit1apersonassessedtothelevymayappealto",
+   "kind": "part_quote",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "How do I appeal an assessment?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/6",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 6(1)",
+   "detail": {
+    "ours": "A person assessed to the levy may appeal to an industrial tribunal against the assessment within one month from the date of the service of the assessment notice",
+    "missing_letters": 117,
+    "unit_letters": 251,
+    "missing_starts": "orwithinanyfurtherperiodoftimethatmaybeallowedbytheboardoran"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-citb-levy-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/137/article/6|unit2theboardforgoodcausemaybynoticeexte",
+   "kind": "part_quote",
+   "guide": "guide-citb-levy-northern-ireland.html",
+   "heading": "How do I appeal an assessment?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/137/article/6",
+   "name": "Industrial Training Levy (Construction Industry) Order (Northern Ireland) 2026, Article 6(2)",
+   "detail": {
+    "ours": "The Board for good cause may, by notice, extend the time within which an appeal may be made by such further period as the Board may allow in any case where an a",
+    "missing_letters": 79,
+    "unit_letters": 317,
+    "missing_starts": "orwhereanextensionhasalreadybeengrantedbeforetheperiodofsuch"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-employer-insolvency-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/57|thisordermaybecitedastheemploymentrights",
+   "kind": "not_in_law",
+   "guide": "guide-employer-insolvency-northern-ireland.html",
+   "heading": "What is the weekly limit?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/57",
+   "name": "The Employment Rights (Increase of Limits) Order (Northern Ireland) 2026",
+   "detail": {
+    "ours": "\"This Order may be cited as the Employment Rights (Increase of Limits) Order (Northern Ireland) 2026 and comes into operation on 6th April 2026.\" and \"The revocation in Article 2 and the substitutions made by Article 3 do not have effect in relation to a case where the appropriate date falls before ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-employee-rights-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/59/article/8|insection1531ofthecontributionsandbenefi",
+   "kind": "not_in_law",
+   "guide": "guide-employee-rights-northern-ireland.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/59/article/8",
+   "name": "Social Security Benefits Up-rating Order (Northern Ireland) 2026, articles 8 and 1(1)(d)",
+   "detail": {
+    "ours": "\"In section 153(1) of the Contributions and Benefits Act\" and \"(rate of payment)\" and \"substitute “£123.25”\" and \"Articles 5 and 8, at 00.01 on 6th April 2026\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-employer-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/59/article/8|insection1531ofthecontributionsandbenefi",
+   "kind": "not_in_law",
+   "guide": "guide-employer-obligations-northern-ireland.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/59/article/8",
+   "name": "Social Security Benefits Up-rating Order (Northern Ireland) 2026, articles 8 and 1(1)(d)",
+   "detail": {
+    "ours": "\"In section 153(1) of the Contributions and Benefits Act\" and \"(rate of payment)\" and \"substitute “£123.25”\" and \"Articles 5 and 8, at 00.01 on 6th April 2026\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/63|thewomanhasexperiencedspontaneouslossofa",
+   "kind": "not_in_law",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "What if I have had a miscarriage?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/63",
+   "name": "same Regulations, regulation 4A(2), inserted by the Parental Bereavement Leave and Pay (Miscarriage) Regulations (Northern Ireland) 2026",
+   "detail": {
+    "ours": "\"the woman has experienced spontaneous loss of a pregnancy before the completion of 24 weeks of gestation; or\" \"the woman has experienced the loss of a pregnancy because of a medical intervention following assessment by a medical professional, that was necessary to protect the physical or mental hea",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-scotland.html|https://www.legislation.gov.uk/ssi/2002/266/regulation/1|unit2intheseregulationstheactmeansthecom",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-scotland.html",
+   "heading": "Can I defer payment?",
+   "url": "https://www.legislation.gov.uk/ssi/2002/266/regulation/1",
+   "name": "The Community Care (Deferred Payment of Accommodation Costs) (Scotland) Regulations 2002, regulation 1",
+   "detail": {
+    "ours": "“residence” means the dwelling that a person occupies or would normally occupy as their only or main residence.",
+    "missing_letters": 277,
+    "unit_letters": 368,
+    "missing_starts": "2intheseregulationstheactmeansthecommunitycareandhealthscotl"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-legal-aid-scotland.html|https://www.legislation.gov.uk/ssi/2002/494/regulation/8|unit8anyopponentmaywithin14daysorintheca",
+   "kind": "part_quote",
+   "guide": "guide-legal-aid-scotland.html",
+   "heading": "What is civil legal aid for a court case?",
+   "url": "https://www.legislation.gov.uk/ssi/2002/494/regulation/8",
+   "name": "Civil Legal Aid (Scotland) Regulations 2002, regulation 8",
+   "detail": {
+    "ours": "Any opponent may, within 14 days (or, in the case of an opponent resident outside the United Kingdom, 28 days) of being notified of the application, or such lon",
+    "missing_letters": 134,
+    "unit_letters": 370,
+    "missing_starts": "andtheboardshallexceptwhereitmakeslegalaidavailableunderregu"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|unit21intheseregulationstheactmeansthefr",
+   "kind": "part_quote",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "“environmental information” has the same meaning as in Article 2(1) of the Directive, namely any information in written, visual, aural, electronic or any other ",
+    "missing_letters": 2934,
+    "unit_letters": 3641,
+    "missing_starts": "thestateoftheelementsoftheenvironmentsuchasairandatmospherew"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|athestateoftheelementsoftheenvironmentsu",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(a) the state of the elements of the environment, such as air and atmosphere, water, soil, land, landscape and natural sites including wetlands, coastal and marine areas, biological diversity and its components, including genetically modified organisms, and the interaction among these elements;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|bfactorssuchassubstancesenergynoiseradia",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(b) factors, such as substances, energy, noise, radiation or waste, including radioactive waste, emissions, discharges and other releases into the environment, affecting or likely to affect the elements of the environment referred to in paragraph (a);",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|cmeasuresincludingadministrativemeasures",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(c) measures (including administrative measures), such as policies, legislation, plans, programmes, environmental agreements, and activities affecting or likely to affect the elements and factors referred to in paragraphs (a) and (b) as well as measures or activities designed to protect those elemen",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|dreportsontheimplementationofenvironment",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(d) reports on the implementation of environmental legislation;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|ecostsbenefitandothereconomicanalysesand",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(e) costs benefit and other economic analyses and assumptions used within the framework of the measures and activities referred to in paragraph (c); and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/2|fthestateofhumanhealthandsafetyincluding",
+   "kind": "not_in_law",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "What counts as environmental information?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/2",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 2",
+   "detail": {
+    "ours": "(f) the state of human health and safety, including the contamination of the food chain, where relevant, conditions of human life, cultural sites and built structures inasmuch as they are or may be affected by the state of the elements of the environment referred to in paragraph (a) or, through thos",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-freedom-of-information-scotland.html|https://www.legislation.gov.uk/ssi/2004/520/regulation/7|unit1theperiodof20workingdaysreferredtoi",
+   "kind": "part_quote",
+   "guide": "guide-freedom-of-information-scotland.html",
+   "heading": "How do I ask for environmental information in Scotland?",
+   "url": "https://www.legislation.gov.uk/ssi/2004/520/regulation/7",
+   "name": "The Environmental Information (Scotland) Regulations 2004, regulation 7",
+   "detail": {
+    "ours": "may be extended by a Scottish public authority by a further period of up to 20 working days if the volume and complexity of the information requested makes it i",
+    "missing_letters": 45,
+    "unit_letters": 321,
+    "missing_starts": "aregulation52abregulation62aandcregulation13amaybeextendedby"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-scotland.html|https://www.legislation.gov.uk/ssi/2009/210/regulation/20|unit2thefosteringpanelmustmakerecommenda",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-scotland.html",
+   "heading": "What does the fostering panel do?",
+   "url": "https://www.legislation.gov.uk/ssi/2009/210/regulation/20",
+   "name": "The Looked After Children (Scotland) Regulations 2009, regulation 20",
+   "detail": {
+    "ours": "(d) following a referral under regulation 27B(2), whether the foster carer is a suitable carer for the child, despite this resulting in more than 3 children who",
+    "missing_letters": 62,
+    "unit_letters": 551,
+    "missing_starts": "2thefosteringpanelmustmakerecommendationsonthefollowingmatte"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-scotland.html|https://www.legislation.gov.uk/ssi/2009/210/regulation/20|unit4incarryingoutitsfunctionsthefosteri",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-scotland.html",
+   "heading": "What does the fostering panel do?",
+   "url": "https://www.legislation.gov.uk/ssi/2009/210/regulation/20",
+   "name": "The Looked After Children (Scotland) Regulations 2009, regulation 20",
+   "detail": {
+    "ours": "(c) the presumption that no more than 3 children are to be in the care of a foster carer at any one time, unless all the children are siblings of each other.",
+    "missing_letters": 59,
+    "unit_letters": 279,
+    "missing_starts": "4incarryingoutitsfunctionsthefosteringpanelmusthaveregardtoa"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-scotland.html|https://www.legislation.gov.uk/ssi/2009/210/regulation/48|unit3alocalauthoritymustnotmakearrangeme",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-scotland.html",
+   "heading": "Can a fostering agency do the council's fostering work?",
+   "url": "https://www.legislation.gov.uk/ssi/2009/210/regulation/48",
+   "name": "The Looked After Children (Scotland) Regulations 2009, regulation 48",
+   "detail": {
+    "ours": "(c) where they propose to make arrangements in respect of a particular child, they enter into a written agreement with the registered fostering service regardin",
+    "missing_letters": 81,
+    "unit_letters": 518,
+    "missing_starts": "3alocalauthoritymustnotmakearrangementsunderthisregulationun"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-scotland.html|https://www.legislation.gov.uk/ssi/2010/149/regulation/3|unit3afterregulation4timelimitforprepara",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-scotland.html",
+   "heading": "What are the time limits for a CSP?",
+   "url": "https://www.legislation.gov.uk/ssi/2010/149/regulation/3",
+   "name": "Additional Support for Learning (Co-ordinated Support Plan) (Scotland) Amendment Regulations 2010, regulation 3 (new regulation 4A(2) and (3))",
+   "detail": {
+    "ours": "(2) Where the circumstances provided for in sub-paragraph (1)(a) of regulation 7 apply, an education authority must on becoming aware that the period of 8 weeks",
+    "missing_letters": 136,
+    "unit_letters": 920,
+    "missing_starts": "3afterregulation4timelimitforpreparationoftheplaninserttimel"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-debt-help-scotland.html|https://www.legislation.gov.uk/ssi/2011/141/regulation/27|unit271adebtpaymentprogrammeapprovedunde",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-scotland.html",
+   "heading": "What must I do while I am in DAS?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/141/regulation/27",
+   "name": "The Debt Arrangement Scheme (Scotland) Regulations 2011, regulation 27",
+   "detail": {
+    "ours": "(1) A debt payment programme approved under regulation 24 or 25 is to be subject to the conditions specified in paragraph (2). (2) The specified conditions are ",
+    "missing_letters": 993,
+    "unit_letters": 2817,
+    "missing_starts": "3wherethedebtorisalegalpersontrustorunincorporatedbodyofpers"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-debt-help-scotland.html|https://www.legislation.gov.uk/ssi/2011/141/regulation/27|unit2thespecifiedconditionsarethatadebto",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-scotland.html",
+   "heading": "What must I do while I am in DAS?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/141/regulation/27",
+   "name": "The Debt Arrangement Scheme (Scotland) Regulations 2011, regulation 27",
+   "detail": {
+    "ours": "(iii) make all payments due under the programme within 5 years after the date of the application.",
+    "missing_letters": 41,
+    "unit_letters": 1722,
+    "missing_starts": "2thespecifiedconditionsarethatadebtormustamakethefirstpaymen"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-debt-help-scotland.html|https://www.legislation.gov.uk/ssi/2011/141/regulation/47|unit471adebtororamoneyadviseractingonbeh",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-scotland.html",
+   "heading": "How do I appeal an Accountant in Bankruptcy decision?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/141/regulation/47",
+   "name": "The Debt Arrangement Scheme (Scotland) Regulations 2011, regulation 47",
+   "detail": {
+    "ours": "(1) A debtor or a money adviser acting on behalf of a debtor may, on any ground which may be raised in an appeal, apply for review of a determination of the DAS",
+    "missing_letters": 312,
+    "unit_letters": 1316,
+    "missing_starts": "binwriting5whereanapplicationhasbeenmadeunderthisregulationt"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-debt-help-scotland.html|https://www.legislation.gov.uk/ssi/2011/141/regulation/47|unit2acreditornamedinanapplicationforade",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-scotland.html",
+   "heading": "How do I appeal an Accountant in Bankruptcy decision?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/141/regulation/47",
+   "name": "The Debt Arrangement Scheme (Scotland) Regulations 2011, regulation 47",
+   "detail": {
+    "ours": "(a) dispense with the consent of the creditor;",
+    "missing_letters": 147,
+    "unit_letters": 201,
+    "missing_starts": "2acreditornamedinanapplicationforadebtpaymentprogrammemayona"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-eviction-scotland.html|https://www.legislation.gov.uk/ssi/2011/176/regulation/10|unit10ifsatisfiedthatthelandlorddidnotco",
+   "kind": "part_quote",
+   "guide": "guide-eviction-scotland.html",
+   "heading": "What about my deposit?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/10",
+   "name": "The Tenancy Deposit Schemes (Scotland) Regulations 2011, regulation 10(a)",
+   "detail": {
+    "ours": "must order the landlord to pay the tenant an amount not exceeding three times the amount of the tenancy deposit; and",
+    "missing_letters": 200,
+    "unit_letters": 380,
+    "missing_starts": "bmayasthefirsttiertribunalconsidersappropriateinthecircumsta"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-scotland.html|https://www.legislation.gov.uk/ssi/2011/176/regulation/10|unit10ifsatisfiedthatthelandlorddidnotco",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-scotland.html",
+   "heading": "What are the rules on deposits?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/10",
+   "name": "Tenancy Deposit Schemes (Scotland) Regulations 2011, regulation 10(a)",
+   "detail": {
+    "ours": "must order the landlord to pay the tenant an amount not exceeding three times the amount of the tenancy deposit",
+    "missing_letters": 203,
+    "unit_letters": 380,
+    "missing_starts": "andbmayasthefirsttiertribunalconsidersappropriateinthecircum"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-eviction-scotland.html|https://www.legislation.gov.uk/ssi/2011/176/regulation/3|alandlordwhohasreceivedatenancydepositin",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-scotland.html",
+   "heading": "What about my deposit?",
+   "url": "https://www.legislation.gov.uk/ssi/2011/176/regulation/3",
+   "name": "The Tenancy Deposit Schemes (Scotland) Regulations 2011, regulation 3(1)",
+   "detail": {
+    "ours": "\"A landlord who has received a tenancy deposit in connection with a relevant tenancy must, within 30 working days of the beginning of the tenancy - \" and \"pay the deposit to the scheme administrator of an approved scheme; and\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/5|unit2theperiodsspecifiedinparagraph1mayb",
+   "kind": "part_quote",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "What is the time limit, and how is a complaint handled?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/5",
+   "name": "Patient Rights (Feedback, Comments, Concerns and Complaints) (Scotland) Regulations 2012, regulation 5",
+   "detail": {
+    "ours": "considers it would be reasonable in the circumstances.",
+    "missing_letters": 78,
+    "unit_letters": 124,
+    "missing_starts": "2theperiodsspecifiedinparagraph1maybeextendedifthefeedbackan"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6A|unit1indealingwithacomplaintotherthanone",
+   "kind": "part_quote",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 1: early resolution?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6A",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6A(1)(b)",
+   "detail": {
+    "ours": "seek to resolve the complaint to the satisfaction of the complainant within 5 working days of the date on which the complaint is received.",
+    "missing_letters": 123,
+    "unit_letters": 237,
+    "missing_starts": "1indealingwithacomplaintotherthanonespecifiedinregulation6b2"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6A|unit2theperiodof5workingdaysreferredtoin",
+   "kind": "part_quote",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 1: early resolution?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6A",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6A(2)",
+   "detail": {
+    "ours": "The period of 5 working days referred to in paragraph (1)(b) may be extended to 10 working days if the feedback and complaints officer considers",
+    "missing_letters": 155,
+    "unit_letters": 272,
+    "missing_starts": "athatthecomplaintcannotberesolvedtothesatisfactionofthecompl"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6A|unit3paragraph4applieswhereatheresponsib",
+   "kind": "part_quote",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 2: investigation?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6A",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6A(3)(b)",
+   "detail": {
+    "ours": "the responsible body has provided a response to the complainant and the complainant has notified the responsible body, within the period specified in regulation",
+    "missing_letters": 128,
+    "unit_letters": 368,
+    "missing_starts": "3paragraph4applieswhereatheresponsiblebodydeterminesthatitwi"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6A|sendthecomplainantawrittenacknowledgemen",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 2: investigation?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6A",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6A(4)(b) and (c)",
+   "detail": {
+    "ours": "\"send the complainant a written acknowledgement of the complaint within 3 working days of the determination or, as the case may be, the notification\" and \"send the complainant a report of the investigation within 20 working days of the determination or, as the case may be, the notification.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6B|unit2acomplaintisspecifiedifaitisacompla",
+   "kind": "part_quote",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 2: investigation?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6B",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6B(2)(b)",
+   "detail": {
+    "ours": "the responsible authority considers that it is a serious or complex complaint which is not capable of being resolved without an investigation.",
+    "missing_letters": 76,
+    "unit_letters": 196,
+    "missing_starts": "2acomplaintisspecifiedifaitisacomplaintwhichisnotspecifiedin"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/6B|sendthecomplainantawrittenacknowledgemen",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What is Stage 2: investigation?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/6B",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 6B(1)(c) and (d)",
+   "detail": {
+    "ours": "\"send the complainant a written acknowledgement of the complaint within 3 working days of the day on which the complaint is received\" and \"send the complainant a written report of the investigation within 20 working days of the day on which the complaint is received.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/7|acomplaintaboutwhichthecomplainanthascom",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "Which complaints does the procedure not deal with?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/7",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 7(2)(f) and (d)",
+   "detail": {
+    "ours": "\"a complaint about which the complainant has commenced legal proceedings (whether or not those proceedings have concluded)\" and \"a complaint which is being or has been investigated by the Scottish Public Services Ombudsman\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/ssi/2012/36/regulation/7|indealingwithacomplaintspecifiedinregula",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "Which complaints does the procedure not deal with?",
+   "url": "https://www.legislation.gov.uk/ssi/2012/36/regulation/7",
+   "name": "Patient Rights (Complaints Procedure and Consequential Provisions) (Scotland) Regulations 2012, regulation 7(1)",
+   "detail": {
+    "ours": "\"In dealing with a complaint specified in regulation 7(2), the responsible body must as soon as reasonably practicable notify the complainant in writing - \" and \"that such a complaint will not be investigated under the arrangements; and\" and \"of the procedures for raising such a complaint.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-police-pay-leave-pensions-scotland.html|https://www.legislation.gov.uk/ssi/2013/35/regulation/26|unit1exceptinrelationtoreplacementallowa",
+   "kind": "part_quote",
+   "guide": "guide-police-pay-leave-pensions-scotland.html",
+   "heading": "What allowances can police officers be paid?",
+   "url": "https://www.legislation.gov.uk/ssi/2013/35/regulation/26",
+   "name": "The Police Service of Scotland Regulations 2013, regulation 26",
+   "detail": {
+    "ours": "(ii) where the payment of any allowance is subject to such conditions as may be specified in the determination, in relation those conditions,",
+    "missing_letters": 44,
+    "unit_letters": 422,
+    "missing_starts": "atheauthoritybthechiefconstablesuchfunctionsiinrelationtothe"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-council-tax-discounts-scotland.html|https://www.legislation.gov.uk/ssi/2013/45/regulation/2|unit1intheseregulationsanunoccupieddwell",
+   "kind": "part_quote",
+   "guide": "guide-council-tax-discounts-scotland.html",
+   "heading": "What are the rules for empty homes and second homes?",
+   "url": "https://www.legislation.gov.uk/ssi/2013/45/regulation/2",
+   "name": "Council Tax (Variation for Unoccupied Dwellings) (Scotland) Regulations 2013, regulation 2",
+   "detail": {
+    "ours": "a “long-term empty home” is a dwelling which—",
+    "missing_letters": 103,
+    "unit_letters": 541,
+    "missing_starts": "hasbeencontinuouslyunoccupiedforaperiodexceeding12monthsandi"
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-scotland.html|https://www.legislation.gov.uk/ssi/2013/45/regulation/2|ahasbeencontinuouslyunoccupiedforaperiod",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-scotland.html",
+   "heading": "What are the rules for empty homes and second homes?",
+   "url": "https://www.legislation.gov.uk/ssi/2013/45/regulation/2",
+   "name": "Council Tax (Variation for Unoccupied Dwellings) (Scotland) Regulations 2013, regulation 2",
+   "detail": {
+    "ours": "(a) has been continuously unoccupied for a period exceeding 12 months, and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-scotland.html|https://www.legislation.gov.uk/ssi/2013/45/regulation/2|bisnotofaclassofdwellingsspecifiedinsche",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-scotland.html",
+   "heading": "What are the rules for empty homes and second homes?",
+   "url": "https://www.legislation.gov.uk/ssi/2013/45/regulation/2",
+   "name": "Council Tax (Variation for Unoccupied Dwellings) (Scotland) Regulations 2013, regulation 2",
+   "detail": {
+    "ours": "(b) is not of a class of dwellings specified in schedule 2.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "part_quote|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2013/62/regulation/22|unit1attheconclusionofthemisconductheari",
+   "kind": "part_quote",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2013/62/regulation/22",
+   "name": "The Police Service of Scotland (Senior Officers) (Conduct) Regulations 2013, regulation 22",
+   "detail": {
+    "ours": "(c) in a case where the Commissioner has determined, in accordance with regulation 15(1)(b), that the senior officer has a case to answer in respect of gross mi",
+    "missing_letters": 40,
+    "unit_letters": 610,
+    "missing_starts": "igrossmisconductiimisconductoriiineither"
+   },
+   "first_seen": "2026-12-04"
+  }
+ ]
+}

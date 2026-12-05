@@ -1,0 +1,21 @@
+{
+ "job": "whole-passage",
+ "ran_at": "2026-12-03T02:38:22+00:00",
+ "ran_at_london": "2026-12-03 02:38",
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "headings": 13212,
+  "complete": 13049,
+  "lists": 121,
+  "long_lists": 18,
+  "paragraphs": 44,
+  "unread": 76,
+  "changed": 0,
+  "baseline": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/47013634668",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-11T02:38:22+00:00",
+ "report": "whole-passage/reports/2026-12-03.json"
+}

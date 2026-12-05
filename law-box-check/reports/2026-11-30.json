@@ -1,0 +1,1105 @@
+{
+ "at": "2026-11-30T09:49:41+00:00",
+ "boxes": 16836,
+ "links": 6771,
+ "checked_tonight": 293,
+ "requests": 300,
+ "left_this_round": 5940,
+ "stopped": "",
+ "kinds": {
+  "made_link": 3,
+  "extent": 2,
+  "outstanding": 12,
+  "not_in_law": 18,
+  "prospective": 7
+ },
+ "open": 252,
+ "baseline": true,
+ "new": [
+  {
+   "key": "extent|guide-benefit-overpayments-gb.html|https://www.legislation.gov.uk/asp/2018/9/section/69|1anindividualsestateisliabletopaythescot",
+   "kind": "extent",
+   "guide": "guide-benefit-overpayments-gb.html",
+   "heading": "What happens if Social Security Scotland paid me too much?",
+   "url": "https://www.legislation.gov.uk/asp/2018/9/section/69",
+   "name": "Social Security (Scotland) Act 2018, section 69",
+   "detail": {
+    "ours": "(1) An individual's estate is liable to pay the Scottish Ministers the value of any assistance that was given to the individual under section 24 in respect of a",
+    "law_extent": "S",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "extent|guide-benefit-overpayments-gb.html|https://www.legislation.gov.uk/asp/2018/9/section/69|2fortheavoidanceofdoubtassistancemaybere",
+   "kind": "extent",
+   "guide": "guide-benefit-overpayments-gb.html",
+   "heading": "What happens if Social Security Scotland paid me too much?",
+   "url": "https://www.legislation.gov.uk/asp/2018/9/section/69",
+   "name": "Social Security (Scotland) Act 2018, section 69",
+   "detail": {
+    "ours": "(2) For the avoidance of doubt, assistance may be regarded as having been given to an individual for the purposes of this section despite being given after the ",
+    "law_extent": "S",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-benefit-overpayments-gb.html|https://www.legislation.gov.uk/asp/2018/9/section/69|httpwwwlegislationgovukidasp20252s691",
+   "kind": "outstanding",
+   "guide": "guide-benefit-overpayments-gb.html",
+   "heading": "What happens if Social Security Scotland paid me too much?",
+   "url": "https://www.legislation.gov.uk/asp/2018/9/section/69",
+   "name": "Social Security (Scotland) Act 2018, section 69",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2025/2",
+    "provision": "s. 69(1)",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-criminal-record-checks-scotland.html|https://www.legislation.gov.uk/asp/2020/13/section/25|andincarryingoutareviewunderthissectiont",
+   "kind": "not_in_law",
+   "guide": "guide-criminal-record-checks-scotland.html",
+   "heading": "What can a Level 2 review cover?",
+   "url": "https://www.legislation.gov.uk/asp/2020/13/section/25",
+   "name": "section 25(3) and (4)",
+   "detail": {
+    "ours": "and \"In carrying out a review under this section, the Scottish Ministers must by notice give the applicant an opportunity to make representations.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|1thehousingscotlandact1988ismodifiedasfo",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(1) The Housing (Scotland) Act 1988 is modified as follows."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|2insection25determinationofrentbythefirs",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(2) In section 25 (determination of rent by the First-tier Tribunal)—"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|ainsubsection6fordeterminedbythefirsttie",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(a) in subsection (6), for “determined by the First-tier Tribunal (together with, in a case where subsection (4) above applies, the appropriate amount in respec"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|baftersubsection6insert",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(b) after subsection (6) insert—"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|6atherentspecifiedisthelowerof",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(6A) The rent specified is the lower of—"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|atherentdeterminedbythefirsttiertribunal",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(a) the rent determined by the First-tier Tribunal (together with, in a case where subsection (4) applies, the appropriate amount in respect of rates), and"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|btherentproposedinaccordancewithsection2",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(b) the rent proposed in accordance with section 24(1) in the notice that led to the referral."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|httpwwwlegislationgovukidssi2026115s26",
+   "kind": "outstanding",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "change": "coming into force",
+    "by": "http://www.legislation.gov.uk/id/ssi/2026/115",
+    "provision": "s. 26",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-flight-delay-compensation.html|https://www.legislation.gov.uk/eur/2004/261/article/8|passengersshallbeofferedthechoicebetween",
+   "kind": "not_in_law",
+   "guide": "guide-flight-delay-compensation.html",
+   "heading": "What if my flight is cancelled?",
+   "url": "https://www.legislation.gov.uk/eur/2004/261/article/8",
+   "name": "UK Regulation 261/2004, Article 8(1)",
+   "detail": {
+    "ours": "\"passengers shall be offered the choice between: (a) - reimbursement within seven days, by the means provided for in Article 7(3), of the full cost of the ticket at the price at which it was bought, for the part or parts of the journey not made\" and \"re-routing, under comparable transport conditions",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-subject-access-requests.html|https://www.legislation.gov.uk/eur/2016/679/article/15|thepurposesoftheprocessingandthecategori",
+   "kind": "not_in_law",
+   "guide": "guide-subject-access-requests.html",
+   "heading": "What can I ask for?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+   "name": "UK GDPR, Article 15(1)(a) to (c)",
+   "detail": {
+    "ours": "\"the purposes of the processing\" and \"the categories of personal data concerned\" and \"the recipients or categories of recipient to whom the personal data have been or will be disclosed\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-subject-access-requests.html|https://www.legislation.gov.uk/eur/2016/679/article/15|wherepossibletheenvisagedperiodforwhicht",
+   "kind": "not_in_law",
+   "guide": "guide-subject-access-requests.html",
+   "heading": "What can I ask for?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+   "name": "UK GDPR, Article 15(1)(d) and (g)",
+   "detail": {
+    "ours": "\"where possible, the envisaged period for which the personal data will be stored, or, if not possible, the criteria used to determine that period\" and \"where the personal data are not collected from the data subject, any available information as to their source\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-data-protection.html|https://www.legislation.gov.uk/eur/2016/679/article/18|thedatasubjectshallhavetherighttoobtainf",
+   "kind": "not_in_law",
+   "guide": "guide-data-protection.html",
+   "heading": "Can I have my data corrected, deleted, restricted or moved?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/18",
+   "name": "UK GDPR, Article 18(1)",
+   "detail": {
+    "ours": "\"The data subject shall have the right to obtain from the controller restriction of processing where one of the following applies:\" and \"the accuracy of the personal data is contested by the data subject, for a period enabling the controller to verify the accuracy of the personal data\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-data-protection.html|https://www.legislation.gov.uk/eur/2016/679/article/83|infringementsofthefollowingprovisionssha",
+   "kind": "not_in_law",
+   "guide": "guide-data-protection.html",
+   "heading": "What about compensation and fines?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+   "name": "UK GDPR, Article 83(5)",
+   "detail": {
+    "ours": "\"Infringements of the following provisions shall, in accordance with paragraph 2, be subject to administrative fines up to £17,500,000, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher:\" and \"the basic principles ",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-workplace-pension-opt-out.html|https://www.legislation.gov.uk/nia/2008/13/section/3|httpwwwlegislationgovukidnia20252s31a",
+   "kind": "outstanding",
+   "guide": "guide-workplace-pension-opt-out.html",
+   "heading": "What are the rules in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nia/2008/13/section/3",
+   "name": "Pensions (No. 2) Act (Northern Ireland) 2008, section 3",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2025/2",
+    "provision": "s. 3(1A)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-neighbour-disputes-northern-ireland.html|https://www.legislation.gov.uk/nia/2011/23/section/63|artificiallightemittedfrompremisessoasto",
+   "kind": "not_in_law",
+   "guide": "guide-neighbour-disputes-northern-ireland.html",
+   "heading": "Noise: how do I complain to the council?",
+   "url": "https://www.legislation.gov.uk/nia/2011/23/section/63",
+   "name": "Clean Neighbourhoods and Environment Act (Northern Ireland) 2011, section 63(1)",
+   "detail": {
+    "ours": "\"artificial light emitted from premises so as to be prejudicial to health or a nuisance\" and \"noise emitted from premises so as to be prejudicial to health or a nuisance\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dwp-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia201621sch3",
+   "kind": "outstanding",
+   "guide": "guide-dwp-complaints-northern-ireland.html",
+   "heading": "What does the law say about NIPSO?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "entry inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/21",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dwp-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia20269sch3",
+   "kind": "outstanding",
+   "guide": "guide-dwp-complaints-northern-ireland.html",
+   "heading": "What does the law say about NIPSO?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2026/9",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-housing-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|aregisteredhousingassociationwithintheme",
+   "kind": "not_in_law",
+   "guide": "guide-housing-complaints-northern-ireland.html",
+   "heading": "Who does NIPSO cover?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "ours": "\"A registered housing association within the meaning of Article 3 of the Housing (Northern Ireland) Order 1992\" and \"The Northern Ireland Housing Executive\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-housing-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia201621sch3",
+   "kind": "outstanding",
+   "guide": "guide-housing-complaints-northern-ireland.html",
+   "heading": "Who does NIPSO cover?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "entry inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/21",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-housing-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia20269sch3",
+   "kind": "outstanding",
+   "guide": "guide-housing-complaints-northern-ireland.html",
+   "heading": "Who does NIPSO cover?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2026/9",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia201621sch3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA is late?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "same Act, Schedule 3",
+   "detail": {
+    "change": "entry inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/21",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia20269sch3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA is late?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "same Act, Schedule 3",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2026/9",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/section/25|theauthoritymustwithin2weeksofthedayonwh",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA is late?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/section/25",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, sections 25(2) and 26(2)",
+   "detail": {
+    "ours": "\"The authority must, within 2 weeks of the day on which the complaints handling procedure is exhausted give the person aggrieved a written notice\" and \"the complaint must be made to the Ombudsman within 6 months of the day that the notice under section 25 is sent.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-eviction-northern-ireland.html|https://www.legislation.gov.uk/nia/2022/20/section/11|atanytimebeforethecomingintooperationofs",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-northern-ireland.html",
+   "heading": "What if my landlord has given me a notice to quit?",
+   "url": "https://www.legislation.gov.uk/nia/2022/20/section/11",
+   "name": "Private Tenancies Act (Northern Ireland) 2022, section 11(9)",
+   "detail": {
+    "ours": "\"At any time before the coming into operation of sub-paragraph (a) of Article 14(1) (as inserted by subsection (3)), paragraph (1) of that Article has effect as if, before sub-paragraph (b), there were inserted - \" and \"it is given in writing, and\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-landlord-obligations-northern-ireland.html|https://www.legislation.gov.uk/nia/2022/20/section/14|thefollowingprovisionscomeintooperationo",
+   "kind": "not_in_law",
+   "guide": "guide-landlord-obligations-northern-ireland.html",
+   "heading": "What are the rules on smoke, heat and carbon monoxide alarms?",
+   "url": "https://www.legislation.gov.uk/nia/2022/20/section/14",
+   "name": "Private Tenancies Act (Northern Ireland) 2022, section 14(2)",
+   "detail": {
+    "ours": "\"The following provisions come into operation on the day after the day on which this Act receives Royal Assent insofar as they confer power to make regulations - \" and \"section 8\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/75|thecommissionshallconsidertheapplication",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "Can the Commission help with my complaint?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/75",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 75(1)",
+   "detail": {
+    "ours": "\"the Commission shall consider the application and may grant it if it thinks fit to do so on the ground that - \" and \"the case raises a question of principle, or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/75|givingadviceandprocuringorattemptingtopr",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "Can the Commission help with my complaint?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/75",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 75(2)",
+   "detail": {
+    "ours": "\"giving advice;\" and \"procuring or attempting to procure the settlement of any matter in dispute;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/76|anindustrialtribunalshallnotconsideracom",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "Where does my own claim go, and what are the deadlines?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/76",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 76(1)",
+   "detail": {
+    "ours": "\"An industrial tribunal shall not consider a complaint under Article 63 unless it is presented to the tribunal before the end of\" and \"the period of three months beginning when the act complained of was done; or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/76|acountycourtshallnotconsideraclaimundera",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What about claims about goods, facilities and services?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/76",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 76(2)",
+   "detail": {
+    "ours": "\"A county court shall not consider a claim under Article 66 unless proceedings in respect of the claim are instituted before the end of - \" and \"the period of six months beginning when the act complained of was done; or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-eviction-northern-ireland.html|https://www.legislation.gov.uk/nisi/1978/1050/article/54|thelandlordofadwellinghouseoranagentofth",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-northern-ireland.html",
+   "heading": "What if I have been locked out or my landlord is forcing me out?",
+   "url": "https://www.legislation.gov.uk/nisi/1978/1050/article/54",
+   "name": "Rent (Northern Ireland) Order 1978, article 54(2A)",
+   "detail": {
+    "ours": "\"the landlord of a dwelling-house or an agent of the landlord shall be guilty of an offence under this Order if–\" and \"he does acts likely to interfere with the peace and comfort of the tenant of the dwelling-house or members of his household, or\" and \"he persistently withdraws or withholds services",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisi/1980/397/article/30|httpwwwlegislationgovukidnisr2026187art3",
+   "kind": "outstanding",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "Can I appeal?",
+   "url": "https://www.legislation.gov.uk/nisi/1980/397/article/30",
+   "name": "County Courts (Northern Ireland) Order 1980, article 30(4A)",
+   "detail": {
+    "change": "sum substituted",
+    "by": "http://www.legislation.gov.uk/id/nisr/2026/187",
+    "provision": "art. 30(1)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/10|httpwwwlegislationgovukidnisi2007916art1",
+   "kind": "outstanding",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "How does DVA decide?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/10",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 10(1)",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/nisi/2007/916",
+    "provision": "art. 10(4)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/16|andmayaftergivingtothedepartmentnoticeof",
+   "kind": "not_in_law",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "How do I appeal a DVA medical decision?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/16",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 16(1)",
+   "detail": {
+    "ours": "and \"may, after giving to the Department notice of his intention to do so, appeal to a court of summary jurisdiction\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/4|httpwwwlegislationgovukidnisi2007916art4",
+   "kind": "outstanding",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "How do I drive again after giving up my licence?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/4",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 4(4)",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/nisi/2007/916",
+    "provision": "art. 4(8)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/7|ontheapplicationofapersonwhohassubmitted",
+   "kind": "not_in_law",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "Can I ask a court to review my driving test?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/7",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 7(1)",
+   "detail": {
+    "ours": "\"On the application of a person who has submitted himself for a test of competence to drive, a court of summary jurisdiction\" and \"may determine whether the test was properly conducted in accordance with regulations.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  }
+ ],
+ "new_count": 39,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "When must a social worker visit a child I foster?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/6/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What happens when a voluntary organisation is involved in a placement?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/15/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What are short breaks?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/9/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-benefit-overpayments-gb.html|https://www.legislation.gov.uk/asp/2018/9/section/69|1anindividualsestateisliabletopaythescot",
+   "kind": "extent",
+   "guide": "guide-benefit-overpayments-gb.html",
+   "heading": "What happens if Social Security Scotland paid me too much?",
+   "url": "https://www.legislation.gov.uk/asp/2018/9/section/69",
+   "name": "Social Security (Scotland) Act 2018, section 69",
+   "detail": {
+    "ours": "(1) An individual's estate is liable to pay the Scottish Ministers the value of any assistance that was given to the individual under section 24 in respect of a",
+    "law_extent": "S",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "extent|guide-benefit-overpayments-gb.html|https://www.legislation.gov.uk/asp/2018/9/section/69|2fortheavoidanceofdoubtassistancemaybere",
+   "kind": "extent",
+   "guide": "guide-benefit-overpayments-gb.html",
+   "heading": "What happens if Social Security Scotland paid me too much?",
+   "url": "https://www.legislation.gov.uk/asp/2018/9/section/69",
+   "name": "Social Security (Scotland) Act 2018, section 69",
+   "detail": {
+    "ours": "(2) For the avoidance of doubt, assistance may be regarded as having been given to an individual for the purposes of this section despite being given after the ",
+    "law_extent": "S",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-benefit-overpayments-gb.html|https://www.legislation.gov.uk/asp/2018/9/section/69|httpwwwlegislationgovukidasp20252s691",
+   "kind": "outstanding",
+   "guide": "guide-benefit-overpayments-gb.html",
+   "heading": "What happens if Social Security Scotland paid me too much?",
+   "url": "https://www.legislation.gov.uk/asp/2018/9/section/69",
+   "name": "Social Security (Scotland) Act 2018, section 69",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2025/2",
+    "provision": "s. 69(1)",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-criminal-record-checks-scotland.html|https://www.legislation.gov.uk/asp/2020/13/section/25|andincarryingoutareviewunderthissectiont",
+   "kind": "not_in_law",
+   "guide": "guide-criminal-record-checks-scotland.html",
+   "heading": "What can a Level 2 review cover?",
+   "url": "https://www.legislation.gov.uk/asp/2020/13/section/25",
+   "name": "section 25(3) and (4)",
+   "detail": {
+    "ours": "and \"In carrying out a review under this section, the Scottish Ministers must by notice give the applicant an opportunity to make representations.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|1thehousingscotlandact1988ismodifiedasfo",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(1) The Housing (Scotland) Act 1988 is modified as follows."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|2insection25determinationofrentbythefirs",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(2) In section 25 (determination of rent by the First-tier Tribunal)—"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|ainsubsection6fordeterminedbythefirsttie",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(a) in subsection (6), for “determined by the First-tier Tribunal (together with, in a case where subsection (4) above applies, the appropriate amount in respec"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|baftersubsection6insert",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(b) after subsection (6) insert—"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|6atherentspecifiedisthelowerof",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(6A) The rent specified is the lower of—"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|atherentdeterminedbythefirsttiertribunal",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(a) the rent determined by the First-tier Tribunal (together with, in a case where subsection (4) applies, the appropriate amount in respect of rates), and"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "prospective|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|btherentproposedinaccordancewithsection2",
+   "kind": "prospective",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "ours": "(b) the rent proposed in accordance with section 24(1) in the notice that led to the referral."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-older-tenancies-scotland.html|https://www.legislation.gov.uk/asp/2025/13/section/26|httpwwwlegislationgovukidssi2026115s26",
+   "kind": "outstanding",
+   "guide": "guide-older-tenancies-scotland.html",
+   "heading": "What changes are planned for older tenancies?",
+   "url": "https://www.legislation.gov.uk/asp/2025/13/section/26",
+   "name": "Housing (Scotland) Act 2025, section 26",
+   "detail": {
+    "change": "coming into force",
+    "by": "http://www.legislation.gov.uk/id/ssi/2026/115",
+    "provision": "s. 26",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-flight-delay-compensation.html|https://www.legislation.gov.uk/eur/2004/261/article/8|passengersshallbeofferedthechoicebetween",
+   "kind": "not_in_law",
+   "guide": "guide-flight-delay-compensation.html",
+   "heading": "What if my flight is cancelled?",
+   "url": "https://www.legislation.gov.uk/eur/2004/261/article/8",
+   "name": "UK Regulation 261/2004, Article 8(1)",
+   "detail": {
+    "ours": "\"passengers shall be offered the choice between: (a) - reimbursement within seven days, by the means provided for in Article 7(3), of the full cost of the ticket at the price at which it was bought, for the part or parts of the journey not made\" and \"re-routing, under comparable transport conditions",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-subject-access-requests.html|https://www.legislation.gov.uk/eur/2016/679/article/15|thepurposesoftheprocessingandthecategori",
+   "kind": "not_in_law",
+   "guide": "guide-subject-access-requests.html",
+   "heading": "What can I ask for?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+   "name": "UK GDPR, Article 15(1)(a) to (c)",
+   "detail": {
+    "ours": "\"the purposes of the processing\" and \"the categories of personal data concerned\" and \"the recipients or categories of recipient to whom the personal data have been or will be disclosed\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-subject-access-requests.html|https://www.legislation.gov.uk/eur/2016/679/article/15|wherepossibletheenvisagedperiodforwhicht",
+   "kind": "not_in_law",
+   "guide": "guide-subject-access-requests.html",
+   "heading": "What can I ask for?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/15",
+   "name": "UK GDPR, Article 15(1)(d) and (g)",
+   "detail": {
+    "ours": "\"where possible, the envisaged period for which the personal data will be stored, or, if not possible, the criteria used to determine that period\" and \"where the personal data are not collected from the data subject, any available information as to their source\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-data-protection.html|https://www.legislation.gov.uk/eur/2016/679/article/18|thedatasubjectshallhavetherighttoobtainf",
+   "kind": "not_in_law",
+   "guide": "guide-data-protection.html",
+   "heading": "Can I have my data corrected, deleted, restricted or moved?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/18",
+   "name": "UK GDPR, Article 18(1)",
+   "detail": {
+    "ours": "\"The data subject shall have the right to obtain from the controller restriction of processing where one of the following applies:\" and \"the accuracy of the personal data is contested by the data subject, for a period enabling the controller to verify the accuracy of the personal data\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-data-protection.html|https://www.legislation.gov.uk/eur/2016/679/article/83|infringementsofthefollowingprovisionssha",
+   "kind": "not_in_law",
+   "guide": "guide-data-protection.html",
+   "heading": "What about compensation and fines?",
+   "url": "https://www.legislation.gov.uk/eur/2016/679/article/83",
+   "name": "UK GDPR, Article 83(5)",
+   "detail": {
+    "ours": "\"Infringements of the following provisions shall, in accordance with paragraph 2, be subject to administrative fines up to £17,500,000, or in the case of an undertaking, up to 4 % of the total worldwide annual turnover of the preceding financial year, whichever is higher:\" and \"the basic principles ",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-workplace-pension-opt-out.html|https://www.legislation.gov.uk/nia/2008/13/section/3|httpwwwlegislationgovukidnia20252s31a",
+   "kind": "outstanding",
+   "guide": "guide-workplace-pension-opt-out.html",
+   "heading": "What are the rules in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nia/2008/13/section/3",
+   "name": "Pensions (No. 2) Act (Northern Ireland) 2008, section 3",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2025/2",
+    "provision": "s. 3(1A)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-neighbour-disputes-northern-ireland.html|https://www.legislation.gov.uk/nia/2011/23/section/63|artificiallightemittedfrompremisessoasto",
+   "kind": "not_in_law",
+   "guide": "guide-neighbour-disputes-northern-ireland.html",
+   "heading": "Noise: how do I complain to the council?",
+   "url": "https://www.legislation.gov.uk/nia/2011/23/section/63",
+   "name": "Clean Neighbourhoods and Environment Act (Northern Ireland) 2011, section 63(1)",
+   "detail": {
+    "ours": "\"artificial light emitted from premises so as to be prejudicial to health or a nuisance\" and \"noise emitted from premises so as to be prejudicial to health or a nuisance\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dwp-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia201621sch3",
+   "kind": "outstanding",
+   "guide": "guide-dwp-complaints-northern-ireland.html",
+   "heading": "What does the law say about NIPSO?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "entry inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/21",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dwp-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia20269sch3",
+   "kind": "outstanding",
+   "guide": "guide-dwp-complaints-northern-ireland.html",
+   "heading": "What does the law say about NIPSO?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2026/9",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-housing-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|aregisteredhousingassociationwithintheme",
+   "kind": "not_in_law",
+   "guide": "guide-housing-complaints-northern-ireland.html",
+   "heading": "Who does NIPSO cover?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "ours": "\"A registered housing association within the meaning of Article 3 of the Housing (Northern Ireland) Order 1992\" and \"The Northern Ireland Housing Executive\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-housing-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia201621sch3",
+   "kind": "outstanding",
+   "guide": "guide-housing-complaints-northern-ireland.html",
+   "heading": "Who does NIPSO cover?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "entry inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/21",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-housing-complaints-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia20269sch3",
+   "kind": "outstanding",
+   "guide": "guide-housing-complaints-northern-ireland.html",
+   "heading": "Who does NIPSO cover?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, Schedule 3",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2026/9",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia201621sch3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA is late?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "same Act, Schedule 3",
+   "detail": {
+    "change": "entry inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/21",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/schedule/3|httpwwwlegislationgovukidnia20269sch3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA is late?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/schedule/3",
+   "name": "same Act, Schedule 3",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2026/9",
+    "provision": "Sch. 3",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nia/2016/4/section/25|theauthoritymustwithin2weeksofthedayonwh",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA is late?",
+   "url": "https://www.legislation.gov.uk/nia/2016/4/section/25",
+   "name": "Public Services Ombudsman Act (Northern Ireland) 2016, sections 25(2) and 26(2)",
+   "detail": {
+    "ours": "\"The authority must, within 2 weeks of the day on which the complaints handling procedure is exhausted give the person aggrieved a written notice\" and \"the complaint must be made to the Ombudsman within 6 months of the day that the notice under section 25 is sent.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-eviction-northern-ireland.html|https://www.legislation.gov.uk/nia/2022/20/section/11|atanytimebeforethecomingintooperationofs",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-northern-ireland.html",
+   "heading": "What if my landlord has given me a notice to quit?",
+   "url": "https://www.legislation.gov.uk/nia/2022/20/section/11",
+   "name": "Private Tenancies Act (Northern Ireland) 2022, section 11(9)",
+   "detail": {
+    "ours": "\"At any time before the coming into operation of sub-paragraph (a) of Article 14(1) (as inserted by subsection (3)), paragraph (1) of that Article has effect as if, before sub-paragraph (b), there were inserted - \" and \"it is given in writing, and\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-landlord-obligations-northern-ireland.html|https://www.legislation.gov.uk/nia/2022/20/section/14|thefollowingprovisionscomeintooperationo",
+   "kind": "not_in_law",
+   "guide": "guide-landlord-obligations-northern-ireland.html",
+   "heading": "What are the rules on smoke, heat and carbon monoxide alarms?",
+   "url": "https://www.legislation.gov.uk/nia/2022/20/section/14",
+   "name": "Private Tenancies Act (Northern Ireland) 2022, section 14(2)",
+   "detail": {
+    "ours": "\"The following provisions come into operation on the day after the day on which this Act receives Royal Assent insofar as they confer power to make regulations - \" and \"section 8\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/75|thecommissionshallconsidertheapplication",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "Can the Commission help with my complaint?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/75",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 75(1)",
+   "detail": {
+    "ours": "\"the Commission shall consider the application and may grant it if it thinks fit to do so on the ground that - \" and \"the case raises a question of principle, or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/75|givingadviceandprocuringorattemptingtopr",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "Can the Commission help with my complaint?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/75",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 75(2)",
+   "detail": {
+    "ours": "\"giving advice;\" and \"procuring or attempting to procure the settlement of any matter in dispute;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/76|anindustrialtribunalshallnotconsideracom",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "Where does my own claim go, and what are the deadlines?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/76",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 76(1)",
+   "detail": {
+    "ours": "\"An industrial tribunal shall not consider a complaint under Article 63 unless it is presented to the tribunal before the end of\" and \"the period of three months beginning when the act complained of was done; or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/nisi/1976/1042/article/76|acountycourtshallnotconsideraclaimundera",
+   "kind": "not_in_law",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What about claims about goods, facilities and services?",
+   "url": "https://www.legislation.gov.uk/nisi/1976/1042/article/76",
+   "name": "Sex Discrimination (Northern Ireland) Order 1976, Article 76(2)",
+   "detail": {
+    "ours": "\"A county court shall not consider a claim under Article 66 unless proceedings in respect of the claim are instituted before the end of - \" and \"the period of six months beginning when the act complained of was done; or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-eviction-northern-ireland.html|https://www.legislation.gov.uk/nisi/1978/1050/article/54|thelandlordofadwellinghouseoranagentofth",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-northern-ireland.html",
+   "heading": "What if I have been locked out or my landlord is forcing me out?",
+   "url": "https://www.legislation.gov.uk/nisi/1978/1050/article/54",
+   "name": "Rent (Northern Ireland) Order 1978, article 54(2A)",
+   "detail": {
+    "ours": "\"the landlord of a dwelling-house or an agent of the landlord shall be guilty of an offence under this Order if–\" and \"he does acts likely to interfere with the peace and comfort of the tenant of the dwelling-house or members of his household, or\" and \"he persistently withdraws or withholds services",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisi/1980/397/article/30|httpwwwlegislationgovukidnisr2026187art3",
+   "kind": "outstanding",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "Can I appeal?",
+   "url": "https://www.legislation.gov.uk/nisi/1980/397/article/30",
+   "name": "County Courts (Northern Ireland) Order 1980, article 30(4A)",
+   "detail": {
+    "change": "sum substituted",
+    "by": "http://www.legislation.gov.uk/id/nisr/2026/187",
+    "provision": "art. 30(1)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/10|httpwwwlegislationgovukidnisi2007916art1",
+   "kind": "outstanding",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "How does DVA decide?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/10",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 10(1)",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/nisi/2007/916",
+    "provision": "art. 10(4)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/16|andmayaftergivingtothedepartmentnoticeof",
+   "kind": "not_in_law",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "How do I appeal a DVA medical decision?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/16",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 16(1)",
+   "detail": {
+    "ours": "and \"may, after giving to the Department notice of his intention to do so, appeal to a court of summary jurisdiction\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/4|httpwwwlegislationgovukidnisi2007916art4",
+   "kind": "outstanding",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "How do I drive again after giving up my licence?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/4",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 4(4)",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/nisi/2007/916",
+    "provision": "art. 4(8)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "not_in_law|guide-dvla-decisions-northern-ireland.html|https://www.legislation.gov.uk/nisi/1981/154/article/7|ontheapplicationofapersonwhohassubmitted",
+   "kind": "not_in_law",
+   "guide": "guide-dvla-decisions-northern-ireland.html",
+   "heading": "Can I ask a court to review my driving test?",
+   "url": "https://www.legislation.gov.uk/nisi/1981/154/article/7",
+   "name": "Road Traffic (Northern Ireland) Order 1981, Article 7(1)",
+   "detail": {
+    "ours": "\"On the application of a person who has submitted himself for a test of competence to drive, a court of summary jurisdiction\" and \"may determine whether the test was properly conducted in accordance with regulations.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-30"
+  }
+ ]
+}

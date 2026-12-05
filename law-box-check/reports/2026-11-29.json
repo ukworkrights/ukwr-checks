@@ -1,0 +1,3846 @@
+{
+ "at": "2026-11-29T14:15:34+00:00",
+ "boxes": 18151,
+ "links": 7571,
+ "checked_tonight": 284,
+ "requests": 300,
+ "left_this_round": 7287,
+ "stopped": "",
+ "kinds": {
+  "made_link": 6,
+  "outstanding": 105,
+  "not_in_law": 17,
+  "extent": 4
+ },
+ "open": 132,
+ "baseline": true,
+ "new": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "When is my approval reviewed and how can it end?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/4/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "When must a social worker visit a child I foster?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/6/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What happens when a voluntary organisation is involved in a placement?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/15/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What are short breaks?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/9/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "Can a child be placed with a relative or friend before they are approved?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/11/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/452/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/452/regulation/2/made",
+   "name": "The Children (Private Arrangements for Fostering) Regulations (Northern Ireland) 1996, regulation 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/197|httpwwwlegislationgovukidasc20251s1971",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-wales.html",
+   "heading": "Who do I tell if I think an adult is being abused or neglected?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/197",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 197(1) (meaning of \"neglect\")",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 197(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-asylum-support.html|https://www.legislation.gov.uk/anaw/2014/4/section/46|httpwwwlegislationgovukidukpga201619s462",
+   "kind": "outstanding",
+   "guide": "guide-asylum-support.html",
+   "heading": "What help is there for refused asylum seekers in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/46",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 46",
+   "detail": {
+    "change": "substituted for s. 46(2)(3)",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2016/19",
+    "provision": "s. 46(2)",
+    "reaches": "A+C+D+E+F+M+S+T"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/anaw/2014/4/section/46|httpwwwlegislationgovukidukpga201619s462",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/46",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 46",
+   "detail": {
+    "change": "substituted for s. 46(2)(3)",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2016/19",
+    "provision": "s. 46(2)",
+    "reaches": "A+C+D+E+F+M+S+T"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/50|httpwwwlegislationgovukidukpga201423s50",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-wales.html",
+   "heading": "Can I get direct payments?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/50",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 50(2)",
+   "detail": {
+    "change": "power to modify conferred",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2014/23",
+    "provision": "s. 50",
+    "reaches": "E+N.I.+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/81|httpwwwlegislationgovukidasc20251s812",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend become a child’s foster carer?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/81",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 81(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/81|httpwwwlegislationgovukidasc20251s815",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend become a child’s foster carer?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/81",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 81(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/81|httpwwwlegislationgovukidasc20251s81613",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend become a child’s foster carer?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/81",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 81(6)-(13)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/schedule/2/paragraph/1|httpwwwlegislationgovukidasc20263sch2par",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Am I eligible for help if I have come to the UK from abroad?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/schedule/2/paragraph/1",
+   "name": "Housing (Wales) Act 2014, Schedule 2 paragraph 1",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "Sch. 2 para. 1(5)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s554",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55(4)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s555",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55(4)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s554",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s555",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/56|httpwwwlegislationgovukidasc20263s561",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/56",
+   "name": "Housing (Wales) Act 2014, section 56",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 56(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/56|httpwwwlegislationgovukidasc20263s561a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/56",
+   "name": "Housing (Wales) Act 2014, section 56",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 56(1A)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/57|httpwwwlegislationgovukidasc20263s572",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is it not reasonable for me to stay in my home?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/57",
+   "name": "Housing (Wales) Act 2014, section 57",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 57(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/58|httpwwwlegislationgovukidasc20263s58",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What if I am homeless because of domestic abuse?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/58",
+   "name": "Housing (Wales) Act 2014, section 58",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 58",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/59|httpwwwlegislationgovukidasc20263s591",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is accommodation suitable for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/59",
+   "name": "Housing (Wales) Act 2014, section 59",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 59(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/59|httpwwwlegislationgovukidasc20263s591h",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is accommodation suitable for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/59",
+   "name": "Housing (Wales) Act 2014, section 59",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 59(1)(h)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/60|httpwwwlegislationgovukidasc20263s601",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What information and advice must the local authority give?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/60",
+   "name": "Housing (Wales) Act 2014, section 60",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 60(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/60|httpwwwlegislationgovukidasc20263s604a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What information and advice must the local authority give?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/60",
+   "name": "Housing (Wales) Act 2014, section 60",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 60(4)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/60|httpwwwlegislationgovukidasc20263s604",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What information and advice must the local authority give?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/60",
+   "name": "Housing (Wales) Act 2014, section 60",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 60(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s623",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625ci",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words renumbered as s. 62(5)(c)(i)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(c)(i)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625cii",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(c)(ii) and word",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625ca",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(ca)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s626a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(6)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s626b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(6)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s627",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(7)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s629",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(9)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s6210",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(10)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s6211",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(11)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625c",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(c)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s63a1",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(A1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s631",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s634",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s634a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(4)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s633",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/65|httpwwwlegislationgovukidasc20263s65",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help prevent my homelessness?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/65",
+   "name": "Housing (Wales) Act 2014, section 65",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 65",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s6611b",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66(1)",
+   "detail": {
+    "change": "substituted for s. 66(1)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(1)-(1B)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s662",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66(1)",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s6611b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help prevent my homelessness?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66",
+   "detail": {
+    "change": "substituted for s. 66(1)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(1)-(1B)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s662",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help prevent my homelessness?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s681",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s682",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s682a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(2A)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s683",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s691",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s691a1c",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(1A)-(1C)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s6926",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(2)-(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s698",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(8)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s6910",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(10)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-domestic-abuse.html|https://www.legislation.gov.uk/anaw/2014/7/section/70|httpwwwlegislationgovukidasc20263s70",
+   "kind": "outstanding",
+   "guide": "guide-domestic-abuse.html",
+   "heading": "What are my housing rights?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/70",
+   "name": "Housing (Wales) Act 2014, section 70(1)",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 70",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/70|httpwwwlegislationgovukidasc20263s70",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Who has priority need in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/70",
+   "name": "Housing (Wales) Act 2014, section 70",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 70",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/71|httpwwwlegislationgovukidasc20263s71",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Who has priority need in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/71",
+   "name": "Housing (Wales) Act 2014, section 71",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 71",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/73|httpwwwlegislationgovukidasc20263s73",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/73",
+   "name": "Housing (Wales) Act 2014, section 73(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 73",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/73|httpwwwlegislationgovukidasc20263s73",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help me find somewhere if I am already homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/73",
+   "name": "Housing (Wales) Act 2014, section 73",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 73",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/74|httpwwwlegislationgovukidasc20263s74",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help me find somewhere if I am already homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/74",
+   "name": "Housing (Wales) Act 2014, section 74",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 74",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/75|httpwwwlegislationgovukidasc20263s75",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/75",
+   "name": "Housing (Wales) Act 2014, section 75",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 75",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s761",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s767a7f",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(7A)-(7F)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s764aii",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(4)(a)(ii)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s766",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/77|httpwwwlegislationgovukidasc20263s77",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can the local authority decide I am intentionally homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/77",
+   "name": "Housing (Wales) Act 2014, section 77",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 77",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/78|httpwwwlegislationgovukidasc20263s78",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can the local authority decide I am intentionally homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/78",
+   "name": "Housing (Wales) Act 2014, section 78",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 78",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/79|httpwwwlegislationgovukidasc20263s791",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/79",
+   "name": "Housing (Wales) Act 2014, section 79",
+   "detail": {
+    "change": "word omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 79(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/79|httpwwwlegislationgovukidasc20263s7958",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/79",
+   "name": "Housing (Wales) Act 2014, section 79",
+   "detail": {
+    "change": "substituted for s. 79(5)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 79(5)-(8)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s801",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s8022b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "substituted for s. 80(2)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(2)-(2B)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s803c",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(3)(c)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s804",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s805",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s803a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(3)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s803b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(3)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/81|httpwwwlegislationgovukidasc20263s814",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/81",
+   "name": "Housing (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 81(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/81|httpwwwlegislationgovukidasc20263s812",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/81",
+   "name": "Housing (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 81(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/81|httpwwwlegislationgovukidasc20263s813",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/81",
+   "name": "Housing (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 81(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s8211d",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "substituted for s. 82(1)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(1)-(1D)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s823",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s824",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s825",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s826",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s822",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s827",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(7)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s841a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(1A)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s841",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "word omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s841b1d",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(1B)-(1D)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s842",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/85|httpwwwlegislationgovukidasc20263s85",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/85",
+   "name": "Housing (Wales) Act 2014, section 85",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 85",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s862a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(2)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s864a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(4)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s864ban",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(4)(b) and word",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s866",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "word inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/87|httpwwwlegislationgovukidasc20263s87",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/87",
+   "name": "Housing (Wales) Act 2014, section 87",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 87",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/88|httpwwwlegislationgovukidasc20263s881",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/88",
+   "name": "Housing (Wales) Act 2014, section 88",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 88(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/88|httpwwwlegislationgovukidasc20263s884",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/88",
+   "name": "Housing (Wales) Act 2014, section 88",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 88(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/88|httpwwwlegislationgovukidasc20263s885a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/88",
+   "name": "Housing (Wales) Act 2014, section 88",
+   "detail": {
+    "change": "words omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 88(5)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/91|httpwwwlegislationgovukidasc20263s913b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is accommodation suitable for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/91",
+   "name": "Housing (Wales) Act 2014, section 91",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 91(3)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/93|httpwwwlegislationgovukidasc20263s931",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority protect my belongings?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/93",
+   "name": "Housing (Wales) Act 2014, section 93",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 93(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/93|httpwwwlegislationgovukidasc20263s932",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority protect my belongings?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/93",
+   "name": "Housing (Wales) Act 2014, section 93",
+   "detail": {
+    "change": "words omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 93(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/schedule/12/paragraph/15|aconvertedcontractisarelevantconvertedco",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What are the rules on rent increases?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/schedule/12/paragraph/15",
+   "name": "Renting Homes (Wales) Act 2016, Schedule 12, paragraph 15(3)(a)",
+   "detail": {
+    "ours": "A converted contract is a relevant converted contract if— immediately before the appointed day it was a tenancy or licence to which section 13 of the Housing Act 1988 (c. 50) (increases of rent under assured periodic tenancies) applied,",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/177A|httpwwwlegislationgovukidanaw20192s177a",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I asked for repairs and then got a notice?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/177A",
+   "name": "Renting Homes (Wales) Act 2016, section 177A(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/anaw/2019/2",
+    "provision": "s. 177A",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-landlord-obligations-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/177A|httpwwwlegislationgovukidanaw20192s177a",
+   "kind": "outstanding",
+   "guide": "guide-landlord-obligations-wales.html",
+   "heading": "How does ending a contract without a reason work (section 173)?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/177A",
+   "name": "Renting Homes (Wales) Act 2016, section 177A(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/anaw/2019/2",
+    "provision": "s. 177A",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/177A|httpwwwlegislationgovukidanaw20192s177a",
+   "kind": "outstanding",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "What if my landlord tries to evict me for asking?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/177A",
+   "name": "Renting Homes (Wales) Act 2016, section 177A(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/anaw/2019/2",
+    "provision": "s. 177A",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/181|wheretherentalperiodisaweekafortnightorf",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I have rent arrears?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/181",
+   "name": "Renting Homes (Wales) Act 2016, section 181(2)",
+   "detail": {
+    "ours": "\"where the rental period is a week, a fortnight or four weeks, if at least eight weeks' rent is unpaid;\" and \"where the rental period is a month, if at least two months' rent is unpaid;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/184|afixedtermstandardcontractendsattheendof",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What about fixed-term contracts?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/184",
+   "name": "Renting Homes (Wales) Act 2016, section 184(1) and (2)",
+   "detail": {
+    "ours": "\"A fixed term standard contract ends at the end of the term for which it is made.\" and \"If the contract-holder remains in occupation of the dwelling after the end of the term, the landlord and the contract-holder are to be treated as having made a new periodic standard contract in relation to the dw",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/194|afixedtermstandardcontractiswithinthissu",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What about fixed-term contracts?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/194",
+   "name": "Renting Homes (Wales) Act 2016, section 194(1A)",
+   "detail": {
+    "ours": "\"A fixed term standard contract is within this subsection if— it is made for a term of two years or more, or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/217|andthecourtmayrefusetomakeanorderforposs",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "What if my landlord tries to evict me for asking?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/217",
+   "name": "Renting Homes (Wales) Act 2016, section 217",
+   "detail": {
+    "ours": "and \"The court may refuse to make an order for possession.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/219|thecourtmaynotpostponethegivingupofposse",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What happens when the notice runs out and court papers arrive?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/219",
+   "name": "Renting Homes (Wales) Act 2016, section 219(2) and (3)",
+   "detail": {
+    "ours": "\"The court may not postpone the giving up of possession to a date later than 14 days after the making of the order, unless it appears to the court that exceptional hardship would be caused if the giving up of possession were not postponed to a later date.\" and \"The giving up of possession may not in",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/98|andthelandlordmustgiveatleast24hoursnoti",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "How do I tell my landlord, and how long do they have?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/98",
+   "name": "Renting Homes (Wales) Act 2016, section 98",
+   "detail": {
+    "ours": "and \"The landlord must give at least 24 hours' notice to the contract-holder before exercising that right.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2|theschoolnamedinanindividualdevelopmentp",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What can I appeal to the Education Tribunal for Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2",
+   "name": "same section",
+   "detail": {
+    "ours": "\"the school named in an individual development plan for the purpose of section 48\" and \"if no school is named in an individual development plan for the purpose of section 48, that fact\" and \"a decision under section 27 not to revise an individual development plan\" and \"a decision to cease to maintai",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/23|agoverningbodyoralocalauthorityrequiredt",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What about reviews, and the IDP being stopped?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/23",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 23(1) and (2)",
+   "detail": {
+    "ours": "\"A governing body or a local authority required to maintain an individual development plan must review it before the end of each review period.\" and \"The first review period is a period of 12 months starting with the date on which a copy of the plan is given under section 22.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/31|mayceasetomaintaintheplanifitdecidesthat",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What about reviews, and the IDP being stopped?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/31",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 31(5) and (7)",
+   "detail": {
+    "ours": "\"may cease to maintain the plan if it decides that the child or young person no longer has additional learning needs.\" and \"Before a governing body decides under subsection (5), or a local authority decides under subsection (6), it must notify -",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/48|thegoverningbodyoftheschoolmustadmitthec",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "Can a school be named in the IDP?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/48",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 48(2) and (3)",
+   "detail": {
+    "ours": "\"The governing body of the school must admit the child.\" and \"Before naming a school under this section, the local authority must consult -",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/70|achildoryoungpersonandinthecaseofachildt",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What can I appeal to the Education Tribunal for Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/70",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 70(2)",
+   "detail": {
+    "ours": "\"A child or young person and, in the case of a child, the child's parent, may appeal to the Education Tribunal for Wales against the following matters\" and \"a decision by the governing body of an institution in the further education sector in Wales under section 11 or a local authority under section",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-wales.html|https://www.legislation.gov.uk/anaw/2019/3/section/13|theombudsmanmayinvestigateamatterunderse",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-wales.html",
+   "heading": "What does the Public Services Ombudsman for Wales do?",
+   "url": "https://www.legislation.gov.uk/anaw/2019/3/section/13",
+   "name": "Public Services Ombudsman (Wales) Act 2019, section 13(3)",
+   "detail": {
+    "ours": "\"The Ombudsman may investigate a matter under section 3 only if the Ombudsman is satisfied that - \" and \"the matter has been brought to the attention of the listed authority to which the matter relates by or on behalf of the person aggrieved, and\" and \"the authority has been given a reasonable oppor",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/1|thereistobeasocialpartnershipcouncilforw",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/1",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 1(1)",
+   "detail": {
+    "ours": "\"There is to be a Social Partnership Council for Wales (\"SPC\").\"",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/16|incarryingoutsustainabledevelopmentapubl",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/16",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 16(1)",
+   "detail": {
+    "ours": "In carrying out sustainable development, a public body must, in so far as is reasonable, seek consensus or compromise with its recognised trade unions or (where",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/20|insection4wellbeinggoalsofthewfga2015int",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/20",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 20",
+   "detail": {
+    "ours": "\"In section 4 (well-being goals) of the WFGA 2015, in Table 1, in the description of the \"A prosperous Wales\" goal, for \"decent work\" substitute \"fair work\" .\"",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/24|acontractingauthoritymustseektoimproveth",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/24",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 24(1)",
+   "detail": {
+    "ours": "A contracting authority must seek to improve the economic, social, environmental and cultural well-being of its area by carrying out public procurement in a soc",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-domestic-abuse-court-orders-scotland.html|https://www.legislation.gov.uk/asp/2001/10/schedule/2|apersonpersontwhoisthetenantoroneofthejo",
+   "kind": "not_in_law",
+   "guide": "guide-domestic-abuse-court-orders-scotland.html",
+   "heading": "Can my social landlord end the abuser's tenancy?",
+   "url": "https://www.legislation.gov.uk/asp/2001/10/schedule/2",
+   "name": "Housing (Scotland) Act 2001, schedule 2, paragraph 15A",
+   "detail": {
+    "ours": "\"A person (“person T”) who is the tenant or one of the joint tenants has engaged in behaviour which is abusive of a person (“person P”) who is a partner or ex-partner of person T, and the conditions in sub-paragraph (2) are met.\" and \"The conditions are -",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-scotland.html|https://www.legislation.gov.uk/asp/2001/10/section/5|httpwwwlegislationgovukidasp201414s54a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-scotland.html",
+   "heading": "What settled accommodation must the council find me?",
+   "url": "https://www.legislation.gov.uk/asp/2001/10/section/5",
+   "name": "Housing (Scotland) Act 2001, section 5",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2014/14",
+    "provision": "s. 5(4)(a)",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-housing-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/schedule/2/paragraph/7|anylocalauthorityandanypersonwhoisorwasa",
+   "kind": "not_in_law",
+   "guide": "guide-housing-complaints-scotland.html",
+   "heading": "Who does the SPSO cover?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/schedule/2/paragraph/7",
+   "name": "Scottish Public Services Ombudsman Act 2002, Schedule 2, paragraphs 7 and 17",
+   "detail": {
+    "ours": "\"Any local authority.\" and \"Any person who is, or was at the time of the matter complained of, a registered social landlord.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-housing-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/schedule/4|httpwwwlegislationgovukidasp200513sch4pa",
+   "kind": "outstanding",
+   "guide": "guide-housing-complaints-scotland.html",
+   "heading": "When can the SPSO not investigate?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/schedule/4",
+   "name": "Scottish Public Services Ombudsman Act 2002, Schedule 4, paragraph 15",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2005/13",
+    "provision": "sch. 4 para. 14",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/section/7|insuchacasetheombudsmanmustnotinvestigat",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What does the Scottish Public Services Ombudsman (SPSO) do?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/section/7",
+   "name": "Scottish Public Services Ombudsman Act 2002, section 7(10)",
+   "detail": {
+    "ours": "\"In such a case, the Ombudsman must not investigate the matter unless the Ombudsman is satisfied that - \" and \"the other procedure has been invoked and exhausted, or\" and \"in the particular circumstances it is not reasonable to expect the procedure to be invoked or, as the case may be, exhausted.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/section/7|theombudsmanmustnotinvestigateanymatteri",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What does the Scottish Public Services Ombudsman (SPSO) do?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/section/7",
+   "name": "section 7(8)",
+   "detail": {
+    "ours": "\"The Ombudsman must not investigate any matter in respect of which the person aggrieved has or had - \" and \"a remedy by way of proceedings in any court of law,\" and \"unless the Ombudsman is satisfied that, in the particular circumstances, it is not reasonable to expect the person aggrieved to resort",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  }
+ ],
+ "new_count": 132,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "When is my approval reviewed and how can it end?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/4/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "When must a social worker visit a child I foster?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/6/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What happens when a voluntary organisation is involved in a placement?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/15/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What are short breaks?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/9/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/467/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "Can a child be placed with a relative or friend before they are approved?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/467/regulation/11/made",
+   "name": "The Foster Placement (Children) Regulations (Northern Ireland) 1996, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1996/452/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1996/452/regulation/2/made",
+   "name": "The Children (Private Arrangements for Fostering) Regulations (Northern Ireland) 1996, regulation 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/197|httpwwwlegislationgovukidasc20251s1971",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-wales.html",
+   "heading": "Who do I tell if I think an adult is being abused or neglected?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/197",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 197(1) (meaning of \"neglect\")",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 197(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-asylum-support.html|https://www.legislation.gov.uk/anaw/2014/4/section/46|httpwwwlegislationgovukidukpga201619s462",
+   "kind": "outstanding",
+   "guide": "guide-asylum-support.html",
+   "heading": "What help is there for refused asylum seekers in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/46",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 46",
+   "detail": {
+    "change": "substituted for s. 46(2)(3)",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2016/19",
+    "provision": "s. 46(2)",
+    "reaches": "A+C+D+E+F+M+S+T"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/anaw/2014/4/section/46|httpwwwlegislationgovukidukpga201619s462",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/46",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 46",
+   "detail": {
+    "change": "substituted for s. 46(2)(3)",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2016/19",
+    "provision": "s. 46(2)",
+    "reaches": "A+C+D+E+F+M+S+T"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/50|httpwwwlegislationgovukidukpga201423s50",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-wales.html",
+   "heading": "Can I get direct payments?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/50",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 50(2)",
+   "detail": {
+    "change": "power to modify conferred",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2014/23",
+    "provision": "s. 50",
+    "reaches": "E+N.I.+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/81|httpwwwlegislationgovukidasc20251s812",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend become a child’s foster carer?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/81",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 81(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/81|httpwwwlegislationgovukidasc20251s815",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend become a child’s foster carer?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/81",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 81(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-wales.html|https://www.legislation.gov.uk/anaw/2014/4/section/81|httpwwwlegislationgovukidasc20251s81613",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend become a child’s foster carer?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/4/section/81",
+   "name": "Social Services and Well-being (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2025/1",
+    "provision": "s. 81(6)-(13)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/schedule/2/paragraph/1|httpwwwlegislationgovukidasc20263sch2par",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Am I eligible for help if I have come to the UK from abroad?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/schedule/2/paragraph/1",
+   "name": "Housing (Wales) Act 2014, Schedule 2 paragraph 1",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "Sch. 2 para. 1(5)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s554",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55(4)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s555",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55(4)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s554",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/55|httpwwwlegislationgovukidasc20263s555",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/55",
+   "name": "Housing (Wales) Act 2014, section 55",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 55(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/56|httpwwwlegislationgovukidasc20263s561",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/56",
+   "name": "Housing (Wales) Act 2014, section 56",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 56(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/56|httpwwwlegislationgovukidasc20263s561a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What counts as being homeless in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/56",
+   "name": "Housing (Wales) Act 2014, section 56",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 56(1A)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/57|httpwwwlegislationgovukidasc20263s572",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is it not reasonable for me to stay in my home?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/57",
+   "name": "Housing (Wales) Act 2014, section 57",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 57(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/58|httpwwwlegislationgovukidasc20263s58",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What if I am homeless because of domestic abuse?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/58",
+   "name": "Housing (Wales) Act 2014, section 58",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 58",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/59|httpwwwlegislationgovukidasc20263s591",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is accommodation suitable for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/59",
+   "name": "Housing (Wales) Act 2014, section 59",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 59(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/59|httpwwwlegislationgovukidasc20263s591h",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is accommodation suitable for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/59",
+   "name": "Housing (Wales) Act 2014, section 59",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 59(1)(h)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/60|httpwwwlegislationgovukidasc20263s601",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What information and advice must the local authority give?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/60",
+   "name": "Housing (Wales) Act 2014, section 60",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 60(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/60|httpwwwlegislationgovukidasc20263s604a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What information and advice must the local authority give?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/60",
+   "name": "Housing (Wales) Act 2014, section 60",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 60(4)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/60|httpwwwlegislationgovukidasc20263s604",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What information and advice must the local authority give?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/60",
+   "name": "Housing (Wales) Act 2014, section 60",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 60(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s623",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625ci",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words renumbered as s. 62(5)(c)(i)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(c)(i)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625cii",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(c)(ii) and word",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625ca",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(ca)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s626a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(6)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s626b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(6)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s627",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(7)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s629",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(9)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s6210",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(10)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s6211",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(11)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/62|httpwwwlegislationgovukidasc20263s625c",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I apply and how does the local authority assess my case?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/62",
+   "name": "Housing (Wales) Act 2014, section 62",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 62(5)(c)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s63a1",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(A1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s631",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s634",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s634a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(4)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/63|httpwwwlegislationgovukidasc20263s633",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How does the local authority tell me the outcome of my assessment?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/63",
+   "name": "Housing (Wales) Act 2014, section 63",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 63(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/65|httpwwwlegislationgovukidasc20263s65",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help prevent my homelessness?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/65",
+   "name": "Housing (Wales) Act 2014, section 65",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 65",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s6611b",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66(1)",
+   "detail": {
+    "change": "substituted for s. 66(1)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(1)-(1B)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s662",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66(1)",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s6611b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help prevent my homelessness?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66",
+   "detail": {
+    "change": "substituted for s. 66(1)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(1)-(1B)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/66|httpwwwlegislationgovukidasc20263s662",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help prevent my homelessness?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/66",
+   "name": "Housing (Wales) Act 2014, section 66",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 66(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s681",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s682",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s682a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(2A)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/68|httpwwwlegislationgovukidasc20263s683",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/68",
+   "name": "Housing (Wales) Act 2014, section 68",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 68(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s691",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s691a1c",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(1A)-(1C)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s6926",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(2)-(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s698",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(8)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/69|httpwwwlegislationgovukidasc20263s6910",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority give me somewhere to stay while it helps me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/69",
+   "name": "Housing (Wales) Act 2014, section 69",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 69(10)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-domestic-abuse.html|https://www.legislation.gov.uk/anaw/2014/7/section/70|httpwwwlegislationgovukidasc20263s70",
+   "kind": "outstanding",
+   "guide": "guide-domestic-abuse.html",
+   "heading": "What are my housing rights?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/70",
+   "name": "Housing (Wales) Act 2014, section 70(1)",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 70",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/70|httpwwwlegislationgovukidasc20263s70",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Who has priority need in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/70",
+   "name": "Housing (Wales) Act 2014, section 70",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 70",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/71|httpwwwlegislationgovukidasc20263s71",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Who has priority need in Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/71",
+   "name": "Housing (Wales) Act 2014, section 71",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 71",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/73|httpwwwlegislationgovukidasc20263s73",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I am at risk of becoming homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/73",
+   "name": "Housing (Wales) Act 2014, section 73(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 73",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/73|httpwwwlegislationgovukidasc20263s73",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help me find somewhere if I am already homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/73",
+   "name": "Housing (Wales) Act 2014, section 73",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 73",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/74|httpwwwlegislationgovukidasc20263s74",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to help me find somewhere if I am already homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/74",
+   "name": "Housing (Wales) Act 2014, section 74",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 74",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/75|httpwwwlegislationgovukidasc20263s75",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/75",
+   "name": "Housing (Wales) Act 2014, section 75",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 75",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s761",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s767a7f",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(7A)-(7F)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s764aii",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(4)(a)(ii)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/76|httpwwwlegislationgovukidasc20263s766",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is the duty to secure accommodation for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/76",
+   "name": "Housing (Wales) Act 2014, section 76",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 76(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/77|httpwwwlegislationgovukidasc20263s77",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can the local authority decide I am intentionally homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/77",
+   "name": "Housing (Wales) Act 2014, section 77",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 77",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/78|httpwwwlegislationgovukidasc20263s78",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can the local authority decide I am intentionally homeless?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/78",
+   "name": "Housing (Wales) Act 2014, section 78",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 78",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/79|httpwwwlegislationgovukidasc20263s791",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/79",
+   "name": "Housing (Wales) Act 2014, section 79",
+   "detail": {
+    "change": "word omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 79(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/79|httpwwwlegislationgovukidasc20263s7958",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/79",
+   "name": "Housing (Wales) Act 2014, section 79",
+   "detail": {
+    "change": "substituted for s. 79(5)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 79(5)-(8)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s801",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s8022b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "substituted for s. 80(2)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(2)-(2B)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s803c",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(3)(c)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s804",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s805",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s803a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(3)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/80|httpwwwlegislationgovukidasc20263s803b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/80",
+   "name": "Housing (Wales) Act 2014, section 80",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 80(3)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/81|httpwwwlegislationgovukidasc20263s814",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/81",
+   "name": "Housing (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 81(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/81|httpwwwlegislationgovukidasc20263s812",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/81",
+   "name": "Housing (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 81(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/81|httpwwwlegislationgovukidasc20263s813",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/81",
+   "name": "Housing (Wales) Act 2014, section 81",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 81(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s8211d",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "substituted for s. 82(1)",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(1)-(1D)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s823",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(3)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s824",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s825",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(5)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s826",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s822",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/82|httpwwwlegislationgovukidasc20263s827",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "What is a local connection and can my case be referred to another local authority?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/82",
+   "name": "Housing (Wales) Act 2014, section 82",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 82(7)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s841a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(1A)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s841",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "word omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s841b1d",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(1B)-(1D)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/84|httpwwwlegislationgovukidasc20263s842",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When do the local authority's duties end?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/84",
+   "name": "Housing (Wales) Act 2014, section 84",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 84(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/85|httpwwwlegislationgovukidasc20263s85",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/85",
+   "name": "Housing (Wales) Act 2014, section 85",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 85",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s862a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(2)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s864a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(4)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s864ban",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(4)(b) and word",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/86|httpwwwlegislationgovukidasc20263s866",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "How do I ask for a review of a decision?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/86",
+   "name": "Housing (Wales) Act 2014, section 86",
+   "detail": {
+    "change": "word inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 86(6)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/87|httpwwwlegislationgovukidasc20263s87",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/87",
+   "name": "Housing (Wales) Act 2014, section 87",
+   "detail": {
+    "change": "omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 87",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/88|httpwwwlegislationgovukidasc20263s881",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/88",
+   "name": "Housing (Wales) Act 2014, section 88",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 88(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/88|httpwwwlegislationgovukidasc20263s884",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/88",
+   "name": "Housing (Wales) Act 2014, section 88",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 88(4)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/88|httpwwwlegislationgovukidasc20263s885a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Can I appeal to the county court?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/88",
+   "name": "Housing (Wales) Act 2014, section 88",
+   "detail": {
+    "change": "words omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 88(5)(a)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/91|httpwwwlegislationgovukidasc20263s913b",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "When is accommodation suitable for me?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/91",
+   "name": "Housing (Wales) Act 2014, section 91",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 91(3)(b)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/93|httpwwwlegislationgovukidasc20263s931",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority protect my belongings?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/93",
+   "name": "Housing (Wales) Act 2014, section 93",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 93(1)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-wales.html|https://www.legislation.gov.uk/anaw/2014/7/section/93|httpwwwlegislationgovukidasc20263s932",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-wales.html",
+   "heading": "Does the local authority protect my belongings?",
+   "url": "https://www.legislation.gov.uk/anaw/2014/7/section/93",
+   "name": "Housing (Wales) Act 2014, section 93",
+   "detail": {
+    "change": "words omitted",
+    "by": "http://www.legislation.gov.uk/id/asc/2026/3",
+    "provision": "s. 93(2)",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/schedule/12/paragraph/15|aconvertedcontractisarelevantconvertedco",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What are the rules on rent increases?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/schedule/12/paragraph/15",
+   "name": "Renting Homes (Wales) Act 2016, Schedule 12, paragraph 15(3)(a)",
+   "detail": {
+    "ours": "A converted contract is a relevant converted contract if— immediately before the appointed day it was a tenancy or licence to which section 13 of the Housing Act 1988 (c. 50) (increases of rent under assured periodic tenancies) applied,",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/177A|httpwwwlegislationgovukidanaw20192s177a",
+   "kind": "outstanding",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I asked for repairs and then got a notice?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/177A",
+   "name": "Renting Homes (Wales) Act 2016, section 177A(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/anaw/2019/2",
+    "provision": "s. 177A",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-landlord-obligations-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/177A|httpwwwlegislationgovukidanaw20192s177a",
+   "kind": "outstanding",
+   "guide": "guide-landlord-obligations-wales.html",
+   "heading": "How does ending a contract without a reason work (section 173)?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/177A",
+   "name": "Renting Homes (Wales) Act 2016, section 177A(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/anaw/2019/2",
+    "provision": "s. 177A",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/177A|httpwwwlegislationgovukidanaw20192s177a",
+   "kind": "outstanding",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "What if my landlord tries to evict me for asking?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/177A",
+   "name": "Renting Homes (Wales) Act 2016, section 177A(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/anaw/2019/2",
+    "provision": "s. 177A",
+    "reaches": "E+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/181|wheretherentalperiodisaweekafortnightorf",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What if I have rent arrears?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/181",
+   "name": "Renting Homes (Wales) Act 2016, section 181(2)",
+   "detail": {
+    "ours": "\"where the rental period is a week, a fortnight or four weeks, if at least eight weeks' rent is unpaid;\" and \"where the rental period is a month, if at least two months' rent is unpaid;\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/184|afixedtermstandardcontractendsattheendof",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What about fixed-term contracts?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/184",
+   "name": "Renting Homes (Wales) Act 2016, section 184(1) and (2)",
+   "detail": {
+    "ours": "\"A fixed term standard contract ends at the end of the term for which it is made.\" and \"If the contract-holder remains in occupation of the dwelling after the end of the term, the landlord and the contract-holder are to be treated as having made a new periodic standard contract in relation to the dw",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/194|afixedtermstandardcontractiswithinthissu",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What about fixed-term contracts?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/194",
+   "name": "Renting Homes (Wales) Act 2016, section 194(1A)",
+   "detail": {
+    "ours": "\"A fixed term standard contract is within this subsection if— it is made for a term of two years or more, or\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/217|andthecourtmayrefusetomakeanorderforposs",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "What if my landlord tries to evict me for asking?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/217",
+   "name": "Renting Homes (Wales) Act 2016, section 217",
+   "detail": {
+    "ours": "and \"The court may refuse to make an order for possession.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-eviction-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/219|thecourtmaynotpostponethegivingupofposse",
+   "kind": "not_in_law",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What happens when the notice runs out and court papers arrive?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/219",
+   "name": "Renting Homes (Wales) Act 2016, section 219(2) and (3)",
+   "detail": {
+    "ours": "\"The court may not postpone the giving up of possession to a date later than 14 days after the making of the order, unless it appears to the court that exceptional hardship would be caused if the giving up of possession were not postponed to a later date.\" and \"The giving up of possession may not in",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/anaw/2016/1/section/98|andthelandlordmustgiveatleast24hoursnoti",
+   "kind": "not_in_law",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "How do I tell my landlord, and how long do they have?",
+   "url": "https://www.legislation.gov.uk/anaw/2016/1/section/98",
+   "name": "Renting Homes (Wales) Act 2016, section 98",
+   "detail": {
+    "ours": "and \"The landlord must give at least 24 hours' notice to the contract-holder before exercising that right.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2|theschoolnamedinanindividualdevelopmentp",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What can I appeal to the Education Tribunal for Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2",
+   "name": "same section",
+   "detail": {
+    "ours": "\"the school named in an individual development plan for the purpose of section 48\" and \"if no school is named in an individual development plan for the purpose of section 48, that fact\" and \"a decision under section 27 not to revise an individual development plan\" and \"a decision to cease to maintai",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/23|agoverningbodyoralocalauthorityrequiredt",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What about reviews, and the IDP being stopped?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/23",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 23(1) and (2)",
+   "detail": {
+    "ours": "\"A governing body or a local authority required to maintain an individual development plan must review it before the end of each review period.\" and \"The first review period is a period of 12 months starting with the date on which a copy of the plan is given under section 22.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/31|mayceasetomaintaintheplanifitdecidesthat",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What about reviews, and the IDP being stopped?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/31",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 31(5) and (7)",
+   "detail": {
+    "ours": "\"may cease to maintain the plan if it decides that the child or young person no longer has additional learning needs.\" and \"Before a governing body decides under subsection (5), or a local authority decides under subsection (6), it must notify -",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/48|thegoverningbodyoftheschoolmustadmitthec",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "Can a school be named in the IDP?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/48",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 48(2) and (3)",
+   "detail": {
+    "ours": "\"The governing body of the school must admit the child.\" and \"Before naming a school under this section, the local authority must consult -",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-wales.html|https://www.legislation.gov.uk/anaw/2018/2/section/70|achildoryoungpersonandinthecaseofachildt",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What can I appeal to the Education Tribunal for Wales?",
+   "url": "https://www.legislation.gov.uk/anaw/2018/2/section/70",
+   "name": "Additional Learning Needs and Education Tribunal (Wales) Act 2018, section 70(2)",
+   "detail": {
+    "ours": "\"A child or young person and, in the case of a child, the child's parent, may appeal to the Education Tribunal for Wales against the following matters\" and \"a decision by the governing body of an institution in the further education sector in Wales under section 11 or a local authority under section",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-wales.html|https://www.legislation.gov.uk/anaw/2019/3/section/13|theombudsmanmayinvestigateamatterunderse",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-wales.html",
+   "heading": "What does the Public Services Ombudsman for Wales do?",
+   "url": "https://www.legislation.gov.uk/anaw/2019/3/section/13",
+   "name": "Public Services Ombudsman (Wales) Act 2019, section 13(3)",
+   "detail": {
+    "ours": "\"The Ombudsman may investigate a matter under section 3 only if the Ombudsman is satisfied that - \" and \"the matter has been brought to the attention of the listed authority to which the matter relates by or on behalf of the person aggrieved, and\" and \"the authority has been given a reasonable oppor",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/1|thereistobeasocialpartnershipcouncilforw",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/1",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 1(1)",
+   "detail": {
+    "ours": "\"There is to be a Social Partnership Council for Wales (\"SPC\").\"",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/16|incarryingoutsustainabledevelopmentapubl",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/16",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 16(1)",
+   "detail": {
+    "ours": "In carrying out sustainable development, a public body must, in so far as is reasonable, seek consensus or compromise with its recognised trade unions or (where",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/20|insection4wellbeinggoalsofthewfga2015int",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/20",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 20",
+   "detail": {
+    "ours": "\"In section 4 (well-being goals) of the WFGA 2015, in Table 1, in the description of the \"A prosperous Wales\" goal, for \"decent work\" substitute \"fair work\" .\"",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "extent|guide-fair-work-standards-gb.html|https://www.legislation.gov.uk/asc/2023/1/section/24|acontractingauthoritymustseektoimproveth",
+   "kind": "extent",
+   "guide": "guide-fair-work-standards-gb.html",
+   "heading": "What is fair work in Wales?",
+   "url": "https://www.legislation.gov.uk/asc/2023/1/section/24",
+   "name": "Social Partnership and Public Procurement (Wales) Act 2023, section 24(1)",
+   "detail": {
+    "ours": "A contracting authority must seek to improve the economic, social, environmental and cultural well-being of its area by carrying out public procurement in a soc",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-domestic-abuse-court-orders-scotland.html|https://www.legislation.gov.uk/asp/2001/10/schedule/2|apersonpersontwhoisthetenantoroneofthejo",
+   "kind": "not_in_law",
+   "guide": "guide-domestic-abuse-court-orders-scotland.html",
+   "heading": "Can my social landlord end the abuser's tenancy?",
+   "url": "https://www.legislation.gov.uk/asp/2001/10/schedule/2",
+   "name": "Housing (Scotland) Act 2001, schedule 2, paragraph 15A",
+   "detail": {
+    "ours": "\"A person (“person T”) who is the tenant or one of the joint tenants has engaged in behaviour which is abusive of a person (“person P”) who is a partner or ex-partner of person T, and the conditions in sub-paragraph (2) are met.\" and \"The conditions are -",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-homelessness-scotland.html|https://www.legislation.gov.uk/asp/2001/10/section/5|httpwwwlegislationgovukidasp201414s54a",
+   "kind": "outstanding",
+   "guide": "guide-homelessness-scotland.html",
+   "heading": "What settled accommodation must the council find me?",
+   "url": "https://www.legislation.gov.uk/asp/2001/10/section/5",
+   "name": "Housing (Scotland) Act 2001, section 5",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2014/14",
+    "provision": "s. 5(4)(a)",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-housing-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/schedule/2/paragraph/7|anylocalauthorityandanypersonwhoisorwasa",
+   "kind": "not_in_law",
+   "guide": "guide-housing-complaints-scotland.html",
+   "heading": "Who does the SPSO cover?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/schedule/2/paragraph/7",
+   "name": "Scottish Public Services Ombudsman Act 2002, Schedule 2, paragraphs 7 and 17",
+   "detail": {
+    "ours": "\"Any local authority.\" and \"Any person who is, or was at the time of the matter complained of, a registered social landlord.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "outstanding|guide-housing-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/schedule/4|httpwwwlegislationgovukidasp200513sch4pa",
+   "kind": "outstanding",
+   "guide": "guide-housing-complaints-scotland.html",
+   "heading": "When can the SPSO not investigate?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/schedule/4",
+   "name": "Scottish Public Services Ombudsman Act 2002, Schedule 4, paragraph 15",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2005/13",
+    "provision": "sch. 4 para. 14",
+    "reaches": "S"
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/section/7|insuchacasetheombudsmanmustnotinvestigat",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What does the Scottish Public Services Ombudsman (SPSO) do?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/section/7",
+   "name": "Scottish Public Services Ombudsman Act 2002, section 7(10)",
+   "detail": {
+    "ours": "\"In such a case, the Ombudsman must not investigate the matter unless the Ombudsman is satisfied that - \" and \"the other procedure has been invoked and exhausted, or\" and \"in the particular circumstances it is not reasonable to expect the procedure to be invoked or, as the case may be, exhausted.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  },
+  {
+   "key": "not_in_law|guide-nhs-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/section/7|theombudsmanmustnotinvestigateanymatteri",
+   "kind": "not_in_law",
+   "guide": "guide-nhs-complaints-scotland.html",
+   "heading": "What does the Scottish Public Services Ombudsman (SPSO) do?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/section/7",
+   "name": "section 7(8)",
+   "detail": {
+    "ours": "\"The Ombudsman must not investigate any matter in respect of which the person aggrieved has or had - \" and \"a remedy by way of proceedings in any court of law,\" and \"unless the Ombudsman is satisfied that, in the particular circumstances, it is not reasonable to expect the person aggrieved to resort",
+    "as_made": false
+   },
+   "first_seen": "2026-11-29"
+  }
+ ]
+}

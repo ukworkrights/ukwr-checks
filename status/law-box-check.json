@@ -1,0 +1,28 @@
+{
+ "job": "law-box-check",
+ "ran_at": "2026-12-05T09:12:33+00:00",
+ "ran_at_london": "2026-12-05 09:12",
+ "result": "baseline",
+ "why": "",
+ "counts": {
+  "boxes": 18486,
+  "links": 7808,
+  "checked_tonight": 269,
+  "requests": 300,
+  "left_this_round": 4399,
+  "open": 1294,
+  "changed": 74,
+  "kinds": {
+   "made_link": 28,
+   "not_in_law": 77,
+   "part_quote": 85,
+   "extent": 34,
+   "outstanding": 35
+  },
+  "baseline": true
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/47501832434",
+ "script_fingerprint": "53684f5bf6ac",
+ "due_again_by": "2026-12-07T09:12:33+00:00",
+ "report": "law-box-check/reports/2026-12-05.json"
+}

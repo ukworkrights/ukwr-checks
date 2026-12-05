@@ -1,0 +1,18 @@
+{
+ "job": "site-up",
+ "ran_at": "2026-12-05T23:30:50+00:00",
+ "ran_at_london": "2026-12-05 23:30",
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 5,
+  "failed_now": 0,
+  "slowest_ms": 509,
+  "live_build": "v894",
+  "pages_tested": 5
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/47582807000",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-06T02:30:50+00:00",
+ "report": "site-up/reports/2026-12-05.json"
+}
