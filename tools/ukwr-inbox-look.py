@@ -15,7 +15,7 @@ Environment (GitHub secrets): GMAIL_USER, GMAIL_APP_PASSWORD (the mailbox, read 
   ROUTINE_INBOX_TOKEN (the Claude task to wake), UKWR_SITE_READ_TOKEN (optional: counts new owner inbox items in the private
   repo), GITHUB_REPOSITORY, GITHUB_SERVER_URL, GITHUB_RUN_ID (for the wake text).
 Result in report.json: "ok" (nothing new, nobody woken), "findings" (something new: the task was woken, or the wake secrets
-are missing and the row says so), "failed" (no mailbox secrets, or the mailbox could not be read)."""
+are missing and the row says so), "heads-up" (no mailbox secrets yet: not set up), "failed" (the mailbox could not be read)."""
 import sys, os, json, re, datetime, imaplib, urllib.request
 
 VERSION = 'inbox-look v1 (5 Dec 2026)'
@@ -60,7 +60,9 @@ counts['newest_uid'] = last_uid
 user = os.environ.get('GMAIL_USER', '').strip()
 pw = os.environ.get('GMAIL_APP_PASSWORD', '').strip()
 if not user or not pw:
-    rep['result'] = 'failed'; rep['why'] = 'mailbox secrets GMAIL_USER and GMAIL_APP_PASSWORD are not set in this repository'
+    # 5 Dec 2026: not set up yet is a setup state, not a failure: the row shows it calmly (green with the reason), no red, no buzz,
+    # until the owner adds the two mailbox secrets. The Claude inbox task still runs on its own timetable meanwhile.
+    rep['result'] = 'heads-up'; rep['why'] = 'not set up yet: add the GMAIL_USER and GMAIL_APP_PASSWORD secrets to this repository, then it looks at the mailbox'
     finish()
 
 def imap_count():

@@ -17,11 +17,11 @@ def run(cmd, env=None, cwd=None):
 
 tmp = tempfile.mkdtemp(prefix='ukwr-looks-')
 try:
-    # 1. inbox look without mailbox secrets: failed, exit 1, no wake attempted
+    # 1. inbox look without mailbox secrets: not set up yet (heads-up, exit 0, 5 Dec 2026), no wake attempted
     out = os.path.join(tmp, 'il'); st = os.path.join(tmp, 'st'); os.makedirs(st)
     rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-inbox-look.py'), out, st], env={'GMAIL_USER': '', 'GMAIL_APP_PASSWORD': ''})
     rep = json.load(open(os.path.join(out, 'report.json')))
-    check('inbox look: no secrets gives result failed and exit 1', rc == 1 and rep['result'] == 'failed' and 'GMAIL_USER' in rep['why'], log[-200:])
+    check('inbox look: no secrets gives heads-up (not set up yet) and exit 0', rc == 0 and rep['result'] == 'heads-up' and 'GMAIL_USER' in rep['why'], log[-200:])
     check('inbox look: report never holds a subject, sender or body', not any(k in json.dumps(rep).lower() for k in ('subject', 'from:', 'body')))
 
     # 2. the 30 Nov law changes check against canned pages: a fake curl answers from files by URL
