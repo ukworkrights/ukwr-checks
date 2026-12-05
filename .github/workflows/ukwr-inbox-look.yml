@@ -1,0 +1,48 @@
+# UKWR inbox look (5 Dec 2026, owner's yes: phone-first plan part 5). Every day at 13:20 UTC it LOOKS at the mailbox over
+# IMAP (counts only: never a subject, a sender or a body) and, with a read key, at the owner inbox items opened in the
+# private site repo since the last look. If anything is new it wakes the Claude task "UKWR inbox (API)", which reads the
+# mail properly, drafts replies for the owner and keeps the admin Inbox up to date. If nothing is new, nobody is woken and
+# no Claude usage is spent. It only looks: it cannot send, draft, delete, edit, build or publish anything.
+# Secrets: GMAIL_USER and GMAIL_APP_PASSWORD (an app password for the mailbox, read only), ROUTINE_INBOX_URL and
+# ROUTINE_INBOX_TOKEN (the Claude task), UKWR_SITE_READ_TOKEN (optional, read only on the private repo).
+name: UKWR inbox look
+
+on:
+  schedule:
+    - cron: '20 13 * * *'   # every day, 13:20 UTC (the Claude inbox task used to run at 13:35 London whether or not there was mail)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+  issues: write
+
+concurrency:
+  group: ukwr-inbox-look
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      ROUTINE_INBOX_URL: ${{ secrets.ROUTINE_INBOX_URL }}
+      ROUTINE_INBOX_TOKEN: ${{ secrets.ROUTINE_INBOX_TOKEN }}
+      UKWR_SITE_READ_TOKEN: ${{ secrets.UKWR_SITE_READ_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (for the last look)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Inbox look
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-inbox-look.py /tmp/il /tmp/st-read > /tmp/il.log 2>&1
+          RC=$?; tail -5 /tmp/il.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: always()
+        run: bash tools/ukwr-status-save.sh inbox-look /tmp/il "${{ steps.run.outputs.rc || 1 }}" 1 none

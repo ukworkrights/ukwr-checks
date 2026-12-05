@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""UKWR looks test (5 Dec 2026). Offline tests for the free looks added in the phone-first plan (parts 5, 7a, 7b):
+the inbox look's no-secrets path, the 30 Nov law changes check against canned pages (a fake curl on PATH), the part-quote
+count against a tiny status branch, and the status writer's handling of their rows. Run by the smoke test. Needs no network.
+Usage: ukwr-looks-test.py        (exit 0 = all passed)"""
+import os, sys, json, subprocess, tempfile, shutil, stat
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+fails = []
+def check(name, cond, extra=''):
+    print(('ok   ' if cond else 'FAIL ') + name + (' ' + extra if extra and not cond else ''))
+    if not cond: fails.append(name)
+def run(cmd, env=None, cwd=None):
+    e = dict(os.environ); e.update(env or {})
+    r = subprocess.run(cmd, capture_output=True, text=True, env=e, cwd=cwd, timeout=120)
+    return r.returncode, (r.stdout + r.stderr)
+
+tmp = tempfile.mkdtemp(prefix='ukwr-looks-')
+try:
+    # 1. inbox look without mailbox secrets: failed, exit 1, no wake attempted
+    out = os.path.join(tmp, 'il'); st = os.path.join(tmp, 'st'); os.makedirs(st)
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-inbox-look.py'), out, st], env={'GMAIL_USER': '', 'GMAIL_APP_PASSWORD': ''})
+    rep = json.load(open(os.path.join(out, 'report.json')))
+    check('inbox look: no secrets gives result failed and exit 1', rc == 1 and rep['result'] == 'failed' and 'GMAIL_USER' in rep['why'], log[-200:])
+    check('inbox look: report never holds a subject, sender or body', not any(k in json.dumps(rep).lower() for k in ('subject', 'from:', 'body')))
+
+    # 2. the 30 Nov law changes check against canned pages: a fake curl answers from files by URL
+    fake = os.path.join(tmp, 'bin'); os.makedirs(fake)
+    pages = os.path.join(tmp, 'pages'); os.makedirs(pages)
+    def page(name, text): open(os.path.join(pages, name), 'w', encoding='utf-8').write(text)
+    unapplied = ('<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">'
+                 '<ukm:Metadata><ukm:UnappliedEffects><ukm:UnappliedEffect RequiresApplied="true" AffectingURI="http://www.legislation.gov.uk/id/%s" AffectedProvisions="reg. 3" Type="words substituted"/></ukm:UnappliedEffects></ukm:Metadata>'
+                 '<Body><P>%s</P></Body></Legislation>')
+    applied = ('<Legislation xmlns="http://www.legislation.gov.uk/namespaces/legislation" xmlns:ukm="http://www.legislation.gov.uk/namespaces/metadata">'
+               '<ukm:Metadata><dc:modified xmlns:dc="http://purl.org/dc/elements/1.1/">2026-12-07</dc:modified></ukm:Metadata><Body><P>%s</P></Body></Legislation>')
+    page('uksi_2025_1042_regulation_3_data.xml', unapplied % ('uksi/2026/1195', 'take steps to make safe as a matter of urgency'))          # item 1: not yet
+    page('uksi_2020_312_regulation_3_data.xml', applied % 'the landlord must ensure that any investigative or remedial work is done')     # item 2: applied, old words gone
+    page('nisr_2004_63_regulation_36_data.xml', unapplied % ('nisr/2026/178', 'for a period of two years from the date of that check'))  # item 3: not yet
+    page('articles_small-claims-process', '<html><body><p>You can make a small claim for up to £30,000 in Northern Ireland.</p></body></html>')     # item 4: still says
+    page('guide-repairs-damp-mould-england.html', '<html><body>box <a href="https://www.legislation.gov.uk/uksi/2026/1196/regulation/4">SI 2026/1196</a></body></html>')   # still carries the amending box
+    page('guide-landlord-obligations-england.html', '<html><body>no amending box here</body></html>')
+    curl = os.path.join(fake, 'curl')
+    open(curl, 'w').write('#!/usr/bin/env python3\nimport sys,os,re\nargs=sys.argv[1:]\nurl=[a for a in args if a.startswith("http")][-1]\n'
+                          'name=re.sub(r"^https?://[^/]+/","",url).rstrip("/").replace("/","_")\n'
+                          'p=os.path.join(%r,name)\nw="\\n%%{http_code}" in " ".join(args)\n'
+                          'if os.path.exists(p):\n    sys.stdout.write(open(p,encoding="utf-8").read()+("\\n200" if w else ""))\nelse:\n    sys.stdout.write("\\n404" if w else "")\n' % pages)
+    os.chmod(curl, os.stat(curl).st_mode | stat.S_IEXEC)
+    out = os.path.join(tmp, 'la')
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-law-applied.py'), out, st, '--dry-run'],
+                  env={'PATH': fake + os.pathsep + os.environ.get('PATH', ''), 'UKWR_PAUSE': '0'})
+    rep = json.load(open(os.path.join(out, 'report.json')))
+    states = {x['id']: x['state'] for x in rep['items']}
+    check('law applied: item still listed as yet to be applied is not_yet', states.get('awaab-law-reg3') == 'not_yet', json.dumps(states))
+    check('law applied: applied change with the amending box still on a guide is applied_todo', states.get('electrical-safety-reg3') == 'applied_todo', json.dumps(states))
+    check('law applied: applied_todo names only the guide that still carries the box', [x for x in rep['items'] if x['id'] == 'electrical-safety-reg3'][0].get('guides_todo') == ['guide-repairs-damp-mould-england.html'])
+    check('law applied: nidirect page with the words is still_says', states.get('small-claims-ni-nidirect') == 'still_says')
+    check('law applied: result is findings with one finding', rep['result'] == 'findings' and rep['counts']['changed'] == 1 and rc == 0, log[-200:])
+    # nidirect changes its words, and the amending box comes off: done, and a nidirect finding
+    page('articles_small-claims-process', '<html><body><p>You can make a small claim for up to £60,000 in Northern Ireland.</p></body></html>')
+    page('guide-repairs-damp-mould-england.html', '<html><body>re-quoted box, amending box gone</body></html>')
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-law-applied.py'), out, st, '--dry-run'],
+                  env={'PATH': fake + os.pathsep + os.environ.get('PATH', ''), 'UKWR_PAUSE': '0'})
+    rep = json.load(open(os.path.join(out, 'report.json')))
+    states = {x['id']: x['state'] for x in rep['items']}
+    check('law applied: guide without the amending link is done', states.get('electrical-safety-reg3') == 'done', json.dumps(states))
+    check('law applied: nidirect without the words is changed, with today\'s sentence', states.get('small-claims-ni-nidirect') == 'changed' and '£60,000' in [x for x in rep['items'] if x['id'] == 'small-claims-ni-nidirect'][0]['detail'])
+    # everything unread: check looks broken, exit 1
+    shutil.rmtree(pages); os.makedirs(pages)
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-law-applied.py'), out, st, '--dry-run'],
+                  env={'PATH': fake + os.pathsep + os.environ.get('PATH', ''), 'UKWR_PAUSE': '0'})
+    rep = json.load(open(os.path.join(out, 'report.json')))
+    check('law applied: nothing readable is check looks broken and exit 1', rc == 1 and rep['result'] == 'check looks broken')
+
+    # 3. the part-quote count on a tiny status branch
+    lb = os.path.join(st, 'law-box-check'); os.makedirs(lb)
+    json.dump({'after': 'x', 'rounds': '0', 'at': '2026-12-05T08:59:04+00:00', 'open': {
+        'part_quote|guide-a.html|https://www.legislation.gov.uk/uksi/2020/312/regulation/3|unit1': '2026-12-04',
+        'part_quote|guide-a.html|https://www.legislation.gov.uk/uksi/2020/312/regulation/4|unit2': '2026-11-20',
+        'part_quote|guide-b.html|https://www.legislation.gov.uk/asp/2016/21/section/2|unit3': '2026-12-03',
+        'extent|guide-c.html|https://www.legislation.gov.uk/ukpga/1996/18/section/1|x': '2026-12-01'}}, open(os.path.join(lb, 'state.json'), 'w'))
+    json.dump({'at': '2026-12-05T08:59:04+00:00', 'left_this_round': 4399, 'kinds': {'part_quote': 2}}, open(os.path.join(lb, 'report-latest.json'), 'w'))
+    out = os.path.join(tmp, 'pq')
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-part-quote-count.py'), out, st])
+    rep = json.load(open(os.path.join(out, 'report.json'))); c = rep['counts']
+    check('part-quote count: open, guides and top guide', c['open'] == 3 and c['guides'] == 2 and c['top_guides'][0] == ['guide-a.html', 2], json.dumps(c))
+    check('part-quote count: top law groups provisions of one law', c['top_laws'][0] == ['uksi/2020/312', 2], json.dumps(c['top_laws']))
+    check('part-quote count: whole trip not done while rounds is 0', c['whole_trip_done'] is False and rep['result'] == 'ok' and rc == 0)
+    # the status writer copies result, why and counts for these jobs
+    stw = os.path.join(tmp, 'stw'); os.makedirs(stw)
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-status-write.py'), 'part-quote-count', out, stw, '0', 'local', '7', 'test'])
+    row = json.load(open(os.path.join(stw, 'status', 'part-quote-count.json')))
+    check('status writer: part-quote-count row carries the counts and why', rc == 0 and row['result'] == 'ok' and row['counts'].get('open') == 3 and 'part-quote findings open' in row['why'], log[-200:])
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-status-write.py'), 'inbox-look', os.path.join(tmp, 'il'), stw, '1', 'local', '1', 'test'])
+    row = json.load(open(os.path.join(stw, 'status', 'inbox-look.json')))
+    check('status writer: a failed inbox look turns the row red (exit 1)', rc == 1 and row['result'] == 'failed')
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
+print('%d checks, %d failed' % (len(fails) + 0 if False else 0, len(fails)) if False else ('looks test: %s' % ('all passed' if not fails else '%d failed: %s' % (len(fails), '; '.join(fails)))))
+sys.exit(1 if fails else 0)

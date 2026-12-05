@@ -1,0 +1,42 @@
+# UKWR law box part-quote count (5 Dec 2026, owner's yes: phone-first plan part 7b). Mondays at 09:35 UTC it counts the
+# "part_quote" findings the nightly law box check keeps quiet on its running list (a law box that quotes only part of its
+# subsection): how many are open, on how many guides, how many are new this week, the guides and laws with the most, and
+# whether the nightly check has been round the whole site yet. The figures go in its status row for the admin Checks tab.
+# A Monday Claude run used to work these out; this is the same count for free. It is a count only: never a finding, never
+# an issue, never a wake. It only reads the status branch: it fetches nothing and changes nothing on the website.
+name: UKWR law box part-quote count
+
+on:
+  schedule:
+    - cron: '35 9 * * 1'   # Mondays 09:35 UTC (the Claude count used to run at 10:23 London)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+  issues: write
+
+concurrency:
+  group: ukwr-part-quote-count
+  cancel-in-progress: false
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (the nightly check's running list)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Count
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-part-quote-count.py /tmp/pq /tmp/st-read > /tmp/pq.log 2>&1
+          RC=$?; tail -3 /tmp/pq.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: always()
+        run: bash tools/ukwr-status-save.sh part-quote-count /tmp/pq "${{ steps.run.outputs.rc || 1 }}" 7 none
