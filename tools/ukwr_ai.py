@@ -13,7 +13,7 @@ USAGE = {'calls': 0, 'input_tokens': 0, 'output_tokens': 0, 'credit_low': False,
 GROQ_MODEL = os.environ.get('UKWR_GROQ_MODEL', 'openai/gpt-oss-120b')
 SHADOW = []                      # one row per question: tag, the paid answer, the free answer (or why it was not used)
 SHADOW_MAX = 40                  # free calls per run (the free plan has a daily limit)
-_shadow_wait = [0.0]             # seconds this run has waited for the free plan's per-minute limit (at most 4 minutes)
+_shadow_wait = [0.0]             # seconds this run has waited for the free plan's per-minute limit (at most 10 minutes)
 
 def _groq(prompt, max_tokens):
     key = os.environ.get('GROQ_API_KEY', '').strip()
@@ -39,10 +39,42 @@ def _groq(prompt, max_tokens):
                     wait = float(e.headers.get('retry-after') or 0)
                 except Exception:
                     wait = 0.0
-                if 0 < wait <= 65 and _shadow_wait[0] + wait <= 240:
+                if 0 < wait <= 65 and _shadow_wait[0] + wait <= 600:   # 5 Dec 2026: was 240; the first real run skipped one question
                     _shadow_wait[0] += wait; time.sleep(wait + 1); continue
             return None, ('over the free limit' if code == 429 else 'error %s' % (code or str(e)[:60]))
     return None, 'error'
+
+def ask_free(prompt, max_tokens=300, wait_budget=900):
+    """5 Dec 2026 (owner's yes): put one question to the FREE model only (no paid model). For shadow checks whose answers
+    nobody acts on. Returns (answer or None, why it was not used). Waits for the free plan's per-minute limit, at most
+    wait_budget seconds in the whole run."""
+    key = os.environ.get('GROQ_API_KEY', '').strip()
+    if not key:
+        return None, 'no key'
+    body = json.dumps({'model': GROQ_MODEL, 'max_tokens': max_tokens + 1024, 'temperature': 0,
+                       'messages': [{'role': 'user', 'content': prompt}]}).encode()
+    for attempt in (1, 2, 3):
+        req = urllib.request.Request('https://api.groq.com/openai/v1/chat/completions', method='POST', data=body,
+            headers={'authorization': 'Bearer ' + key, 'content-type': 'application/json', 'user-agent': 'UKWorkRightsChecker'})
+        try:
+            with urllib.request.urlopen(req, timeout=45) as r:
+                d = json.load(r)
+            t = ((d.get('choices') or [{}])[0].get('message') or {}).get('content') or ''
+            return (t.strip() or None), ('' if t.strip() else 'empty answer')
+        except Exception as e:
+            code = getattr(e, 'code', None)
+            if code == 429 and attempt < 3:
+                try:
+                    wait = float(e.headers.get('retry-after') or 0)
+                except Exception:
+                    wait = 0.0
+                if 0 < wait <= 90 and _shadow_wait[0] + wait <= wait_budget:
+                    _shadow_wait[0] += wait; time.sleep(wait + 1); continue
+            return None, ('over the free limit' if code == 429 else 'error %s' % (code or str(e)[:60]))
+    return None, 'error'
+
+def parse_json(t):
+    return _json(t)
 
 def _shadow(prompt, max_tokens, paid, tag):
     """Never raises, never changes what a check does."""

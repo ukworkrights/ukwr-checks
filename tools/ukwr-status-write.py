@@ -261,7 +261,7 @@ elif job == 'whole-passage':
     if counts['headings'] < 5000: result = 'check looks broken'; why = 'fewer than 5,000 guide headings checked'
     elif baseline: result = 'baseline'
     elif new: result = 'findings'
-elif job in ('inbox-look', 'law-applied', 'part-quote-count', 'download-watch'):
+elif job in ('inbox-look', 'law-applied', 'part-quote-count', 'download-watch', 'second-check'):   # second-check: 5 Dec 2026, free model shadow, a count only
     # 5 Dec 2026 (owner's yes, phone-first plan parts 5 and 7): these looks decide their own result (they know whether a Claude
     # task was woken, whether a law change has been applied, or that a count is only a count) and write result, why and counts
     # into report.json. "failed" and "check looks broken" turn the run red like any other check.
@@ -347,7 +347,7 @@ if job == 'download-watch' and rep is not None and os.path.isdir(os.path.join(ou
     for f in os.listdir(os.path.join(out, 'files')):
         if re.match(r'^[a-z0-9-]+\.(docx|txt)$', f): shutil.copy(os.path.join(out, 'files', f), os.path.join(st, job, 'files', f))
 sf = os.path.join(out, 'state.json')       # 29 Nov 2026: the two new checks carry on from where they stopped
-if job in ('law-box-check', 'site-pages') and rep is not None and os.path.exists(sf) and result not in ('failed', 'check looks broken'):
+if job in ('law-box-check', 'site-pages', 'second-check') and rep is not None and os.path.exists(sf) and result not in ('failed', 'check looks broken'):
     shutil.copy(sf, os.path.join(st, job, 'state.json'))
 # keeps Netlify from building this branch if branch deploys are ever switched on
 open(os.path.join(st, 'netlify.toml'), 'w').write('# status branch: data only, never a site\n[build]\n  ignore = "exit 0"\n')

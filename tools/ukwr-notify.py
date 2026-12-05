@@ -16,7 +16,7 @@ if row.get('result') not in ('findings', 'heads-up') or (row.get('result') == 'h
     print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
 # 5 Dec 2026 (phone-first plan parts 5 and 7b): the inbox look wakes its own Claude task and the part-quote count is a count;
 # neither opens an issue (the Checks tab shows their row and its "why").
-if job in ('inbox-look', 'part-quote-count'):
+if job in ('inbox-look', 'part-quote-count', 'second-check'):   # second-check: shadow only, nobody is told
     print('notify: %s raises no issue (%s)' % (job, row.get('why', '')[:100])); sys.exit(0)
 c = row.get('counts', {})
 repo = os.environ['GITHUB_REPOSITORY']
