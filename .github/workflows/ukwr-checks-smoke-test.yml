@@ -50,6 +50,22 @@ jobs:
           grep -q "EXPECTED_FINGERPRINT: $B" .github/workflows/ukwr-quote-check.yml || { echo "::error::quote check fingerprint not in its workflow"; exit 1; }
           C=$(fp tools/ukwr-law-box-check.py); echo "law box check $C"
           grep -q "EXPECTED_FINGERPRINT: $C" .github/workflows/ukwr-law-box-check.yml || { echo "::error::law box check fingerprint not in its workflow"; exit 1; }
+      - name: No half-wrapped conditions
+        # 5 Dec 2026: an "if:" that mixes ${{ ... }} with words outside it is read by GitHub as text, and text is always true
+        # (the site links check failed on purpose on its 13:09 UTC run with the test switch off). Wrap the whole condition or none of it.
+        run: |
+          python3 - <<'PY'
+          import glob, re, sys
+          bad = []
+          for f in sorted(glob.glob('.github/workflows/*.yml')):
+              for n, line in enumerate(open(f, encoding='utf-8'), 1):
+                  m = re.match(r'\s*if:\s*(.*?)\s*$', line)
+                  if m and '${{' in m.group(1) and not re.fullmatch(r'\$\{\{((?!\}\}).)*\}\}', m.group(1)):
+                      bad.append('%s:%d %s' % (f, n, m.group(1)))
+          for b in bad: print('::error::half-wrapped condition: ' + b)
+          print('conditions checked, %d half-wrapped' % len(bad))
+          sys.exit(1 if bad else 0)
+          PY
       - name: PDF reader
         run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - name: Page watch, list of sources only
