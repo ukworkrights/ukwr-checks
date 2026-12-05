@@ -109,6 +109,8 @@ try:
             'In at most 2 short plain-English sentences, say what changed on the official pages (for example a new rate, a reworded sentence, a page moved). '
             'No advice, no guesses beyond what is shown.\n\n' + json.dumps({'changed': items, 'pages_gone': gone}, ensure_ascii=False)[:12000], 200)
         if summ: lines.insert(0, 'In short: ' + summ)
+        fr = [r for r in ukwr_ai.SHADOW if r.get('free')]   # 5 Dec 2026: free model shadow run, shown for comparison only
+        if summ and fr: lines.append('Free model trial (Groq, comparison only, not checked and not used): ' + ' '.join(fr[-1]['free'].split())[:500])
 except Exception as e:
     print('notify: no AI summary', str(e)[:80])
 body = '\n\n'.join(lines + [
