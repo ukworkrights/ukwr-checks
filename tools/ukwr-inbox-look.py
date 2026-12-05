@@ -58,7 +58,7 @@ counts['newest_uid'] = last_uid
 
 # 2. the mailbox
 user = os.environ.get('GMAIL_USER', '').strip()
-pw = os.environ.get('GMAIL_APP_PASSWORD', '').strip()
+pw = re.sub(r'\s+', '', os.environ.get('GMAIL_APP_PASSWORD', ''))   # Google shows the 16 letters in four blocks: spaces are not part of it
 if not user or not pw:
     # 5 Dec 2026: not set up yet is a setup state, not a failure: the row shows it calmly (green with the reason), no red, no buzz,
     # until the owner adds the two mailbox secrets. The Claude inbox task still runs on its own timetable meanwhile.
