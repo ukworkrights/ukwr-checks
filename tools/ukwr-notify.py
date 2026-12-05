@@ -65,6 +65,19 @@ elif job == 'law-applied':
     lines += ['- %s: %s. Guide%s: %s. %s Plan (owner, 30 Nov 2026): %s' % (x.get('name', ''), x.get('detail', ''), 's' if len(x.get('guides', [])) > 1 else '', ', '.join(x.get('guides', [])), x.get('url', ''), x.get('plan', '')) for x in (_lr.get('new') or [])[:6]]
     lines += ['Woken by the check itself: ' + '; '.join(_lr.get('woken') or ['nobody'])]
     lines += ['%d of 4 not yet applied, %d done.' % (c.get('not_yet', 0), c.get('done', 0))]
+elif job == 'download-watch':
+    # 5 Dec 2026 (owner's answer to card #229): an official template given only as a Word download changed. The new document is
+    # saved on the status branch so the page that quotes it can be updated from it.
+    title = 'Download watch %s: %d official download%s changed' % (day, c.get('changed', 0), '' if c.get('changed', 0) == 1 else 's')
+    try: _dr = json.load(open(os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json'), encoding='utf-8'))
+    except Exception: _dr = {}
+    lines = ['An official template that is only given as a Word download is not the same as when we last read it.']
+    for x in (_dr.get('new') or [])[:6]:
+        lines.append('- %s: %s. Official page: %s. New document: %s (its words: %s). Quoted on: %s.' % (
+            x.get('name', ''), x.get('detail', ''), x.get('page', ''), x.get('new_document', ''), x.get('new_words', ''), ', '.join(x.get('pages') or []) or 'no page yet'))
+        if x.get('taken_out'): lines.append('  Taken out: ' + ' | '.join(x['taken_out'][:6]))
+        if x.get('added'): lines.append('  Added: ' + ' | '.join(x['added'][:6]))
+    lines += ['Woken by the check itself: ' + '; '.join(_dr.get('woken') or ['nobody (no page quotes these files yet)'])]
 elif job == 'quote-check' and row.get('result') == 'heads-up':
     title = 'Quote check %s: some official sites have not been read for 14 days' % day
     lines = [row.get('why', ''), 'Nothing changed on the site. These boxes are simply not being checked until the site lets the checker read it.']
@@ -105,6 +118,9 @@ body = '\n\n'.join(lines + [
     ('What happens next: for a law change applied on legislation.gov.uk, the build from finding task has been woken to re-quote the old box '
      'from today\'s text and take the amending box off, as one preview for you to merge; for the nidirect item the site and law findings task '
      'has been woken to send you a wording file. If you hear nothing within an hour, say "look at the 30 Nov law changes" in a UKWR chat.' if job == 'law-applied' else
+     'What happens next: if a page on the site quotes the file, the build from finding task has been woken to update it from the new document '
+     'as a preview for you to merge. If no page quotes it yet, nothing is built: the new document is saved for when one does. '
+     'If you hear nothing within an hour, say "look at the download watch" in a UKWR chat.' if job == 'download-watch' else
      'What happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, '
      'or sends you a wording file. If you hear nothing within an hour, say "look at the site check" in a UKWR chat.' if job.startswith('site-') else
      'What happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. '
@@ -120,7 +136,7 @@ body = '\n\n'.join(lines + [
 # as a comment (GitHub tells the owner) and the wake step below runs.
 PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links',
           'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check', 'dated-lines': 'Dates check',
-          'law-applied': '30 Nov law changes', 'inbox-look': 'Inbox look', 'part-quote-count': 'Part-quote count'}.get(job, job)
+          'law-applied': '30 Nov law changes', 'download-watch': 'Download watch', 'inbox-look': 'Inbox look', 'part-quote-count': 'Part-quote count'}.get(job, job)
 try: r
 except NameError: r = {}
 try:

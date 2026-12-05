@@ -1,0 +1,46 @@
+# UKWR download watch (5 Dec 2026, owner's answer to card #229: "Track file changes and when one is triggered we get the new
+# document to update it"). Daily at 06:40 UTC it reads the official templates that are only given as Word downloads
+# (tools/ukwr-download-watch.json: the Acas redundancy appeal letter and shared parental leave templates). Only the words
+# count. It saves each file it read, and its words as text, to the status branch (download-watch/files/), so a changed file's
+# new document is there to update from. A change opens one alert issue with the lines added and taken out and a link to the
+# new document. Task A (UKWR build from GitHub finding (API), secrets ROUTINE_FIRE_URL and ROUTINE_FIRE_TOKEN) is woken only
+# for a file a page on the site quotes ("pages" in the table), and only once per change.
+# It only LOOKS: it cannot edit, build or publish the website.
+name: UKWR download watch
+
+on:
+  schedule:
+    - cron: '40 6 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+  issues: write
+
+concurrency:
+  group: ukwr-download-watch
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (for yesterday's report)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Read the official downloads
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-download-watch.py /tmp/dw /tmp/st-read > /tmp/dw.log 2>&1
+          RC=$?; tail -8 /tmp/dw.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: always()
+        run: bash tools/ukwr-status-save.sh download-watch /tmp/dw "${{ steps.run.outputs.rc || 1 }}" 1 none
