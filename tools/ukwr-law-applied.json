@@ -1,0 +1,65 @@
+{
+ "written": "2026-12-05",
+ "why": "Four laws changed on 30 Nov 2026 before legislation.gov.uk applied the changes to its text (owner's choice C, 30 Nov 2026: the old box stays as legislation.gov.uk shows it, with a second box quoting the amending provision word for word). When legislation.gov.uk applies a change, the plan is: re-quote the old box from the updated text and take the amending box off, as one change. This table says what the Monday check watches. It is read by tools/ukwr-law-applied.py. When an item is applied, task A is woken with that item's plan (owner's plan, 30 Nov 2026, the one the weekly Claude reminder followed); when nidirect changes its words, task C is woken (an ASK item). Only a NEW state wakes anyone; the finding issue carries the plan.",
+ "items": [
+  {
+   "id": "awaab-law-reg3",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) Regulations 2025, regulation 3 (Awaab's Law)",
+   "law": "https://www.legislation.gov.uk/uksi/2025/1042/regulation/3",
+   "amending": "uksi/2026/1195",
+   "amending_name": "SI 2026/1195",
+   "guides": [
+    "guide-repairs-damp-mould-england.html"
+   ],
+   "new_words": [
+    "make safe within 15 working days"
+   ],
+   "plan": "Re-quote the regulation 3(1) box on guide-repairs-damp-mould-england from today's legislation.gov.uk text word for word and take the amending box (SI 2026/1195 regulation 3) off in the same change; rebuild the guide's PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)"
+  },
+  {
+   "id": "electrical-safety-reg3",
+   "name": "Electrical Safety Standards in the Private Rented Sector (England) Regulations 2020, regulation 3",
+   "law": "https://www.legislation.gov.uk/uksi/2020/312/regulation/3",
+   "amending": "uksi/2026/1196",
+   "amending_name": "SI 2026/1196",
+   "guides": [
+    "guide-repairs-damp-mould-england.html",
+    "guide-landlord-obligations-england.html"
+   ],
+   "old_words_gone": [
+    "further investigative or"
+   ],
+   "plan": "Re-quote the regulation 3(4) and 3(5) boxes on guide-repairs-damp-mould-england and the regulation 3(2) box on guide-landlord-obligations-england from today's legislation.gov.uk text word for word and take the amending box (SI 2026/1196 regulation 4, one per guide) off in the same change; rebuild the guides' PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)"
+  },
+  {
+   "id": "gas-safety-ni-reg36",
+   "name": "Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004, regulation 36",
+   "law": "https://www.legislation.gov.uk/nisr/2004/63/regulation/36",
+   "amending": "nisr/2026/178",
+   "amending_name": "SR 2026/178",
+   "guides": [
+    "guide-landlord-obligations-northern-ireland.html"
+   ],
+   "old_words_gone": [
+    "for a period of two years from the date of that check"
+   ],
+   "plan": "Re-quote the regulation 36(3)(c) box on guide-landlord-obligations-northern-ireland from today's legislation.gov.uk text word for word and take the amending box (SR 2026/178 regulation 2(4)) off in the same change; rebuild the guide's PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)"
+  },
+  {
+   "id": "small-claims-ni-nidirect",
+   "kind": "page",
+   "name": "nidirect, small claims process: the claim limit line",
+   "page": "https://www.nidirect.gov.uk/articles/small-claims-process",
+   "words_now": "up to £30,000",
+   "guides": [
+    "guide-small-claims-northern-ireland.html"
+   ],
+   "note": "An ASK item: the guide shows an Official sources differ block (SR 2026/187 and nidirect). When nidirect no longer says these words, the owner decides what the block says; never a preview.",
+   "plan": "ASK item: tell the owner with today's nidirect words (a wording file); the Official sources differ block (SR 2026/187 articles 2 and 5, then nidirect) is never changed in a preview.",
+   "wakes": "task C (UKWR site and law findings (API), a wording file)"
+  }
+ ]
+}

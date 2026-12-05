@@ -8,6 +8,8 @@
 # at most once per mark per day (record: status branch status/backup-wake.json). The task stops in a minute if a preview exists.
 # 30 Nov 2026 (owner's yes, review leftover 2): the same backup for law box check and site pages, waking task C "UKWR site and law
 # findings (API)" (secrets ROUTINE_C_URL/TOKEN). Marks from a baseline run ("Baseline run:" line) are left alone, as notify does.
+# 5 Dec 2026 (owner's yes, phone-first plan part 8): third step, a free watch over the Claude tasks themselves (tools/ukwr-claude-watch.py
+# and the table tools/ukwr-claude-tasks.json): a task that should have logged a run and has not gets ONE issue, closed when it turns up.
 name: UKWR watch the watcher
 
 on:
@@ -131,6 +133,16 @@ jobs:
               except Exception as e: print('backup: record not saved', str(e)[:120])
           print('backup: woke %d' % len(woke))
           PY
+      # 5 Dec 2026 (owner's yes, phone-first plan part 8): the Claude tasks themselves. Every Claude upkeep run logs a line in
+      # usage/usage.jsonl; tools/ukwr-claude-tasks.json says which lines should be there by when. A missed run opens ONE issue
+      # ("Claude task missed: ...", a Needs you item on the Checks tab) and closes it when the task's line turns up. Quiet when fine.
+      - name: Claude tasks that should have run
+        if: always()
+        env:
+          UKWR_SITE_READ_TOKEN: ${{ secrets.UKWR_SITE_READ_TOKEN }}
+        run: |
+          git clone -q --depth 1 "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/main-wt 2>/dev/null || true
+          python3 /tmp/main-wt/tools/ukwr-claude-watch.py || echo "claude watch could not run"
       # 2 Dec 2026 (owner's yes, 17:57): write a status row like the other checks (status/watch-the-watcher.json), so the
       # daily update and the Control room show this check as running instead of missing. Runs even if a step above failed.
       - name: Write the status row

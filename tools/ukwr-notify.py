@@ -14,6 +14,10 @@ except Exception as e:
     print('notify: no status row', e); sys.exit(0)
 if row.get('result') not in ('findings', 'heads-up') or (row.get('result') == 'heads-up' and job != 'quote-check'):
     print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
+# 5 Dec 2026 (phone-first plan parts 5 and 7b): the inbox look wakes its own Claude task and the part-quote count is a count;
+# neither opens an issue (the Checks tab shows their row and its "why").
+if job in ('inbox-look', 'part-quote-count'):
+    print('notify: %s raises no issue (%s)' % (job, row.get('why', '')[:100])); sys.exit(0)
 c = row.get('counts', {})
 repo = os.environ['GITHUB_REPOSITORY']
 day = row['ran_at'][:10]
@@ -50,6 +54,17 @@ elif job == 'whole-passage':
 elif job == 'site-pages':
     title = 'Site pages %s: %d new faults on our own pages' % (day, c.get('changed', 0))
     lines = ['%d pages read. New: %d. Open in all: %d. By kind: %s.' % (c.get('pages', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {})))]
+elif job == 'law-applied':
+    # 5 Dec 2026 (phone-first plan part 7a): one of the four 30 Nov 2026 law changes has been applied on legislation.gov.uk, or the
+    # nidirect page item 4 quotes has changed its words. The plan (owner's choice C, 30 Nov 2026): re-quote the old box from today's
+    # text and take the amending box off, as one change; the nidirect item is for the owner to decide.
+    title = '30 Nov law changes %s: %d to deal with' % (day, c.get('changed', 0))
+    try: _lr = json.load(open(os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json'), encoding='utf-8'))
+    except Exception: _lr = {}
+    lines = ['legislation.gov.uk (or nidirect, item 4) has moved on one of the four changes watched since 30 Nov 2026.']
+    lines += ['- %s: %s. Guide%s: %s. %s Plan (owner, 30 Nov 2026): %s' % (x.get('name', ''), x.get('detail', ''), 's' if len(x.get('guides', [])) > 1 else '', ', '.join(x.get('guides', [])), x.get('url', ''), x.get('plan', '')) for x in (_lr.get('new') or [])[:6]]
+    lines += ['Woken by the check itself: ' + '; '.join(_lr.get('woken') or ['nobody'])]
+    lines += ['%d of 4 not yet applied, %d done.' % (c.get('not_yet', 0), c.get('done', 0))]
 elif job == 'quote-check' and row.get('result') == 'heads-up':
     title = 'Quote check %s: some official sites have not been read for 14 days' % day
     lines = [row.get('why', ''), 'Nothing changed on the site. These boxes are simply not being checked until the site lets the checker read it.']
@@ -87,7 +102,10 @@ body = '\n\n'.join(lines + [
     'Report: ' + report, 'Run: ' + row.get('run_url', ''),
     # 2 Dec 2026 (owner: "when the first message came to me ... it's being looked into ... be in the first message? So I know it's
     # being worked on"): new findings wake a Claude task straight away (below), so the first message says so; the chat phrase is the backup.
-    ('What happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, '
+    ('What happens next: for a law change applied on legislation.gov.uk, the build from finding task has been woken to re-quote the old box '
+     'from today\'s text and take the amending box off, as one preview for you to merge; for the nidirect item the site and law findings task '
+     'has been woken to send you a wording file. If you hear nothing within an hour, say "look at the 30 Nov law changes" in a UKWR chat.' if job == 'law-applied' else
+     'What happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, '
      'or sends you a wording file. If you hear nothing within an hour, say "look at the site check" in a UKWR chat.' if job.startswith('site-') else
      'What happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. '
      'If you hear nothing within an hour, say "look at the law box check" in a UKWR chat.' if job == 'law-box-check' else
@@ -101,7 +119,8 @@ body = '\n\n'.join(lines + [
 # Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
 # as a comment (GitHub tells the owner) and the wake step below runs.
 PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links',
-          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check', 'dated-lines': 'Dates check'}.get(job, job)
+          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check', 'dated-lines': 'Dates check',
+          'law-applied': '30 Nov law changes', 'inbox-look': 'Inbox look', 'part-quote-count': 'Part-quote count'}.get(job, job)
 try: r
 except NameError: r = {}
 try:
@@ -180,6 +199,8 @@ elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated
 # wording file issue; it never builds a law box change. Same rules: new findings only, one try.
 tok_c = os.environ.get('ROUTINE_C_TOKEN', '').strip()
 url_c = os.environ.get('ROUTINE_C_URL', '').strip()
+# 5 Dec 2026 (phone-first plan part 7a): the 30 Nov law changes check wakes Claude itself (task A for an applied law change,
+# task C for the nidirect item), from tools/ukwr-law-applied.py, for NEW states only. This script only opens its issue.
 if job in ('law-box-check', 'site-pages'):
     if tok_c and url_c.startswith('https://api.anthropic.com/v1/claude_code/routines/') and row.get('result') == 'findings' and not c.get('baseline'):
         wake_c = urllib.request.Request(url_c, method='POST',

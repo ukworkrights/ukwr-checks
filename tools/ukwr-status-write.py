@@ -6,6 +6,7 @@ Never touches main. Never publishes anything. Prints one line.
 Usage: ukwr-status-write.py JOB OUT_DIR STATUS_DIR EXIT_CODE RUN_URL DUE_DAYS SCRIPT_FINGERPRINT
 
 JOB          page-watch | quote-check | govuk-quick | coming-up | dated-lines | site-up | site-links | site-seo | law-box-check | site-pages | whole-passage
+             | inbox-look | law-applied | part-quote-count (5 Dec 2026: these three write result, why and counts into report.json themselves)
 OUT_DIR      the folder the check wrote report.json (and fingerprints.json.gz) into
 STATUS_DIR   a checkout of the status branch
 EXIT_CODE    the check script's exit code
@@ -260,6 +261,14 @@ elif job == 'whole-passage':
     if counts['headings'] < 5000: result = 'check looks broken'; why = 'fewer than 5,000 guide headings checked'
     elif baseline: result = 'baseline'
     elif new: result = 'findings'
+elif job in ('inbox-look', 'law-applied', 'part-quote-count'):
+    # 5 Dec 2026 (owner's yes, phone-first plan parts 5 and 7): these looks decide their own result (they know whether a Claude
+    # task was woken, whether a law change has been applied, or that a count is only a count) and write result, why and counts
+    # into report.json. "failed" and "check looks broken" turn the run red like any other check.
+    counts = dict(rep.get('counts') or {})
+    result = rep.get('result') or 'ok'
+    if result not in ('ok', 'findings', 'failed', 'check looks broken', 'heads-up', 'baseline'): result = 'ok'
+    why = str(rep.get('why') or '')[:300]
 elif job == 'quote-check':
     counts = {'boxes': rep['boxes'], 'source_pages': rep['urls'], 'checked': rep['checked'], 'ok': rep['ok'],
               'changed': len(rep['changed']), 'changed_pages': len({c['url'] for c in rep['changed']}),

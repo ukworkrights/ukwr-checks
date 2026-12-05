@@ -1,0 +1,42 @@
+{
+ "written": "2026-12-05",
+ "why": "Phone-first plan part 8 (owner's yes, 5 Dec 2026): a free watch over the Claude tasks themselves. Every Claude upkeep run writes one line to usage/usage.jsonl on the status branch (tools/ukwr-usage.py). This table says which lines should be there by when. tools/ukwr-claude-watch.py reads it every 6 hours from watch the watcher and raises ONE issue per missed run. Times are London. Edit this table, not the script, when a task's timetable changes.",
+ "tasks": [
+  {
+   "id": "after-publish",
+   "who_starts_with": "UKWR after publish",
+   "when": "every merged pull request into main of the private site repo",
+   "rule": "merge",
+   "within_minutes": 90,
+   "look_back_hours": 24,
+   "needs": "UKWR_SITE_READ_TOKEN (read only on the private repo); skipped without it"
+  },
+  {
+   "id": "weekly-update",
+   "who_starts_with": ["UKWR weekly update", "UKWR daily update"],
+   "when": "Mondays, 07:24 London; its cost line is written by the records task at about 07:52",
+   "rule": "weekly",
+   "weekday": 0,
+   "by_london": "10:00",
+   "window_hours": 24
+  },
+  {
+   "id": "records",
+   "who_starts_with": "UKWR records (API)",
+   "when": "Mondays, about 07:52 London (woken by the records wake)",
+   "rule": "weekly",
+   "weekday": 0,
+   "by_london": "09:00",
+   "window_hours": 24
+  },
+  {
+   "id": "inbox",
+   "who_starts_with": "UKWR inbox",
+   "when": "within 2 hours of an inbox look that woke it (status/inbox-look.json counts.woke_at)",
+   "rule": "wake",
+   "wake_row": "inbox-look",
+   "within_minutes": 120,
+   "look_back_hours": 24
+  }
+ ]
+}

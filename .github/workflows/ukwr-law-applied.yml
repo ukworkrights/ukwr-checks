@@ -1,0 +1,51 @@
+# UKWR 30 Nov law changes applied? (5 Dec 2026, owner's yes: phone-first plan part 7a). Mondays at 09:05 UTC it reads the
+# four provisions that changed on 30 Nov 2026 before legislation.gov.uk applied the changes (tools/ukwr-law-applied.json), and
+# the nidirect page the fourth item quotes. While legislation.gov.uk still lists a change as "yet to be applied", nothing
+# happens and nobody is woken. The Monday a change has been applied, it opens a finding issue and wakes the build from
+# finding task (UKWR build from GitHub finding (API), secrets ROUTINE_FIRE_URL and ROUTINE_FIRE_TOKEN) with the owner's plan
+# for that item: re-quote the old box from today's text word for word and take the amending box off, as one change in the
+# waiting preview, for the owner to merge. When nidirect changes its words (item 4), the site and law findings task (secrets
+# ROUTINE_C_URL and ROUTINE_C_TOKEN) is woken to put it to the owner as a wording file: an ASK item, never an automatic change.
+# A Claude task used to do this reading every Monday itself; this check wakes one only when there is something to do.
+# It only LOOKS: it cannot edit, build or publish the website. When all four are done its row says the workflow can be
+# switched off.
+name: UKWR 30 Nov law changes applied
+
+on:
+  schedule:
+    - cron: '5 9 * * 1'   # Mondays 09:05 UTC (the Claude weekly reminder used to run at 09:23 London)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write          # only used to push the status branch
+  issues: write
+
+concurrency:
+  group: ukwr-law-applied
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
+      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Status branch (for last Monday's report)
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
+      - name: Read legislation.gov.uk and nidirect
+        id: run
+        run: |
+          set +e
+          python3 tools/ukwr-law-applied.py /tmp/la /tmp/st-read > /tmp/la.log 2>&1
+          RC=$?; tail -8 /tmp/la.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: always()
+        run: bash tools/ukwr-status-save.sh law-applied /tmp/la "${{ steps.run.outputs.rc || 1 }}" 7 none
