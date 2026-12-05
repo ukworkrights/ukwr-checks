@@ -1,0 +1,39 @@
+# One-off clean-up button (5 Dec 2026, the owner: "Delete them"). Actions tab, "Delete old branches", Run workflow.
+# Deletes a branch only when its pull request is merged or closed, or it holds no commit that main lacks.
+# Never touches the branches in KEEP, or a branch with an open pull request. Run it again any time; it only reads and deletes branches.
+name: Delete old branches
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what would go (yes/no)"
+        default: "no"
+permissions:
+  contents: write
+  pull-requests: read
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete merged and closed branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          DRY: ${{ inputs.dry_run }}
+          KEEP: "status library plans records site-data sources traffic-data"
+        run: |
+          set -u
+          default=$(gh api "repos/$REPO" --jq .default_branch)
+          gone=0; kept=0
+          for b in $(gh api "repos/$REPO/branches?per_page=100&page=1" --jq '.[].name'; gh api "repos/$REPO/branches?per_page=100&page=2" --jq '.[].name'); do
+            if [ "$b" = "$default" ] || printf '%s\n' $KEEP | grep -qxF "$b"; then echo "keep (listed): $b"; continue; fi
+            open=$(gh api "repos/$REPO/pulls?state=open&head=${REPO%%/*}:$b" --jq length)
+            if [ "$open" != "0" ]; then echo "keep (open pull request): $b"; kept=$((kept+1)); continue; fi
+            closed=$(gh api "repos/$REPO/pulls?state=closed&head=${REPO%%/*}:$b" --jq length)
+            ahead=$(gh api "repos/$REPO/compare/$default...$b" --jq .ahead_by 2>/dev/null || echo x)
+            if [ "$closed" != "0" ] || [ "$ahead" = "0" ]; then
+              if [ "$DRY" = "yes" ]; then echo "would delete: $b"; gone=$((gone+1)); continue; fi
+              if gh api -X DELETE "repos/$REPO/git/refs/heads/$b" >/dev/null; then echo "deleted: $b"; gone=$((gone+1)); else echo "could not delete: $b"; fi
+            else echo "keep (not merged, no pull request): $b"; kept=$((kept+1)); fi
+          done
+          echo "Done: $gone deleted, $kept kept back." | tee -a "$GITHUB_STEP_SUMMARY"
