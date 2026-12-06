@@ -33,14 +33,21 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
+      - name: Slot guard (6 Dec 2026, review list B4 and B6; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
+        id: guard
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ukwr-slot-guard.py download-watch 13
       - name: Status branch (for yesterday's report)
+        if: steps.guard.outputs.skip != 'true'
         run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
       - name: Read the official downloads
+        if: steps.guard.outputs.skip != 'true'
         id: run
         run: |
           set +e
           python3 tools/ukwr-download-watch.py /tmp/dw /tmp/st-read > /tmp/dw.log 2>&1
           RC=$?; tail -8 /tmp/dw.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
       - name: Save to the status branch (never main)
-        if: always()
+        if: (always()) && steps.guard.outputs.skip != 'true'
         run: bash tools/ukwr-status-save.sh download-watch /tmp/dw "${{ steps.run.outputs.rc || 1 }}" 1 none

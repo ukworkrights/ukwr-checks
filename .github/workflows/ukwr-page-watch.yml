@@ -36,7 +36,7 @@ jobs:
         id: guard
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/ukwr-slot-guard.py page-watch 6
+        run: python3 tools/ukwr-slot-guard.py page-watch 13
 
       - name: PDF reader
         if: steps.guard.outputs.skip != 'true'

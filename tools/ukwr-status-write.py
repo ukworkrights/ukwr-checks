@@ -324,7 +324,7 @@ if job in WAIT_JOBS and rep is not None:
         why = (why + ' ' if why else '') + '%d built, waiting for you to publish (%s).' % (waiting_n, ', '.join(waiting_builds) or 'preview')
 row = {'job': job, 'ran_at': now.isoformat(), 'ran_at_london': london, 'result': result, 'why': why,
        'counts': counts, 'run_url': run_url, 'script_fingerprint': fpr,
-       'due_again_by': (now + datetime.timedelta(days=due_days + min(1.0, due_days))).isoformat(),   # grace: one cycle, at most a day
+       'due_again_by': (now + datetime.timedelta(days=due_days + min(0.25, due_days))).isoformat(),   # grace: one cycle, at most 6 hours (6 Dec 2026, review list B6; was at most a day, so a daily check could be dead 48 hours before "Late")
        'report': '%s/reports/%s.json' % (job, today) if rep else ''}
 
 # files on the status branch
