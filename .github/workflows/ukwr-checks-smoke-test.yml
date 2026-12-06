@@ -52,6 +52,8 @@ jobs:
           grep -q "EXPECTED_FINGERPRINT: $B" .github/workflows/ukwr-quote-check.yml || { echo "::error::quote check fingerprint not in its workflow"; exit 1; }
           C=$(fp tools/ukwr-law-box-check.py); echo "law box check $C"
           grep -q "EXPECTED_FINGERPRINT: $C" .github/workflows/ukwr-law-box-check.yml || { echo "::error::law box check fingerprint not in its workflow"; exit 1; }
+          D=$(fp tools/ukwr-site-pages.py); echo "site pages $D"
+          grep -q "EXPECTED_FINGERPRINT: $D" .github/workflows/ukwr-site-pages.yml || { echo "::error::site pages fingerprint not in its workflow"; exit 1; }
       - name: No half-wrapped conditions
         # 5 Dec 2026: an "if:" that mixes ${{ ... }} with words outside it is read by GitHub as text, and text is always true
         # (the site links check failed on purpose on its 13:09 UTC run with the test switch off). Wrap the whole condition or none of it.
