@@ -157,6 +157,9 @@ if job in WAIT_JOBS and rep is not None and rc == 0 and not rep.get('baseline'):
 counts = {}; result = 'ok'; why = ''
 if rep is None or rc != 0:
     result = 'failed'; why = 'script exit code %d, report %s' % (rc, 'missing' if rep is None else 'written')
+    # 6 Dec 2026 (owner's yes): a workflow can say in plain words why the check never ran (the script's lock code did not match:
+    # page watch stopped that way for a day and its row went on saying OK). Only used for a failed run.
+    if os.environ.get('UKWR_FAIL_WHY', '').strip(): why = os.environ['UKWR_FAIL_WHY'].strip()[:400]
 elif job == 'page-watch':
     counts = {'pages': rep['pages'], 'read': rep['read'], 'changed': len(rep['changed']),
               'with_lost_boxes': sum(1 for c in rep['changed'] if c.get('boxes_no_longer_on_page')),
