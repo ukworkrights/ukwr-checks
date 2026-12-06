@@ -48,5 +48,50 @@ ok(any('not finished' in w for w in v(CHK, pr(CHK), F, None, [{'name': 'smoke', 
 ok(v('someone/else', pr('someone/else'), F, GREEN, None, SHA) != [], '24 any other repo stops it')
 ok('netlify.toml' in am.CFG[SITE]['protected'] and 'tools/ukwr-gate.js' in am.CFG[SITE]['protected'], '25 netlify.toml and the gate are on the list')
 ok(am.num('v903') == 903 and am.num('') == 0, '26 build numbers read')
+# v911 (6 Dec 2026): mode sweep. The site's answer first, then the oldest pull request that passes every rule.
+sr = am.stop_reason
+ok('switch is off' in sr({'on': False, 'paused': [], 'known': True}), '27 switch off: nothing merges')
+ok('switch is off' in sr({'on': False, 'paused': [], 'known': False, 'why': 'the site has no look at the checks newer than 25 minutes'}), '28 switch off with an old look is still off')
+ok('failed or late (Page watch)' in sr({'on': True, 'paused': ['Page watch'], 'known': True}), '29 a failed or late check: nothing merges, and it is named')
+ok('could not say' in sr({'on': True, 'paused': [], 'known': False, 'why': 'the site did not answer (timeout)'}), '30 the site did not answer: nothing merges')
+ok('could not say' in sr({'on': True, 'paused': [], 'known': False, 'why': 'the site has no look at the checks newer than 25 minutes'}), '31 an old look: nothing merges')
+ok(sr({'on': True, 'paused': [], 'known': True}) == '', '32 on, nothing failed or late: the sweep goes on')
+naps = []
+st = am.read_state(fetch=lambda: {'on': True, 'paused': [], 'known': True, 'lookAt': 'x'}, sleep=naps.append)
+ok(st['on'] and st['known'] and naps == [], '33 a fresh answer is taken at once')
+answers = [{'on': True, 'paused': [], 'known': False}, {'on': True, 'paused': ['Law box check'], 'known': True}]
+st = am.read_state(fetch=lambda: answers.pop(0), sleep=naps.append)
+ok(st['known'] and st['paused'] == ['Law box check'] and naps == [am.STATE_WAIT], '34 an old look is asked again after 4 minutes')
+naps = []
+st = am.read_state(fetch=lambda: {'on': True, 'paused': [], 'known': False}, sleep=naps.append)
+ok(not st['known'] and len(naps) == am.STATE_TRIES - 1 == 2, '35 asked 3 times at most, then not known')
+naps = []
+st = am.read_state(fetch=lambda: {'on': False, 'paused': [], 'known': False}, sleep=naps.append)
+ok(not st['on'] and naps == [], '36 off is taken at once, however old the look')
+def boom(): raise OSError('no route')
+naps = []
+st = am.read_state(fetch=boom, sleep=naps.append)
+ok(not st['known'] and not st['on'] and 'did not answer' in st['why'] and len(naps) == 2 and am.stop_reason(st) != '', '37 the site not answering never merges')
+st = am.read_state(fetch=lambda: {'on': 'yes', 'paused': []}, sleep=naps.append)
+ok(not st['known'] and am.stop_reason(st) != '', '38 an answer of the wrong shape never merges')
+def p2(n, **o):
+    q = pr(**o); q['number'] = n; q['head'] = dict(q['head'], sha=str(n % 10) * 40); return q
+row = lambda q, files=F, sts=GREEN: (q, files, sts, None)
+c, left = am.pick(SITE, [row(p2(11), sts=RED), row(p2(12)), row(p2(13))])
+ok(c and c['number'] == 12, '39 the oldest pull request that passes is the one merged')
+ok([x[0] for x in left] == [11, 13] and any('red' in w for w in left[0][2]) and any('next run' in w for w in left[1][2]), '40 the rest are listed with their reasons')
+c, left = am.pick(SITE, [row(p2(11, draft=True)), row(p2(12, title='v912: HELD until Monday')), row(p2(13), files=F + [{'filename': 'netlify/functions/ukwr-auto-state.js'}]), row(p2(14), sts=[])])
+ok(c is None and len(left) == 4, '41 a draft, HELD, a protected file and an unfinished gate: nothing is merged')
+ok(any('ukwr-auto-state.js' in w for w in left[2][2]), '42 the state address is the owner\'s to publish')
+c, left = am.pick(SITE, [row(p2(11, user={'login': 'github-actions[bot]'}, title='v912: undo of v911 (pull request #300)'))])
+ok(c is None, '43 the undo job\'s own pull request is left to the undo job')
+c, left = am.pick(SITE, [row(p2(11, mergeable_state='behind'))])
+ok(c and c['number'] == 11, '44 behind main without a conflict may merge, as in mode merge')
+ok(am.STATE_URL == 'https://ukworkrights.co.uk/.netlify/functions/ukwr-auto-state', '45 the state address')
+calls = []
+am.api = lambda m, p_, b=None: (calls.append((m, p_)) or (500, {}))
+said = []; am.say = said.append
+ok(am.do_sweep(SITE, False, {'on': False, 'paused': [], 'known': True}) == 0 and calls == [] and 'switch is off' in said[-1], '46 switch off: ends green and GitHub is not asked')
+ok(am.do_sweep(SITE, False, {'on': True, 'paused': ['Site up'], 'known': True}) == 0 and calls == [], '47 paused: ends green and GitHub is not asked')
 print('auto-merge test: %d/%d' % (ok_n, ok_n + len(bad)))
 sys.exit(1 if bad else 0)
