@@ -3,7 +3,8 @@
 
 The same file is in both repos (ukworkrights/ukworkrights-site and ukworkrights/ukwr-checks). It is run only by
 .github/workflows/ukwr-auto-merge.yml, which the Netlify watcher starts (netlify/lib/ukwr-auto-merge.js) when the owner's
-auto-merge switch is on, no check is failed or late, and a pull request's gate is green. This job checks everything again
+auto-merge switch is on, no check is failed or late, and a pull request's gate is green; since v911 GitHub also starts it itself
+in the site repo when Netlify reports a publish gate as passed (mode sweep, below). This job checks everything again
 from GitHub's own answers before it merges; if any rule fails it stops, merges nothing and the run ends red (the Checks tab
 then shows "Auto-merge did not merge #N").
 
@@ -20,6 +21,13 @@ then shows "Auto-merge did not merge #N").
       Takes a merged pull request back (the owner's Undo on the admin Checks tab; the watcher switches auto-merge off first).
       Site repo: a new build (the next number) whose only change is the reverse of pull request N, opened as a pull request,
       merged once its gate is green, then the after-publish action. Checks repo: the reverse commit goes straight onto main.
+  --mode sweep        (v911, 6 Dec 2026, the owner: "can we try and do it properly then?")
+      Run when GitHub itself starts the job, the moment Netlify reports a deploy preview's publish gate as passed. It first asks
+      the site (STATE_URL) whether the owner's switch is on and whether any check is failed or late. Switch off, a check failed
+      or late, or the site cannot say: nothing is merged, the run summary says why, and the run ends GREEN (a red run would show
+      as a failed job). Otherwise every open pull request into main is checked by the same rules as mode merge, oldest first,
+      and the FIRST that passes is merged (one merge a run: after publish brings the other previews up to date, their gates run
+      again, and each new green gate starts the next run). Red only if GitHub refuses a merge that passed every rule.
   --dry-run   prints the verdict and changes nothing.
 
 It never edits a page, never pushes to main in the site repo unless GitHub refuses to let an action open the undo pull request
@@ -33,7 +41,8 @@ OWNER = 'ukworkrights'
 CFG = {
     'ukworkrights/ukworkrights-site': {
         'kind': 'site', 'held': [6],
-        'protected': ['netlify.toml', 'tools/ukwr-gate.js', '.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', 'netlify/lib/ukwr-auto-merge.js'],
+        'protected': ['netlify.toml', 'tools/ukwr-gate.js', '.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', 'netlify/lib/ukwr-auto-merge.js',
+                      'netlify/functions/ukwr-auto-state.js'],   # v911: the address the sweep asks
     },
     'ukworkrights/ukwr-checks': {
         'kind': 'checks', 'held': [],
@@ -42,6 +51,9 @@ CFG = {
 }
 HELD_RX = re.compile(r'\bHELD\b|do not merge', re.I)
 NETLIFY_RX = re.compile(r'^netlify/[^/]+/deploy-preview$')
+# v911: where the sweep asks for the owner's switch and the failed or late checks. No key: it answers on/off and row names only.
+STATE_URL = 'https://ukworkrights.co.uk/.netlify/functions/ukwr-auto-state'
+STATE_TRIES, STATE_WAIT = 3, 240   # asked up to 3 times, 4 minutes apart, while the site has no look newer than 25 minutes
 MAX_FILES = 3000   # GitHub lists at most 3,000 files of a pull request: a bigger one cannot be checked, so it waits for the owner
 
 
@@ -146,12 +158,89 @@ def do_merge(repo, n, sha, dry):
         return 1
     if dry:
         say('Dry run: #%d would be merged at %s.' % (n, sha[:7])); return 0
+    return put_merge(repo, n, sha, pr)
+
+
+def put_merge(repo, n, sha, pr):
     st, res = api('PUT', '/repos/%s/pulls/%d/merge' % (repo, n), {'sha': sha, 'merge_method': 'merge'})
     if st != 200 or not res.get('merged'):
+        # v911: the sweep and the watcher's job can reach the same pull request in the same minute: already merged is not a failure
+        st2, again = api('GET', '/repos/%s/pulls/%d' % (repo, n))
+        if st2 == 200 and again.get('merged'):
+            say('#%d was merged a moment ago by another run. Nothing to do.' % n); return 0
         say('NOT merged: GitHub refused #%d (%s: %s)' % (n, st, str(res.get('message'))[:200])); return 1
     say('Merged by auto-merge: #%d %s (commit %s).' % (n, pr.get('title'), str(res.get('sha'))[:7]))
     if CFG[repo]['kind'] == 'site': after_publish(repo, n)
     return 0
+
+
+def read_state(fetch=None, sleep=time.sleep):
+    """The site's answer: {'on': bool, 'paused': [row names], 'known': bool}. known False = the site could not say."""
+    def get():
+        req = urllib.request.Request(STATE_URL, headers={'User-Agent': 'UKWorkRightsChecker (auto-merge; +https://ukworkrights.co.uk/our-sources-and-checks.html)', 'Accept': 'application/json'})
+        with urllib.request.urlopen(req, timeout=30) as r: return json.loads(r.read().decode())
+    fetch = fetch or get
+    last = {'on': False, 'paused': [], 'known': False, 'why': 'not asked'}
+    for i in range(STATE_TRIES):
+        try:
+            j = fetch()
+            if not isinstance(j, dict) or not isinstance(j.get('on'), bool) or not isinstance(j.get('paused'), list): raise ValueError('an answer that is not the state')
+            last = {'on': j['on'], 'paused': [str(x)[:80] for x in j['paused']][:20], 'known': j.get('known') is True, 'why': 'the site has no look at the checks newer than 25 minutes'}
+        except Exception as e:
+            last = {'on': False, 'paused': [], 'known': False, 'why': 'the site did not answer (%s)' % str(e)[:120]}
+        if last['known'] or (last['why'].startswith('the site has') and not last['on']): return last   # off is off, however old the look
+        if i < STATE_TRIES - 1: sleep(STATE_WAIT)
+    return last
+
+
+def stop_reason(state):
+    """'' = the sweep may go on. Otherwise why nothing merges itself now. Pure."""
+    if not state.get('on') and (state.get('known') or state.get('why', '').startswith('the site has')): return 'the owner\'s auto-merge switch is off'
+    if not state.get('known'): return 'the site could not say whether a check is failed or late (%s)' % state.get('why', 'not known')
+    if state.get('paused'): return 'a check is failed or late (%s)' % ', '.join(state['paused'][:5])
+    return ''
+
+
+def pick(repo, rows):
+    """rows: [(pr, files, statuses, check_runs)], oldest first. Returns (the first that passes or None, [(number, title, reasons)] for the rest). Pure."""
+    chosen, left = None, []
+    for pr, files, statuses, runs in rows:
+        why = verdict(repo, pr, files, statuses, runs, (pr.get('head') or {}).get('sha') or '')
+        if not why and chosen is None: chosen = pr
+        elif not why: left.append((pr.get('number'), pr.get('title'), ['it passes every rule: it merges in the next run, once it is up to date with main']))
+        else: left.append((pr.get('number'), pr.get('title'), why))
+    return chosen, left
+
+
+def do_sweep(repo, dry, state=None):
+    state = state or read_state()
+    stop = stop_reason(state)
+    if stop:
+        say('Nothing merged: %s.' % stop); return 0
+    st, opens = api('GET', '/repos/%s/pulls?state=open&base=main&sort=created&direction=asc&per_page=50' % repo)
+    if st != 200: raise SystemExit('GitHub %s listing the open pull requests' % st)
+    if not opens:
+        say('Nothing merged: no pull request is open.'); return 0
+    rows = []
+    for p in opens:
+        n = p['number']
+        st, pr = api('GET', '/repos/%s/pulls/%d' % (repo, n))
+        if st != 200: continue
+        if pr.get('mergeable') is None and pr.get('state') == 'open':   # GitHub is still working it out
+            time.sleep(8); st, pr = api('GET', '/repos/%s/pulls/%d' % (repo, n))
+        head = (pr.get('head') or {}).get('sha') or ''
+        statuses, runs = gate_inputs(repo, head) if head else ([], [])
+        rows.append((pr, all_files(repo, n), statuses, runs))
+    chosen, left = pick(repo, rows)
+    for n, title, why in left:
+        say('Left: #%s %s' % (n, title))
+        for w in why: say('- ' + w)
+    if chosen is None:
+        say('Nothing merged: no open pull request passes every rule.'); return 0
+    n, sha = chosen['number'], chosen['head']['sha']
+    if dry:
+        say('Dry run: #%d would be merged at %s.' % (n, sha[:7])); return 0
+    return put_merge(repo, n, sha, chosen)
 
 
 def git(*args, check=True):
@@ -258,14 +347,16 @@ def do_undo(repo, n, dry):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    ap.add_argument('--mode', choices=['merge', 'undo'], required=True)
-    ap.add_argument('--pr', type=int, required=True)
+    ap.add_argument('--mode', choices=['merge', 'undo', 'sweep'], required=True)
+    ap.add_argument('--pr', type=int, default=0)
     ap.add_argument('--sha', default='')
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     repo = os.environ.get('GITHUB_REPOSITORY', '')
     if repo not in CFG: raise SystemExit('GITHUB_REPOSITORY is not a repo auto-merge works in: %r' % repo)
     if not os.environ.get('GITHUB_TOKEN'): raise SystemExit('GITHUB_TOKEN is not set')
+    if a.mode == 'sweep': return do_sweep(repo, a.dry_run)
+    if a.pr < 1: raise SystemExit('--pr is needed for merge and undo')
     if a.mode == 'merge':
         if not re.match(r'^[0-9a-f]{40}$', a.sha): raise SystemExit('--sha must be the full commit the watcher saw')
         return do_merge(repo, a.pr, a.sha, a.dry_run)
