@@ -1,0 +1,57 @@
+# Auto-merge, the GitHub half (6 Dec 2026, the owner's picks of 6 Dec 2026 12:15 and 12:58; the same job is in the site repo, v902).
+# Started only by hand or by the Netlify watcher (the site repo's netlify/lib/ukwr-auto-merge.js), and only when the owner's
+# auto-merge switch on the admin Checks tab is on and no check is failed or late. It runs tools/ukwr-auto-merge.py, which checks
+# the pull request again from GitHub's own answers and merges it only if every rule holds: open, into main, from a branch of THIS
+# repo (never a stranger's copy: this repo is public), opened by the owner's account, not a draft, not HELD, the smoke test green
+# on the very commit the watcher saw, and no change to the smoke test or the auto-merge files. Any rule that fails: nothing is
+# merged and the run ends red.
+# mode undo: the owner's Undo. The reverse of a merged pull request goes onto main.
+# It has no timetable: with the switch off the watcher never starts it. Off for good: delete this file (the owner's own pull request).
+name: UKWR auto-merge
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'merge or undo'
+        required: true
+        default: 'merge'
+      pr:
+        description: 'Pull request number'
+        required: true
+      sha:
+        description: 'merge: the full newest commit of the pull request, as the watcher saw it'
+        required: false
+        default: ''
+
+permissions:
+  contents: write          # the merge; undo: the reverse commit on main
+  pull-requests: write     # the merge
+  checks: read             # the smoke test
+
+concurrency:
+  group: ukwr-auto-merge
+  cancel-in-progress: false   # one at a time, in order
+
+jobs:
+  auto-merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Auto-merge
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode }}
+          PR: ${{ inputs.pr }}
+          SHA: ${{ inputs.sha }}
+        run: |
+          case "$MODE" in merge|undo) ;; *) echo "mode must be merge or undo"; exit 1;; esac
+          case "$PR" in ''|*[!0-9]*) echo "pr must be a number"; exit 1;; esac
+          python3 -I tools/ukwr-auto-merge.py --mode "$MODE" --pr "$PR" --sha "$SHA"
