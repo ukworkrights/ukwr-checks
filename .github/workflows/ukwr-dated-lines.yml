@@ -34,7 +34,7 @@ jobs:
         id: guard
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/ukwr-slot-guard.py dated-lines 6
+        run: python3 tools/ukwr-slot-guard.py dated-lines 13
 
       - name: Status branch (for the list so far)
         if: steps.guard.outputs.skip != 'true'

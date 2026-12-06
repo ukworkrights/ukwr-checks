@@ -1,0 +1,83 @@
+#!/usr/bin/env python3
+"""UKWR slot guard test (6 Dec 2026, five reviews list B4 and B6). Offline: the guard is given a time, a status folder, a
+workflow file and a run list through its test switches. Also checks the "due again by" grace and that every guarded
+workflow keeps its save step behind the guard. Run by the smoke test.
+Usage: ukwr-slot-guard-test.py        (exit 0 = all passed)"""
+import os, sys, json, glob, re, subprocess, tempfile, shutil, datetime
+
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+WF = os.path.join(ROOT, '.github', 'workflows')
+fails = []
+def check(name, cond, extra=''):
+    print(('ok   ' if cond else 'FAIL ') + name + (' ' + str(extra) if extra and not cond else ''))
+    if not cond: fails.append(name)
+
+tmp = tempfile.mkdtemp(prefix='ukwr-guard-test-')
+def guard(args, now, event='schedule', row=None, wf='ukwr-page-watch.yml', runs=None, run_id='900'):
+    st = tempfile.mkdtemp(dir=tmp); os.makedirs(os.path.join(st, 'status'))
+    if row is not None:
+        json.dump(row, open(os.path.join(st, 'status', args[-2] + '.json'), 'w'))
+    outp = os.path.join(st, 'out.txt'); open(outp, 'w').close()
+    env = dict(os.environ, GITHUB_EVENT_NAME=event, GITHUB_OUTPUT=outp, UKWR_GUARD_NOW=now, UKWR_GUARD_STATUS_DIR=st,
+               UKWR_GUARD_WORKFLOW=os.path.join(WF, wf), GITHUB_RUN_ID=run_id, GITHUB_TOKEN='', GITHUB_REPOSITORY='')
+    if runs is not None:
+        rp = os.path.join(st, 'runs.json'); json.dump({'workflow_runs': runs}, open(rp, 'w')); env['UKWR_GUARD_RUNS'] = rp
+    r = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr-slot-guard.py')] + args, capture_output=True, text=True, env=env, timeout=60)
+    return r.returncode, open(outp).read().strip(), r.stdout.strip()
+ok = lambda ran: {'job': 'x', 'ran_at': ran, 'result': 'ok'}
+
+try:
+    # page watch is timetabled for 05:47 UTC every day
+    rc, o, log = guard(['page-watch', '13'], '2026-12-05T14:42:00+00:00', row=ok('2026-12-05T07:20:00+00:00'))
+    check('GitHub\'s late run (14:42) after the watcher\'s run finished at 07:20 is skipped', rc == 0 and o == 'skip=true', log)
+    rc, o, log = guard(['page-watch', '13'], '2026-12-06T05:48:00+00:00', row=ok('2026-12-05T19:00:00+00:00'))
+    check('an on-time run the morning after an evening hand run is NOT skipped (no missed day)', o == 'skip=false' and 'before this run' in log, log)
+    rc, o, log = guard(['page-watch', '13'], '2026-12-06T00:21:00+00:00', row=ok('2026-12-05T07:20:00+00:00'))
+    check('a run over 13 hours after the last finish runs', o == 'skip=false', log)
+    rc, o, log = guard(['page-watch', '13'], '2026-12-05T14:42:00+00:00', row={'ran_at': '2026-12-05T07:20:00+00:00', 'result': 'failed'})
+    check('a failed last run never makes a skip', o == 'skip=false', log)
+    rc, o, log = guard(['page-watch', '13'], '2026-12-05T14:42:00+00:00')
+    check('no status row yet: runs', o == 'skip=false', log)
+    rc, o, log = guard(['page-watch', '13'], '2026-12-05T14:42:00+00:00', event='workflow_dispatch', row=ok('2026-12-05T07:20:00+00:00'))
+    check('a hand or watcher run always runs', o == 'skip=false', log)
+    rc, o, log = guard(['page-watch', '13'], '2026-12-05T14:42:00+00:00', row=ok('2026-12-05T07:20:00+00:00'), wf='no-such-file.yml')
+    check('timetable not read: the hours test alone decides', o == 'skip=true' and 'timetable not read' in log, log)
+    # the quote check: Mondays and Thursdays 09:41 ('41 9 * */1 1,4')
+    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', row=ok('2026-12-07T11:30:00+00:00'), wf='ukwr-quote-check.yml')
+    check('quote check: Monday\'s late run after Monday\'s finish is skipped, and the time is read as Monday 09:41', o == 'skip=true' and '2026-12-07 09:41' in log, log)
+    # the records wake asks the run list (Mondays 07:52)
+    run = lambda i, at, c='success': {'id': i, 'created_at': at, 'conclusion': c}
+    rc, o, log = guard(['--runs', 'ukwr-records-wake.yml', '24'], '2026-12-07T16:00:00+00:00', wf='ukwr-records-wake.yml', runs=[run(900, '2026-12-07T16:00:00Z'), run(899, '2026-12-07T08:12:00Z')])
+    check('records wake: GitHub\'s late Monday run after the watcher\'s 08:12 run is skipped', o == 'skip=true', log)
+    rc, o, log = guard(['--runs', 'ukwr-records-wake.yml', '24'], '2026-12-07T07:53:00+00:00', wf='ukwr-records-wake.yml', runs=[run(900, '2026-12-07T07:53:00Z'), run(898, '2026-12-06T20:00:00Z')])
+    check('records wake: a hand run on Sunday evening does not make Monday\'s own run skip', o == 'skip=false', log)
+    rc, o, log = guard(['--runs', 'ukwr-records-wake.yml', '24'], '2026-12-07T16:00:00+00:00', wf='ukwr-records-wake.yml', runs=[run(900, '2026-12-07T16:00:00Z'), run(899, '2026-12-07T08:12:00Z', 'failure')])
+    check('records wake: a failed earlier run does not make a skip', o == 'skip=false', log)
+
+    # "due again by": one cycle plus at most 6 hours
+    for due, want in (('1', 30.0), ('7', 174.0), ('0.05', 2.4)):
+        st = tempfile.mkdtemp(dir=tmp)
+        subprocess.run([sys.executable, os.path.join(HERE, 'ukwr-status-write.py'), 'page-watch', '/tmp/ukwr-no-report', st, '1', 'local', due, 'test'],
+                       capture_output=True, text=True, env=dict(os.environ, UKWR_FAIL_WHY='guard test'), timeout=60)
+        r = json.load(open(os.path.join(st, 'status', 'page-watch.json')))
+        h = (datetime.datetime.fromisoformat(r['due_again_by']) - datetime.datetime.fromisoformat(r['ran_at'])).total_seconds() / 3600
+        check('due again by for a %s-day check is %.1f hours after the run' % (due, want), abs(h - want) < 0.01, h)
+
+    # the workflows
+    guarded = [p for p in sorted(glob.glob(os.path.join(WF, 'ukwr-*.yml'))) if 'id: guard' in open(p, encoding='utf-8').read()]
+    check('15 workflows carry the guard', len(guarded) == 15, len(guarded))
+    for p in guarded:
+        s = open(p, encoding='utf-8').read(); n = os.path.basename(p)
+        m = re.search(r'ukwr-slot-guard\.py (?:--runs )?\S+ (\d+)', s)
+        cr = re.findall(r"cron:\s*'([^']+)'", s)[0].split()
+        weekly = cr[4] not in ('*',) and ',' not in cr[4]
+        check('%s: window is %s hours' % (n, '24' if weekly else '13'), m and int(m.group(1)) == (24 if weekly else 13), m and m.group(1))
+        steps = re.split(r'(?m)^(?=      - )', s.split('\n    steps:\n', 1)[1])
+        after = steps[[i for i, b in enumerate(steps) if 'id: guard' in b][0] + 1:]
+        bare = [b.split('\n', 1)[0] for b in after if "steps.guard.outputs.skip != 'true'" not in b and 'steps.fp.outcome' not in b]
+        check('%s: every step after the guard waits on it (a skipped run saves no row)' % n, not bare, bare)
+        check('%s: no bare "if: always()" left' % n, not re.search(r'(?m)^\s+if: always\(\)\s*$', s.split('id: guard', 1)[1]))
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
+print('%d failed' % len(fails) if fails else 'all passed')
+sys.exit(1 if fails else 0)
