@@ -57,6 +57,8 @@ jobs:
       - name: No half-wrapped conditions
         # 5 Dec 2026: an "if:" that mixes ${{ ... }} with words outside it is read by GitHub as text, and text is always true
         # (the site links check failed on purpose on its 13:09 UTC run with the test switch off). Wrap the whole condition or none of it.
+        # 6 Dec 2026: never write the dollar-brace-brace opener as one piece inside run: GitHub reads it as an expression and
+        # rejects the whole file (this test did not run from 13:16 UTC on 5 Dec until this fix).
         run: |
           python3 - <<'PY'
           import glob, re, sys
@@ -64,7 +66,7 @@ jobs:
           for f in sorted(glob.glob('.github/workflows/*.yml')):
               for n, line in enumerate(open(f, encoding='utf-8'), 1):
                   m = re.match(r'\s*if:\s*(.*?)\s*$', line)
-                  if m and '${{' in m.group(1) and not re.fullmatch(r'\$\{\{((?!\}\}).)*\}\}', m.group(1)):
+                  if m and ('$' + '{{') in m.group(1) and not re.fullmatch(r'\$\{\{((?!\}\}).)*\}\}', m.group(1)):
                       bad.append('%s:%d %s' % (f, n, m.group(1)))
           for b in bad: print('::error::half-wrapped condition: ' + b)
           print('conditions checked, %d half-wrapped' % len(bad))
