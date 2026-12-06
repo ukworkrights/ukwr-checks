@@ -22,7 +22,7 @@ issue is opened when something changed. Nothing in this repository can edit, bui
 - `ukwr-dated-lines.yml` (2 Dec 2026): daily, every date in the official words of the quote boxes that is today or later (`dated-lines/report-latest.json` on the status branch); on the day it opens an issue and wakes the build from finding task to read those pages.
 - `ukwr-library.yml` (1 Dec 2026): Wednesdays, saves every official source the guides quote as readable text on the "library" branch, then runs the whole passage check (`tools/ukwr-whole-passage.py`).
 - `ukwr-answer-wake.yml` (3 Dec 2026): started only by the admin Checks tab when the owner answers a question card; wakes the build from finding task with the issue number only (the answer stays on the private site repo).
-- `ukwr-records-wake.yml` (1 Dec 2026): Mondays and every afternoon, wakes the Claude records task to copy the brief and cost lines to the private site repo's records branch.
+- `ukwr-records-wake.yml` (1 Dec 2026): Mondays only (the afternoon wake was taken out on 6 Dec 2026), wakes the Claude records task to copy the brief and cost lines to the private site repo's records branch.
 - `ukwr-usage-bars.yml` (30 Nov 2026): hourly, turns the running cost log (`usage/usage.jsonl`) into the bars on the admin app (`usage/bars.json`).
 - `ukwr-checks-smoke-test.yml` (28 Nov 2026): on a pull request that changes a check script, a short run of the checks plus the offline tests; writes nothing anywhere.
 - `ukwr-delete-old-branches.yml` (5 Dec 2026): a one-off button (Actions tab, Run workflow); deletes only branches whose pull request is merged or closed, or that hold nothing main lacks.
