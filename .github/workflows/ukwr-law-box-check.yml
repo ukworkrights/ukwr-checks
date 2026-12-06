@@ -46,6 +46,14 @@ jobs:
           FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-law-box-check.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
           echo "fp=$FP" >> "$GITHUB_OUTPUT"
           if [ "$FP" != "$EXPECTED_FINGERPRINT" ]; then echo "::error::law box check fingerprint is $FP, expected $EXPECTED_FINGERPRINT"; exit 1; fi
+
+      # 6 Dec 2026 (owner's yes): when the lock above stops the run, the check used to save nothing, so the Checks tab went on
+      # showing the last good row. Now it saves a Failed row that says why, in plain words. It reads no pages and changes nothing else.
+      - name: Lock stopped the run, say so on the Checks tab
+        if: ${{ failure() && steps.fp.outcome == 'failure' }}
+        env:
+          UKWR_FAIL_WHY: "Law box check did not run: its script was changed but the lock code in its workflow was not updated (the script's code is ${{ steps.fp.outputs.fp }}). No pages were read. Fix: put that code, in quotes, as EXPECTED_FINGERPRINT in ukwr-law-box-check.yml."
+        run: bash tools/ukwr-status-save.sh law-box-check /tmp/ukwr-no-report 1 1 "${{ steps.fp.outputs.fp }}" || true
       - name: Status branch (where it stopped last night)
         if: steps.guard.outputs.skip != 'true'
         run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read

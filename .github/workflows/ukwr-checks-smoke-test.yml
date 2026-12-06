@@ -56,6 +56,14 @@ jobs:
           # fails every run, as page watch run 21 did.
           D=$(fp tools/ukwr-site-pages.py); echo "site pages $D"
           grep -q "EXPECTED_FINGERPRINT: '$D'" .github/workflows/ukwr-site-pages.yml || { echo "::error::site pages fingerprint not in its workflow"; exit 1; }
+      - name: A stopped lock writes a Failed row with its reason
+        # 6 Dec 2026: the four locked checks save a Failed row when their lock stops the run (it used to save nothing).
+        run: |
+          mkdir -p /tmp/lock-st
+          UKWR_FAIL_WHY='lock test' python3 tools/ukwr-status-write.py page-watch /tmp/ukwr-no-report /tmp/lock-st 1 local 1 test || true
+          python3 -c "import json;r=json.load(open('/tmp/lock-st/status/page-watch.json'));assert r['result']=='failed' and r['why']=='lock test',r;print('failed row ok')"
+          n=$(grep -l "steps.fp.outcome == 'failure'" .github/workflows/ukwr-page-watch.yml .github/workflows/ukwr-quote-check.yml .github/workflows/ukwr-law-box-check.yml .github/workflows/ukwr-site-pages.yml | wc -l)
+          [ "$n" = 4 ] || { echo "::error::only $n of the 4 locked checks save a Failed row when the lock stops them"; exit 1; }
       - name: No half-wrapped conditions
         # 5 Dec 2026: an "if:" that mixes ${{ ... }} with words outside it is read by GitHub as text, and text is always true
         # (the site links check failed on purpose on its 13:09 UTC run with the test switch off). Wrap the whole condition or none of it.
