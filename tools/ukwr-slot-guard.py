@@ -160,7 +160,9 @@ def main():
         out(False, 'no status row yet for ' + job)
     try:
         row = json.load(open(p, encoding='utf-8'))
-        ran = row.get('ran_at') or ''
+        # 7 Dec 2026 (owner's yes): a quote check RE-CHECK after a fix went live reads only the flagged sources, so it never
+        # stands in for a full timetabled run. Its row keeps the last full run's time in last_full_run_at.
+        ran = (row.get('last_full_run_at') if row.get('recheck') else '') or row.get('ran_at') or ''
         t = when(ran)
         age = (now - t).total_seconds() / 3600
     except Exception as e:

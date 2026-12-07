@@ -17,6 +17,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write   # 7 Dec 2026: only to start the quote check's re-check after a fix goes live (step below)
 
 concurrency:
   group: ukwr-govuk-quick
@@ -48,3 +49,17 @@ jobs:
       - name: Save to the status branch
         if: always()
         run: bash tools/ukwr-status-save.sh govuk-quick /tmp/gq "${{ steps.run.outputs.rc || 1 }}" 0.05 none
+
+      # 7 Dec 2026 (owner's yes, "automatically re run after fixes"): when a new build has gone live since the guidance quote check
+      # last ran, and that run flagged boxes, start the quote check in re-check mode (only the flagged sources, a few minutes), so
+      # a fixed card turns OK without waiting for the next full run. tools/ukwr-quote-recheck.py decides; it never starts one while
+      # a quote check is queued or running, or more than once an hour. It never fails this check.
+      - name: Re-check the quote check's findings after a fix went live
+        if: always()
+        id: recheck
+        run: python3 tools/ukwr-quote-recheck.py decide /tmp/st-read || echo "recheck=false" >> "$GITHUB_OUTPUT"
+      - name: Start the quote check re-check
+        if: always() && steps.recheck.outputs.recheck == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run ukwr-quote-check.yml --repo "$GITHUB_REPOSITORY" --ref main -f recheck=flagged || echo "could not start the re-check"

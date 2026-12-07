@@ -12,6 +12,27 @@ try:
     row = json.load(open(row_path, encoding='utf-8'))
 except Exception as e:
     print('notify: no status row', e); sys.exit(0)
+# 7 Dec 2026 (owner's yes): a quote check RE-CHECK after a fix went live (tools/ukwr-quote-recheck.py) wakes nobody: its
+# findings were sent when the full run found them. When nothing is left flagged it closes the open "Quote check" issue.
+if job == 'quote-check' and row.get('recheck'):
+    c_ = row.get('counts', {})
+    if c_.get('changed') or c_.get('gone') or row.get('result') in ('failed', 'check looks broken'):
+        print('notify: re-check, %s still flagged: nobody woken (already sent)' % ((c_.get('changed') or 0) + (c_.get('gone') or 0))); sys.exit(0)
+    try:
+        repo_ = os.environ['GITHUB_REPOSITORY']
+        def gh_(path, data=None, method=None):
+            rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo_, path), method=method or ('POST' if data is not None else 'GET'),
+                data=json.dumps(data).encode() if data is not None else None,
+                headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
+            with urllib.request.urlopen(rq, timeout=30) as resp: return json.load(resp)
+        for i in gh_('/issues?state=open&per_page=50'):
+            if (i.get('title') or '').startswith('Quote check') and not i.get('pull_request'):
+                gh_('/issues/%d/comments' % i['number'], {'body': row.get('why', 'Re-checked after the fix went live: all clear.') + '\n\nClosed by the re-check: ' + row.get('run_url', '')})
+                gh_('/issues/%d' % i['number'], {'state': 'closed'}, 'PATCH')
+                print('notify: re-check all clear, closed', i.get('html_url'))
+    except Exception as e:
+        print('notify: re-check all clear, issue not closed', str(e)[:80])
+    sys.exit(0)
 if row.get('result') not in ('findings', 'heads-up') or (row.get('result') == 'heads-up' and job != 'quote-check'):
     print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
 # 5 Dec 2026 (phone-first plan parts 5 and 7b): the inbox look wakes its own Claude task and the part-quote count is a count;
