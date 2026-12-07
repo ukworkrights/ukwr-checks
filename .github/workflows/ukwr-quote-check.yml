@@ -6,7 +6,12 @@ name: UKWR guidance quote check
 on:
   schedule:
     - cron: '41 9 * */1 1,4'   # Mondays and Thursdays 09:41 UTC
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      recheck:
+        description: 'flagged = re-check only the sources the last run flagged (started by the GOV.UK quick check after a new build goes live)'
+        required: false
+        default: ''
 
 permissions:
   contents: write          # only used to push the status branch
@@ -27,6 +32,7 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
       ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+      RECHECK: ${{ github.event.inputs.recheck == 'flagged' && '1' || '' }}   # 7 Dec 2026 (owner's yes): re-check after a fix
     steps:
       - uses: actions/checkout@v4
         with:
@@ -58,8 +64,44 @@ jobs:
           UKWR_FAIL_WHY: "Quote check did not run: its script was changed but the lock code in its workflow was not updated (the script's code is ${{ steps.fp.outputs.fp }}). No pages were read. Fix: put that code, in quotes, as EXPECTED_FINGERPRINT in ukwr-quote-check.yml."
         run: bash tools/ukwr-status-save.sh quote-check /tmp/ukwr-no-report 1 4 "${{ steps.fp.outputs.fp }}" || true
 
-      - name: Guidance quote check (20 to 40 minutes)
+      # 7 Dec 2026 (owner's yes): the live build this run reads, so the GOV.UK quick check can tell when a fix has gone live since
+      - name: Live build
         if: steps.guard.outputs.skip != 'true'
+        run: |
+          B=$(curl -s -m 20 -H 'Cache-Control: no-cache' https://ukworkrights.co.uk/ukwr-build.json | python3 -c 'import sys,json;print(json.load(sys.stdin).get("build",""))' 2>/dev/null)
+          echo "live build: $B"; echo "UKWR_LIVE_BUILD=$B" >> "$GITHUB_ENV"
+
+      # 7 Dec 2026 (owner's yes, "automatically re run after fixes"): re-check mode. Only the official pages the last run flagged are
+      # read against the live site; the answers are folded into the last full report (tools/ukwr-quote-recheck.py). A few minutes.
+      # If it fails, nothing is saved, so the Checks tab keeps the full run's row.
+      - name: Re-check the flagged sources after a fix
+        if: steps.guard.outputs.skip != 'true' && env.RECHECK == '1'
+        id: re
+        run: |
+          set +e
+          mkdir -p /tmp/qc
+          git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/qc/st || { echo "status branch not read"; echo "save=no" >> "$GITHUB_OUTPUT"; exit 0; }
+          python3 tools/ukwr-quote-recheck.py prepare /tmp/qc/st /tmp/qc/urls.txt; RC=$?
+          if [ $RC -ne 0 ]; then echo "save=no" >> "$GITHUB_OUTPUT"; echo "nothing to re-check" > /tmp/qc/run.log; exit 0; fi
+          ONLY_URLS=/tmp/qc/urls.txt python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/part > /tmp/qc/run.log 2>&1; RC=$?
+          if [ $RC -ne 0 ] || ! tail -n 1 /tmp/qc/run.log | grep -q '^boxes'; then
+            ONLY_URLS=/tmp/qc/urls.txt python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/part >> /tmp/qc/run.log 2>&1; RC=$?
+          fi
+          if [ $RC -eq 0 ] && tail -n 1 /tmp/qc/run.log | grep -q '^boxes' && python3 tools/ukwr-quote-recheck.py merge /tmp/qc/st /tmp/qc/part /tmp/qc/out "$UKWR_LIVE_BUILD" >> /tmp/qc/run.log 2>&1; then
+            echo "save=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "save=no" >> "$GITHUB_OUTPUT"; echo "re-check did not finish: nothing saved" >> /tmp/qc/run.log
+          fi
+          tail -n 3 /tmp/qc/run.log
+
+      - name: Save the re-check to the status branch (never main)
+        if: steps.guard.outputs.skip != 'true' && env.RECHECK == '1' && steps.re.outputs.save == 'yes'
+        env:
+          UKWR_RECHECK: '1'
+        run: bash tools/ukwr-status-save.sh quote-check /tmp/qc/out 0 4 "${{ steps.fp.outputs.fp }}"
+
+      - name: Guidance quote check (20 to 40 minutes)
+        if: steps.guard.outputs.skip != 'true' && env.RECHECK != '1'
         id: run
         run: |
           set +e
@@ -74,10 +116,10 @@ jobs:
           echo "rc=$RC" >> "$GITHUB_OUTPUT"
 
       - name: Save to the status branch (never main)
-        if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true'
+        if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true' && env.RECHECK != '1'
         run: bash tools/ukwr-status-save.sh quote-check /tmp/qc/out "${{ steps.run.outputs.rc || 1 }}" 4 "${{ steps.fp.outputs.fp }}"
 
       - name: Summary
         if: (always()) && steps.guard.outputs.skip != 'true'
         run: |
-          { echo "### UKWR guidance quote check"; echo '```'; tail -n 3 /tmp/qc/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "### UKWR guidance quote check${RECHECK:+ (re-check after a fix)}"; echo '```'; tail -n 3 /tmp/qc/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

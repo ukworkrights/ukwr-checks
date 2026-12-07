@@ -45,6 +45,13 @@ try:
     # the quote check: Mondays and Thursdays 09:41 ('41 9 * */1 1,4')
     rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', row=ok('2026-12-07T11:30:00+00:00'), wf='ukwr-quote-check.yml')
     check('quote check: Monday\'s late run after Monday\'s finish is skipped, and the time is read as Monday 09:41', o == 'skip=true' and '2026-12-07 09:41' in log, log)
+    # 7 Dec 2026: a re-check after a fix (only the flagged sources) never stands in for the full timetabled run
+    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', wf='ukwr-quote-check.yml',
+                       row={'ran_at': '2026-12-07T13:40:00+00:00', 'result': 'ok', 'recheck': True, 'last_full_run_at': '2026-12-06T23:00:00+00:00'})
+    check('quote check: a re-check after a fix does not make Monday\'s late full run skip', o == 'skip=false', log)
+    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', wf='ukwr-quote-check.yml',
+                       row={'ran_at': '2026-12-07T13:40:00+00:00', 'result': 'ok', 'recheck': True, 'last_full_run_at': '2026-12-07T11:30:00+00:00'})
+    check('quote check: a re-check after Monday\'s full run still lets the full run count', o == 'skip=true', log)
     # the records wake asks the run list (Mondays 07:52)
     run = lambda i, at, c='success': {'id': i, 'created_at': at, 'conclusion': c}
     rc, o, log = guard(['--runs', 'ukwr-records-wake.yml', '24'], '2026-12-07T16:00:00+00:00', wf='ukwr-records-wake.yml', runs=[run(900, '2026-12-07T16:00:00Z'), run(899, '2026-12-07T08:12:00Z')])

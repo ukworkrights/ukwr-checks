@@ -322,10 +322,32 @@ if job in WAIT_JOBS and rep is not None:
     counts['waiting'] = waiting_n; counts['turned_down'] = turned_n
     if waiting_n and result in ('ok',):
         why = (why + ' ' if why else '') + '%d built, waiting for you to publish (%s).' % (waiting_n, ', '.join(waiting_builds) or 'preview')
+# 7 Dec 2026 (owner's yes): the quote check notes which live build it read, and a RE-CHECK after a fix (only the flagged
+# sources, tools/ukwr-quote-recheck.py) says so, keeps the full run's "due again by" and its time (the slot guard reads it).
+recheck = job == 'quote-check' and os.environ.get('UKWR_RECHECK', '') == '1' and rep is not None and isinstance(rep.get('recheck'), dict)
+prev_row = {}
+if job == 'quote-check':
+    try: prev_row = json.load(open(os.path.join(st, 'status', job + '.json'), encoding='utf-8'))
+    except Exception: prev_row = {}
+if recheck and result not in ('failed', 'check looks broken'):
+    rc_ = rep['recheck']
+    left = len(rep.get('changed') or []) + len(rep.get('gone') or [])
+    why = ('Re-checked the %d flagged official pages after %s went live: %s.' % (rc_.get('sources', 0), rc_.get('live_build') or 'a new build',
+           'all clear' if not left else '%d still flagged' % left)) + (' ' + why if why else '')
 row = {'job': job, 'ran_at': now.isoformat(), 'ran_at_london': london, 'result': result, 'why': why,
        'counts': counts, 'run_url': run_url, 'script_fingerprint': fpr,
        'due_again_by': (now + datetime.timedelta(days=due_days + min(0.25, due_days))).isoformat(),   # grace: one cycle, at most 6 hours (6 Dec 2026, review list B6; was at most a day, so a daily check could be dead 48 hours before "Late")
        'report': '%s/reports/%s.json' % (job, today) if rep else ''}
+if job == 'quote-check':
+    row['live_build'] = os.environ.get('UKWR_LIVE_BUILD', '').strip() or prev_row.get('live_build', '')
+    if recheck:
+        row['recheck'] = True
+        row['last_full_run_at'] = prev_row.get('last_full_run_at') or prev_row.get('ran_at') or ''
+        if prev_row.get('due_again_by'): row['due_again_by'] = prev_row['due_again_by']
+    elif result not in ('failed', 'check looks broken'):
+        row['last_full_run_at'] = row['ran_at']
+    else:
+        row['last_full_run_at'] = prev_row.get('last_full_run_at') or prev_row.get('ran_at') or ''
 
 # files on the status branch
 os.makedirs(os.path.join(st, 'status'), exist_ok=True)
