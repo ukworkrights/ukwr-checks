@@ -5,7 +5,7 @@ name: UKWR page watch
 
 on:
   schedule:
-    - cron: '47 5 */1 * *'   # every day 05:47 UTC (05:47 London in winter, 06:47 in summer)
+    - cron: '47 1,3,5,7,9,11,13,15,17,19,21,23 * * *'   # every 2 hours (9 Dec 2026, the owner: scan as much as we can within each site's rules; was every day 05:47 UTC)
   workflow_dispatch: {}
 
 permissions:

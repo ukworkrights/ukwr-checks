@@ -13,7 +13,11 @@ def check(name, cond, extra=''):
     if not cond: fails.append(name)
 
 tmp = tempfile.mkdtemp(prefix='ukwr-guard-test-')
-def guard(args, now, event='schedule', row=None, wf='ukwr-page-watch.yml', runs=None, run_id='900'):
+# 9 Dec 2026: the page watch now runs every 2 hours and the quote check every day, so the timetable tests below use fixed
+# copies of the old timetables (daily 05:47; Mondays and Thursdays 09:41) instead of the live workflow files.
+PW_FIX = os.path.join(tmp, 'fixture-page-watch.yml'); open(PW_FIX, 'w').write("on:\n  schedule:\n    - cron: '47 5 */1 * *'\n")
+QC_FIX = os.path.join(tmp, 'fixture-quote-check.yml'); open(QC_FIX, 'w').write("on:\n  schedule:\n    - cron: '41 9 * */1 1,4'\n")
+def guard(args, now, event='schedule', row=None, wf=PW_FIX, runs=None, run_id='900'):
     st = tempfile.mkdtemp(dir=tmp); os.makedirs(os.path.join(st, 'status'))
     if row is not None:
         json.dump(row, open(os.path.join(st, 'status', args[-2] + '.json'), 'w'))
@@ -43,13 +47,13 @@ try:
     rc, o, log = guard(['page-watch', '13'], '2026-12-05T14:42:00+00:00', row=ok('2026-12-05T07:20:00+00:00'), wf='no-such-file.yml')
     check('timetable not read: the hours test alone decides', o == 'skip=true' and 'timetable not read' in log, log)
     # the quote check: Mondays and Thursdays 09:41 ('41 9 * */1 1,4')
-    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', row=ok('2026-12-07T11:30:00+00:00'), wf='ukwr-quote-check.yml')
+    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', row=ok('2026-12-07T11:30:00+00:00'), wf=QC_FIX)
     check('quote check: Monday\'s late run after Monday\'s finish is skipped, and the time is read as Monday 09:41', o == 'skip=true' and '2026-12-07 09:41' in log, log)
     # 7 Dec 2026: a re-check after a fix (only the flagged sources) never stands in for the full timetabled run
-    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', wf='ukwr-quote-check.yml',
+    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', wf=QC_FIX,
                        row={'ran_at': '2026-12-07T13:40:00+00:00', 'result': 'ok', 'recheck': True, 'last_full_run_at': '2026-12-06T23:00:00+00:00'})
     check('quote check: a re-check after a fix does not make Monday\'s late full run skip', o == 'skip=false', log)
-    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', wf='ukwr-quote-check.yml',
+    rc, o, log = guard(['quote-check', '13'], '2026-12-07T18:00:00+00:00', wf=QC_FIX,
                        row={'ran_at': '2026-12-07T13:40:00+00:00', 'result': 'ok', 'recheck': True, 'last_full_run_at': '2026-12-07T11:30:00+00:00'})
     check('quote check: a re-check after Monday\'s full run still lets the full run count', o == 'skip=true', log)
     # the records wake asks the run list (Mondays 07:52)
