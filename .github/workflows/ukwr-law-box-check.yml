@@ -1,5 +1,5 @@
 # UKWR law box check (29 Nov 2026). It only LOOKS: it reads the law boxes on the live site and legislation.gov.uk, politely
-# (one request every 2 seconds, 300 links a night, stops if asked to slow down). Results go to the "status" branch.
+# (one request every 6 seconds since 9 Dec 2026, 300 links a night, stops if asked to slow down). Results go to the "status" branch.
 # Every finding is a question for the owner (a wording file). It never wakes the build task and never changes the site.
 name: UKWR law box check
 
@@ -23,12 +23,13 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
       EXPECTED_FINGERPRINT: '53684f5bf6ac'   # 4 Dec 2026 (fix plan step 8-0): letter-*.html pages read as well as guide-*.html. Was f374c5d03470
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      UKWR_PAUSE: '6'   # 9 Dec 2026: legislation.gov.uk robots.txt asks for Crawl-delay: 5 (the script default of 2 was too fast)
     steps:
       - uses: actions/checkout@v4
         with:
