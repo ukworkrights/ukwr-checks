@@ -8,6 +8,7 @@ and footnotes. A page that fails gets a second look at its attachments (GOV.UK) 
 Writes OUT_DIR/report.json {boxes, urls, checked, ok, changed:[...], gone:[...], unread:[...]}. Prints counts only.
 Re-running is cheap: fetched pages are kept in OUT_DIR/cache."""
 import re,sys,os,glob,html,json,subprocess,hashlib,unicodedata,time,collections,concurrent.futures as cf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 P,O=sys.argv[1],sys.argv[2]; MAXU=int(sys.argv[3]) if len(sys.argv)>3 else 10**9
 os.makedirs(O+'/cache',exist_ok=True)
 UA='UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
@@ -40,8 +41,9 @@ def strip(h):
     h=re.sub(r'(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>',' ',h); return re.sub(r'(?s)<[^>]+>',' ',h)
 def get(url,binary=False):
     code='000'; body=b''
+    if not polite.allowed(url): return 'robots',(b'' if binary else '')   # 9 Dec 2026: the site's robots.txt says no: listed as unread
     for a in range(3):
-        r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
+        with polite.slot(url): r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
         b=r.stdout; i=b.rfind(b'\n'); code=b[i+1:].decode(errors='ignore').strip(); body=b[:i]
         if code in('200','202','404','410','403'): break   # 202 = a bot check page: do not hammer it
         time.sleep(4*(a+1))
@@ -209,7 +211,8 @@ for f in sorted(glob.glob(P+'/guide-*.html')+glob.glob(P+'/letter-*.html')):
 if os.environ.get('ONLY_URLS'):   # 28 Nov 2026: the hourly GOV.UK quick check checks only the pages GOV.UK says changed
     _only={l.strip() for l in open(os.environ['ONLY_URLS']) if l.strip()}; boxes=[b for b in boxes if b['url'] in _only]
 ul=sorted({b['url'] for b in boxes})[:MAXU]; us=set(ul)
-with cf.ThreadPoolExecutor(6) as ex: txt=dict(zip(ul,ex.map(fetch,ul)))
+mixed=polite.spread(ul)   # 9 Dec 2026: sites mixed, one page at a time per site
+with cf.ThreadPoolExecutor(6) as ex: txt=dict(zip(mixed,ex.map(fetch,mixed)))
 for u in ul:   # 202/429 = the site asked us to slow down: one at a time, with a pause
     if txt[u][:10] in('__HTTP_202','__HTTP_429','__HTTP_503','__HTTP_000'):
         fn=O+'/cache/'+hashlib.md5(u.encode()).hexdigest()

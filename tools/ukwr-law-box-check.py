@@ -24,6 +24,7 @@ The first trip through the whole list is a baseline: everything it finds goes in
 Stops early, politely, if legislation.gov.uk asks it to slow down (429, 503, 403) or stops answering. Never retries a refusal.
 Writes OUT_DIR/report.json and OUT_DIR/state.json (kept on the status branch as law-box-check/state.json)."""
 import re, sys, os, glob, html, json, subprocess, time, unicodedata, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 import xml.etree.ElementTree as ET
 
 P, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -123,8 +124,9 @@ todo = soon + [u for u in todo if u not in set(soon)]
 requests = 0; stopped = ''; checked = []; fails = 0
 def get(url):
     global requests
+    if not polite.allowed(url): return 'robots', ''   # 9 Dec 2026: legislation.gov.uk robots.txt says no
     time.sleep(PAUSE); requests += 1
-    r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
+    with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
     b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip()
     return ('000' if r.returncode != 0 else code), b[:i].decode('utf-8', 'ignore')
 def body_text(x):

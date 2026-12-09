@@ -24,6 +24,7 @@ done (applied and the guide no longer links the amending instrument), changed (n
 still_says (nidirect page unchanged), unread (page could not be read today).
 Result: "findings" when any item is applied_todo or changed; "ok" otherwise; "check looks broken" when nothing could be read."""
 import sys, os, re, json, html, time, datetime, subprocess, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 import xml.etree.ElementTree as ET
 
 VERSION = 'law-applied v1 (5 Dec 2026)'
@@ -50,8 +51,9 @@ requests = 0; stopped = ''
 def get(url):
     global requests, stopped
     if stopped: return '000', ''
+    if not polite.allowed(url): return 'robots', ''   # 9 Dec 2026: the site's robots.txt says no
     time.sleep(PAUSE); requests += 1
-    r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
+    with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
     b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip()
     code = '000' if r.returncode != 0 else code
     if code in ('429', '503', '403'):

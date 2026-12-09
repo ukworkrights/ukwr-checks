@@ -27,7 +27,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: '53684f5bf6ac'   # 4 Dec 2026 (fix plan step 8-0): letter-*.html pages read as well as guide-*.html. Was f374c5d03470
+      EXPECTED_FINGERPRINT: '129f4e3317d0'   # 9 Dec 2026: every site's robots.txt rules (tools/ukwr_polite.py). Was 53684f5bf6ac
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UKWR_PAUSE: '6'   # 9 Dec 2026: legislation.gov.uk robots.txt asks for Crawl-delay: 5 (the script default of 2 was too fast)
     steps:

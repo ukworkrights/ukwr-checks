@@ -20,6 +20,7 @@ States per file: same, changed (words differ), moved (the page links a different
 longer links the file), unread (page or file could not be read today).
 Result: "findings" when any file is changed, moved or link_gone; "ok" otherwise; "check looks broken" when nothing was read."""
 import sys, os, re, json, html, time, datetime, subprocess, hashlib, zipfile, io, difflib, unicodedata, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 
 VERSION = 'download-watch v1 (5 Dec 2026)'
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
@@ -46,8 +47,9 @@ requests = 0; stopped = ''
 def get(url, binary=False):
     global requests, stopped
     if stopped: return '000', b''
+    if not polite.allowed(url): return 'robots', b''   # 9 Dec 2026: the site's robots.txt says no
     time.sleep(PAUSE); requests += 1
-    r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
+    with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
     b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip()
     code = '000' if r.returncode != 0 else code
     if code in ('429', '503', '403'):
