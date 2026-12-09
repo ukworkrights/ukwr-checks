@@ -5,7 +5,7 @@ name: UKWR guidance quote check
 
 on:
   schedule:
-    - cron: '41 9 * * *'   # every day 09:41 UTC (9 Dec 2026, the owner: scan as much as we can within each site's rules; was Mondays and Thursdays)
+    - cron: '41 2 * * *'   # every day 02:41 UTC, between two page watch runs (9 Dec 2026; was Mondays and Thursdays 09:41)
   workflow_dispatch:
     inputs:
       recheck:
@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write          # only used to push the status branch
   issues: write            # opens an issue when the check finds something (GitHub then tells the owner)
+  actions: read            # 9 Dec 2026: tools/ukwr-reader-wait.py asks which readers are running
 
 concurrency:
   group: ukwr-quote-check
@@ -24,7 +25,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 240   # 9 Dec 2026: was 150; nidirect asks for 10 seconds between pages
+    timeout-minutes: 360   # 9 Dec 2026: up to 150 minutes waiting for another reader, then the read itself
     env:
       EXPECTED_FINGERPRINT: '028201510698'   # 9 Dec 2026: every site's robots.txt rules (tools/ukwr_polite.py). Was ea4ca148e271
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -43,6 +44,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/ukwr-slot-guard.py quote-check 13
+
+      - name: One reader at a time (9 Dec 2026; waits while the page watch, quote check or library is already reading the official sites)
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ukwr-reader-wait.py 150
 
       - name: PDF reader
         if: steps.guard.outputs.skip != 'true'
