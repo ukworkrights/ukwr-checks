@@ -14,6 +14,10 @@ What it does, every 15 minutes at the end of the GOV.UK quick check (a few secon
      mark ..." comment for its newest findings names the build the fix went into ("added to v942", "PR #305 (v940, ...)"),
      every findings mark on the issue has been looked at, and the live site's build is that build or a later one (a later
      build contains it). Nothing else is ever closed: a pass, a question to the owner or a wording file is left alone.
+  A2. CLOSE WHAT THE CHECK ITSELF NOW SAYS IS FINE (v2, 9 Dec 2026). Site up, Site links and PDFs and Site SEO read the whole of
+     our own site on every run and no Claude task is woken for them, so nothing ever closed their finding. When the check
+     has run again since the finding and its result is OK, the finding is closed with a note. Only these three: for the
+     others an OK run does not prove the finding is gone (Site pages only reports NEW faults; the rest read official pages).
   B. RE-RUN THE CHECK. A check of our own pages (Site pages, Site links and PDFs, Site SEO) whose last result is "findings"
      and which last ran before the live build was first seen is started again, once per live build, and never while a run
      of it is queued, running or under an hour old. Its row turns OK, or shows what is really still wrong.
@@ -33,7 +37,7 @@ Tests only: UKWR_LOOSE_NOW (a time), UKWR_LOOSE_LIVE (the live build), UKWR_LOOS
 with it set nothing is sent to GitHub)."""
 import sys, os, re, json, base64, hashlib, datetime, urllib.request, urllib.error
 
-VERSION = 'loose-ends v1 (9 Dec 2026)'
+VERSION = 'loose-ends v2 (9 Dec 2026)'
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 UTC = datetime.timezone.utc
 # the title each check's finding issue starts with (tools/ukwr-notify.py PREFIX)
@@ -46,6 +50,7 @@ PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quot
 # check and the page watch only look at what changed since their last run and drop a carried finding once its issue is
 # closed (ukwr-status-write.py); the law box check, whole passage check and dates check would only read official sites again.
 RERUN = {'site-pages': 'ukwr-site-pages.yml', 'site-links': 'ukwr-site-links.yml', 'site-seo': 'ukwr-site-seo.yml'}
+CLEAN_CLOSES = ('site-up', 'site-links', 'site-seo')     # A2: a later OK run proves the finding is gone
 OWN = 'Loose ends'
 STALE_ISSUE_HOURS = 48
 OLD_FAULT_DAYS = 5
@@ -174,6 +179,25 @@ def main():
                 gh('/issues/%d/comments' % iss['number'], {'body': note})
                 gh('/issues/%d' % iss['number'], {'state': 'closed'}, 'PATCH')
                 print('loose ends: closed #%d (%s): v%d is live' % (iss['number'], pre, max(builds)))
+            except Exception as e:
+                print('loose ends: could not close #%d (%s)' % (iss['number'], str(e)[:60]))
+
+    # A2. close what the check itself now says is fine
+    for job in CLEAN_CLOSES:
+        row = load(os.path.join(st, 'status', job + '.json'), {}) or {}
+        if row.get('result') != 'ok': continue
+        for iss in [i for i in issues if (i.get('title') or '').startswith(PREFIX[job]) and i['number'] not in closed_now]:
+            marks, said, newest = looked_at(iss)
+            try:
+                if when(row.get('ran_at')) <= when(newest): continue          # no run since the finding
+            except Exception: continue
+            actions.append({'do': 'close', 'job': job, 'issue': iss['number'], 'clean_run': row.get('ran_at')})
+            closed_now.add(iss['number'])
+            if OFFLINE or DRY: continue
+            try:
+                gh('/issues/%d/comments' % iss['number'], {'body': 'Closed by the loose ends sweep: the check ran again at %s and found nothing wrong. %s' % (row.get('ran_at'), row.get('run_url', ''))})
+                gh('/issues/%d' % iss['number'], {'state': 'closed'}, 'PATCH')
+                print('loose ends: closed #%d (%s): its newest run is OK' % (iss['number'], PREFIX[job]))
             except Exception as e:
                 print('loose ends: could not close #%d (%s)' % (iss['number'], str(e)[:60]))
 
