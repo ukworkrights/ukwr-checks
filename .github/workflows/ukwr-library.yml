@@ -15,13 +15,14 @@ name: UKWR source library and whole passage check
 
 on:
   schedule:
-    - cron: '17 1 * * 3'   # Wednesdays 01:17 UTC
+    - cron: '41 6 * * 3'   # Wednesdays 06:41 UTC, between two page watch runs (9 Dec 2026; was 01:17)
   workflow_dispatch:
     inputs:
       max_urls: { description: 'sources to read (trial run: 50)', default: '1000000' }
 
 permissions:
   contents: write
+  actions: read   # 9 Dec 2026: tools/ukwr-reader-wait.py asks which readers are running
   issues: write            # 3 Dec 2026: opens the alert issue for new gaps (without it notify got HTTP 403, no issue, and the Checks tab row never cleared)
 
 concurrency:
@@ -31,7 +32,7 @@ concurrency:
 jobs:
   library:
     runs-on: ubuntu-latest
-    timeout-minutes: 240   # 9 Dec 2026: was 180; sites read one page at a time, at their own pace
+    timeout-minutes: 360   # 9 Dec 2026: up to 150 minutes waiting for another reader, then the read itself
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -47,6 +48,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/ukwr-slot-guard.py whole-passage 24
+
+      - name: One reader at a time (9 Dec 2026; waits while the page watch, quote check or library is already reading the official sites)
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 tools/ukwr-reader-wait.py 150
 
       - name: Tools
         if: steps.guard.outputs.skip != 'true'
