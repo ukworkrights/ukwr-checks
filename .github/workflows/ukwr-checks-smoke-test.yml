@@ -72,6 +72,7 @@ jobs:
           python3 tools/ukwr-looks-test.py
           python3 tools/ukwr-slot-guard-test.py   # 6 Dec 2026 (review list B4 and B6)
           python3 tools/ukwr-quote-recheck-test.py   # 7 Dec 2026: quote check re-check after a fix
+          python3 tools/ukwr-loose-ends-test.py   # 9 Dec 2026: loose ends sweep, and the dates check's same-line-twice rule
           python3 -I tools/ukwr-auto-merge-test.py   # 6 Dec 2026 (auto-merge: the rules the merge job checks again)
           python3 tools/ukwr-building-test.py
           python3 tools/ukwr-usage-test.py
