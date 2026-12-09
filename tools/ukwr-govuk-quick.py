@@ -9,6 +9,7 @@ v2: when one of our pages is on GOV.UK's list, the quote check is run on just th
 when one of our quoted boxes no longer matches the page word for word, or the page has gone.
 Writes OUT_DIR/report.json {since, until, seen, changed:[{url, link, title, public_timestamp}], box_check}. Prints one line."""
 import sys, os, json, gzip, datetime, urllib.request, urllib.parse, time, subprocess
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 
 O, ST = sys.argv[1], sys.argv[2]
 os.makedirs(O, exist_ok=True)
@@ -36,10 +37,11 @@ if os.environ.get('SINCE_HOURS'):   # test runs only (workflow_dispatch input): 
     since = now - datetime.timedelta(hours=float(os.environ['SINCE_HOURS']))
 
 def get(url):
+    if not polite.allowed(url): raise Exception('robots.txt says no: ' + url)   # 9 Dec 2026
     for a in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/json'})
-            with urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
+            with polite.slot(url), urllib.request.urlopen(req, timeout=60) as r: return json.load(r)
         except Exception as e:
             err = e; time.sleep(5 * (a + 1))
     raise err

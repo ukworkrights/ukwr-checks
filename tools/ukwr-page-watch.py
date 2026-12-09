@@ -18,6 +18,7 @@ the page at the last run, so a piece that never matched here (the quote check ow
 Writes OUT_DIR/fingerprints.json.gz (keep it for next week) and OUT_DIR/report.json. Prints counts only.
 --list: only collect and print the source pages (no fetching)."""
 import re,sys,os,glob,html,json,gzip,hashlib,subprocess,time,unicodedata,concurrent.futures as cf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 args=[a for a in sys.argv[1:] if not a.startswith('--')]; LIST='--list' in sys.argv
 P,O=args[0],args[1]; PREV=args[2] if len(args)>2 else None
 os.makedirs(O,exist_ok=True)
@@ -42,8 +43,9 @@ def paras(text):
     return out
 def get(url):
     code='000'; body=''
+    if not polite.allowed(url): return 'robots',b''   # 9 Dec 2026: the site's robots.txt says no: listed as unread
     for a in range(3):
-        r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
+        with polite.slot(url): r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
         b=r.stdout; i=b.rfind(b'\n'); code=b[i+1:].decode(errors='ignore').strip(); body=b[:i]
         if r.returncode!=0 and code=='200': code='000'   # v3: a cut-off download (timeout) is not a read page
         if code in('200','202','403','404','410'): break
@@ -206,7 +208,7 @@ def fp(u):
         return u,{'status':'200','updated':upd,'txt':norm(text+'\n'+(nofoot(text) if u.lower().endswith('.pdf') or '\f' in text else '')),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps},'full':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:norm(p) for p in ps}}
     except Exception as e: return u,{'status':'error'}
 urls=sorted(src)
-with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp,urls))
+with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp,polite.spread(urls)))   # 9 Dec 2026: sites mixed, one page at a time per site
 # v2 (28 Nov 2026): pages a site asked us to slow down on (429), or that timed out, get a second try one at a time with a
 # pause, as the quote check already does (nidirect answered 300 pages with 429 on the first GitHub run). Robot checks (202,
 # 403) are never retried: they stay unread.

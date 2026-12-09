@@ -9,6 +9,7 @@ Usage: ukwr-coming-up.py OUT_DIR STATUS_DIR
 Writes OUT_DIR/report.json {at, items:[{id, source, kind, title, url, date, matched, first_seen}], new_7d, sources:{name: ok|error}}.
 Items stay on the list for 60 days. Prints one line."""
 import sys, os, re, json, datetime, urllib.request, urllib.parse, time, html, xml.etree.ElementTree as ET
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ukwr_ai   # 28 Nov 2026: optional small AI step (owner's API credit); no key = skipped
 
@@ -20,10 +21,11 @@ today = now.date().isoformat()
 
 def get(url, accept='application/json'):
     err = None
+    if not polite.allowed(url): raise Exception('robots.txt says no: ' + url)   # 9 Dec 2026
     for a in range(3):
         try:
             req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': accept})
-            with urllib.request.urlopen(req, timeout=60) as r: return r.read()
+            with polite.slot(url), urllib.request.urlopen(req, timeout=60) as r: return r.read()
         except Exception as e:
             err = e; time.sleep(5 * (a + 1))
     raise err

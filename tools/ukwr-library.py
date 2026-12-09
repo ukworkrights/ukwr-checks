@@ -12,6 +12,7 @@ Writes OUT_DIR/library/<md5 of the url>.json and OUT_DIR/library/index.json. Pri
 Every request names itself honestly (UKWorkRightsChecker). A robot check (HTTP 202) is never worked round: the page is
 listed as unread."""
 import re, sys, os, json, glob, html, hashlib, subprocess, time, collections, unicodedata, datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 import concurrent.futures as cf
 from bs4 import BeautifulSoup
 
@@ -25,8 +26,9 @@ BULLET = re.compile(r'^\s*(?:[•●▪■‣⁃∙➢–—\-\*o](?
 
 def get(url, binary=False):
     code, body = '000', b''
+    if not polite.allowed(url): return 'robots', (body if binary else '')   # 9 Dec 2026: the site's robots.txt says no
     for a in range(3):
-        r = subprocess.run(['curl', '-sL', '--compressed', '-m', '90', '-A', UA, '-H', 'Accept-Language: en-GB,en',
+        with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '90', '-A', UA, '-H', 'Accept-Language: en-GB,en',
                             '-w', '\n%{http_code}', url], capture_output=True)
         b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip(); body = b[:i]
         if code in ('200', '202', '403', '404', '410'): break
@@ -203,7 +205,7 @@ def main():
     print('sources to read', len(urls))
 
     # 2. read them (6 at a time, politely)
-    with cf.ThreadPoolExecutor(6) as ex: recs = list(ex.map(read, urls))
+    with cf.ThreadPoolExecutor(6) as ex: recs = list(ex.map(read, polite.spread(urls)))   # 9 Dec 2026: sites mixed
     index = {}
     for r in recs:
         if r['status'] in ('429', '503', '000'):

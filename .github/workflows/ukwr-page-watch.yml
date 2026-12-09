@@ -19,9 +19,9 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240   # 9 Dec 2026: was 180; nidirect asks for 10 seconds between pages
     env:
-      EXPECTED_FINGERPRINT: '593e23284417'   # 6 Dec 2026: official Word downloads read (owner's card #229, 5 Dec). Was 4b29c008a66c (help pages watched too, phone-first plan part 9)
+      EXPECTED_FINGERPRINT: '17d3f64b137e'   # 9 Dec 2026: every site's robots.txt rules (tools/ukwr_polite.py). Was 593e23284417
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)

@@ -28,6 +28,7 @@ holds the flagged words, so if the box's words change, it is a new finding again
 A finding is NEW the first day it is seen; the run only counts as "findings" when there is a new one.
 Writes OUT_DIR/report.json and OUT_DIR/state.json (kept on the status branch as site-pages/state.json)."""
 import sys, os, re, json, html, glob, time, datetime, subprocess, urllib.parse, concurrent.futures as cf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 
 SRC, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(O, exist_ok=True)
@@ -40,7 +41,9 @@ def curl(url, follow=True, head=False):
     args = ['curl', '-s', '--compressed', '-m', '40', '-A', UA, '-w', '\n%{http_code} %{redirect_url}', url]
     if follow: args.insert(1, '-L')
     if head: args[1:1] = ['-r', '0-1023']
-    r = subprocess.run(args, capture_output=True); b = r.stdout; i = b.rfind(b'\n')
+    if not polite.allowed(url): return 'robots', b'', ''   # 9 Dec 2026: another site's robots.txt says no (our own site is never limited)
+    with polite.slot(url): r = subprocess.run(args, capture_output=True)
+    b = r.stdout; i = b.rfind(b'\n')
     tail = b[i + 1:].decode(errors='ignore').split(' ', 1)
     code = tail[0].strip() if r.returncode == 0 or tail[0].strip() not in ('200', '206') else '000'
     return code, b[:i], (tail[1].strip() if len(tail) > 1 else '')

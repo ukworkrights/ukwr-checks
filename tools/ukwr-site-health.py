@@ -8,6 +8,7 @@ MODE seo    weekly: every sitemap page has a title, a meta description, a canoni
             no noindex, and one h1; and the security certificate has more than 21 days left.
 Writes OUT_DIR/report.json. Prints one line."""
 import sys, os, re, json, ssl, socket, html, time, datetime, subprocess, urllib.parse, concurrent.futures as cf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 
 MODE, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(O, exist_ok=True)
@@ -17,10 +18,11 @@ now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
 
 def get(url, body=True, tries=2):
     code, data = '000', b''
+    if not polite.allowed(url): return 'robots', b''   # 9 Dec 2026: another site's robots.txt says no (our own site is never limited)
     for a in range(tries):
         args = ['curl', '-sL', '--compressed', '-m', '40', '-A', UA, '-w', '\n%{http_code}', url]
         if not body: args[1:1] = ['-r', '0-2047']
-        r = subprocess.run(args, capture_output=True)
+        with polite.slot(url): r = subprocess.run(args, capture_output=True)
         b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip(); data = b[:i]
         if r.returncode != 0 and code in ('200', '206'): code = '000'
         if code in ('200', '206', '404', '410'): break

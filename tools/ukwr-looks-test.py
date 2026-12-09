@@ -101,6 +101,7 @@ try:
         z.close(); return b.getvalue()
     dt = os.path.join(tmp, 'dwt'); os.makedirs(os.path.join(dt, 'ukwr-download-watch'))
     shutil.copy(os.path.join(HERE, 'ukwr-download-watch.py'), dt)
+    shutil.copy(os.path.join(HERE, 'ukwr_polite.py'), dt)   # 9 Dec 2026: the robots.txt helper it imports
     dp = os.path.join(tmp, 'dwpages'); os.makedirs(dp)
     def put(name, data): open(os.path.join(dp, name), 'wb').write(data if isinstance(data, bytes) else data.encode())
     put('templates', '<a href="/files/2026-07/Letter-template.docx">Word</a> <a href="/files/Form_2.docx">Word</a>')
