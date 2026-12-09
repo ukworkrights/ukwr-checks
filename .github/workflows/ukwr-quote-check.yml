@@ -5,7 +5,7 @@ name: UKWR guidance quote check
 
 on:
   schedule:
-    - cron: '41 9 * */1 1,4'   # Mondays and Thursdays 09:41 UTC
+    - cron: '41 9 * * *'   # every day 09:41 UTC (9 Dec 2026, the owner: scan as much as we can within each site's rules; was Mondays and Thursdays)
   workflow_dispatch:
     inputs:
       recheck:

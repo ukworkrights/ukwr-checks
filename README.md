@@ -9,8 +9,8 @@ issue is opened when something changed. Nothing in this repository can edit, bui
 - `ukwr-site-up.yml`: every hour (every 30 minutes until 3 Dec 2026), our homepage, guides page, two guides and build file answer; a finding only when down twice in a row.
 - `ukwr-site-links.yml`: daily, every sitemap page, internal link and guide PDF on our site answers.
 - `ukwr-site-seo.yml`: weekly, every sitemap page has a title, description, its own canonical, no noindex and one h1; certificate has over 21 days left.
-- `ukwr-page-watch.yml`: every day, a fingerprint of every official page quoted.
-- `ukwr-quote-check.yml`: Mondays and Thursdays, every quote box word for word against today's official page; it also lists boxes whose words are not on the linked page as a visitor sees it.
+- `ukwr-page-watch.yml`: every 2 hours (every day until 9 Dec 2026), a fingerprint of every official page quoted, read within each site's robots.txt rules (`tools/ukwr_polite.py`).
+- `ukwr-quote-check.yml`: every day (Mondays and Thursdays until 9 Dec 2026), every quote box word for word against today's official page; it also lists boxes whose words are not on the linked page as a visitor sees it.
 - `ukwr-law-box-check.yml`: every night, the boxes that quote legislation.gov.uk: source line against link, original-version links, and 300 links read (words still in the law, dead links, Prospective, extent, changes not yet applied). About 26 nights for the whole list.
 - `ukwr-site-pages.yml`: daily, our own page source: raw link code, titles, footer links, redirects, robots.txt, dead help links, passed dates in quotes, adviser lines, licence and disclaimer, "Official sources differ" order.
 - `ukwr-watch-the-watcher.yml`: every 6 hours, opens an issue if the Site up check has not run for 3 hours (the checks are started by a Netlify watcher; this one does not depend on it). Since 5 Dec 2026 it also watches the Claude tasks themselves: a task that should have logged a run (`tools/ukwr-claude-tasks.json`) and has not gets one issue, closed when it turns up.
