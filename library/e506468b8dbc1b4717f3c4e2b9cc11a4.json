@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/supporting-disabled-people/capability-and-performance-when-someone-is-disabled",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Capability and performance - Supporting disabled people at work - Acas",
@@ -183,7 +183,7 @@ null,
 [
 "li",
 6,
-"who is considered to have a disability by law"
+"what disability means by law"
 ],
 [
 "li",
@@ -328,7 +328,12 @@ null,
 [
 "p",
 null,
-"If you think you've been unfairly dismissed you could make an employment tribunal claim for both disability discrimination and unfair dismissal. For discrimination claims, you do not need to have worked for your employer for 2 years. For most unfair dismissal claims you will need 2 years' service."
+"If you think you've been unfairly dismissed, you might be able to make an employment tribunal claim for both disability discrimination and unfair dismissal."
+],
+[
+"p",
+null,
+"For discrimination, you have the right to make a claim from the first day in a job. For most unfair dismissal claims you will need a certain length of service."
 ],
 [
 "p",
@@ -381,5 +386,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "4e1f7e8e87a4"
+"sha": "4b7d9e657c7c"
 }

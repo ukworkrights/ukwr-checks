@@ -1,45 +1,9 @@
 {
 "url": "https://www.mygov.scot/landlord-end-tenancy",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Ending a tenancy and evictions as a private landlord - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"There are rules you must follow if you want to end your tenant’s tenancy, including:"
-],
-[
-"li",
-1,
-"the reasons you can use – called eviction grounds"
-],
-[
-"li",
-1,
-"the notice period you need to give the tenant"
-],
-[
-"li",
-1,
-"the form you need to use to give them written notice"
-],
-[
-"p",
-null,
-"The rules are different if your tenant wants to end the tenancy ."
-],
-[
-"p",
-null,
-"If your tenant does not move out by the end of their notice period, you’ll need to follow rules for applying for an eviction order ."
-],
-[
-"p",
-null,
-"If you harass your tenant into leaving, it could be an illegal eviction."
-]
-],
-"sha": "2df0707abddd"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

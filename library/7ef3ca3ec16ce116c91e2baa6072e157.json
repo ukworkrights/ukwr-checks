@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/verify-your-identity-for-companies-house",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Verify your identity for Companies House",
@@ -24,21 +24,6 @@ null,
 "li",
 1,
 "UK photo driving licence (full or provisional)"
-],
-[
-"li",
-1,
-"UK biometric residence permit (BRP)"
-],
-[
-"li",
-1,
-"UK biometric residence card (BRC)"
-],
-[
-"li",
-1,
-"UK Frontier Worker permit (FWP)"
 ],
 [
 "p",
@@ -89,11 +74,6 @@ null,
 "p",
 null,
 "You can use an expired driving licence if it expired in the last 90 days and it was issued by DVLA."
-],
-[
-"p",
-null,
-"You can use an expired BRP, BRC or FWP if it expired in the last 18 months."
 ],
 [
 "h",
@@ -226,5 +206,5 @@ null,
 "Find other ways to contact Companies House ."
 ]
 ],
-"sha": "27ce32852cca"
+"sha": "d4f24cf56686"
 }

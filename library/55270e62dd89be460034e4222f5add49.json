@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/private-renting-evictions/accelerated-possession",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Private renting for tenants: evictions in England",
@@ -8,153 +8,183 @@
 [
 "h",
 null,
-"Accelerated possession"
+"Rules your landlord must follow"
 ],
 [
 "p",
 null,
-"Landlords cannot usually apply to the court for an accelerated possession order, even if they gave you a valid section 21 notice before 1 May 2026."
+"Your landlord must follow strict procedures if they need you to leave their property. This depends on the type of tenancy agreement you have and the terms of it."
 ],
 [
 "p",
 null,
-"If your landlord made a valid application to the court for an accelerated possession order in time, the court will issue it (if it has not already done so)."
+"If they do not, they may be guilty of illegally evicting or harassing you ."
 ],
 [
 "p",
 null,
-"The deadline was either 31 July 2026 or the date the section 21 notice expired, whichever happened first."
-],
-[
-"h",
-null,
-"When your landlord can use accelerated possession"
-],
-[
-"p",
-null,
-"In some circumstances, your landlord can apply for an accelerated possession order if they gave you a valid possession notice before 1 May 2026."
-],
-[
-"p",
-null,
-"The notice must still have been valid at 11:59pm on 30 April 2026. They must have given you at least one of the following:"
+"There are different rules for:"
 ],
 [
 "li",
 1,
-"a Section 21 notice and applied to court before the notice expired or before 1 August 2026 (whichever was earlier) and the claim for possession has not ended"
+"assured periodic tenancies"
 ],
 [
 "li",
 1,
-"a Section 8 notice and applied to court before the notice expired or before 1 August 2026 (whichever was earlier) and the claim for possession has not ended"
+"excluded tenancies or licences"
 ],
 [
 "li",
 1,
-"a Section 8 notice for rent arrears but your landlord could not apply to court before the notice expired or before 1 August 2026 (whichever was earlier) because of a ‘breathing space’ (debt respite scheme) arrangement"
+"regulated tenancies"
 ],
 [
 "p",
 null,
-"Your landlord cannot apply for accelerated possession if they only gave you a Section 8 notice."
-],
-[
-"p",
-null,
-"They must have given you a Section 21 notice as well."
-],
-[
-"h",
-null,
-"If you were in a ‘breathing space arrangement’"
-],
-[
-"p",
-null,
-"If you were in a ‘breathing space’ arrangement, your landlord will have 8 weeks from the date the ‘breathing space’ arrangement ends to take their claim to court."
-],
-[
-"p",
-null,
-"You can only stop accelerated possession if you can prove your landlord has not followed the rules. You can get free legal advice through the Housing Loss Prevention Advice Service ."
-],
-[
-"h",
-null,
-"How it works"
-],
-[
-"p",
-null,
-"If your landlord applies for accelerated possession, the court will send you:"
+"This guidance is for England only. There’s different guidance on:"
 ],
 [
 "li",
 2,
-"a copy of your landlord’s application"
+"eviction rules in Northern Ireland"
 ],
 [
 "li",
 2,
-"a ‘defence form’"
+"eviction rules in Scotland"
 ],
 [
-"p",
-null,
-"Fill in the defence form to challenge the application or write a statement outlining your circumstances."
-],
-[
-"p",
-null,
-"You can get help filling in the defence form from the Housing Loss Prevention Advice Service ."
-],
-[
-"p",
-null,
-"You must complete and return the defence form or statement to the court within 14 days of receiving it."
+"li",
+2,
+"eviction rules in Wales"
 ],
 [
 "h",
 null,
-"The judge’s decision"
+"Rules for assured periodic tenancies ( APTs )"
 ],
 [
 "p",
 null,
-"A judge will decide whether to:"
-],
-[
-"li",
-3,
-"issue a possession order, giving your landlord the right to evict you and take possession of the property (this is normally the case)"
-],
-[
-"li",
-3,
-"have a court hearing (this usually only happens if the paperwork is not in order or you’ve raised an important issue)"
+"If you rent a property from a private landlord it will usually be an assured periodic tenancy."
 ],
 [
 "p",
 null,
-"Even if there’s a hearing, the court can still decide to issue a possession order."
+"Assured periodic tenancies must run on a rolling basis, for example, weekly or monthly. They cannot be for longer than a month at a time."
+],
+[
+"p",
+null,
+"An assured periodic tenancy agreement cannot have an end date. A tenancy agreement with an end date is usually known as a ‘fixed-term tenancy’."
+],
+[
+"p",
+null,
+"To evict you, landlords must give you notice and their reasons (grounds) for evicting you . If you have an assured periodic tenancy, they must give you a section 8 notice."
+],
+[
+"p",
+null,
+"If you do not leave by the date in the notice, your landlord may apply to the court for a possession order ."
+],
+[
+"p",
+null,
+"If you do not follow the terms in the possession order, your landlord can apply for a warrant for possession . This means bailiffs can remove you from the property."
 ],
 [
 "h",
 null,
-"If the judge issues a possession order"
+"Rules for excluded tenancies or licences"
 ],
 [
 "p",
 null,
-"If the judge makes a possession order, you’ll normally have 14 or 28 days to leave the property. If this will cause you exceptional hardship, the judge may give you up to 42 days to leave."
+"If you have an excluded tenancy or licence (for example you live with your landlord), your landlord does not have to go to court to evict you."
 ],
 [
 "p",
 null,
-"If you do not leave at this point, your landlord can use bailiffs to evict you."
+"Your landlord only needs to give you ‘reasonable notice’ to quit. The notice does not have to be in writing."
+],
+[
+"p",
+null,
+"There are no set rules about what’s reasonable. It depends on:"
+],
+[
+"li",
+3,
+"how long you’ve been living there"
+],
+[
+"li",
+3,
+"how often you pay the rent"
+],
+[
+"li",
+3,
+"whether you get on with your landlord"
+],
+[
+"li",
+3,
+"how quickly the landlord needs another person to move in"
+],
+[
+"p",
+null,
+"They can then change the locks on your rooms, even if you’ve left your belongings there. However, they must give your belongings back to you."
+],
+[
+"p",
+null,
+"If you do not think you’ve been given enough warning to leave, contact your local council for advice. Your council can take action if your landlord has evicted you illegally."
+],
+[
+"p",
+null,
+"Citizen’s Advice has more information about your rights if you’re an excluded occupier or if you’re an occupier with basic protection ."
+],
+[
+"h",
+null,
+"Rules for regulated tenancies"
+],
+[
+"p",
+null,
+"If your tenancy started before 27 February 1997, you might have an assured or a regulated tenancy. Your landlord will have to follow different rules to evict you and you’ll have increased protection from eviction."
+],
+[
+"p",
+null,
+"Shelter has more information about regulated tenancies ."
+],
+[
+"h",
+null,
+"If you owe rent and get housing benefits"
+],
+[
+"p",
+null,
+"If you claim Universal Credit or Housing Benefit , your landlord may be able to get the rent paid straight to them instead of evicting you. This is known as ‘managed payments’."
+],
+[
+"h",
+null,
+"Get help if someone wants you to leave your home"
+],
+[
+"p",
+null,
+"If your landlord gives written notice that they need you to leave your home, you can get free legal advice from the Housing Loss Prevention Advice Service . This may help you to keep your home."
 ]
 ],
-"sha": "0bb057fb44f1"
+"sha": "7e72404eb6e4"
 }

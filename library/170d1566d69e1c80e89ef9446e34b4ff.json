@@ -1,70 +1,9 @@
 {
 "url": "https://www.mygov.scot/energy-performance-certificates",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Energy Performance Certificates - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"An Energy Performance Certificate (EPC) shows how energy-efficient a property is."
-],
-[
-"p",
-null,
-"It gives a rating from 'A' (most efficient) to 'G' (least efficient)."
-],
-[
-"p",
-null,
-"It also includes a recommendations report with:"
-],
-[
-"li",
-1,
-"possible improvements to reduce energy use"
-],
-[
-"li",
-1,
-"a potential rating if you make those improvements"
-],
-[
-"p",
-null,
-"There are different EPCs for domestic properties and non-domestic properties."
-],
-[
-"h",
-null,
-"Domestic properties"
-],
-[
-"p",
-null,
-"For domestic properties, an EPC shows the:"
-],
-[
-"li",
-2,
-"‘Energy Efficiency Rating' and typical energy costs (but costs will vary with how each person uses energy)"
-],
-[
-"li",
-2,
-"'Environmental Impact Rating' – how much the building affects the climate with CO2 emissions"
-],
-[
-"h",
-null,
-"Non-domestic properties"
-],
-[
-"p",
-null,
-"For non-domestic properties, an EPC shows the 'Energy Performance Rating', which is how much the building affects the environment with CO2 emissions."
-]
-],
-"sha": "1ac937029677"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

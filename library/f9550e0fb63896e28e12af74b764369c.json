@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/new-style-jobseekers-allowance",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "New Style Jobseeker's Allowance | nidirect",
@@ -128,7 +128,7 @@ null,
 [
 "p",
 null,
-"You will not be eligible if you were self-employed and only paid Class 2 National Insurance contributions unless you worked as a share fisherman or a volunteer development worker."
+"You will not be eligible if you were self-employed and only paid Class 2 National Insurance contributions. Unless you worked as a share fisherman or a volunteer development worker."
 ],
 [
 "h",
@@ -304,6 +304,11 @@ null,
 "p",
 null,
 "The Department for Communities may contact if any more information is needed to assess your claim."
+],
+[
+"h",
+null,
+"Protect yourself from scams"
 ],
 [
 "p",
@@ -663,7 +668,7 @@ null,
 [
 "p",
 null,
-"You can search and apply for work at JobApplyNI"
+"You can search and apply for work at JobApplyNI ."
 ],
 [
 "h",
@@ -698,7 +703,7 @@ null,
 [
 "p",
 null,
-"Learn more about Benefit sanctions"
+"Learn more about benefit sanctions ."
 ],
 [
 "p",
@@ -958,7 +963,12 @@ null,
 [
 "p",
 null,
-"You should have received a letter if you were eligible. You can return the reply slip included with the letter to the address below."
+"You should have received a letter if you were eligible."
+],
+[
+"p",
+null,
+"You can return the reply slip included with the letter to the address below."
 ],
 [
 "p",
@@ -1008,7 +1018,12 @@ null,
 [
 "p",
 null,
-"If you are owed money you will get a letter to tell you. You will be paid into the bank, building society or credit union account your New Style Jobseeker's Allowance was paid into, or another nominated account ."
+"If you are owed money you will get a letter to tell you."
+],
+[
+"p",
+null,
+"You will be paid into the bank, building society or credit union account your New Style Jobseeker's Allowance was paid into, or another nominated account ."
 ],
 [
 "h",
@@ -1036,5 +1051,5 @@ null,
 "National Insurance credits"
 ]
 ],
-"sha": "94aa05a9e906"
+"sha": "b6d53033470b"
 }

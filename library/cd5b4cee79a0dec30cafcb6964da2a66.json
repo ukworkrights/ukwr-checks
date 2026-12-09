@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/employment-rights-act-2025",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Employment Rights Act 2025 - Acas",
@@ -128,7 +128,7 @@ null,
 [
 "p",
 null,
-"Protection from unfair dismissal was expected to become a right from the first day of employment. The government changed this to a 6-month qualifying period."
+"Find out more about dismissal law changes"
 ],
 [
 "h",
@@ -139,6 +139,11 @@ null,
 "p",
 null,
 "From 1 January 2027, employers will have a duty to tell workers about their right to join a trade union. The government will provide a standardised statement for this."
+],
+[
+"p",
+null,
+"Find out more about the duty to inform workers of their right to join a trade union"
 ],
 [
 "h",
@@ -218,12 +223,17 @@ null,
 [
 "p",
 null,
-"'Fire and rehire' will become an automatically unfair dismissal in most cases. This means dismissing someone then rehiring them on worse terms and conditions. The legal term is 'dismissal and re-engagement'."
+"'Fire and rehire' will become an automatically unfair dismissal in most cases. This means dismissing someone then rehiring them on different terms and conditions. The legal term is 'dismissal and re-engagement'."
 ],
 [
 "p",
 null,
 "An updated Code of Practice to support these changes will be provided in 2027."
+],
+[
+"p",
+null,
+"Find out more about fire and rehire law changes"
 ],
 [
 "h",
@@ -851,5 +861,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "e28d1a1be94e"
+"sha": "ef85f35e8ea4"
 }

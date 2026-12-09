@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/day-mot-test",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "On the day of the MOT test | nidirect",
@@ -23,22 +23,67 @@ null,
 [
 "p",
 null,
-"From 20 June 2025, motoring manufacturer Citroën has issued a 'stop drive' recall on some models of C3 and DS3 cars built between 2009-2017 and 2018-19 due to an airbag issue."
+"A 'stop drive' recall tells owners to stop driving their vehicle until it has been repaired."
 ],
 [
 "p",
 null,
-"Citroën has now extended the 'stop drive' recall notice to its C4, DS4 and DS5 models built between 2 February 2010 – 20 May 2018, also due to an airbag issue."
+"On 20 June 2025, Citroën issued a 'stop drive' recall because of an airbag problem for:"
+],
+[
+"li",
+1,
+"C3 and DS3 models built from 2009 to 2017"
+],
+[
+"li",
+1,
+"C3 and DS3 models built from 2018 to 2019"
 ],
 [
 "p",
 null,
-"If you own one of the affected models, the guidance from the manufacturer is to immediately cease using the vehicle."
+"Citroën has since extended the recall to:"
+],
+[
+"li",
+2,
+"C4, DS4 and DS5 models built from 2 February 2010 to 20 May 2018"
+],
+[
+"li",
+2,
+"Vauxhall Vectra and Signum models"
+],
+[
+"li",
+2,
+"Vauxhall H models built from 2005 to 2024, depending on the model"
+],
+[
+"h",
+null,
+"What you should do"
 ],
 [
 "p",
 null,
-"The Driver and Vehicle Agency also strongly urges owners of affected vehicles to cease using them until the necessary repairs have been completed in line with the manufacturer’s notification. You can check if your car is affected using the Citroën online checker tool and entering the cars Vehicle Identification Number (VIN)."
+"If you own one of these vehicles, the manufacturer advises you to stop driving it straight away."
+],
+[
+"p",
+null,
+"The Driver and Vehicle Agency (DVA) also advise you not to use an affected vehicle until it has been repaired."
+],
+[
+"h",
+null,
+"Check if your car is affected"
+],
+[
+"p",
+null,
+"Use the manufacturer's online recall checker. You will need your car's vehicle identification number (VIN)."
 ],
 [
 "h",
@@ -82,22 +127,22 @@ null,
 ],
 [
 "li",
-1,
+3,
 "Light vehicle inspection manual"
 ],
 [
 "li",
-1,
+3,
 "Heavy vehicle inspection manual"
 ],
 [
 "li",
-1,
+3,
 "Motor bicycle inspection manual"
 ],
 [
 "li",
-1,
+3,
 "Passenger service vehicle (PSV) Inspection Manual"
 ],
 [
@@ -117,42 +162,42 @@ null,
 ],
 [
 "li",
-2,
+4,
 "Drive to the test hall and park in the lane shown on your booking confirmation, make sure your vehicle’s engine is at the normal working temperature for the test"
 ],
 [
 "li",
-2,
+4,
 "Make sure your vehicle is presented in a hygienic state and free from any unhygienic matter such as used tissues, gloves or wipes"
 ],
 [
 "li",
-2,
+4,
 "There are no set rules for the underside of the vehicle to be washed before a vehicle test but in line with law, the examiner may refuse to conduct the test if the exterior of the vehicle or any other motor vehicle with it, or any equipment of the vehicle is so dirty it makes it unreasonably difficult for the inspection to be carried out"
 ],
 [
 "li",
-2,
+4,
 "When presenting the vehicle for test, you should come alone - do not bring pets, children or anyone else with you"
 ],
 [
 "li",
-2,
+4,
 "You will have to exit the vehicle before it enters the test hall and Driver and Vehicle Agency (DVA) staff will take the vehicle through the full test - If you are presenting a motorcycle for MOT, you must assist the examiner by riding the motorcycle through the brake test rollers and applying the brakes while under supervision of the examiner"
 ],
 [
 "li",
-2,
+4,
 "You should stay in the designated waiting area whilst the vehicle is being examined"
 ],
 [
 "li",
-2,
+4,
 "If you are unable to exit the vehicle, call Driver and Vehicle Agency - vehicle test booking , so that other arrangements can be made"
 ],
 [
 "li",
-2,
+4,
 "Bring your own sanitiser and/ or wipes to clean and sanitise all internal surfaces after the test"
 ],
 [
@@ -202,7 +247,7 @@ null,
 ],
 [
 "li",
-3,
+5,
 "Complain or claim compensation from DVA"
 ],
 [
@@ -227,7 +272,7 @@ null,
 ],
 [
 "li",
-4,
+6,
 "Driver and Vehicle Agency - testing enquiries"
 ],
 [
@@ -327,9 +372,9 @@ null,
 ],
 [
 "li",
-5,
+7,
 "After the MOT/ vehicle test"
 ]
 ],
-"sha": "319c8e8697ec"
+"sha": "70522a5c173c"
 }

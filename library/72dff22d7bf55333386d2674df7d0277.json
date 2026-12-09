@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/keeping-your-pay-tax-records",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Keeping your pay and tax records",
@@ -23,7 +23,12 @@ null,
 [
 "p",
 null,
-"You must also keep records for business income and outgoings if you’re self-employed."
+"If you use Making Tax Digital for Income Tax, you need to create your records in a different way ."
+],
+[
+"p",
+null,
+"You must also keep records for business income and outgoings if you’re self-employed or a landlord."
 ],
 [
 "h",
@@ -66,5 +71,5 @@ null,
 "You may have to pay interest and penalties if your figures turn out to be wrong and you have not paid enough tax."
 ]
 ],
-"sha": "433882eab96b"
+"sha": "f2ca703c4861"
 }

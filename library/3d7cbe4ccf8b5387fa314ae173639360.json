@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/part-time-workers/if-someone-who-works-part-time-is-treated-less-favourably",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "If someone's treated less favourably - Part-time workers - Acas",
@@ -18,7 +18,7 @@
 [
 "p",
 null,
-"If someone who works part time is treated less favourably than a full-time 'comparator', they should first talk to their employer . This could help resolve the problem quickly without the need for a formal procedure."
+"If someone who works part time is treated less favourably than a full-time 'comparator', they should first talk with their employer . This could help resolve the problem quickly without the need for a formal procedure."
 ],
 [
 "p",
@@ -53,7 +53,7 @@ null,
 [
 "p",
 null,
-"Someone who works part time and is legally classed as an employee or worker has protection by law. The law is the Part-time Workers (Prevention of Less Favourable Treatment) Regulations 2000."
+"Someone who works part time and has the legal status of an employee or worker has protection by law. The law is the Part-time Workers (Prevention of Less Favourable Treatment) Regulations 2000."
 ],
 [
 "p",
@@ -163,17 +163,12 @@ null,
 [
 "p",
 null,
-"If they're legally classed as a worker , they could make a claim for 'part-time worker detriment' to an employment tribunal."
+"If they have the legal status of worker , they could make a claim for 'part-time worker detriment' to an employment tribunal."
 ],
 [
 "p",
 null,
-"If they're legally classed as an employee , they could claim for 'automatically unfair dismissal'."
-],
-[
-"p",
-null,
-"Automatically unfair dismissal means the employee does not need to have worked for the employer for the minimum of 2 years, which is usually required to make an unfair dismissal claim to an employment tribunal."
+"If they have the legal status of employee , they could claim for 'automatically unfair dismissal'. This is a type of unfair dismissal ."
 ],
 [
 "h",
@@ -193,7 +188,7 @@ null,
 [
 "p",
 null,
-"If Sam was legally classed as a worker, they would not be able to claim for unfair dismissal. They might be able to claim for part-time worker detriment."
+"If Sam had the legal status of worker, they would not be able to claim for unfair dismissal. They might be able to claim for part-time worker detriment."
 ],
 [
 "h",
@@ -222,12 +217,12 @@ null,
 ],
 [
 "li",
-6,
+5,
 "to achieve a legitimate aim or business objective"
 ],
 [
 "li",
-6,
+5,
 "a necessary and appropriate way to achieve this objective"
 ],
 [
@@ -247,19 +242,19 @@ null,
 ],
 [
 "li",
-7,
+6,
 "Share on LinkedIn"
 ],
 [
 "li",
-7,
+6,
 "Share on X (formerly Twitter)"
 ],
 [
 "li",
-7,
+6,
 "Share on Facebook"
 ]
 ],
-"sha": "be8881e6226d"
+"sha": "6e5b50bfbe7b"
 }

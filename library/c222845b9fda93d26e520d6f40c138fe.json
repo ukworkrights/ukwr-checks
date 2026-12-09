@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/debt-repayment-options",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Debt repayment options | nidirect",
@@ -38,7 +38,7 @@ null,
 [
 "p",
 null,
-"If you're in debt, work out a realistic personal budget so you know where your money's going and how much you can afford to pay your creditors (people you owe money to)."
+"If you're in debt, work out a realistic personal budget. This will show you where your money is going and how much you can afford to pay your creditors (people you owe money to)."
 ],
 [
 "p",
@@ -63,7 +63,7 @@ null,
 [
 "p",
 null,
-"This includes advice on what restrictions and responsibilities you have to agree to and how different repayment options affect things like:"
+"This includes advice on the restrictions and responsibilities you must agree to and how each different repayment option affects:"
 ],
 [
 "li",
@@ -108,7 +108,7 @@ null,
 [
 "p",
 null,
-"Most DMCs charge a fee, so you may have less money from your available income to pay your debts. However, organisations like StepChange Debt Charity offer free debt management plans ."
+"Most DMCs charge a fee, so you may have less money from your available income to pay your debts. However, organisations like the StepChange Debt Charity offer free debt management plans ."
 ],
 [
 "h",
@@ -138,7 +138,7 @@ null,
 [
 "p",
 null,
-"You must apply for an administration order through your local county court and there are certain costs and conditions you need to meet."
+"You must apply for an Administration Order through your local county court and there are certain costs and conditions you need to meet."
 ],
 [
 "h",
@@ -148,7 +148,7 @@ null,
 [
 "p",
 null,
-"A Debt Relief Order (DRO) provides relief from debt (depending on some exceptions)."
+"A Debt Relief Order (DRO) provides relief from debt, depending on some exceptions."
 ],
 [
 "p",
@@ -158,12 +158,17 @@ null,
 [
 "p",
 null,
-"At the end of the 12 months you will, provided your circumstances have not changed, be freed from all debts included in your DRO."
+"After 12 months you will, provided your circumstances have not changed, be freed from all debts included in your DRO."
 ],
 [
 "p",
 null,
-"DROs do not involve the courts. They are made under a partnership between the Insolvency Service and skilled debt advisers, called approved intermediaries, who will help you apply to the Insolvency Service for a DRO."
+"DROs do not involve the courts."
+],
+[
+"p",
+null,
+"Approved intermediaries are skilled debt advisers who work in partnership with the Insolvency Service. They will help you apply to the Insolvency Service for a DRO."
 ],
 [
 "p",
@@ -183,12 +188,12 @@ null,
 [
 "p",
 null,
-"When you are made bankrupt, a person called a trustee is appointed to take control of your assets (belongings, home, spare income) and sell or use them to help pay your debts."
+"When you are made bankrupt, a person called a trustee is appointed to take control of your assets, like your belongings, home or spare income. They sell or use them to help pay your debts."
 ],
 [
 "p",
 null,
-"Your financial affairs will be investigated and you must agree to certain restrictions. For example, you can’t borrow more than £500 without telling the lender you are bankrupt."
+"Your financial affairs will be investigated, and you must agree to certain restrictions. For example, you can’t borrow more than £500 without telling the lender you are bankrupt."
 ],
 [
 "p",
@@ -203,12 +208,17 @@ null,
 [
 "p",
 null,
-"If you have been made bankrupt, a fast-track voluntary arrangement (FTVA) may be a way to cancel the bankruptcy and deal with your debts."
+"If you have been made bankrupt, a Fast-track Voluntary Arrangement may be a way to cancel the bankruptcy and deal with your debts."
 ],
 [
 "p",
 null,
-"You must apply for an FTVA through an officer of the bankruptcy court called the Official Receiver and your creditors must agree to it. There are costs involved and conditions you need to meet. For example, you must have assets (property, shares) that are easy to sell."
+"You must apply for a Fast-track Voluntary Arrangement through an officer of the bankruptcy court called the Official Receiver and your creditors must agree to it."
+],
+[
+"p",
+null,
+"There are costs involved and conditions you need to meet. For example, you must have assets (property, shares) that are easy to sell."
 ],
 [
 "h",
@@ -218,7 +228,12 @@ null,
 [
 "p",
 null,
-"Consolidating debts is when you take out a single new loan to pay off several existing debts. You should get independent advice before taking out a loan and make sure it's the right way to deal with your debt problem."
+"Consolidating debts is when you take out a single new loan to pay off several existing debts."
+],
+[
+"p",
+null,
+"You should get independent advice before taking out a loan and make sure it's the right way to deal with your debt problem."
 ],
 [
 "h",
@@ -251,5 +266,5 @@ null,
 "Debts and arrears"
 ]
 ],
-"sha": "1084f6de0cd3"
+"sha": "6c8fb0a2bc49"
 }

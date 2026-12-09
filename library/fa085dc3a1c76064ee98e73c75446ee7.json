@@ -1,0 +1,30 @@
+{
+"url": "https://www.gov.uk/pay-corporation-tax/tell-hmrc-no-payment-due",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "200",
+"kind": "gov.uk guide",
+"title": "Pay your Corporation Tax bill",
+"blocks": [
+[
+"h",
+null,
+"Tell HMRC no payment is due"
+],
+[
+"p",
+null,
+"Tell HM Revenue and Customs ( HMRC ) if you have nothing to pay. HMRC will send you payment reminders if you do not."
+],
+[
+"p",
+null,
+"You must tell HMRC by filling in the ‘nil to pay’ form ."
+],
+[
+"p",
+null,
+"You must still file your company tax return ."
+]
+],
+"sha": "e944b0f30cef"
+}

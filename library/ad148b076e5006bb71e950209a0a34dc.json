@@ -1,40 +1,9 @@
 {
 "url": "https://www.mygov.scot/free-eye-tests",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Free NHS eye tests - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"All eye tests are free in Scotland if you're:"
-],
-[
-"li",
-1,
-"living in the UK"
-],
-[
-"li",
-1,
-"a refugee"
-],
-[
-"li",
-1,
-"a person seeking asylum"
-],
-[
-"p",
-null,
-"You may also qualify for a free eye test if you're an overseas visitor."
-],
-[
-"p",
-null,
-"Find out if you qualify for a free eye test in Scotland ."
-]
-],
-"sha": "75ae4d020993"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

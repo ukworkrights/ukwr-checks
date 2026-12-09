@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/services/get-your-state-pension",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Get your State Pension | nidirect",
@@ -19,11 +19,6 @@ null,
 "h",
 null,
 "Before you start"
-],
-[
-"p",
-null,
-"This online service is unavailable. Apologies for any inconvenience. The Department for Work and Pensions (DWP) are working to bring services back online as quickly as possible. Find out more information on the DWP online services outage."
 ],
 [
 "p",
@@ -156,5 +151,5 @@ null,
 "New State Pension"
 ]
 ],
-"sha": "f7d413a99b03"
+"sha": "ec329cb4a88f"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/claim-tax-refund",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk simple_smart_answer",
 "title": "Check how to claim a tax refund",
@@ -819,7 +819,12 @@ null,
 "p",
 null,
 "There’s a different way to get a refund if you’ve ever used Making Tax Digital for Income Tax ."
+],
+[
+"p",
+null,
+"Check how to claim a tax refund on your pension ."
 ]
 ],
-"sha": "17cb705df132"
+"sha": "55d495735d25"
 }

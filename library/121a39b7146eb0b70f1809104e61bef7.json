@@ -1,6 +1,6 @@
 {
 "url": "https://www.scotcourts.gov.uk/coming-to-court/jurors/juror-expenses",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Juror expenses | Scottish Courts and Tribunals Service",
@@ -143,6 +143,256 @@ null,
 [
 "h",
 null,
+"Travel"
+],
+[
+"p",
+null,
+"You are not eligible to claim parking for attending court."
+],
+[
+"p",
+null,
+"Type of Transport"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"Public (Bus, Tram, Train)"
+],
+[
+"p",
+null,
+"The cost of the ticket"
+],
+[
+"p",
+null,
+"Motor car/ motorcycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"31.4p per mile"
+],
+[
+"p",
+null,
+"Bicycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"9.6p per mile"
+],
+[
+"p",
+null,
+"Motorcycle"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"33p per mile"
+],
+[
+"p",
+null,
+"Motor car"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"47.1p per mile"
+],
+[
+"p",
+null,
+"Taxi"
+],
+[
+"p",
+null,
+"To be approved by clerk"
+],
+[
+"p",
+null,
+"Fare paid"
+],
+[
+"p",
+null,
+"Public (Bus, Tram, Train)"
+],
+[
+"p",
+null,
+"The cost of the ticket"
+],
+[
+"p",
+null,
+"Motor car/ motorcycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"31.4p per mile"
+],
+[
+"p",
+null,
+"Bicycle"
+],
+[
+"p",
+null,
+"Standard - Public transport rate"
+],
+[
+"p",
+null,
+"9.6p per mile"
+],
+[
+"p",
+null,
+"Motorcycle"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"33p per mile"
+],
+[
+"p",
+null,
+"Motor car"
+],
+[
+"p",
+null,
+"Essential rate - Approved by clerk"
+],
+[
+"p",
+null,
+"47.1p per mile"
+],
+[
+"p",
+null,
+"Taxi"
+],
+[
+"p",
+null,
+"To be approved by clerk"
+],
+[
+"p",
+null,
+"Fare paid"
+],
+[
+"h",
+null,
+"Subsistence"
+],
+[
+"p",
+null,
+"This allowance is for the extra expense of meals and other out of pocket expense you pay while attending court (please see the table below). You cannot claim this allowance if the court has provided, or offered to provide, your meals or refreshments. Must be pre-approved by the court."
+],
+[
+"p",
+null,
+"Hours away from home/business"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"10 hours or less"
+],
+[
+"p",
+null,
+"£5.71"
+],
+[
+"p",
+null,
+"Over 10 hours"
+],
+[
+"p",
+null,
+"£12.17"
+],
+[
+"p",
+null,
+"10 hours or less"
+],
+[
+"p",
+null,
+"£5.71"
+],
+[
+"p",
+null,
+"Over 10 hours"
+],
+[
+"p",
+null,
+"£12.17"
+],
+[
+"h",
+null,
 "Loss of earnings"
 ],
 [
@@ -174,6 +424,96 @@ null,
 "p",
 null,
 "The amounts you can claim are subject to the following limits:"
+],
+[
+"p",
+null,
+"Amount of lost earnings"
+],
+[
+"p",
+null,
+"Allowance"
+],
+[
+"p",
+null,
+"4 hours or less at court"
+],
+[
+"p",
+null,
+"£32.47"
+],
+[
+"p",
+null,
+"More than 4 hours (for the period from day 1 up to and including day 5)"
+],
+[
+"p",
+null,
+"£64.95"
+],
+[
+"p",
+null,
+"Whole day rate (for the period from day 6 up to day 100)"
+],
+[
+"p",
+null,
+"£129.91"
+],
+[
+"p",
+null,
+"Whole day rate (for each day following 100 days)"
+],
+[
+"p",
+null,
+"£230"
+],
+[
+"p",
+null,
+"4 hours or less at court"
+],
+[
+"p",
+null,
+"£32.47"
+],
+[
+"p",
+null,
+"More than 4 hours (for the period from day 1 up to and including day 5)"
+],
+[
+"p",
+null,
+"£64.95"
+],
+[
+"p",
+null,
+"Whole day rate (for the period from day 6 up to day 100)"
+],
+[
+"p",
+null,
+"£129.91"
+],
+[
+"p",
+null,
+"Whole day rate (for each day following 100 days)"
+],
+[
+"p",
+null,
+"£230"
 ],
 [
 "p",
@@ -286,5 +626,5 @@ null,
 "Apply now"
 ]
 ],
-"sha": "8409b37052ff"
+"sha": "26ed532a8e3a"
 }

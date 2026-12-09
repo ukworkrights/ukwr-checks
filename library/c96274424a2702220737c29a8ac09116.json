@@ -1,65 +1,9 @@
 {
 "url": "https://www.mygov.scot/tenant-eviction/move-out",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Getting ready to move out of the property - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"Your landlord should tell you the checkout process for moving out day, including things like:"
-],
-[
-"li",
-1,
-"what time they expect you to leave the property"
-],
-[
-"li",
-1,
-"how to return the keys"
-],
-[
-"h",
-null,
-"Checking the inventory"
-],
-[
-"p",
-null,
-"Check your inventory and make sure nothing is missing or damaged."
-],
-[
-"p",
-null,
-"Take final meter readings and keep proof from the suppliers that the final bill has been paid."
-],
-[
-"h",
-null,
-"Property viewings"
-],
-[
-"p",
-null,
-"Your landlord may want to arrange viewings for new tenants. They must get your permission to enter the property and give you the right amount of notice."
-],
-[
-"p",
-null,
-"Check the rules on allowing access to the property for inspections ."
-],
-[
-"h",
-null,
-"Getting your deposit back"
-],
-[
-"p",
-null,
-"If you paid a deposit, check the process for getting your deposit back at the end of the tenancy ."
-]
-],
-"sha": "5e66b2f33983"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

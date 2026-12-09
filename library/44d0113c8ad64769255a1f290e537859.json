@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/sa302-tax-calculation",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk answer",
 "title": "Get your SA302 tax calculation",
@@ -28,21 +28,41 @@ null,
 [
 "h",
 null,
-"Printing your documents"
+"If you use Making Tax Digital for Income Tax to file your tax return"
 ],
 [
 "p",
 null,
-"You can print your own tax calculation and tax year overview if you do your Self Assessment tax return using either:"
+"You’ll need to contact HM Revenue and Customs ( HMRC ) to get your SA302 tax calculation if you used Making Tax Digital for Income Tax to file your tax returns for the:"
 ],
 [
 "li",
 1,
-"HM Revenue and Customs’ ( HMRC ’s) online services"
+"2025 to 2026 tax year"
 ],
 [
 "li",
 1,
+"2026 to 2027 tax year"
+],
+[
+"h",
+null,
+"If you file your Self Assessment tax return online"
+],
+[
+"p",
+null,
+"You can print your own SA302 tax calculation and tax year overview if you submit your Self Assessment tax return using either:"
+],
+[
+"li",
+2,
+"HMRC ’s online services"
+],
+[
+"li",
+2,
 "commercial software"
 ],
 [
@@ -62,12 +82,12 @@ null,
 ],
 [
 "li",
-2,
+3,
 "Log in to your HMRC online account ."
 ],
 [
 "li",
-2,
+3,
 "Go to ‘Self Assessment’, then ‘More details about your Self Assessment returns and payments’."
 ],
 [
@@ -101,5 +121,5 @@ null,
 "You can contact HMRC if you have any problems getting the documents."
 ]
 ],
-"sha": "a76916145f2b"
+"sha": "b76bb9e724f2"
 }

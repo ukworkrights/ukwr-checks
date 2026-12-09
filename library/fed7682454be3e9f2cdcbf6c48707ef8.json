@@ -1,25 +1,9 @@
 {
 "url": "https://www.mygov.scot/nhs-complaints",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Complain about an NHS service - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"You can get information on how to complain about your care or treatment from NHS inform ."
-],
-[
-"p",
-null,
-"You can get help to complain from the Patient Advice & Support Service (PASS) ."
-],
-[
-"p",
-null,
-"If you're unhappy with the NHS response when you complain, you can complain to the Scottish Public Service Ombudsman (SPSO) ."
-]
-],
-"sha": "b4e600f15ecf"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

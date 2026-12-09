@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance/workers-and-temporary-workers-guidance-for-sponsors-part-3-sponsor-duties-and-compliance-accessible",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk html_publication",
 "title": "Workers and Temporary Workers: guidance for sponsors part 3: sponsor duties and compliance (accessible)",
@@ -8,12 +8,12 @@
 [
 "p",
 null,
-"Version 08/26"
+"Version 12/26"
 ],
 [
 "p",
 null,
-"This version of the guidance is valid from 28 August 2026."
+"This version of the guidance is valid from 7 December 2026."
 ],
 [
 "h",
@@ -103,12 +103,12 @@ null,
 [
 "li",
 2,
-"version 08/26"
+"version 12/26"
 ],
 [
 "li",
 2,
-"published on 28 August 2026"
+"published on 7 December 2026"
 ],
 [
 "p",
@@ -123,37 +123,42 @@ null,
 [
 "p",
 null,
-"This version replaces version 05/26 (published on 20 May 2026). Details of the changes are set out below:"
+"This version replaces version 08/26 (published on 28 August 2026). The guidance has been updated to introduce a new process for managing ‘inactive’ sponsor licences. Under this process, if a licence has not been used for more than 12 months, sponsors will need to take action to retain their licence."
+],
+[
+"p",
+null,
+"Details of the changes are set out below:"
 ],
 [
 "li",
 3,
-"C2.4: new bullet point added to reflect the phasing out of Level 2 Users – see section L4 of Part 1: Apply for a licence for full details of this change"
+"C2.4 (5th bullet point): updated to reflect that it is no longer possible to appoint a Level 2 User"
 ],
 [
 "li",
 3,
-"C5: section retitled ‘Inactive sponsor licences’ and new text added inviting inactive sponsors to surrender their licence"
+"C5: updated to reflect how we will manage inactive sponsor licences and to introduce the new ‘inactive sponsor licence process’"
 ],
 [
 "li",
 3,
-"C7.27: text added to reference the extension of the right to work scheme to other working arrangements for relevant employment commencing on or after 1 October 2026"
+"C10.16, C10.19 (new paragraph), Annex C2(i): updated to reflect that there is no cooling-off period where a licence is revoked solely as a result of the inactive sponsor licence process"
 ],
 [
 "li",
 3,
-"Annex C2(i), Annex C2(k): updated to reflect that the cooling-off period will not apply where the sole reason for revocation is due to the process for inactive SMS User accounts described in section L4 of Part 1: Apply for a licence"
+"Annex C1(t), C1(u): minor amendments to reflect that the resident labour consideration for the Religious Worker route has been abolished (see section MRW3 of Sponsor a Minister of Religion or Religious Worker (version 10/26) for further information)"
 ],
 [
 "li",
 3,
-"Annex C3(f): updated to reflect the introduction of mandatory multi-factor authentication for SMS Users from 3 September 2026 – see section L4 of Part 1: Apply for a licence for further details; the residual reference to the trial ‘Sponsor UK’ service has been deleted"
+"Annex C2(gg): new revocation ground to reflect the inactive sponsor licence process"
 ],
 [
 "li",
 3,
-"other minor housekeeping changes"
+"other minor drafting and housekeeping changes"
 ],
 [
 "h",
@@ -426,33 +431,33 @@ null,
 "there are significant changes to the details of the worker’s employment (other than those which require a change of employment application), such as:"
 ],
 [
-"p",
-null,
+"li",
+12,
 "a change of job role, job title or core duties, or a promotion, provided the change is within the same occupation code and all of the conditions in paragraph S9.10 of Part 2: Sponsor a worker (‘Different role in the same occupation code’) are met"
 ],
 [
-"p",
-null,
+"li",
+12,
 "a change listed in paragraph S9.17 of Part 2: Sponsor a worker (‘Exceptions: change of employment application not required’)"
 ],
 [
 "li",
-12,
+11,
 "a sponsored worker’s normal work location changes"
 ],
 [
 "li",
-12,
+11,
 "you stop sponsoring a worker for any reason"
 ],
 [
 "li",
-12,
+11,
 "if you are sponsoring an offshore worker , the dates they arrive in and leave UK waters"
 ],
 [
 "li",
-12,
+11,
 "any additional route-specific changes not otherwise referred to above"
 ],
 [
@@ -1053,7 +1058,7 @@ null,
 [
 "li",
 24,
-"add Level 2 Users (before 9 September 2026) or remove them – see section L4 of Part 1: Apply for a licence for further information on the phasing out of Level 2 Users"
+"remove Level 2 Users – see section L4 of Part 1: Apply for a licence for further information on the phasing out of Level 2 Users"
 ],
 [
 "li",
@@ -1728,17 +1733,247 @@ null,
 [
 "p",
 null,
-"The requirement to renew your sponsor licence every 4 years was removed on 6 April 2024. Once granted, your licence will remain valid for an indefinite period (or for a maximum of 4 years in the case of the UK Expansion Worker and Scale-up routes), unless you either surrender it or we revoke it."
+"This section tells you when we consider a licence to be inactive and the action you must take if you wish to retain your licence."
+],
+[
+"h",
+null,
+"Overview"
 ],
 [
 "p",
 null,
-"The register of licensed sponsors is intended for organisations who are actively using their licence. We will publish further guidance on how we will manage inactive licences in a future update."
+"C5.1. The register of licensed sponsors is intended for organisations who are actively using their licence by sponsoring workers. We have introduced a new process for managing inactive licences (the ‘inactive sponsor licence process’) to improve security and ensure the register accurately reflects sponsors who are currently using their licence."
 ],
 [
 "p",
 null,
-"If you are not currently sponsoring any workers, you can surrender your licence as set out in section C6 of this guidance."
+"C5.2 Under this process, if your licence has become inactive (that is, has not been used for more than 12 months), you will be asked to either:"
+],
+[
+"li",
+42,
+"surrender your licence"
+],
+[
+"li",
+42,
+"satisfy us that you intend to sponsor a worker within the timescales specified in this section"
+],
+[
+"p",
+null,
+"C5.3. If you fail to take action, we will normally revoke your licence."
+],
+[
+"h",
+null,
+"Why we have introduced this process"
+],
+[
+"p",
+null,
+"C5.4. In September 2026 we introduced the following measures to improve security of the sponsorship management system (SMS), as set out in section L4 of Part 1: Apply for a licence :"
+],
+[
+"li",
+43,
+"multi-factor authentication (MFA) for SMS Users"
+],
+[
+"li",
+43,
+"the removal of inactive SMS User accounts"
+],
+[
+"li",
+43,
+"the phasing out of the Level 2 User role"
+],
+[
+"p",
+null,
+"C5.5. As part of the roll out of these changes, we identified a number of licences which are not being used. On 8 October 2026 we contacted these sponsors to invite them to surrender their licence."
+],
+[
+"p",
+null,
+"C5.6. We are now introducing the inactive sponsor licence process to better manage the sponsor register and further improve system security and integrity."
+],
+[
+"h",
+null,
+"When we consider your licence to be inactive"
+],
+[
+"p",
+null,
+"C5.7. We will consider your licence to be inactive if all of the following ‘inactivity conditions’ apply:"
+],
+[
+"li",
+44,
+"you are not currently sponsoring any workers"
+],
+[
+"li",
+44,
+"you have not sponsored any workers or had any reporting responsibilities for any sponsored worker for more than 12 months"
+],
+[
+"li",
+44,
+"you have not assigned any valid Certificates of Sponsorship (CoS) in the last 12 months, or any CoS you have assigned in that period expired before they were used in a valid application for entry clearance or permission"
+],
+[
+"li",
+44,
+"you have no outstanding requests for any Defined CoS, an in-year CoS allocation increase, or an annual (‘follow-on’) renewal of your CoS allocation"
+],
+[
+"p",
+null,
+"C5.8. If you have automated annual CoS allocation renewals enabled on your licence, this will not count as an outstanding CoS request and will not on its own prevent your licence from being considered inactive."
+],
+[
+"p",
+null,
+"C5.9. If we consider your licence to be inactive, we will initiate the inactive sponsor licence process described in the next subsection."
+],
+[
+"p",
+null,
+"C5.10. If you have more than one route on your licence, we will only consider your licence to be inactive if all of the inactivity conditions described in paragraph C5.7 above are met for each route."
+],
+[
+"p",
+null,
+"C5.11. We will not consider your licence to be inactive if you remain active on at least one route. We will ask you to consider surrendering any routes you are inactive on but this does not otherwise affect the validity of your licence (provided you otherwise continue to meet the eligibility and suitability requirements for holding a licence)."
+],
+[
+"p",
+null,
+"C5.12. If your licence was revoked more than 12 months ago but subsequently reinstated following a review, we will disregard the period between the date of revocation and the date of reinstatement when calculating the inactivity period."
+],
+[
+"h",
+null,
+"Inactive sponsor licence process"
+],
+[
+"p",
+null,
+"C5.13. If our records show either:"
+],
+[
+"li",
+45,
+"you have held a sponsor licence for more than 12 months but have never sponsored a worker"
+],
+[
+"li",
+45,
+"the most recent work end date on any CoS you assigned (and which was used in a valid application) was more than 12 months ago"
+],
+[
+"p",
+null,
+"we will contact your Authorising Officer to advise them that your licence appears to be inactive. If you do not intend to sponsor any workers in the foreseeable future, you should consider surrendering your licence within 28 days as described in section C6 of this guidance."
+],
+[
+"p",
+null,
+"C5.14. You do not need to surrender your licence if you intend to sponsor a worker within the next 3 months (or, exceptionally, 6 months). If this is the case, you do not have to take any immediate action in response to our initial contact with your Authorising Officer, unless you have also been notified that your licence has inactive SMS User accounts, in which case you will need to take the appropriate steps to ensure your users retain access, or appoint new users. See section L4 of Part 1: Apply for a licence for more information on inactive SMS User accounts."
+],
+[
+"p",
+null,
+"C5.15. It is possible that in some cases we may contact you before all of the inactivity conditions described in paragraph C5.7 are met. This could be, for example, because a worker you assigned a CoS to had their application refused more than 12 months ago but they submitted an administrative review application which was concluded within the last 12 months (and so you still had reporting duties for that worker). In this case, you can still choose to surrender your licence if you no longer have any reporting duties and no longer intend to sponsor any workers."
+],
+[
+"h",
+null,
+"If you do not surrender your licence within 28 days"
+],
+[
+"p",
+null,
+"C5.16. If you choose not to surrender your licence within 28 days, we will contact your Authorising Officer again at the end of this period to remind you that your licence is considered to be inactive (‘inactive licence reminder’), and give you notice that we will monitor your sponsorship activity for the next 3 months."
+],
+[
+"p",
+null,
+"C5.17. By the end of that 3-month period you should do one of the following:"
+],
+[
+"li",
+46,
+"surrender your licence"
+],
+[
+"li",
+46,
+"assign a valid CoS to a worker (which must be used in a valid application before it expires)"
+],
+[
+"li",
+46,
+"request at least one CoS with the intention of assigning it to a worker by the end of the 3-month period (or as soon as your request is approved if this happens after the 3-month period)"
+],
+[
+"li",
+46,
+"exceptionally, tell us that you intend to sponsor a worker within 6 months of the date of the inactive licence reminder – this must be due to a genuine business need and you will need to explain why you are unable to sponsor the worker within the initial 3-month period"
+],
+[
+"p",
+null,
+"C5.18. If you believe we have made a mistake and your licence is not inactive, you should clearly explain this in your response. Examples include where you have:"
+],
+[
+"li",
+47,
+"continued to have reporting responsibilities for a worker awaiting the outcome of an administrative review during the last 12 months"
+],
+[
+"li",
+47,
+"had one or more requests for additional CoS rejected and you have made representations against that decision"
+],
+[
+"p",
+null,
+"C5.19. If we conclude that your licence is not yet inactive, we will continue to monitor its usage and will initiate the inactive sponsor licence process again at a later date if the inactivity conditions are subsequently met."
+],
+[
+"h",
+null,
+"What happens after 3 months"
+],
+[
+"p",
+null,
+"C5.20. If you have completed none of the above actions within 3 months of the date of the inactive licence reminder, we will normally revoke your licence. We will not give you a further opportunity to make representations before deciding whether to revoke your licence, unless we consider that exceptional circumstances justify it."
+],
+[
+"p",
+null,
+"C5.21. If, during the 3-month period, you asked for additional time to sponsor a worker but have not assigned a valid CoS (or else surrendered your licence) within 6 months of the date of the inactive licence reminder, we will normally revoke your licence."
+],
+[
+"h",
+null,
+"Reapplying for your licence after surrender or revocation"
+],
+[
+"p",
+null,
+"C5.22. If you surrender your licence, or your licence is revoked, and you later wish to sponsor a worker, you will need to apply for a new licence and pay the full application fee in force at the time you apply."
+],
+[
+"p",
+null,
+"C5.23. If your licence is revoked solely as a result of the inactive sponsor licence process described in this section, you will not be subject to a cooling-off period and can reapply for a licence at any time."
 ],
 [
 "h",
@@ -1773,7 +2008,7 @@ null,
 [
 "p",
 null,
-"C6.5. When you make this request, you must confirm that you no longer have responsibility for any workers whom you previously sponsored. If you do have any sponsored workers, we will revoke your licence and cancel the workers’ permission in the UK."
+"C6.5. When you make this request, you must confirm that you no longer have responsibility for any workers you previously sponsored. If you do have any sponsored workers, we will revoke your licence and cancel the workers’ permission in the UK."
 ],
 [
 "p",
@@ -1817,22 +2052,22 @@ null,
 ],
 [
 "li",
-42,
+48,
 "pose, or may pose, a threat to immigration control"
 ],
 [
 "li",
-42,
+48,
 "breach their sponsor duties, or otherwise fail to comply with the Immigration Rules or Worker and Temporary Worker sponsor guidance, including the passing on of costs to workers that are explicitly prohibited"
 ],
 [
 "li",
-42,
+48,
 "are convicted of criminal offences or issued with certain civil penalties (such as those for employing illegal workers)"
 ],
 [
 "li",
-42,
+48,
 "have engaged or are engaging in behaviour or actions that are not conducive to the public good"
 ],
 [
@@ -1847,32 +2082,32 @@ null,
 ],
 [
 "li",
-43,
+49,
 "reducing your certificate of sponsorship (CoS) allocation"
 ],
 [
 "li",
-43,
+49,
 "downgrading your licence to a B-rating"
 ],
 [
 "li",
-43,
+49,
 "suspending your licence"
 ],
 [
 "li",
-43,
+49,
 "revoking your licence"
 ],
 [
 "li",
-43,
+49,
 "cancelling the permission of your sponsored workers to remain in the UK"
 ],
 [
 "li",
-43,
+49,
 "where we believe a criminal or civil offence has taken place, reporting this to the police or other relevant authorities"
 ],
 [
@@ -1887,32 +2122,32 @@ null,
 ],
 [
 "li",
-44,
+50,
 "asking you for additional documents or information"
 ],
 [
 "li",
-44,
+50,
 "verifying documents and information you have provided"
 ],
 [
 "li",
-44,
+50,
 "visiting you on-site"
 ],
 [
 "li",
-44,
+50,
 "conducting a digital compliance check which involves interviewing you via remote video conferencing facilities"
 ],
 [
 "li",
-44,
+50,
 "making checks with other government departments, agencies or local authorities"
 ],
 [
 "li",
-44,
+50,
 "considering any other information or evidence that comes to light – for example, during the course of considering applications from your sponsored workers or through allegations from members of the public"
 ],
 [
@@ -1927,27 +2162,27 @@ null,
 ],
 [
 "li",
-45,
+51,
 "the information you have given is accurate and complete"
 ],
 [
 "li",
-45,
+51,
 "you are able and intend to offer work that meets the definition of ‘eligible role’ in the glossary"
 ],
 [
 "li",
-45,
+51,
 "you are genuine and trading or operating lawfully in the UK"
 ],
 [
 "li",
-45,
+51,
 "there are no reasons to believe you represent a threat to immigration control or that you are engaging or have engaged in behaviour or actions that are not conducive to the public good"
 ],
 [
 "li",
-45,
+51,
 "you are committed to, and actually are, complying with all the duties of sponsorship"
 ],
 [
@@ -1972,17 +2207,17 @@ null,
 ],
 [
 "li",
-46,
+52,
 "abusive, intimidating or threatening behaviour"
 ],
 [
 "li",
-46,
+52,
 "conduct amounting to harassment based on a person’s actual or perceived sex, age, gender reassignment, race, religion or belief, sexual orientation, pregnancy or maternity, marital or civil partnership status or disability"
 ],
 [
 "li",
-46,
+52,
 "attempts to use pressure or bribery to get information"
 ],
 [
@@ -2012,42 +2247,42 @@ null,
 ],
 [
 "li",
-47,
+53,
 "verify any information you gave in your sponsor licence application – this may include taking photographs of the location and the premises from which you are operating your business"
 ],
 [
 "li",
-47,
+53,
 "verify any information you gave in support of any worker’s application for entry clearance or permission"
 ],
 [
 "li",
-47,
+53,
 "check you are complying with all of your sponsor duties, or will be able to comply if they interview you before your licence application has been decided"
 ],
 [
 "li",
-47,
+53,
 "speak to any sponsored workers, including any workers you may have previously sponsored"
 ],
 [
 "li",
-47,
+53,
 "speak to any of your employees or colleagues involved in the recruitment of sponsored workers"
 ],
 [
 "li",
-47,
+53,
 "inspect records and/or systems to ensure you are following your sponsor obligations and adherence to rules, such as those on record keeping set out in Appendix D to the sponsor guidance"
 ],
 [
 "li",
-47,
+53,
 "conduct checks on other workers to ensure you are complying with your obligation to prevent illegal working"
 ],
 [
 "li",
-47,
+53,
 "conduct checks (including criminal record and civil penalty checks) on anyone falling under the general definition of ‘you’ in the glossary to this guidance, or anyone else associated with you, such as employees in positions of responsibility who are not directors or Key Personnel, and financiers involved in the running of your institution"
 ],
 [
@@ -2117,22 +2352,22 @@ null,
 ],
 [
 "li",
-48,
+54,
 "a significant or systematic failing"
 ],
 [
 "li",
-48,
+54,
 "you no longer meet the eligibility or suitability requirements for holding a licence"
 ],
 [
 "li",
-48,
+54,
 "you pose a serious threat to immigration control"
 ],
 [
 "li",
-48,
+54,
 "you are engaging, or have engaged, in behaviour or actions that are not conducive to the public good"
 ],
 [
@@ -2142,12 +2377,12 @@ null,
 ],
 [
 "li",
-49,
+55,
 "suspend your licence, with a view to revocation, while we investigate further, or"
 ],
 [
 "li",
-49,
+55,
 "revoke your licence without prior suspension"
 ],
 [
@@ -2163,12 +2398,12 @@ null,
 [
 "p",
 null,
-"From 1 October 2026, the responsibility to carry out right to work checks will also apply to organisations that engage individuals under a worker’s contract or individual sub-contractors, or operate an online matching service providing details of an individual who is a service provider to potential clients or customers. See the draft ‘Employer’s guide to right to work checks’ at the link above for further information."
+"From 1 October 2026, the responsibility to carry out right to work checks also applies to organisations that engage individuals under a worker’s contract or individual sub-contractors, or operate an online matching service providing details of an individual who is a service provider to potential clients or customers. See the ‘Employer’s guide to right to work checks’ at the link above for further information."
 ],
 [
 "p",
 null,
-"C7.28. As a licensed sponsor, you also have a duty to carry out a right to work check on any worker you are sponsoring, regardless of the nature of the employment relationship between you and the sponsored worker. In these circumstances, even if you are not required to establish a statutory excuse under the right to work scheme, you must still carry out a right to work check (or ensure that check is carried out if you are not directly employing or engaging the worker) to comply with your sponsor duties. See section 1.1 of Appendix D to the sponsor guidance for further information."
+"C7.28. As a licensed sponsor, you also have a duty to carry out a right to work check on any worker you are sponsoring, regardless of the nature of the employment relationship between you and the sponsored worker. In these circumstances, even if you are not required to establish a statutory excuse under the Right to Work Scheme, you must still carry out a right to work check (or ensure that check is carried out if you are not directly employing or engaging the worker) to comply with your sponsor duties. See section 1.1 of Appendix D to the sponsor guidance for further information."
 ],
 [
 "p",
@@ -2182,47 +2417,47 @@ null,
 ],
 [
 "li",
-50,
-"if you are in breach of the statutory right to work scheme, we may issue you with a civil penalty of up to £60,000 for each illegal worker"
+56,
+"if you are in breach of the statutory Right to Work Scheme, we may issue you with a civil penalty of up to £60,000 for each illegal worker"
 ],
 [
 "li",
-50,
+56,
 "if we issue you with a civil penalty, we are likely to revoke your licence and you will not be eligible for a new licence until at least 12 months have passed since you have paid the civil penalty in full (this period could be up to 5 years if you are issued with more than one civil penalty)"
 ],
 [
 "li",
-50,
+56,
 "if we need to take action to enforce payment of a civil penalty, this could adversely affect your ability to obtain credit"
 ],
 [
 "li",
-50,
+56,
 "you may be prosecuted for knowingly employing an illegal worker, for which you can go to prison for up to 2 years and/or receive an unlimited fine"
 ],
 [
 "li",
-50,
-"where the statutory right to work scheme does not apply (for example, where you are not the worker’s direct employer) but you are otherwise sponsoring a worker who does not have the relevant permission to work, we are likely to revoke your licence"
+56,
+"where the statutory Right to Work Scheme does not apply (for example, where you are not directly employing or engaging the worker) but you are otherwise sponsoring a worker who does not have the relevant permission to work, we are likely to revoke your licence"
 ],
 [
 "li",
-50,
+56,
 "you may be prosecuted for having in your possession or under your control an identity document (or a copy of it) that is false or improperly obtained and you may go to prison for up to 5 years and/or receive an unlimited fine"
 ],
 [
 "li",
-50,
+56,
 "you may be disqualified from acting as a company director"
 ],
 [
 "li",
-50,
+56,
 "you may be prosecuted for facilitation or trafficking and, if convicted, you may go to prison for up to 14 years and/or receive an unlimited fine"
 ],
 [
 "li",
-50,
+56,
 "if you are subject to UK immigration control, and liable for employing illegal workers, this will be recorded on Home Office systems and will be used in the consideration of future immigration applications"
 ],
 [
@@ -2232,27 +2467,27 @@ null,
 ],
 [
 "li",
-51,
+57,
 "the Fair Work Agency"
 ],
 [
 "li",
-51,
+57,
 "the Immigration Advice Authority"
 ],
 [
 "li",
-51,
+57,
 "the Insolvency Service"
 ],
 [
 "li",
-51,
+57,
 "HM Revenue and Customs"
 ],
 [
 "li",
-51,
+57,
 "any other relevant government department or agency"
 ],
 [
@@ -2337,17 +2572,17 @@ null,
 ],
 [
 "li",
-52,
+58,
 "demonstrated your commitment to make improvements by signing up to the measures set out in an action plan"
 ],
 [
 "li",
-52,
+58,
 "paid the action plan fee; and"
 ],
 [
 "li",
-52,
+58,
 "had your A-rating restored"
 ],
 [
@@ -2374,11 +2609,6 @@ null,
 "h",
 null,
 "1. You accept the action plan and pay the action plan fee within 10 working days (using the ‘Action plan details’ function in your SMS account)."
-],
-[
-"p",
-null,
-"You accept the action plan and pay the action plan fee within 10 working days (using the ‘Action plan details’ function in your SMS account)."
 ],
 [
 "p",
@@ -2492,12 +2722,12 @@ null,
 ],
 [
 "li",
-53,
+59,
 "3 months at any one time in respect of any single action plan"
 ],
 [
 "li",
-53,
+59,
 "twice during any 4-year rolling period in which you hold a sponsor licence"
 ],
 [
@@ -2617,27 +2847,27 @@ null,
 ],
 [
 "li",
-54,
+60,
 "re-instate your licence with an A-rating"
 ],
 [
 "li",
-54,
+60,
 "re-instate your licence with a B-rating (and issue you with an action plan)"
 ],
 [
 "li",
-54,
+60,
 "prevent you from assigning any new CoS"
 ],
 [
 "li",
-54,
+60,
 "prevent the use of any assigned, but unused, CoS"
 ],
 [
 "li",
-54,
+60,
 "revoke your licence"
 ],
 [
@@ -2717,32 +2947,32 @@ null,
 ],
 [
 "li",
-55,
+61,
 "you cease to have (or never had) a trading presence"
 ],
 [
 "li",
-55,
+61,
 "you cease to meet the requirements of the route, or routes, in which you are licensed"
 ],
 [
 "li",
-55,
+61,
 "there is a serious or systematic breach of your sponsor duties"
 ],
 [
 "li",
-55,
+61,
 "you pose a threat to immigration control"
 ],
 [
 "li",
-55,
+61,
 "you have been convicted of a relevant criminal offence (see Annex L4 of Part 1: Apply for a licence ) or issued with a specified civil penalty"
 ],
 [
 "li",
-55,
+61,
 "you are engaging or having engaged in behaviour or actions that are not conducive to the public good"
 ],
 [
@@ -2868,7 +3098,7 @@ null,
 [
 "p",
 null,
-"C10.16. Once your licence has been revoked, you cannot make a further application for a sponsor licence until at least 12 months have passed since the date we notified you of the revocation. This is known as a ‘cooling-off’ period and may be longer than 12 months in some circumstances (for example, where the revocation was due to certain civil penalties or criminal convictions, or if you have had your licence revoked on more than one occasion). If you do make an application before the cooling-off period has passed, it will be refused. The only exception to this is if your licence was revoked in error. If this happens, we will contact you to arrange for it to be reinstated."
+"C10.16. 1. Once your licence has been revoked, you cannot make a further application for a sponsor licence until at least 12 months have passed since the date we notified you of the revocation (unless an exception expressly stated in this guidance applies). This is known as a ‘cooling-off’ period and may be longer than 12 months in some circumstances (for example, where the revocation was due to certain civil penalties or criminal convictions, or if you have had your licence revoked on more than one occasion). If you do make an application before the cooling-off period has passed, it will be refused. The only exception to this is if your licence was revoked in error. If this happens, we will contact you to arrange for it to be reinstated."
 ],
 [
 "p",
@@ -2883,7 +3113,22 @@ null,
 [
 "p",
 null,
-"C10.19. For further information, see ‘Cooling-off period’ in section L9 of Part 1: Apply for a licence ."
+"C10.19. There is no cooling-off period if the only reason your licence was revoked was because of:"
+],
+[
+"li",
+62,
+"the process for inactive SMS User accounts described in section L4 of Part 1: Apply for a licence"
+],
+[
+"li",
+62,
+"the inactive sponsor licence process described in section C5 of this guidance"
+],
+[
+"p",
+null,
+"C10.20. For further information, see ‘Cooling-off period’ in section L9 of Part 1: Apply for a licence ."
 ],
 [
 "h",
@@ -2917,22 +3162,22 @@ null,
 ],
 [
 "li",
-56,
+63,
 "you sell your business (this includes circumstances where this happens as a result of you becoming insolvent)"
 ],
 [
 "li",
-56,
+63,
 "you go into liquidation, or sequestration is awarded, and you stop trading as a result"
 ],
 [
 "li",
-56,
+63,
 "a court issues a bankruptcy order against you"
 ],
 [
 "li",
-56,
+63,
 "you stop trading for any other reason"
 ],
 [
@@ -2962,17 +3207,17 @@ null,
 ],
 [
 "li",
-57,
+64,
 "section 32 of the Immigration and Asylum Act 1999 : carrying clandestine entrants;"
 ],
 [
 "li",
-57,
+64,
 "section 40 of the Immigration and Asylum Act 1999 : carrying passengers without proper documents; or"
 ],
 [
 "li",
-57,
+64,
 "section 24 of the Counter-Terrorism and Security Act 2015 , or the Authority to Carry (Civil Penalties) Regulations 2015 : bringing a passenger to the UK in breach of an authority to carry scheme"
 ],
 [
@@ -2987,27 +3232,27 @@ null,
 ],
 [
 "li",
-58,
+65,
 "have been issued with 2 or more civil penalties for employing illegal workers under either:"
 ],
 [
 "li",
-59,
+66,
 "section 15 of the Immigration, Asylum and Nationality Act 2006 , or"
 ],
 [
 "li",
-59,
+66,
 "regulation 11 of the Accession of Croatia (Immigration and Worker Authorisation) Regulations 2013 ; and"
 ],
 [
 "li",
-58,
+65,
 "remain liable for the penalties once your objection and appeal rights have been exhausted; and"
 ],
 [
 "li",
-58,
+65,
 "the civil penalty for at least one of those workers remains at the maximum amount once your objection and appeal rights have been exhausted"
 ],
 [
@@ -3032,27 +3277,27 @@ null,
 ],
 [
 "li",
-60,
+67,
 "you failed to pay the civil penalty in full or set up a payment instalment plan within 29 days of the date that:"
 ],
 [
 "li",
-61,
+68,
 "you were notified of liability for a civil penalty (if you did not object to the civil penalty)"
 ],
 [
 "li",
-61,
+68,
 "your initial objection was rejected (if you did not subsequently appeal); or"
 ],
 [
 "li",
-61,
+68,
 "your appeal is dismissed; or"
 ],
 [
 "li",
-60,
+67,
 "you set up a payment instalment plan with us, but you default on that plan"
 ],
 [
@@ -3067,27 +3312,27 @@ null,
 ],
 [
 "li",
-62,
+69,
 "they failed to pay the civil penalty in full or set up a payment instalment plan within 29 days of the date that:"
 ],
 [
 "li",
-63,
+70,
 "they were notified of liability for a civil penalty (if they did not object to the civil penalty)"
 ],
 [
 "li",
-63,
+70,
 "their initial objection was rejected (if they did not subsequently appeal); or"
 ],
 [
 "li",
-63,
+70,
 "their appeal was dismissed; or"
 ],
 [
 "li",
-62,
+69,
 "they set up a payment instalment plan with us, but they default on that plan"
 ],
 [
@@ -3137,12 +3382,12 @@ null,
 ],
 [
 "li",
-64,
+71,
 "the occupation code stated on the CoS you assigned to them"
 ],
 [
 "li",
-64,
+71,
 "the job description on the CoS you assigned to them"
 ],
 [
@@ -3152,38 +3397,38 @@ null,
 ],
 [
 "li",
-65,
-"you had carried out a resident labour consideration or resident labour market test (where this is, or was, a requirement of the route in which you are, or were, sponsoring the worker) and either you did not carry out the consideration or test, or the consideration or test you carried out did not meet the requirements set out in the relevant part of the sponsor guidance"
+72,
+"you had carried out a resident labour consideration or resident labour market test (where this was a requirement at the time you assigned or requested the CoS) and either you did not carry out the consideration or test, or the consideration or test you carried out did not meet the requirements set out in the relevant part of the sponsor guidance in force at that time"
 ],
 [
 "li",
-65,
+72,
 "the job was exempt from the resident labour consideration or resident labour market test, but it was not"
 ],
 [
 "li",
-65,
+72,
 "you had complied with the creative codes of practice (where required), but you did not"
 ],
 [
 "li",
-65,
+72,
 "the job was in an occupation listed Appendix Immigration Salary List (or its predecessors, Appendix Shortage Occupation List or Appendix K to the Immigration Rules ), when it was not"
 ],
 [
 "li",
-65,
+72,
 "the job is listed in Appendix Immigration Salary List (or its predecessors, Appendix Shortage Occupation List or Appendix K) for a specific country of the UK and the job is not based in that country"
 ],
 [
 "p",
 null,
-"u. You fail to assign a new CoS, and where required, fail to properly carry out a resident labour market test or comply with a code of practice, to any worker who needs to make a change of employment application. (See section S9 of Part 2: Sponsor a worker for guidance on when a change of employment application is needed.)"
+"u. You fail to assign a new CoS or, where required, failed to properly carry out a resident labour market test or resident labour consideration, or comply with a code of practice, to any worker who needs to make a change of employment application. (See section S9 of Part 2: Sponsor a worker for guidance on when a change of employment application is needed.)"
 ],
 [
 "p",
 null,
-"v. Where you were required by this guidance, or the Tier 2 and 5 sponsor guidance previously in force, to carry out a resident labour market test for the job, or otherwise take into account the needs of the resident labour market, you assign a CoS to a migrant worker instead of employing a suitably qualified settled worker for the role (unless an exception to that requirement applies, or applied)."
+"v. Where you were required by this guidance, or the Tier 2 and 5 sponsor guidance previously in force, to carry out a resident labour market test for the job, or otherwise take into account the needs of the resident labour market, you assign a CoS to a migrant worker instead of employing a suitably qualified settled worker for the role (unless an exception to that requirement applied)."
 ],
 [
 "p",
@@ -3207,17 +3452,17 @@ null,
 ],
 [
 "li",
-66,
+73,
 "does not exist"
 ],
 [
 "li",
-66,
+73,
 "is a sham (including but not limited to where the CoS contains an exaggerated or incorrect job description to deliberately make it appear to meet the requirements of the route you assigned it under when it does not); or"
 ],
 [
 "li",
-66,
+73,
 "has been created mainly so the worker can apply for entry clearance or permission to stay"
 ],
 [
@@ -3227,12 +3472,12 @@ null,
 ],
 [
 "li",
-67,
+74,
 "you have not notified us of the change in salary"
 ],
 [
 "li",
-67,
+74,
 "the reduction is not otherwise permitted by the Immigration Rules or sponsor guidance"
 ],
 [
@@ -3252,17 +3497,17 @@ null,
 ],
 [
 "li",
-68,
+75,
 "you have not told us about"
 ],
 [
 "li",
-68,
+75,
 "you have told us about, but we have not yet confirmed that you can assign a CoS in connection with that contract; or"
 ],
 [
 "li",
-68,
+75,
 "we have told you does not meet the requirements set for sponsoring Service Suppliers or Secondment Workers, as set out in the document Sponsor a Global Business Mobility worker ."
 ],
 [
@@ -3297,12 +3542,12 @@ null,
 ],
 [
 "li",
-69,
+76,
 "seasonal roles in the horticultural sector (where the worker was assigned a Certificate of Sponsorship to work in that sector)"
 ],
 [
 "li",
-69,
+76,
 "poultry work (where the worker was assigned a Certificate of Sponsorship to work in that sector for a period of time between 3 October and 31 December (inclusive) each year)"
 ],
 [
@@ -3367,22 +3612,22 @@ null,
 ],
 [
 "li",
-70,
+77,
 "have been issued with two or more civil penalties during the validity period of your licence for employing an illegal worker under either:"
 ],
 [
 "li",
-71,
+78,
 "section 15 of the Immigration, Asylum and Nationality Act 2006 , or"
 ],
 [
 "li",
-71,
+78,
 "regulation 11 of the Accession of Croatia (Immigration and Worker Authorisation) Regulations 2013 ; and"
 ],
 [
 "li",
-70,
+77,
 "remain liable for the penalty once your objection and appeal rights have been exhausted"
 ],
 [
@@ -3397,12 +3642,12 @@ null,
 ],
 [
 "li",
-72,
+79,
 "that worker does not have immigration permission to work in the UK or do the work in question; and"
 ],
 [
 "li",
-72,
+79,
 "you have failed to carry the appropriate right to work checks as prescribed in ‘ Right to work checks: an employer’s guide ’ or Appendix D to the sponsor guidance , or you could otherwise have been reasonably aware that the worker does not have the relevant immigration permission to do the work in question"
 ],
 [
@@ -3427,12 +3672,12 @@ null,
 ],
 [
 "li",
-73,
+80,
 "a document specified in Appendix D to the sponsor guidance"
 ],
 [
 "li",
-73,
+80,
 "specified evidence you were required to keep for workers sponsored under the shortage occupation provisions in Appendix K to the Immigration Rules in force before 1 December 2020"
 ],
 [
@@ -3447,23 +3692,23 @@ null,
 ],
 [
 "li",
-74,
+81,
 "the organisation’s sponsor licence (of any type) has been revoked within the last 12 months (or last 24 months if it was revoked on more than one occasion while you were named as Key Personnel)"
 ],
 [
 "li",
-74,
+81,
 "you have been named as Key Personnel at more than one organisation which has had its sponsor licence revoked within the last 24 months"
 ],
 [
 "li",
-74,
+81,
 "the organisation’s application for a sponsor licence (of any type) has been refused within the last 6 months (and an exception in Annex L1(r) of Part 1: Apply for a licence does not apply)"
 ],
 [
 "p",
 null,
-"In relation to the first two bullet points, where the sole reason your licence was revoked was as a result of the process for ‘Inactive SMS User accounts’ described in section L4 of Part 1: Apply for a licence , we will disregard this when calculating any cooling-off period."
+"In relation to this ground, we will disregard any revocation where the licence was revoked as a result of the process for ‘Inactive SMS User accounts’ described in section L4 of Part 1: Apply for a licence, or the ‘Inactive sponsor licence process’ described in section C5 of this guidance (and for no other reason)."
 ],
 [
 "p",
@@ -3557,17 +3802,17 @@ null,
 ],
 [
 "li",
-75,
+82,
 "fewer than 95 percent of your sponsored workers are granted entry clearance (a visa)"
 ],
 [
 "li",
-75,
+82,
 "3 percent or more of your sponsored workers who obtain a visa fail to arrive at their place of employment; or"
 ],
 [
 "li",
-75,
+82,
 "fewer than 97 percent of your sponsored workers who obtain a visa return overseas at the end of their stay"
 ],
 [
@@ -3592,37 +3837,37 @@ null,
 ],
 [
 "li",
-76,
+83,
 "Skilled Worker, where the CoS was assigned on or after 31 December 2024"
 ],
 [
 "li",
-76,
+83,
 "the following routes, where the CoS was assigned on or after 9 April 2025:"
 ],
 [
 "li",
-77,
+84,
 "any of the Global Business Mobility routes"
 ],
 [
 "li",
-77,
+84,
 "Minister of Religion"
 ],
 [
 "li",
-77,
+84,
 "International Sportsperson"
 ],
 [
 "li",
-77,
+84,
 "Scale-up"
 ],
 [
 "li",
-77,
+84,
 "Seasonal Worker"
 ],
 [
@@ -3642,13 +3887,28 @@ null,
 ],
 [
 "li",
-78,
+85,
 "the good governance and integrity of the sponsorship scheme"
 ],
 [
 "li",
-78,
+85,
 "the integrity of the wider UK immigration system"
+],
+[
+"p",
+null,
+"gg. Your licence has become inactive as described in section C5 of this guidance and within the time limits set out in that section you either:"
+],
+[
+"li",
+86,
+"did not surrender your licence"
+],
+[
+"li",
+86,
+"did not assign a valid Certificate of Sponsorship to a worker"
 ],
 [
 "h",
@@ -3672,22 +3932,22 @@ null,
 ],
 [
 "li",
-79,
+87,
 "the seriousness of the past conduct (including conduct that led to revocation of a licence) and what you have done to improve the situation"
 ],
 [
 "li",
-79,
+87,
 "how long it is since the conduct took place and any mitigating circumstances"
 ],
 [
 "li",
-79,
+87,
 "concerns we may have about any of your associated persons or employees, and the role they have within your organisation – in particular, where they have been employed or associated with an organisation that has been removed from the sponsor list for abuse or serious non-compliance within the last 5 years"
 ],
 [
 "li",
-79,
+87,
 "whether we believe your previous criminal conduct has a bearing on your suitability to be a sponsor"
 ],
 [
@@ -3717,22 +3977,22 @@ null,
 ],
 [
 "li",
-80,
+88,
 "have been issued a civil penalty (first breach) for employing an illegal worker under either:"
 ],
 [
 "li",
-81,
+89,
 "section 15 of the Immigration, Asylum and Nationality Act 2006 ; or"
 ],
 [
 "li",
-81,
+89,
 "regulation 11 of the Accession of Croatia (Immigration and Worker Authorisation) Regulations 2013 ; and"
 ],
 [
 "li",
-80,
+88,
 "remain liable for the penalty once your objection and appeal rights have been exhausted"
 ],
 [
@@ -4047,22 +4307,22 @@ null,
 ],
 [
 "li",
-82,
+90,
 "Branch A, a licensed sponsor, is to be wound up. Its employees will move under TUPE or similar protection to Branch B"
 ],
 [
 "li",
-82,
+90,
 "Branch B is not a licensed sponsor"
 ],
 [
 "li",
-82,
+90,
 "Branch A will finish trading and must tell us of this within 20 working days of it finishing trading"
 ],
 [
 "li",
-82,
+90,
 "Branch B must apply for a sponsor licence, and send the supporting evidence, within 20 working days of Branch A’s workers transferring to them"
 ],
 [
@@ -4077,22 +4337,22 @@ null,
 ],
 [
 "li",
-83,
+91,
 "Company A"
 ],
 [
 "li",
-83,
+91,
 "Company B"
 ],
 [
 "li",
-83,
+91,
 "Company C"
 ],
 [
 "li",
-83,
+91,
 "Company D"
 ],
 [
@@ -4126,5 +4386,5 @@ null,
 "If, in the scenario above, Company P did not have its own licence in the relevant route, it would have to apply for one within 20 working days of the change, and that application would have to be approved before it could sponsor the affected workers."
 ]
 ],
-"sha": "54e9b60f6987"
+"sha": "8d30f1275fcf"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/find-hmrc-contacts/income-tax-enquiries",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk hmrc_contact",
 "title": "Income Tax: enquiries",
@@ -128,7 +128,7 @@ null,
 [
 "h",
 null,
-"X (previously known as Twitter)"
+"X (previously called Twitter)"
 ],
 [
 "p",
@@ -293,7 +293,7 @@ null,
 [
 "p",
 null,
-"Opening times: Monday to Friday: 8am to 6pm. Closed bank holidays ."
+"Opening times: Monday to Friday, 8am to 6pm. Closed bank holidays ."
 ],
 [
 "p",
@@ -381,5 +381,5 @@ null,
 "Treth Incwm, Hunanasesiad a mwy (for Welsh speaking customers)"
 ]
 ],
-"sha": "aea46a28e7d8"
+"sha": "83f8abd48e09"
 }

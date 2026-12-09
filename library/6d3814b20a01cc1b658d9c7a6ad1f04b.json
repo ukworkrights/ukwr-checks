@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/dismissals/dismissals-with-and-without-notice",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Dismissals with and without notice - Dismissals - Acas",
@@ -29,6 +29,11 @@
 "li",
 1,
 "Constructive dismissal"
+],
+[
+"li",
+1,
+"Law changes"
 ],
 [
 "li",
@@ -161,5 +166,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "678acf13b374"
+"sha": "a14edcc78109"
 }

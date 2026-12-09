@@ -1,85 +1,9 @@
 {
 "url": "https://www.mygov.scot/police-record",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Get a copy of your police records - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"You have the right to ask for a copy of records the police have about you. This includes records about your:"
-],
-[
-"li",
-1,
-"DNA samples"
-],
-[
-"li",
-1,
-"fingerprints"
-],
-[
-"h",
-null,
-"Ask for your records"
-],
-[
-"p",
-null,
-"When you ask to see these records it's called a 'subject access request'."
-],
-[
-"p",
-null,
-"You can make a subject access request to Police Scotland."
-],
-[
-"p",
-null,
-"The process is different if:"
-],
-[
-"li",
-2,
-"you need a subject access request for a visa"
-],
-[
-"li",
-2,
-"you need a criminal record check for a job – you apply for this through Disclosure Scotland"
-],
-[
-"p",
-null,
-"It's against the law for anyone to ask you to make a subject access request. This includes when you apply for a job."
-],
-[
-"h",
-null,
-"Personal record requests from other organisations"
-],
-[
-"p",
-null,
-"You can also request your personal records from the:"
-],
-[
-"li",
-3,
-"Scottish Prison Service"
-],
-[
-"li",
-3,
-"Scottish Courts and Tribunals Service"
-],
-[
-"li",
-3,
-"Crown Office and Procurator Fiscal Service"
-]
-],
-"sha": "97fa1ecbab35"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

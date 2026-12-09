@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/benefits-calculators",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "gov.uk answer",
 "title": "Benefits calculators",
@@ -48,17 +48,17 @@ null,
 [
 "li",
 2,
-"entitledto benefits calculator"
-],
-[
-"li",
-2,
 "Turn2us benefits calculator"
 ],
 [
 "li",
 2,
 "Policy in Practice better off calculator"
+],
+[
+"li",
+2,
+"entitledto benefits calculator"
 ],
 [
 "p",
@@ -141,5 +141,5 @@ null,
 "living permanently in residential care or a nursing home"
 ]
 ],
-"sha": "13e4815a3e33"
+"sha": "5b2c08f8f4ca"
 }

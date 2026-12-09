@@ -1,70 +1,9 @@
 {
 "url": "https://www.mygov.scot/complain-public-service",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "Complain about a public service - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"If you want to complain about a public service, you should follow their complaints procedure first."
-],
-[
-"p",
-null,
-"Public services include:"
-],
-[
-"li",
-1,
-"the NHS"
-],
-[
-"li",
-1,
-"housing"
-],
-[
-"li",
-1,
-"councils"
-],
-[
-"li",
-1,
-"colleges and universities"
-],
-[
-"li",
-1,
-"prisons"
-],
-[
-"li",
-1,
-"water suppliers"
-],
-[
-"li",
-1,
-"commissioner or inspector agencies"
-],
-[
-"li",
-1,
-"the government"
-],
-[
-"p",
-null,
-"If you’re unhappy with their response, you can contact the Scottish Public Services Ombudsman (SPSO) and ask them to investigate."
-],
-[
-"p",
-null,
-"Find out more about complaining about a public service on the SPSO website ."
-]
-],
-"sha": "f5fce46cfc71"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

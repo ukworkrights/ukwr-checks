@@ -1,9 +1,9 @@
 {
 "url": "https://www.gov.scot/policies/local-government/council-tax/",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
-"title": "Council Tax - Local government - gov.scot",
+"title": "Council Tax - Taxes - gov.scot",
 "blocks": [
 [
 "h",
@@ -32,17 +32,17 @@ null,
 ],
 [
 "li",
-1,
+2,
 "collecting council tax"
 ],
 [
 "li",
-1,
+3,
 "applying any discounts"
 ],
 [
 "li",
-1,
+4,
 "deciding how to spend the money raised in its area"
 ],
 [
@@ -62,17 +62,17 @@ null,
 ],
 [
 "li",
-2,
+5,
 "the valuation band your property is in - you can find out the council tax band for your home or property at the Scottish Assessors website – bands range from A to H"
 ],
 [
 "li",
-2,
+6,
 "how much your local council charges for that band (councils determine the charge for band D properties and the charges for other bands are fixed in proportion to this – these proportions are set out in law and are the same for all councils"
 ],
 [
 "li",
-2,
+7,
 "any discounts or exemptions you or your property qualify for"
 ],
 [
@@ -117,23 +117,23 @@ null,
 ],
 [
 "li",
-3,
+8,
 "apply a discount of up to 50%"
 ],
 [
 "li",
-3,
+9,
 "apply the standard rate of council tax, or"
 ],
 [
 "li",
-3,
+10,
 "charge an increase of up to 100%"
 ],
 [
 "p",
 null,
-"The additional powers aim to increase available housing, and were developed alongside councils. It follows a public consultation on council tax for second and empty homes ."
+"The additional powers aim to increase available housing, and were developed alongside councils. It follows a public consultation on council tax for second and empty homes."
 ],
 [
 "p",
@@ -186,5 +186,5 @@ null,
 "Ministers carefully considered the responses to the fairer council tax consultation and decided that they would not change the council tax multipliers in 2024 to 2025."
 ]
 ],
-"sha": "ca6951dc9dde"
+"sha": "e4af35125b65"
 }

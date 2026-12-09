@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/individual-voluntary-arrangements-ivas",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Individual Voluntary Arrangements (IVAs) | nidirect",
@@ -33,7 +33,7 @@ null,
 [
 "p",
 null,
-"Generally the unsecured debts must be at least £15,000, but this does depend on the individual creditors."
+"You generally need at least £15,000 of unsecured debt, but this depends on your creditors. Unsecured debts are debts that aren't secured against your home or other property, for example credit cards and personal loans."
 ],
 [
 "p",
@@ -78,7 +78,7 @@ null,
 [
 "p",
 null,
-"While your IVA is being set up, your IP might be able to get the court to issue an order preventing your creditors taking further action against you."
+"While your IVA is being set up, your IP might be able to get a court order. This stops your creditors taking further action against you."
 ],
 [
 "h",
@@ -88,7 +88,7 @@ null,
 [
 "p",
 null,
-"You should get free and independent advice about IVAs and if they are the best way to deal with your debt problem."
+"You should get free and independent advice about IVAs. They may not be the best way to deal with your debts."
 ],
 [
 "h",
@@ -103,7 +103,7 @@ null,
 [
 "p",
 null,
-"Make sure you understand the full costs of your IVA before entering on one."
+"Make sure you understand the full costs of your IVA before you agree to one."
 ],
 [
 "p",
@@ -118,7 +118,7 @@ null,
 [
 "p",
 null,
-"Only an IP can set up an IVA and you have to prove to them that you can afford to make regular repayments."
+"Only an IP can set up an IVA. You have to prove to them that you can afford to make regular repayments."
 ],
 [
 "p",
@@ -143,7 +143,7 @@ null,
 [
 "p",
 null,
-"If an IVA is suitable for you then get an authorised IP to act for you. They will help you prepare your IVA and send it to your creditors."
+"If an IVA is suitable for you, then get an authorised IP to act for you."
 ],
 [
 "h",
@@ -153,7 +153,7 @@ null,
 [
 "p",
 null,
-"Your IP will help you prepare your IVA."
+"Your IP will help you prepare your IVA and send it to your creditors."
 ],
 [
 "p",
@@ -178,7 +178,7 @@ null,
 [
 "li",
 2,
-"creditors – you must provide a full list, any missed out can apply to the court to have your IVA cancelled"
+"creditors – you must provide a full list, any creditor you leave out can apply to the court to cancel your IVA"
 ],
 [
 "h",
@@ -188,7 +188,7 @@ null,
 [
 "p",
 null,
-"Your IP will arrange a meeting with your creditors to accept your IVA and will stand for you."
+"Your IP will arrange a meeting where your creditors decide whether to accept your IVA. Your IP will speak for you at the meeting."
 ],
 [
 "p",
@@ -211,9 +211,9 @@ null,
 "This means they will manage your payments to your creditors, distributing them as agreed."
 ],
 [
-"li",
-3,
-"Insolvency Practitioner Directory"
+"p",
+null,
+"You can use the Insolvency Practitioner Directory to search for IPs who can act as IVA supervisors."
 ],
 [
 "h",
@@ -243,7 +243,12 @@ null,
 [
 "p",
 null,
-"Your IVA will be listed on the Individual Insolvency Register, an online database used by credit reference agencies to update your credit rating."
+"Your IVA will be listed on the Individual Voluntary Arrangement Register ."
+],
+[
+"p",
+null,
+"Credit reference agencies use this online database to update your credit rating."
 ],
 [
 "p",
@@ -251,15 +256,10 @@ null,
 "It’s harder for you to open new bank accounts, get loans or buy on credit if you have an IVA."
 ],
 [
-"li",
-4,
-"Individual Voluntary Arrangement Register"
-],
-[
-"li",
-4,
-"How to improve your credit score"
+"p",
+null,
+"Learn how to improve your credit score ."
 ]
 ],
-"sha": "1c4716d00a74"
+"sha": "03c3790a9d90"
 }

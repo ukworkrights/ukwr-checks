@@ -1,6 +1,6 @@
 {
 "url": "https://www.disclosure.gov.scot/contact",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Contact - Disclosure Scotland",
@@ -69,6 +69,11 @@ null,
 "li",
 2,
 "customer name"
+],
+[
+"li",
+2,
+"phone number"
 ],
 [
 "li",
@@ -241,5 +246,5 @@ null,
 "You can ask for a copy of your personal data by making a Subject Access Request."
 ]
 ],
-"sha": "efcf325d6436"
+"sha": "8969a21a89ec"
 }

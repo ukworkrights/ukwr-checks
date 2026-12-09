@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/dismissals/unfair-dismissal",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Unfair dismissal - Dismissals - Acas",
@@ -33,6 +33,11 @@
 [
 "li",
 1,
+"Law changes"
+],
+[
+"li",
+1,
 "Following a fair procedure"
 ],
 [
@@ -43,7 +48,17 @@ null,
 [
 "p",
 null,
-"It might be unfair dismissal if an employee worked for their employer for at least 2 years and any of the following apply:"
+"Important: Dismissal law is changing from 1 January 2027. This includes the qualifying period for unfair dismissal changing from 2 years to 6 months. Find out more about dismissal law changes"
+],
+[
+"h",
+null,
+"What unfair dismissal means"
+],
+[
+"p",
+null,
+"It might be unfair dismissal if an employee worked for their employer for at least 2 years (6 months from 1 January 2027). At least one of the following must apply:"
 ],
 [
 "li",
@@ -88,7 +103,7 @@ null,
 [
 "p",
 null,
-"If someone is dismissed before they have worked for their employer for 2 years, they will need to check what rights are available to them. This is sometimes known as 'short service dismissal'."
+"If someone is dismissed before they have worked for their employer for 2 years (6 months from 1 January 2027), they will need to check what rights are available to them. This is sometimes known as 'short service dismissal'."
 ],
 [
 "p",
@@ -198,7 +213,7 @@ null,
 [
 "p",
 null,
-"An employee does not need 2 years' service to claim automatically unfair dismissal."
+"The qualifying period of 2 years (6 months from 1 January 2027) does not apply. An employee has the right to claim automatically unfair dismissal from the first day in a job."
 ],
 [
 "h",
@@ -263,7 +278,12 @@ null,
 [
 "p",
 null,
-"Fire and rehire means dismissing someone, then rehiring them on worse terms and conditions. The legal term is 'dismissal and re-engagement'."
+"Fire and rehire means dismissing someone, then rehiring them on different terms and conditions. The legal term is 'dismissal and re-engagement'."
+],
+[
+"p",
+null,
+"Find out more about fire and rehire law changes"
 ],
 [
 "h",
@@ -308,12 +328,12 @@ null,
 [
 "li",
 7,
-"worked for their employer for 2 years"
+"worked for their employer for 2 years (6 months from 1 January 2027)"
 ],
 [
 "p",
 null,
-"An employee does not need 2 years' service to claim automatically unfair dismissal. They might have the right to make a claim if they've been dismissed for 'automatically unfair' reasons."
+"To claim automatically unfair dismissal, an employee does not need this length of service. They might have the right to make a claim if they've been dismissed for 'automatically unfair' reasons."
 ],
 [
 "p",
@@ -333,7 +353,7 @@ null,
 [
 "p",
 null,
-"For the discrimination claim, they do not need to have worked for their employer for 2 years."
+"For the discrimination claim, it does not matter how long they're worked for their employer."
 ],
 [
 "p",
@@ -348,7 +368,7 @@ null,
 [
 "p",
 null,
-"If an employee is dismissed because of their political opinion or affiliation, they might be able to claim unfair dismissal. They do not need to have worked for their employer for 2 years."
+"If an employee is dismissed because of their political opinion or affiliation, they might be able to claim unfair dismissal. It does not matter how long they've worked for their employer."
 ],
 [
 "p",
@@ -456,5 +476,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "da851e56d69e"
+"sha": "fcf3651e1432"
 }

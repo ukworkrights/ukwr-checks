@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/zero-hours-contracts",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Zero-hours contracts - Acas",
@@ -73,7 +73,7 @@ null,
 [
 "p",
 null,
-"If you're on a zero-hours contract you can be legally classed as an employee or a worker – this is your employment status. Your rights are based on your employment status, not on having a zero-hours contract."
+"If you're on a zero-hours contract you can have the legal status of an employee or a worker. Your rights are based on this employment status, not on having a zero-hours contract."
 ],
 [
 "h",
@@ -173,17 +173,17 @@ null,
 [
 "p",
 null,
-"If you're legally classed as an employee, your employer must not dismiss you for asserting your statutory rights. For example, if you assert your statutory right to rest breaks. This could be automatically unfair dismissal ."
+"If you have the legal status of employee, your employer must not dismiss you for asserting your statutory rights. For example, if you assert your statutory right to rest breaks. This could be automatically unfair dismissal ."
 ],
 [
 "p",
 null,
-"If you're legally classed as a worker you cannot claim unfair dismissal. However, in some situations you might be able to claim that your contract being ended was a detriment."
+"If you have the legal status of worker, you cannot claim unfair dismissal. However, in some situations you might be able to claim that your contract being ended was a detriment."
 ],
 [
 "p",
 null,
-"This is a complicated area of employment law and you should get legal advice if you want to take further action."
+"This is a complicated area of employment law. You should get legal advice if you want to take further action."
 ],
 [
 "p",
@@ -233,7 +233,7 @@ null,
 [
 "p",
 null,
-"This is because it’s against the law for an employer to enforce a clause for this reason."
+"This is because it's against the law for an employer to enforce a clause for this reason."
 ],
 [
 "h",
@@ -288,7 +288,7 @@ null,
 [
 "li",
 9,
-"outstanding wages and notice pay (if you were legally classed as an employee and employed for more than a month, or if your contract says so)"
+"outstanding wages and notice pay (if you had the legal status of employee and were employed for more than a month, or if your contract says so)"
 ],
 [
 "p",
@@ -298,12 +298,12 @@ null,
 [
 "p",
 null,
-"If you're on a zero-hours contract and legally classed as an employee, employers might offer redundancy ."
+"If you're on a zero-hours contract and have the legal status of employee, employers might offer redundancy ."
 ],
 [
 "p",
 null,
-"If you're on a zero-hours contract and legally classed as a worker, you are not entitled to redundancy."
+"If you're on a zero-hours contract and have the legal status of worker, you are not entitled to redundancy."
 ],
 [
 "p",
@@ -323,7 +323,7 @@ null,
 [
 "h",
 null,
-"If you're classed as an employee"
+"If you have the legal status of employee"
 ],
 [
 "p",
@@ -333,7 +333,7 @@ null,
 [
 "h",
 null,
-"If you're classed as a worker"
+"If you have the legal status of worker"
 ],
 [
 "p",
@@ -348,7 +348,7 @@ null,
 [
 "p",
 null,
-"During a notice period, your working arrangement remains the same as normal, so:"
+"During a notice period, your working arrangement remains the same as usual, so:"
 ],
 [
 "li",
@@ -373,7 +373,7 @@ null,
 [
 "p",
 null,
-"For example, employees have the right to make an unfair dismissal claim after 2 years' service."
+"For example, employees have the right to statutory redundancy pay after 2 years' service."
 ],
 [
 "p",
@@ -631,5 +631,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "e626a41ebe46"
+"sha": "10e0d9a38a97"
 }

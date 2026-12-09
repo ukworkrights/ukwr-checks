@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/dismissals/constructive-dismissal",
-"read_at": "2026-12-03T01:41:39+00:00",
+"read_at": "2026-12-09T01:46:14+00:00",
 "status": "200",
 "kind": "web",
 "title": "Constructive dismissal - Dismissals - Acas",
@@ -33,6 +33,11 @@
 [
 "li",
 1,
+"Law changes"
+],
+[
+"li",
+1,
 "Following a fair procedure"
 ],
 [
@@ -44,6 +49,11 @@ null,
 "p",
 null,
 "The legal term is 'constructive unfair dismissal'."
+],
+[
+"p",
+null,
+"Important: Dismissal law is changing from 1 January 2027. This includes the qualifying period for constructive dismissal changing from 2 years to 6 months. Find out more about dismissal law changes"
 ],
 [
 "h",
@@ -168,12 +178,12 @@ null,
 [
 "li",
 3,
-"worked for your employer for 2 years"
+"worked for your employer for 2 years (6 months from 1 January 2027)"
 ],
 [
 "p",
 null,
-"In some situations, you might be able to claim constructive dismissal with less than 2 years' service. These include when the reason for resigning was related to:"
+"In some situations, you might be able to claim constructive dismissal with less than 2 years' service (6 months from 1 January 2027). These include when the reason for resigning was related to:"
 ],
 [
 "li",
@@ -246,5 +256,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "ce616e7b7676"
+"sha": "56e8c91be71a"
 }

@@ -1,60 +1,9 @@
 {
 "url": "https://www.mygov.scot/tenant-eviction",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "200",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "202",
 "kind": "web",
-"title": "If a private landlord wants to end your tenancy or evict you - mygov.scot",
-"blocks": [
-[
-"p",
-null,
-"There are rules your landlord must follow if they want to end your tenancy, including:"
-],
-[
-"li",
-1,
-"the reasons they can use – called eviction grounds"
-],
-[
-"li",
-1,
-"the notice period they must give you"
-],
-[
-"li",
-1,
-"the form they must use to give you written notice"
-],
-[
-"p",
-null,
-"The rules they must follow depend on the type of tenancy you have ."
-],
-[
-"p",
-null,
-"If you do not move out by the end of the notice period, they can apply for an eviction order."
-],
-[
-"h",
-null,
-"If you’re being harassed into leaving"
-],
-[
-"p",
-null,
-"It could be an illegal eviction if your landlord harasses you into leaving. Get advice on illegal eviction from Shelter Scotland ."
-],
-[
-"h",
-null,
-"If you cannot find somewhere else to live"
-],
-[
-"p",
-null,
-"If you must leave and cannot find a new home, you can get homeless help from your local council ."
-]
-],
-"sha": "38e77a8df68c"
+"title": "",
+"blocks": [],
+"sha": "97d170e1550e"
 }

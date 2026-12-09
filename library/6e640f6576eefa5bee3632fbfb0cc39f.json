@@ -1,9 +1,115 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/calculate-child-maintenance",
-"read_at": "2026-12-03T01:41:39+00:00",
-"status": "429",
+"read_at": "2026-12-09T01:46:14+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Calculate child maintenance | nidirect",
+"blocks": [
+[
+"h",
+null,
+"Calculate child maintenance"
+],
+[
+"p",
+null,
+"You can use the online calculator to find out how much child maintenance you might pay or receive. The calculated amounts are guidance only for parents living apart. Use the calculations to decide about applying to CMS, making a private arrangement or asking for a Consent Order."
+],
+[
+"h",
+null,
+"Service options"
+],
+[
+"p",
+null,
+"You can contact the Child Maintenance Service"
+],
+[
+"h",
+null,
+"How to use the calculator"
+],
+[
+"p",
+null,
+"To use the calculator you'll need to know:"
+],
+[
+"li",
+1,
+"the paying parent's gross weekly income"
+],
+[
+"li",
+1,
+"the number of children the maintenance is to be paid for"
+],
+[
+"li",
+1,
+"the number of nights, on average, the paying parent has the child(children) for each year"
+],
+[
+"li",
+1,
+"the number of other children living in the paying parent’s household"
+],
+[
+"p",
+null,
+"The calculator can give you an indication of the amount of maintenance that might be payable."
+],
+[
+"p",
+null,
+"The amount of child maintenance worked out by the online calculator may be different from that which the statutory maintenance service works out and asked a paying parent to pay, or the amount that has been agreed in court as part of a consent order."
+],
+[
+"p",
+null,
+"This should not be used as grounds for appealing against a decision or for asking a court to change a consent order."
+],
+[
+"li",
+2,
+"Calculate child maintenance (GOV.UK website)"
+],
+[
+"h",
+null,
+"Circumstances not covered by online calculator"
+],
+[
+"p",
+null,
+"There are a number of circumstances which are not covered by the online calculator."
+],
+[
+"p",
+null,
+"These include:"
+],
+[
+"li",
+3,
+"when the paying parent's income is greater than £3,000 per week"
+],
+[
+"li",
+3,
+"paying parents who receive a benefit"
+],
+[
+"li",
+3,
+"cases where maintenance will be shared between two or more parents with care"
+],
+[
+"li",
+3,
+"Other financial commitments in child maintenance cases"
+]
+],
+"sha": "fa55e3b8c355"
 }
