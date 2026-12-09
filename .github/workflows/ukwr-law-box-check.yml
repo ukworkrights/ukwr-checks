@@ -1,5 +1,9 @@
 # UKWR law box check (29 Nov 2026). It only LOOKS: it reads the law boxes on the live site and legislation.gov.uk, politely
-# (one request every 2 seconds, 300 links a night, stops if asked to slow down). Results go to the "status" branch.
+# (one request every 2 seconds, stops if asked to slow down). Results go to the "status" branch.
+# 9 Dec 2026 (owner's yes, "just split it into sections"): every law link is read every night. The night is split into
+# 6 sections run one after another (never side by side, so legislation.gov.uk still sees one polite reader). Each section
+# reads the next 1,350 links from where the last one stopped (6 x 1,350 = 8,100, enough for the 7,809 links on 9 Dec 2026)
+# and saves its own row. About 4.5 hours a night. Was 300 links a night, the whole list about every 26 nights.
 # Every finding is a question for the owner (a wording file). It never wakes the build task and never changes the site.
 name: UKWR law box check
 
@@ -9,8 +13,11 @@ on:
   workflow_dispatch:
     inputs:
       max_requests:
-        description: 'links to read (trial run: 20)'
-        default: '300'
+        description: 'links to read in each section (trial run: 20)'
+        default: '1350'
+      sections:
+        description: 'how many sections to run (trial run: 1)'
+        default: '6'
 
 permissions:
   contents: write
@@ -21,14 +28,12 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  check:
+  guard:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    env:
-      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
-      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: '53684f5bf6ac'   # 4 Dec 2026 (fix plan step 8-0): letter-*.html pages read as well as guide-*.html. Was f374c5d03470
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+      sections: ${{ steps.list.outputs.sections }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,8 +44,34 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/ukwr-slot-guard.py law-box-check 13
 
+      - name: Sections to run tonight
+        id: list
+        run: |
+          N="${{ inputs.sections || '6' }}"
+          case "$N" in ''|*[!0-9]*) N=6;; esac
+          if [ "$N" -lt 1 ]; then N=1; fi; if [ "$N" -gt 8 ]; then N=8; fi
+          echo "sections=$(python3 -c "import json;print(json.dumps(list(range(1,$N+1))))")" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: guard
+    if: needs.guard.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      max-parallel: 1        # one section at a time: legislation.gov.uk only ever sees one reader
+      fail-fast: false       # a section that fails does not stop the next one
+      matrix:
+        section: ${{ fromJSON(needs.guard.outputs.sections) }}
+    env:
+      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
+      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
+      EXPECTED_FINGERPRINT: '53684f5bf6ac'   # 4 Dec 2026 (fix plan step 8-0): letter-*.html pages read as well as guide-*.html. Was f374c5d03470
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
       - name: Script fingerprint
-        if: steps.guard.outputs.skip != 'true'
         id: fp
         run: |
           FP=$(python3 -c "import re,hashlib;print(hashlib.sha256(re.sub(r'\s+','',open('tools/ukwr-law-box-check.py',encoding='utf-8').read()).encode()).hexdigest()[:12])")
@@ -54,16 +85,14 @@ jobs:
         env:
           UKWR_FAIL_WHY: "Law box check did not run: its script was changed but the lock code in its workflow was not updated (the script's code is ${{ steps.fp.outputs.fp }}). No pages were read. Fix: put that code, in quotes, as EXPECTED_FINGERPRINT in ukwr-law-box-check.yml."
         run: bash tools/ukwr-status-save.sh law-box-check /tmp/ukwr-no-report 1 1 "${{ steps.fp.outputs.fp }}" || true
-      - name: Status branch (where it stopped last night)
-        if: steps.guard.outputs.skip != 'true'
+      - name: Status branch (where the last section stopped)
         run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
-      - name: Law box check
-        if: steps.guard.outputs.skip != 'true'
+      - name: Law box check (section ${{ matrix.section }})
         id: run
         run: |
           set +e
-          python3 tools/ukwr-law-box-check.py live /tmp/lb /tmp/st-read "${{ inputs.max_requests || '300' }}" > /tmp/lb.log 2>&1
+          python3 tools/ukwr-law-box-check.py live /tmp/lb /tmp/st-read "${{ inputs.max_requests || '1350' }}" > /tmp/lb.log 2>&1
           RC=$?; tail -n 3 /tmp/lb.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
       - name: Save to the status branch (never main)
-        if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true'
+        if: always() && steps.fp.outcome == 'success'
         run: bash tools/ukwr-status-save.sh law-box-check /tmp/lb "${{ steps.run.outputs.rc || 1 }}" 1 "${{ steps.fp.outputs.fp }}"
