@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/buying-new-or-used-car",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "web",
 "title": "Buying a new or used car | nidirect",
@@ -33,7 +33,7 @@ null,
 [
 "p",
 null,
-"Find out more about your rights when buying goods and services and buying at an auction:"
+"Find out more about your rights when buying goods and services."
 ],
 [
 "li",
@@ -93,7 +93,12 @@ null,
 [
 "p",
 null,
-"The V5 logbook will also have the previous owner's details. Contact them to find out the mileage when they sold it, and see if that fits into the mileage patterns for the vehicle. A reduced mileage inflates the value of the vehicle, and is a safety risk as it could obscure the service intervals and work required at each interval."
+"The V5 logbook will also have the previous owner's details. Contact them to find out the mileage when they sold it, and see if that fits into the mileage patterns for the vehicle."
+],
+[
+"p",
+null,
+"A reduced mileage inflates the value of the vehicle, and is a safety risk as it could obscure the service intervals and work required at each interval."
 ],
 [
 "h",
@@ -281,5 +286,5 @@ null,
 "Sample complaint letters for goods and services"
 ]
 ],
-"sha": "9b5533b2fb16"
+"sha": "d9c196bcb3c3"
 }

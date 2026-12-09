@@ -1,9 +1,90 @@
 {
 "url": "https://www.mygov.scot/winter-heating-payment",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Winter Heating Payment - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Some people in Scotland get a single payment during winter called Winter Heating Payment."
+],
+[
+"p",
+null,
+"Winter Heating Payment is paid from December onwards each year and the current payment is £62.00."
+],
+[
+"h",
+null,
+"How you get Winter Heating Payment"
+],
+[
+"p",
+null,
+"You'll get paid automatically if you're eligible for Winter Heating Payment ."
+],
+[
+"p",
+null,
+"Social Security Scotland uses your data to decide if you get Winter Heating Payment. Using your data in this way does not affect your data protection rights ."
+],
+[
+"p",
+null,
+"Getting Winter Heating Payment does not affect any other benefits you may get."
+],
+[
+"h",
+null,
+"When you get it"
+],
+[
+"p",
+null,
+"You'll automatically get the single payment from December onwards. This does not depend on how cold it is."
+],
+[
+"p",
+null,
+"You'll get a letter or an email from Social Security Scotland telling you it's coming. It appears as 'WHP' on your bank statement, WHP stands for Winter Heating Payment."
+],
+[
+"h",
+null,
+"If you think you missed it"
+],
+[
+"p",
+null,
+"If your data does not automatically result in a payment, Social Security Scotland will:"
+],
+[
+"li",
+2,
+"look at your data again"
+],
+[
+"li",
+2,
+"consider whether you are eligible or not"
+],
+[
+"li",
+2,
+"pay you if you are eligible or"
+],
+[
+"li",
+2,
+"write to you to explain their decision"
+],
+[
+"p",
+null,
+"If you're worried that you have missed a Winter Heating Payment that you should have got, send Social Security Scotland a request ."
+]
+],
+"sha": "bfbb09cee631"
 }

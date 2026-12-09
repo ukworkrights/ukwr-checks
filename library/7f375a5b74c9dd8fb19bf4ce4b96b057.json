@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/prove-right-to-work/get-a-share-code-online",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Prove your right to work to an employer",
@@ -13,7 +13,7 @@ null,
 [
 "p",
 null,
-"You can get a share code to prove your right to work in the UK if :"
+"You can get a share code to prove your right to work in the UK if:"
 ],
 [
 "li",
@@ -58,17 +58,7 @@ null,
 [
 "p",
 null,
-"You can use this service to get a share code if you have:"
-],
-[
-"li",
-3,
-"a biometric residence permit ( BRP ) - you can use it for 18 months after the expiry date printed on the card"
-],
-[
-"li",
-3,
-"a UK Visas and Immigration ( UKVI ) account"
+"You can use this service to get a share code if you have a UK Visas and Immigration ( UKVI ) account."
 ],
 [
 "p",
@@ -77,27 +67,27 @@ null,
 ],
 [
 "li",
-4,
+3,
 "applied to the EU Settlement Scheme"
 ],
 [
 "li",
-4,
+3,
 "used the ‘UK Immigration: ID Check’ app to prove your identity when applying for a visa"
 ],
 [
 "li",
-4,
+3,
 "created one when applying for a visa (you’ll have received a UKVI account confirmation email)"
 ],
 [
 "li",
-4,
+3,
 "created one to get access to an eVisa (a digital record of your identity and immigration status)"
 ],
 [
 "li",
-4,
+3,
 "created one when you applied for a digital certificate of entitlement"
 ],
 [
@@ -118,17 +108,7 @@ null,
 [
 "p",
 null,
-"You’ll need one of the following:"
-],
-[
-"li",
-5,
-"your BRP number"
-],
-[
-"li",
-5,
-"your passport or national identity card"
+"To get a share code to prove your right to work online you’ll need to sign in to your UKVI account."
 ],
 [
 "p",
@@ -136,5 +116,5 @@ null,
 "Start now"
 ]
 ],
-"sha": "cf52d9e0a88c"
+"sha": "d0836735588f"
 }

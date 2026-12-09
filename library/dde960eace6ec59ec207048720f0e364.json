@@ -1,9 +1,105 @@
 {
 "url": "https://www.mygov.scot/home-owners-support-fund",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Home Owners Support Fund - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you're at risk of having your home repossessed, the Home Owners Support Fund may be able to help."
+],
+[
+"h",
+null,
+"What the fund is"
+],
+[
+"p",
+null,
+"It’s a fund run by the Scottish Government. It’s to help you keep your home if you’re struggling to pay your mortgage or ‘secured loan’."
+],
+[
+"h",
+null,
+"Secured loans"
+],
+[
+"p",
+null,
+"A secured loan is money you borrow that's secured against an asset you own."
+],
+[
+"p",
+null,
+"The lender can take your asset and sell it, if you cannot repay your loan. For example, they can sell your home."
+],
+[
+"h",
+null,
+"The fund schemes"
+],
+[
+"p",
+null,
+"The fund is made up of 2 schemes:"
+],
+[
+"li",
+1,
+"Mortgage to Rent"
+],
+[
+"li",
+1,
+"Mortgage to Shared Equity"
+],
+[
+"p",
+null,
+"When you apply, the fund team will decide which scheme is best for you."
+],
+[
+"h",
+null,
+"Mortgage to Rent"
+],
+[
+"p",
+null,
+"Mortgage to Rent allows the local council or a housing association to buy your home. You will no longer own it, and you’ll continue living there as a tenant."
+],
+[
+"p",
+null,
+"You can check what rights you will have in a council or housing association home ."
+],
+[
+"h",
+null,
+"Mortgage to Shared Equity"
+],
+[
+"p",
+null,
+"Mortgage to Shared Equity allows the Scottish Government to buy up to 30% of your property. This is temporary and you must pay back the amount within 10 years."
+],
+[
+"p",
+null,
+"You’ll still own your home and be responsible for maintaining and insuring it."
+],
+[
+"h",
+null,
+"If you’re at risk of losing your home"
+],
+[
+"p",
+null,
+"There are other steps you can take if you cannot afford your mortgage payments ."
+]
+],
+"sha": "4f3bb83a6a9f"
 }

@@ -1,9 +1,100 @@
 {
 "url": "https://www.mygov.scot/pension-age-winter-heating-payment",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Pension Age Winter Heating Payment - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Pension Age Winter Heating Payment helps people of State Pension age pay their heating bills. It's paid once a year and replaced Winter Fuel Payment for people in Scotland."
+],
+[
+"p",
+null,
+"You can check your State Pension age on gov.uk"
+],
+[
+"h",
+null,
+"If you're eligible"
+],
+[
+"p",
+null,
+"You could get a payment of between £105.55 and £316.70."
+],
+[
+"p",
+null,
+"Most eligible people get the payment automatically and do not need to apply. You’ll get a letter to confirm your payment. Letters are being sent from November 2026."
+],
+[
+"p",
+null,
+"Social Security Scotland will send the payment to the same account as your State Pension, or any Social Security Scotland benefits you get."
+],
+[
+"p",
+null,
+"A small number of people will need to apply. Check whether you need to apply ."
+],
+[
+"h",
+null,
+"If your income is over £35,000"
+],
+[
+"p",
+null,
+"If your total income is over £35,000, HMRC will take your Pension Age Winter Heating Payment back. This only applies to individual incomes, and not joint incomes over £35,000."
+],
+[
+"p",
+null,
+"Check if your income is over the threshold and how HMRC will take it back"
+],
+[
+"p",
+null,
+"Find out more about how this may impact you on GOV.UK"
+],
+[
+"h",
+null,
+"Why Pension Age Winter Heating Payment has replaced Winter Fuel Payment in Scotland"
+],
+[
+"p",
+null,
+"The Scottish Government now has its own social security system, Social Security Scotland. This means certain Department for Work and Pensions benefits have been replaced with new benefits in Scotland."
+],
+[
+"h",
+null,
+"Other help with heating costs"
+],
+[
+"p",
+null,
+"You could also get:"
+],
+[
+"li",
+1,
+"Winter Heating Payment"
+],
+[
+"li",
+1,
+"Warm Home Discount"
+],
+[
+"li",
+1,
+"other help with heating bills"
+]
+],
+"sha": "2e67f56a8e8f"
 }

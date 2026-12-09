@@ -1,9 +1,145 @@
 {
 "url": "https://www.mygov.scot/landlord-registration",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Registering as a private landlord - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Before you can rent out your property you must register as a landlord, unless any exemptions apply."
+],
+[
+"p",
+null,
+"If anyone else owns the property with you, they must register too."
+],
+[
+"p",
+null,
+"You must renew your registration every 3 years."
+],
+[
+"p",
+null,
+"It's a criminal offence to rent out a property without being registered. You can be fined up to £50,000."
+],
+[
+"h",
+null,
+"Check if you're exempt from registration"
+],
+[
+"p",
+null,
+"You may be exempt if any of the following apply:"
+],
+[
+"li",
+1,
+"you live in the property as a resident landlord"
+],
+[
+"li",
+1,
+"your tenants are family members"
+],
+[
+"li",
+1,
+"your property is for holiday lets – these may need a short-term let licence"
+],
+[
+"li",
+1,
+"the property is managed by a religious order"
+],
+[
+"li",
+1,
+"the property has an agricultural or crofting tenancy"
+],
+[
+"li",
+1,
+"the property provides care services regulated by the Care Inspectorate"
+],
+[
+"h",
+null,
+"Information you'll need for registration"
+],
+[
+"p",
+null,
+"The Scottish Landlord Register website lists the information you’ll need to register ."
+],
+[
+"p",
+null,
+"When you register, you must confirm you understand your responsibilities as a landlord ."
+],
+[
+"h",
+null,
+"How to register or renew"
+],
+[
+"p",
+null,
+"You can register or renew online at the Scottish Landlord Register website ."
+],
+[
+"p",
+null,
+"The Scottish Landlord Register website also has details of registration fees ."
+],
+[
+"h",
+null,
+"When you advertise or list your property"
+],
+[
+"p",
+null,
+"Any adverts or property listings must have either:"
+],
+[
+"li",
+2,
+"your landlord registration number"
+],
+[
+"li",
+2,
+"the words ‘landlord registration pending’ if your application is still being processed"
+],
+[
+"p",
+null,
+"All adverts must also have the property’s Energy Performance Certificate rating ."
+],
+[
+"h",
+null,
+"If you want to get accreditation"
+],
+[
+"p",
+null,
+"Accreditation is optional for landlords. Being accredited could make tenants more likely to want to rent from you."
+],
+[
+"p",
+null,
+"You can apply for accreditation on the Landlord Accreditation Scotland website ."
+],
+[
+"p",
+null,
+"You can also ask your local council if they have an accreditation scheme."
+]
+],
+"sha": "91b47be953a4"
 }

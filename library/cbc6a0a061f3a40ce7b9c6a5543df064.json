@@ -1,6 +1,6 @@
 {
 "url": "https://www.scotcourts.gov.uk/taking-action/simple-procedure/civil-online/",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "web",
 "title": "Civil Online | Scottish Courts and Tribunals Service",
@@ -9,6 +9,11 @@
 "h",
 null,
 "Civil Online"
+],
+[
+"p",
+null,
+"A wider Microsoft issue is currently affecting the login functionality to Civil Online. For any enquiries, please use the usual channels or contact the relevant court."
 ],
 [
 "h",
@@ -401,5 +406,5 @@ null,
 "Help with your claim"
 ]
 ],
-"sha": "d46802881392"
+"sha": "d73fcc7e9f6e"
 }

@@ -1,9 +1,80 @@
 {
 "url": "https://www.mygov.scot/energy-performance-certificates/complain-about-epc",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Complain about an EPC - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"Contact the assessor"
+],
+[
+"p",
+null,
+"If you think the Energy Performance Certificate (EPC) is wrong, contact the assessor who produced it. Their contact details will be on the Recommendations Report section of the EPC."
+],
+[
+"p",
+null,
+"They should explain how they reached their conclusion."
+],
+[
+"h",
+null,
+"Contact the Approved Organisation"
+],
+[
+"p",
+null,
+"If you’re not satisfied with the assessor’s explanation, contact the scheme manager of the approved organisation (AO) they belong to."
+],
+[
+"p",
+null,
+"The AO will be listed on the first page next to the ‘Date of Certificate’. We have linked to their websites below:"
+],
+[
+"li",
+1,
+"Bacra"
+],
+[
+"li",
+1,
+"CIBSE"
+],
+[
+"li",
+1,
+"Elmhurst"
+],
+[
+"li",
+1,
+"ECMK"
+],
+[
+"li",
+1,
+"Quidos"
+],
+[
+"li",
+1,
+"Sterling"
+],
+[
+"h",
+null,
+"Contact the Scottish Government"
+],
+[
+"p",
+null,
+"If the AO cannot resolve your complaint, you should contact the Scottish Government by email at epcenquiries@gov.scot ."
+]
+],
+"sha": "d73e4cb25112"
 }

@@ -1,9 +1,345 @@
 {
 "url": "https://www.mygov.scot/child-disability-payment/payments",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Payments - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"When you'll get payments"
+],
+[
+"p",
+null,
+"If your application for the child is successful, the earliest date that money may be paid from is the date you:"
+],
+[
+"li",
+1,
+"submitted the first part of your application, if you applied online"
+],
+[
+"li",
+1,
+"phoned Social Security Scotland to apply, if you applied by phone and paper form"
+],
+[
+"p",
+null,
+"Child Disability Payment is normally paid every 4 weeks in arrears. It'll be paid into the account details you provided as part of your application."
+],
+[
+"p",
+null,
+"If the child is terminally ill, Child Disability Payment is paid weekly in advance. Social Security Scotland can calculate payments from the day a doctor or registered nurse confirms the child is terminally ill if this is earlier than the application date."
+],
+[
+"h",
+null,
+"How long you'll get payments for"
+],
+[
+"p",
+null,
+"Social Security Scotland will pay Child Disability Payment until the young person is 18."
+],
+[
+"p",
+null,
+"They can sometimes continue making payments after the child is 18. This can happen when the young person:"
+],
+[
+"li",
+2,
+"is terminally ill"
+],
+[
+"li",
+2,
+"has moved from Disability Living Allowance for children to Child Disability Payment"
+],
+[
+"li",
+2,
+"is waiting for a decision on their Adult Disability Payment application"
+],
+[
+"li",
+2,
+"has moved to Scotland from another part of the UK and is now getting Child Disability Payment"
+],
+[
+"h",
+null,
+"If you want to stop getting Child Disability Payment"
+],
+[
+"p",
+null,
+"You need to contact Social Security Scotland to ask them to end your Child Disability Payment."
+],
+[
+"h",
+null,
+"When the child turns 16"
+],
+[
+"p",
+null,
+"Social Security Scotland will write to their parent, guardian or appointee. They’ll ask if the young person can:"
+],
+[
+"li",
+3,
+"manage their own Child Disability Payment"
+],
+[
+"li",
+3,
+"get any payments sent to them"
+],
+[
+"p",
+null,
+"If they can, Social Security Scotland will pay the young person when they turn 16. Some young people will not be able to manage their own payments. Instead, Social Security Scotland can name someone to manage the young person’s Child Disability Payment for them."
+],
+[
+"h",
+null,
+"Adult Disability Payment"
+],
+[
+"p",
+null,
+"The young person can choose to apply for Adult Disability Payment 13 weeks before they turn 16. If the young person’s application is successful they’ll:"
+],
+[
+"li",
+4,
+"stop getting Child Disability Payment"
+],
+[
+"li",
+4,
+"start getting Adult Disability Payment"
+],
+[
+"p",
+null,
+"If the young person is between 16 and 18 years old, they can choose to either:"
+],
+[
+"li",
+5,
+"stay on Child Disability Payment until they’re 18"
+],
+[
+"li",
+5,
+"apply for Adult Disability Payment before they’re 18"
+],
+[
+"p",
+null,
+"If the young person moves to Adult Disability Payment:"
+],
+[
+"li",
+6,
+"with an Accessible Vehicles and Equipment lease, the lease will continue for the same length of time"
+],
+[
+"li",
+6,
+"they may lose some other benefits or services they were getting"
+],
+[
+"p",
+null,
+"They can get advice from their local:"
+],
+[
+"li",
+7,
+"Citizens Advice Bureau"
+],
+[
+"li",
+7,
+"council’s advice service"
+],
+[
+"p",
+null,
+"Benefits advice"
+],
+[
+"li",
+8,
+"Aberdeen City Council"
+],
+[
+"li",
+8,
+"Aberdeenshire Council"
+],
+[
+"li",
+8,
+"Angus Council"
+],
+[
+"li",
+8,
+"Argyll and Bute Council"
+],
+[
+"li",
+8,
+"Clackmannanshire Council"
+],
+[
+"li",
+8,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+8,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+8,
+"Dundee City Council"
+],
+[
+"li",
+8,
+"East Ayrshire Council"
+],
+[
+"li",
+8,
+"East Dunbartonshire Council"
+],
+[
+"li",
+8,
+"East Lothian Council"
+],
+[
+"li",
+8,
+"East Renfrewshire Council"
+],
+[
+"li",
+8,
+"Edinburgh Council"
+],
+[
+"li",
+8,
+"Falkirk Council"
+],
+[
+"li",
+8,
+"Fife Council"
+],
+[
+"li",
+8,
+"Glasgow City Council"
+],
+[
+"li",
+8,
+"Highland Council"
+],
+[
+"li",
+8,
+"Inverclyde Council"
+],
+[
+"li",
+8,
+"Midlothian Council"
+],
+[
+"li",
+8,
+"Moray Council"
+],
+[
+"li",
+8,
+"North Ayrshire Council"
+],
+[
+"li",
+8,
+"North Lanarkshire Council"
+],
+[
+"li",
+8,
+"Orkney Islands Council"
+],
+[
+"li",
+8,
+"Perth and Kinross Council"
+],
+[
+"li",
+8,
+"Renfrewshire Council"
+],
+[
+"li",
+8,
+"Scottish Borders Council"
+],
+[
+"li",
+8,
+"Shetland Islands Council"
+],
+[
+"li",
+8,
+"South Ayrshire Council"
+],
+[
+"li",
+8,
+"South Lanarkshire Council"
+],
+[
+"li",
+8,
+"Stirling Council"
+],
+[
+"li",
+8,
+"West Dunbartonshire Council"
+],
+[
+"li",
+8,
+"West Lothian Council"
+],
+[
+"p",
+null,
+"Find out more about moving from Child Disability Payment to Adult Disability Payment ."
+]
+],
+"sha": "927c860f38d5"
 }

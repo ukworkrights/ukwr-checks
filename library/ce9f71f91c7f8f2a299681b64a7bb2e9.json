@@ -1,9 +1,160 @@
 {
 "url": "https://www.mygov.scot/disclosure-convictions-review",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Applying for a review of convictions on your disclosure - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"After you get a disclosure you can apply to have certain convictions reviewed by Disclosure Scotland."
+],
+[
+"p",
+null,
+"This means they can consider whether to remove them from your disclosure."
+],
+[
+"p",
+null,
+"You can apply to have a spent conviction reviewed if it's:"
+],
+[
+"li",
+1,
+"a List A offence and it's at least 11 years since the conviction date, or"
+],
+[
+"li",
+1,
+"a List B offence and it's less than 11 years since the conviction date"
+],
+[
+"p",
+null,
+"You cannot apply for a review without a disclosure. You’ll have 10 days to decide if you want to apply for a review, starting from when you were sent your disclosure."
+],
+[
+"p",
+null,
+"If you apply for a review and it's successful, the information will only be removed from your disclosure. This review process does not remove information from your police record."
+],
+[
+"h",
+null,
+"Other Relevant Information (ORI)"
+],
+[
+"p",
+null,
+"There's a different process to apply for a review of Other Relevant Information (ORI). ORI is information that police have added to your disclosure."
+],
+[
+"p",
+null,
+"You'll need to complete a form and send it to Disclosure Scotland. They will send it to the relevant police force who will review it and make a decision."
+],
+[
+"h",
+null,
+"Childhood information"
+],
+[
+"p",
+null,
+"If you have childhood convictions or children’s hearing outcomes, Disclosure Scotland will decide whether to include them on your disclosure."
+],
+[
+"p",
+null,
+"You do not need to apply for a review for childhood information. Disclosure Scotland will review it automatically. If they decide to include it on your disclosure, they will tell you why and how to appeal the decision."
+],
+[
+"h",
+null,
+"How to apply for a review of convictions"
+],
+[
+"h",
+null,
+"1. Check your disclosure"
+],
+[
+"p",
+null,
+"If you have convictions eligible for review there will be a notification at the top of your disclosure. The eligible convictions will also be highlighted."
+],
+[
+"h",
+null,
+"2. Decide if you want to apply"
+],
+[
+"p",
+null,
+"There will be information on your disclosure to help you decide whether to apply for a review. Contact Disclosure Scotland if you need more help:"
+],
+[
+"li",
+2,
+"email: dsreviewteam@disclosurescotland.gov.scot"
+],
+[
+"li",
+2,
+"phone: 0300 020 0040"
+],
+[
+"h",
+null,
+"3. Complete the application form"
+],
+[
+"p",
+null,
+"If you decide to apply for a review, you’ll need to complete an application form ."
+],
+[
+"p",
+null,
+"You’ll have 10 days to decide whether you want to apply for a review, starting from when you were sent your disclosure."
+],
+[
+"h",
+null,
+"4. Send additional information (optional)"
+],
+[
+"p",
+null,
+"You’ll have the opportunity to send more information to help Disclosure Scotland make a decision. For example, you may want to tell them about the context of your convictions."
+],
+[
+"p",
+null,
+"You’ll have 28 days to send more information, starting from when you applied."
+],
+[
+"h",
+null,
+"5. Review the decision"
+],
+[
+"p",
+null,
+"Disclosure Scotland may contact you for more information, or they may need to verify some of the information you give."
+],
+[
+"p",
+null,
+"Once they complete their review they will send you an email with their decision. If they decide to remove the eligible convictions, you’ll get a new disclosure."
+],
+[
+"p",
+null,
+"If they decide not to remove them, they will tell you why. If you disagree with the decision, you can appeal to an independent reviewer."
+]
+],
+"sha": "8dc25d5b33f3"
 }

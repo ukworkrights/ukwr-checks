@@ -1,6 +1,6 @@
 {
 "url": "https://www.health-ni.gov.uk/articles/mental-capacity-act-background",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "web",
 "title": "Mental Capacity Act Background | Department of Health",
@@ -33,27 +33,57 @@ null,
 [
 "p",
 null,
-"Whilst the Act provides a substitute decision making framework, it is fundamentally a supported decision making statute. Anyone who is considering whether a person lacks capacity must first consider and provide all practicable help and support to allow the person to make their own decision. This is a powerful statutory provision which helps individuals to play as big a role as possible in the decision making process and retain as much autonomy as possible. It stops people from being automatically labelled as lacking capacity to make some decisions when they could make them if they were supported during the decision making process. The substitute decision making sections of the Act only apply if the person is still unable to make their own decision even after having been given help and support."
-],
-[
-"h",
-null,
-"Implementation - Phase 1"
+"Whilst the Act provides a substitute decision making framework, it is fundamentally a supported decision-making statute. Anyone who is considering whether a person lacks capacity must first consider and provide all practicable help and support to allow the person to make their own decision. This is a powerful statutory provision which helps individuals to play as big a role as possible in the decision-making process and retain as much autonomy as possible. It stops people from being automatically labelled as lacking capacity to make some decisions when they could make them if they were supported during the decision-making process. The substitute decision making sections of the Act only apply if the person is still unable to make their own decision even after having been given help and support."
 ],
 [
 "p",
 null,
-"The Act is being implemented in phases. Phase One implementation took place between October and December 2019. The most notable provision in Phase One was the introduction of the Deprivation of Liberty Safeguards (‘DoLS’), a new statutory process for deprivation of liberty. Provisions in relation to research and money & valuables were also introduced in Phase One. The research provisions came into operation on 1 October 2019 and the DoLS and money & valuables provisions both came into operation on 2 December 2019."
+"Implementation"
 ],
 [
 "p",
 null,
-"To manage the phased commencement of the Act, the 1986 Order will initially be kept for all and a dual system will exist with both the 1986 Order and the Act providing statutory frameworks for DoL. If a person can be detained under the 1986 Order, then the 1986 Order framework must be applied, even if the person’s circumstances would also meet the criteria for detention under the Act."
+"The Act has been implemented on a phased basis thus far. Phase One implementation took place between October and December 2019 and focused on the commencement of the Deprivation of Liberty (DoL) framework and provisions in relation to research and money & valuables."
 ],
 [
 "p",
 null,
-"The legal framework provided by the Act will be supported by Codes of Practice which provide practical information for how the Act works. The Codes are available in the ' Code of Practice ' section of our website. The current Codes of Practice support Phase 1 of the implementation and commencement of the Act only. Subsequent Codes will be produced as further provisions under the Act are implemented. The Regulations associated with the Act will also provide statutory forms for use by professionals. The forms are available in the ' Forms ' section of our website."
+"To date, implementation of the Mental Capacity Act (Northern Ireland) 2016 remains limited primarily to these areas, together with the provisions necessary to support their operation. Commencement of the DoL framework required a number of supporting provisions, including provisions relating to capacity assessments, authorisation procedures, review arrangements, tribunal oversight and associated safeguards. These provisions have been commenced only insofar as necessary to support the operation of the DoL scheme and should not be regarded as commencement of the wider Act."
+],
+[
+"p",
+null,
+"The majority of the Act's provisions have not yet been commenced, including provisions relating to Lasting Powers of Attorney, court powers and deputies, the Public Guardian, police powers, criminal justice matters and transfers between jurisdictions."
+],
+[
+"p",
+null,
+"The Deprivation of Liberty framework currently provides the principal statutory mechanism under the Act for authorising arrangements that amount to a deprivation of liberty for persons aged 16 and over who lack capacity to consent to those arrangements."
+],
+[
+"p",
+null,
+"Codes of Practice and Forms"
+],
+[
+"p",
+null,
+"The provisions of the Act that have been commenced are supported by Codes of Practice, which provide practical guidance to practitioners, Health and Social Care Trusts and other stakeholders on the operation of the statutory framework."
+],
+[
+"p",
+null,
+"The current Codes of Practice support the provisions implemented under Phase One, including the deprivation of liberty framework and associated safeguards. They are available in the ‘ Code of Practice ’ section of this website. Following the judgment of the UK Supreme Court in A Reference by the Attorney General for Northern Ireland [2026] UKSC 16, the Department has revised the Mental Capacity Act Code of Practice and associated operational documentation to reflect the new legal position on deprivation of liberty and to include guidance on acts of restraint under section 12 of the Act."
+],
+[
+"p",
+null,
+"Additional Codes of Practice will be produced as further provisions of the Act are commenced and implemented."
+],
+[
+"p",
+null,
+"Regulations made under the Act also prescribe statutory forms for use by relevant professionals. These forms are available in the ' Forms ' section of this website."
 ],
 [
 "p",
@@ -63,7 +93,12 @@ null,
 [
 "p",
 null,
-"Address Room D2.10 Castle Buildings Stormont Estate Belfast BT4 3SQ"
+"Address:"
+],
+[
+"p",
+null,
+"Mental Capacity Act Unit Room D2.10 Castle Buildings Stormont Estate Belfast BT4 3SQ"
 ],
 [
 "p",
@@ -76,5 +111,5 @@ null,
 "Back to Homepage"
 ]
 ],
-"sha": "4d13520f58b2"
+"sha": "bd5d08c13c49"
 }

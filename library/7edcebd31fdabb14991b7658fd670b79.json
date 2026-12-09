@@ -1,9 +1,50 @@
 {
 "url": "https://www.mygov.scot/cant-afford-pay-mortgage/check-if-you-have-mortgage-insurance",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Check if you have mortgage insurance - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Check if you have insurance that can help with your mortgage repayments if your income has fallen."
+],
+[
+"p",
+null,
+"This is called either:"
+],
+[
+"li",
+1,
+"mortgage payment protection insurance"
+],
+[
+"li",
+1,
+"accident, sickness and unemployment insurance"
+],
+[
+"p",
+null,
+"You can find out if you have insurance by checking:"
+],
+[
+"li",
+2,
+"your mortgage paperwork"
+],
+[
+"li",
+2,
+"with your lender"
+],
+[
+"li",
+2,
+"with your mortgage broker"
+]
+],
+"sha": "953cd3a1da36"
 }

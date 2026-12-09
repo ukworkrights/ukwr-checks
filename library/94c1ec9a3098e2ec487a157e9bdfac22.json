@@ -1,9 +1,105 @@
 {
 "url": "https://www.mygov.scot/tenant-eviction/short-assured",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Eviction if you have a short assured tenancy - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Short Assured Tenancies can no longer be created. This guidance applies only to tenants who already have a Short Assured Tenancy that began before 1 December 2017. Most private tenants now have a Private Residential Tenancy , which does not have a fixed term and has different rules for ending a tenancy and eviction."
+],
+[
+"p",
+null,
+"To end your short assured tenancy, your landlord must send you the correct documents and notice."
+],
+[
+"p",
+null,
+"Otherwise, they may not be able to get an eviction order from the First-Tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"h",
+null,
+"Eviction during the fixed term"
+],
+[
+"p",
+null,
+"A short assured tenancy will originally have had a fixed term of at least 6 months. Your tenancy agreement should say what the fixed term is. Most short assured tenancies will now be beyond their original fixed term."
+],
+[
+"p",
+null,
+"If your landlord wants to evict you during the fixed term, they must follow the assured tenancy eviction process ."
+],
+[
+"h",
+null,
+"Eviction when the fixed term ends"
+],
+[
+"p",
+null,
+"Your landlord must send you:"
+],
+[
+"li",
+1,
+"a notice to quit"
+],
+[
+"li",
+1,
+"a section 33 notice"
+],
+[
+"p",
+null,
+"These must be in writing. They must tell you:"
+],
+[
+"li",
+2,
+"that your landlord wants the property back"
+],
+[
+"li",
+2,
+"what notice they’re giving you – this must be at least 2 months"
+],
+[
+"li",
+2,
+"when the tenancy will end – this is called the ’ish date’"
+],
+[
+"li",
+2,
+"if you do not move out, your landlord must apply for an eviction order"
+],
+[
+"li",
+2,
+"where to get independent advice on your rights"
+],
+[
+"p",
+null,
+"Your landlord does not need to give an eviction ground or reason when they use a section 33 notice."
+],
+[
+"h",
+null,
+"If you do not move out"
+],
+[
+"p",
+null,
+"Your landlord will need to apply for an eviction order if you do not move out by the end of the notice period ."
+]
+],
+"sha": "64f87aae6e3a"
 }

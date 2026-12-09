@@ -1,9 +1,140 @@
 {
 "url": "https://www.mygov.scot/low-emission-zones",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "About Low Emission Zones in Scotland - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"A Low Emission Zone (LEZ) covers specific roads. It stops the most polluting vehicles from being driven in the zone to improve air quality and protect health."
+],
+[
+"h",
+null,
+"Check your vehicle"
+],
+[
+"p",
+null,
+"Check if you can drive your vehicle in a LEZ"
+],
+[
+"h",
+null,
+"Vehicles that are exempt"
+],
+[
+"p",
+null,
+"Some vehicles are exempt from LEZ restrictions."
+],
+[
+"p",
+null,
+"Check which vehicles are exempt ."
+],
+[
+"h",
+null,
+"Register for a Blue Badge exemption"
+],
+[
+"p",
+null,
+"Use your Blue Badge number to register for an exemption to drive in a LEZ."
+],
+[
+"h",
+null,
+"How LEZs work"
+],
+[
+"p",
+null,
+"There are four LEZs in Scotland, located in the city centres of Aberdeen, Dundee, Edinburgh and Glasgow."
+],
+[
+"p",
+null,
+"LEZs operate 24 hours a day, 7 days a week. This includes public holidays such as Christmas Day."
+],
+[
+"p",
+null,
+"Automatic number plate recognition cameras check all vehicles driving in a LEZ."
+],
+[
+"p",
+null,
+"The cameras detect vehicles which do not meet the required emission standard. These vehicles are called ‘non-compliant’."
+],
+[
+"h",
+null,
+"Fines"
+],
+[
+"p",
+null,
+"LEZs are enforced by fines called Penalty Charge Notices (PCNs)."
+],
+[
+"p",
+null,
+"If your vehicle is non-compliant and is not exempt, you may get a penalty charge for driving it in a LEZ."
+],
+[
+"p",
+null,
+"Check information on LEZ fines ."
+],
+[
+"h",
+null,
+"Prepaying"
+],
+[
+"p",
+null,
+"You cannot prepay to avoid a fine."
+],
+[
+"h",
+null,
+"Check LEZ boundaries"
+],
+[
+"p",
+null,
+"Check which roads are within a LEZ on each council’s website:"
+],
+[
+"li",
+1,
+"Aberdeen – LEZ map"
+],
+[
+"li",
+1,
+"Dundee – LEZ information"
+],
+[
+"li",
+1,
+"Edinburgh – LEZ map"
+],
+[
+"li",
+1,
+"Glasgow – LEZ information"
+],
+[
+"p",
+null,
+"You can also check using Traffic Scotland’s Journey Planner ."
+]
+],
+"sha": "002957753c8c"
 }

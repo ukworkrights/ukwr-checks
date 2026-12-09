@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/check-job-applicant-right-to-work",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk answer",
 "title": "Checking a job applicant's right to work",
@@ -63,7 +63,7 @@ null,
 [
 "li",
 2,
-"Ask to see the applicant’s original documents. You can no longer accept biometric residence cards or permits. Ask the applicant for a share code instead."
+"Ask to see the applicant’s original documents."
 ],
 [
 "li",
@@ -276,5 +276,5 @@ null,
 "Student sponsor assessment unit studentsponsorassessmentunit@homeoffice.gov.uk"
 ]
 ],
-"sha": "253149a65d77"
+"sha": "eb05642fd5cf"
 }

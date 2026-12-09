@@ -1,9 +1,85 @@
 {
 "url": "https://www.mygov.scot/tenant-deposits/deposit-not-protected",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "If your tenancy deposit was not protected - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Unless they’re exempt, your landlord must use a tenancy deposit scheme ."
+],
+[
+"p",
+null,
+"If they do not, you can take your landlord to the First-Tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"h",
+null,
+"What the tribunal can do"
+],
+[
+"p",
+null,
+"The tribunal can order your landlord to:"
+],
+[
+"li",
+1,
+"protect your deposit if you still live there"
+],
+[
+"li",
+1,
+"return your deposit if you’ve moved out"
+],
+[
+"li",
+1,
+"pay you compensation of up to 3 times the deposit amount"
+],
+[
+"h",
+null,
+"When you can apply"
+],
+[
+"p",
+null,
+"You can apply either:"
+],
+[
+"li",
+2,
+"during the tenancy"
+],
+[
+"li",
+2,
+"up to 3 months after your tenancy ends"
+],
+[
+"h",
+null,
+"How to apply to the tribunal"
+],
+[
+"p",
+null,
+"Use form G (General Private Tenancies Application) and rule 103 to apply. Get form G and notes on completing it on the tribunal website ."
+],
+[
+"p",
+null,
+"You’ll need to send the tribunal a copy of your tenancy agreement when you apply."
+],
+[
+"p",
+null,
+"There’s no cost to apply to the tribunal."
+]
+],
+"sha": "a765bbb78ce6"
 }

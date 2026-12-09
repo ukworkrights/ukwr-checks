@@ -1,9 +1,65 @@
 {
 "url": "https://www.mygov.scot/private-foster-care",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Private foster care - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Private foster care is when a child's parents arrange for someone they know to look after their child."
+],
+[
+"p",
+null,
+"Private foster care is different from:"
+],
+[
+"li",
+1,
+"Foster care – when the council arranges for someone to care for the child"
+],
+[
+"li",
+1,
+"Kinship care – when the child is looked after by a close relative or family friend, or is legally 'looked after'"
+],
+[
+"p",
+null,
+"A child is 'looked after' when the local council has a legal responsibility for their wellbeing."
+],
+[
+"h",
+null,
+"Who can be a private foster carer"
+],
+[
+"p",
+null,
+"The private foster carer is usually chosen by the parents. The private foster carer does not need to have a relationship with the child already or be an approved foster or kinship carer."
+],
+[
+"p",
+null,
+"A person cannot be a private foster carer if they've:"
+],
+[
+"li",
+2,
+"been convicted of a crime involving a child"
+],
+[
+"li",
+2,
+"had their own child taken into the care of the local council"
+],
+[
+"li",
+2,
+"been refused permission to run a day nursery or to act as a childminder"
+]
+],
+"sha": "9529f526479d"
 }

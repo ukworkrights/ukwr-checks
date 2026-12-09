@@ -1,9 +1,35 @@
 {
 "url": "https://www.mygov.scot/check-role-needs-pvg",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Check if a role needs PVG scheme membership - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"The tool should only be used as a guide. It’s to help you determine if a role needs PVG scheme membership. If you're still unsure, contact Disclosure Scotland ."
+],
+[
+"p",
+null,
+"The Protecting Vulnerable Groups (PVG) scheme is a membership scheme for people working with children or protected adults."
+],
+[
+"p",
+null,
+"It's a legal requirement to join the scheme if you're carrying out a regulated role with these groups. For example, teachers or nurses."
+],
+[
+"p",
+null,
+"There are other types of disclosure, depending on the work you're doing."
+],
+[
+"p",
+null,
+"You can use our tool to check if a role needs PVG scheme membership."
+]
+],
+"sha": "48f83a5579a4"
 }

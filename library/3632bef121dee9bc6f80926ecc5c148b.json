@@ -1,9 +1,150 @@
 {
 "url": "https://www.mygov.scot/bankruptcy-guide/who-can-go-bankrupt",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Who can go bankrupt - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To apply for bankruptcy in Scotland you must:"
+],
+[
+"li",
+1,
+"live in Scotland (or have lived in Scotland within the last year)"
+],
+[
+"li",
+1,
+"not have been bankrupt in last 5 years (or through MAP in last 10 years)"
+],
+[
+"h",
+null,
+"Types of bankruptcy"
+],
+[
+"p",
+null,
+"There’s 2 types of bankruptcy:"
+],
+[
+"li",
+2,
+"Minimal Assets Process (MAP) – if you’ve few assets or no disposable income"
+],
+[
+"li",
+2,
+"Full Administration – if you do not qualify for MAP"
+],
+[
+"p",
+null,
+"Which type you can apply for depends on your circumstances. A money adviser will need to do a financial assessment to check this."
+],
+[
+"h",
+null,
+"1. MAP"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+3,
+"owe less than £25,000"
+],
+[
+"li",
+3,
+"not own property or land"
+],
+[
+"li",
+3,
+"not own a single asset worth over £1,000"
+],
+[
+"li",
+3,
+"not own assets over £2,000 in total (except for a vehicle up to the value of £3,000 you cannot do without)"
+],
+[
+"p",
+null,
+"You must also have no disposable income (proven by financial assessment)."
+],
+[
+"h",
+null,
+"2. Full Administration"
+],
+[
+"p",
+null,
+"You can apply for this if you do not qualify for MAP."
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+4,
+"owe at least £3,000"
+],
+[
+"li",
+4,
+"be unable to pay the debts you owe (proven by a financial assessment)"
+],
+[
+"h",
+null,
+"If you do not qualify for bankruptcy"
+],
+[
+"p",
+null,
+"Contact a money adviser to check other ways you can deal with debt."
+],
+[
+"p",
+null,
+"The Scottish Government fund organisations to give free professional debt advice."
+],
+[
+"p",
+null,
+"Where to get free debt advice"
+],
+[
+"h",
+null,
+"If you do not live in Scotland"
+],
+[
+"p",
+null,
+"The process to become bankrupt is different for the rest of the UK."
+],
+[
+"li",
+5,
+"Bankruptcy in England or Wales"
+],
+[
+"li",
+5,
+"Bankruptcy in Northern Ireland"
+]
+],
+"sha": "0faefd5664fc"
 }

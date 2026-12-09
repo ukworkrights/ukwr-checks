@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/evisa/set-up-ukvi-account",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "eVisas: access and use your online immigration status",
@@ -143,22 +143,12 @@ null,
 [
 "p",
 null,
-"You’ll also need one of the following, if you have them:"
+"You’ll also need a valid passport and your visa application number. This is either a global web form ( GWF ) number or unique application number ( UAN )."
 ],
 [
-"li",
-6,
-"a valid passport and your visa application number - this is a global web form ( GWF ) number or unique application number ( UAN )"
-],
-[
-"li",
-6,
-"a valid passport and your BRP number"
-],
-[
-"li",
-6,
-"your expired BRP - you can use it for 24 months after the expiry date printed on your card or until 31 December 2026, whichever comes first"
+"p",
+null,
+"If you do not have either of those, you can use a valid passport and an expired BRP number."
 ],
 [
 "p",
@@ -187,18 +177,23 @@ null,
 ],
 [
 "li",
-7,
-"do not have a valid passport or an expired BRP card"
+6,
+"do not have a valid passport"
 ],
 [
 "li",
-7,
+6,
 "cannot access a smartphone or use the app"
 ],
 [
 "p",
 null,
 "You’ll usually be able to access your eVisa straight away if it has been linked to your UKVI account, but it can take up to 24 hours."
+],
+[
+"p",
+null,
+"If you created your account using another document and then added your passport details to your UKVI account, you need to use your passport to sign in instead."
 ],
 [
 "h",
@@ -236,5 +231,5 @@ null,
 "If the person becomes able to manage their own account or a child reaches 18, you should update their UKVI account details . Use their phone number and email address so that they can sign in."
 ]
 ],
-"sha": "c81e0cdc7a8f"
+"sha": "a5bf4a157951"
 }

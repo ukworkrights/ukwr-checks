@@ -1,9 +1,95 @@
 {
 "url": "https://www.mygov.scot/bankruptcy-guide/assets",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Assets - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Your assets might be sold to pay your bankruptcy debts."
+],
+[
+"p",
+null,
+"Assets are the things you own including:"
+],
+[
+"li",
+1,
+"money and savings"
+],
+[
+"li",
+1,
+"property"
+],
+[
+"li",
+1,
+"cars and other vehicles"
+],
+[
+"li",
+1,
+"life insurance policies"
+],
+[
+"li",
+1,
+"jewellery"
+],
+[
+"li",
+1,
+"shares"
+],
+[
+"p",
+null,
+"You usually need to hand over your assets to the trustee."
+],
+[
+"h",
+null,
+"What you can keep"
+],
+[
+"p",
+null,
+"You can usually keep:"
+],
+[
+"li",
+2,
+"things you need for your job, like tools, books or a vehicle"
+],
+[
+"li",
+2,
+"household items, like furniture"
+],
+[
+"p",
+null,
+"But you may need to give these things up if they cost more than a reasonable replacement."
+],
+[
+"h",
+null,
+"Private pension"
+],
+[
+"p",
+null,
+"You can usually keep any money you’ve put into a pension. But if you’re getting payments from it when you’re made bankrupt, these usually count as income."
+],
+[
+"p",
+null,
+"You should talk to the trustee about how bankruptcy could affect a private pension."
+]
+],
+"sha": "4e823111e3ea"
 }

@@ -1,9 +1,140 @@
 {
 "url": "https://www.mygov.scot/adult-disability-payment/applied",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "After you apply for Adult Disability Payment - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"After you apply for Adult Disability Payment, Social Security Scotland may contact you:"
+],
+[
+"li",
+1,
+"to get more information about some of your answers"
+],
+[
+"li",
+1,
+"if you have asked for help to find supporting information"
+],
+[
+"li",
+1,
+"if there is any information you have not been able to give, like account details for payment"
+],
+[
+"li",
+1,
+"to ask you to take part in a consultation"
+],
+[
+"h",
+null,
+"Send supporting information"
+],
+[
+"p",
+null,
+"If you need to send supporting information. You can:"
+],
+[
+"li",
+2,
+"upload your documents online"
+],
+[
+"li",
+2,
+"send them by post"
+],
+[
+"p",
+null,
+"You should send these within 28 days of submitting your part 2 application."
+],
+[
+"p",
+null,
+"You cannot send supporting information by email."
+],
+[
+"p",
+null,
+"Find out more about sending supporting information ."
+],
+[
+"h",
+null,
+"If anything changes while you're waiting for a decision on your application"
+],
+[
+"p",
+null,
+"You need to tell Social Security Scotland if:"
+],
+[
+"li",
+3,
+"anything changes that affects your condition or your needs"
+],
+[
+"li",
+3,
+"you move house"
+],
+[
+"li",
+3,
+"you stay in hospital, residential accommodation or legal detention for 28 days or more"
+],
+[
+"li",
+3,
+"you need to update your payment details"
+],
+[
+"h",
+null,
+"If you currently get Scottish Adult Disability Living Allowance"
+],
+[
+"p",
+null,
+"Find out what happens after you apply for Adult Disability Payment ."
+],
+[
+"h",
+null,
+"Withdraw your application"
+],
+[
+"p",
+null,
+"If you no longer want to apply you need to contact Social Security Scotland and ask them to withdraw your application."
+],
+[
+"p",
+null,
+"You can only do this if Social Security Scotland has not made a decision about your application."
+],
+[
+"p",
+null,
+"If you withdraw your application you can start a new application for Adult Disability Payment at any time."
+],
+[
+"h",
+null,
+"If you currently get Scottish Adult Disability Living Allowance"
+],
+[
+"p",
+null,
+"Find out more about withdrawing your application ."
+]
+],
+"sha": "968c11959276"
 }

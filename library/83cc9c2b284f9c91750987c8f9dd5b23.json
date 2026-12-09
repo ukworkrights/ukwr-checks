@@ -1,9 +1,270 @@
 {
 "url": "https://www.mygov.scot/carer-support-payment/overlapping-benefits",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "State Pension and other benefits that reduce your Carer Support Payment - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you get any of the following benefits, Social Security Scotland will reduce the amount of Carer Support Payment you get:"
+],
+[
+"li",
+1,
+"State Pension – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"Maternity Allowance – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"New Style Employment and Support Allowance – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"New Style Jobseeker’s Allowance – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"Incapacity Benefit – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"Severe Disablement Allowance – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"Widowed Parent’s Allowance – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"Unemployability Supplement (paid with War Pension)"
+],
+[
+"li",
+1,
+"Unemployability Supplement ( Industrial Injuries Disablement Benefit - learn more at GOV.UK )"
+],
+[
+"li",
+1,
+"War Pension Scheme: War Widows or War Widowers Pension – learn more at GOV.UK"
+],
+[
+"li",
+1,
+"War Pension (Additional allowance for spouse element)"
+],
+[
+"li",
+1,
+"Industrial Death Benefit"
+],
+[
+"li",
+1,
+"Training Allowance - this is money the government or local council pays you to help cover your living expenses if you're on certain training schemes"
+],
+[
+"p",
+null,
+"You cannot get one of these benefits and the full amount of Carer Support Payment at the same time. This is because they're all designed to give you an income."
+],
+[
+"p",
+null,
+"If you get payments from a personal or workplace pension, this will not affect your Carer Support Payment."
+],
+[
+"p",
+null,
+"Universal Credit does not affect how much Carer Support Payment you can get. Instead the Department for Work and Pensions will reduce your Universal Credit ."
+],
+[
+"p",
+null,
+"To find out how other benefits can affect your Carer Support Payment, use these benefit calculators ."
+],
+[
+"h",
+null,
+"If your other benefits pay you more than Carer Support Payment"
+],
+[
+"p",
+null,
+"Some people are awarded Carer Support Payment with a payment amount of £0."
+],
+[
+"p",
+null,
+"This happens if one of the benefits listed earlier on this page pays you the same as, or more than Carer Support Payment. This is known as having underlying entitlement."
+],
+[
+"p",
+null,
+"This means you cannot get Scottish Carer Supplement or Carer Additional Person Payment."
+],
+[
+"p",
+null,
+"But it's still worth applying. You might be able to get more money from other benefits , even if you do not get any money from Carer Support Payment."
+],
+[
+"h",
+null,
+"Examples of how other benefits affect Carer Support Payment"
+],
+[
+"p",
+null,
+"The full amount of Carer Support Payment is £86.45 a week."
+],
+[
+"h",
+null,
+"You get State Pension"
+],
+[
+"p",
+null,
+"In this example:"
+],
+[
+"li",
+2,
+"you get more than £86.45 a week from State Pension"
+],
+[
+"li",
+2,
+"you get awarded Carer Support Payment because Social Security Scotland recognise your role as a carer"
+],
+[
+"p",
+null,
+"In this example, you'd get £0 from Carer Support Payment. This is because State Pension pays you more than £86.45 a week."
+],
+[
+"p",
+null,
+"This means you also cannot get:"
+],
+[
+"li",
+3,
+"Scottish Carer Supplement"
+],
+[
+"li",
+3,
+"any Carer Additional Person Payment"
+],
+[
+"p",
+null,
+"If you get less than £86.45 a week from State Pension, you may still get paid some Carer Support Payment."
+],
+[
+"p",
+null,
+"Learn more about State Pension at GOV.UK ."
+],
+[
+"h",
+null,
+"You get less than £86.45 a week from another benefit"
+],
+[
+"p",
+null,
+"In this example:"
+],
+[
+"li",
+4,
+"you get £60 a week from one of the benefits listed earlier, such as Incapacity Benefit"
+],
+[
+"li",
+4,
+"you get awarded Carer Support Payment because Social Security Scotland recognise your role as a carer"
+],
+[
+"p",
+null,
+"In this example, you would not get the full amount of £86.45 from Carer Support Payment."
+],
+[
+"p",
+null,
+"You’d get the £60 a week from your Incapacity Benefit, £26.45 a week from Carer Support Payment and £11.70 a week from Scottish Carer Supplement."
+],
+[
+"p",
+null,
+"Giving you a total of £98.15 a week."
+],
+[
+"p",
+null,
+"If you also get Carer Additional Person Payment, you can add on an extra £10.40 a week for each additional person you provide care for."
+],
+[
+"h",
+null,
+"You get more than £86.45 a week from another benefit"
+],
+[
+"p",
+null,
+"In this example:"
+],
+[
+"li",
+5,
+"you get £100 a week from one of the benefits listed earlier, such as New Style Jobseeker's Allowance"
+],
+[
+"li",
+5,
+"you get awarded Carer Support Payment because Social Security Scotland recognise your role as a carer"
+],
+[
+"p",
+null,
+"In this example, you'd get £0 from Carer Support Payment. This is because your New Style Jobseeker's Allowance pays you more than £86.45 a week."
+],
+[
+"p",
+null,
+"This means you also cannot get:"
+],
+[
+"li",
+6,
+"Scottish Carer Supplement"
+],
+[
+"li",
+6,
+"any Carer Additional Person Payment"
+],
+[
+"p",
+null,
+"But you may be able to get more from other benefits because you're recognised as a carer."
+]
+],
+"sha": "36552572c839"
 }

@@ -1,9 +1,75 @@
 {
 "url": "https://www.mygov.scot/cant-afford-pay-mortgage/government-help",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Check if you can get government help - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"There are government schemes to help you stay in your home if you’re at risk of having it repossessed."
+],
+[
+"p",
+null,
+"Repossession is when your lender takes court action to sell your home to get back the money you owe them. Check what to do if you're at risk of repossession ."
+],
+[
+"h",
+null,
+"Support for Mortgage Interest"
+],
+[
+"p",
+null,
+"If you're a home owner getting certain income related benefits, you could be eligible for the Support for Mortgage Interest (SMI) scheme. This is help towards interest payments on:"
+],
+[
+"li",
+1,
+"your mortgage"
+],
+[
+"li",
+1,
+"loans you've taken out for certain repairs and improvements to your home"
+],
+[
+"p",
+null,
+"You can find out how to claim SMI on GOV.UK ."
+],
+[
+"h",
+null,
+"Home Owners' Support Fund"
+],
+[
+"p",
+null,
+"The Scottish Government's Home Owners' Support Fund could help you."
+],
+[
+"p",
+null,
+"It's made up of two schemes:"
+],
+[
+"li",
+2,
+"Mortgage to Shared Equity – the Scottish Government buys a stake in your property so you can reduce any secured loans you have"
+],
+[
+"li",
+2,
+"Mortgage to Rent – this allows a social landlord to buy your home, and you'll continue to live there as a tenant"
+],
+[
+"p",
+null,
+"Find out more about the Home Owners' Support Fund ."
+]
+],
+"sha": "13d5543fc540"
 }

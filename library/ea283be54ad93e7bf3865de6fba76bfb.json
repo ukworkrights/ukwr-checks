@@ -1,9 +1,95 @@
 {
 "url": "https://www.mygov.scot/property-factors/complaints",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Property factor complaints - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you believe your property factor has not met the terms of your written statement or any part of the code, you can make a complaint to them."
+],
+[
+"p",
+null,
+"Every factor must have a written complaints process."
+],
+[
+"h",
+null,
+"Making a complaint"
+],
+[
+"p",
+null,
+"Follow your factor's complaints process. Make your complaint in writing and keep copies of all correspondence and documents."
+],
+[
+"p",
+null,
+"If you’re not satisfied with the outcome, you can apply to the First-tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"p",
+null,
+"The Scottish Government cannot step in or resolve disputes. This includes the register team."
+],
+[
+"h",
+null,
+"Applying to the housing tribunal"
+],
+[
+"p",
+null,
+"Complete form C2 (Property factor application)."
+],
+[
+"p",
+null,
+"If the issue you’re complaining about happened before 16 August 2021, use form C1 instead."
+],
+[
+"p",
+null,
+"Get the form and notes on completing them on the tribunal website."
+],
+[
+"p",
+null,
+"The tribunal will only accept your application once you’ve completed your factor's complaints process."
+],
+[
+"p",
+null,
+"This service is free."
+],
+[
+"h",
+null,
+"What to include"
+],
+[
+"p",
+null,
+"You must include the following documents with your application:"
+],
+[
+"li",
+1,
+"copies of your complaints"
+],
+[
+"li",
+1,
+"any responses you got to your complaints"
+],
+[
+"li",
+1,
+"a copy of your statement of services, if you have one"
+]
+],
+"sha": "fe45db0c3a3a"
 }

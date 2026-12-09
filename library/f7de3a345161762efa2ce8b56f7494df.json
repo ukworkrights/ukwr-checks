@@ -1,9 +1,115 @@
 {
 "url": "https://www.mygov.scot/court-claim-money",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Make a court claim for money - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can apply to court to claim money you're owed by a person or business."
+],
+[
+"p",
+null,
+"There are 2 ways to do this:"
+],
+[
+"li",
+1,
+"simple procedure – if your case is worth less than £5,000 and isn't complicated"
+],
+[
+"li",
+1,
+"ordinary cause – if your case is worth more than £5,000 or is complicated (you may wish to consider getting legal advice )"
+],
+[
+"p",
+null,
+"Simple procedure replaced 'small claims' and most 'summary cause' claims on 28 November 2016. If your case involves personal injury or housing, apply using the summary cause procedure."
+],
+[
+"p",
+null,
+"There are other ways to recover money you're owed that could be quicker, cheaper and less stressful than going to court."
+],
+[
+"h",
+null,
+"Help and advice"
+],
+[
+"p",
+null,
+"You can get help from Citizens Advice Scotland on making a court claim by either:"
+],
+[
+"li",
+2,
+"making an appointment at your local bureau"
+],
+[
+"li",
+2,
+"visiting the Citizens Advice Scotland website"
+],
+[
+"p",
+null,
+"To speak to someone, you can call Advice Direct Scotland on 0808 800 9060 ( find out about call charges )."
+],
+[
+"p",
+null,
+"You could also speak to a money adviser or solicitor ."
+],
+[
+"p",
+null,
+"For business debt advice, contact Business Debtline Scotland."
+],
+[
+"h",
+null,
+"In-court advice and mediation"
+],
+[
+"p",
+null,
+"At some sheriff courts there are free advice and mediation services for issues such as rent arrears, debt and compensation. This could help you resolve your case before any court action begins."
+],
+[
+"p",
+null,
+"Mediation is when a trained person discusses a problem with both sides to try to find a solution."
+],
+[
+"p",
+null,
+"Contact your local court or Citizens Advice Bureau to see what court advice and mediation services are available."
+],
+[
+"h",
+null,
+"Legal aid"
+],
+[
+"p",
+null,
+"You might be able to get help with the costs of:"
+],
+[
+"li",
+3,
+"advice from a solicitor"
+],
+[
+"li",
+3,
+"representation from a solicitor"
+]
+],
+"sha": "11c45ad50865"
 }

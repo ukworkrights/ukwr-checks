@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/private-renting/document-checks",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Private renting",
@@ -118,32 +118,17 @@ null,
 [
 "p",
 null,
-"If you’ve been given an eVisa, you must get a share code to prove your right to rent."
+"If you have an eVisa, you must get a share code to prove your right to rent."
 ],
 [
 "p",
 null,
-"You may be able to create a UK Visas and Immigration (UKVI) account to access your eVisa if you have one of the following documents:"
-],
-[
-"li",
-3,
-"an expired biometric residence permit ( BRP )"
-],
-[
-"li",
-3,
-"a biometric residence card ( BRC )"
-],
-[
-"li",
-3,
-"a passport containing an ink stamp or a visa vignette sticker"
+"You’ll get an eVisa when you have successfully applied for a visa or other type of permission to be in the UK. You’ll need to set up a UKVI account to access your eVisa if you’ve not done this already."
 ],
 [
 "p",
 null,
-"If you cannot access your eVisa, you may be able to prove your right to rent using your immigration documents ."
+"If you cannot access an eVisa, you may be able to prove your right to rent using your immigration documents ."
 ],
 [
 "h",
@@ -157,22 +142,22 @@ null,
 ],
 [
 "li",
-4,
+3,
 "check your documents or carry out a digital right to rent check to make sure you can rent a property in England"
 ],
 [
 "li",
-4,
+3,
 "check the documents or carry out a digital right to rent check of any other adults living in the property"
 ],
 [
 "li",
-4,
+3,
 "keep copies of your documents or evidence of the digital right to rent check - they can keep these for one year after you’ve left the property"
 ],
 [
 "li",
-4,
+3,
 "return your original documents to you once they’ve finished the check"
 ],
 [
@@ -217,12 +202,12 @@ null,
 ],
 [
 "li",
-5,
+4,
 "a victim of slavery"
 ],
 [
 "li",
-5,
+4,
 "using the Home Office’s voluntary departure scheme"
 ],
 [
@@ -247,12 +232,12 @@ null,
 ],
 [
 "li",
-6,
+5,
 "you’re a British or Irish citizen"
 ],
 [
 "li",
-6,
+5,
 "you have no time limit on your right to stay in the UK"
 ],
 [
@@ -266,5 +251,5 @@ null,
 "They’ll do this check after 12 months or just before your permission to stay runs out, if that’s sooner."
 ]
 ],
-"sha": "adcefd6c56d8"
+"sha": "815489de2f05"
 }

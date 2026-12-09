@@ -1,9 +1,140 @@
 {
 "url": "https://www.mygov.scot/bankruptcy-guide/your-home",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Your home - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"If you own your home"
+],
+[
+"p",
+null,
+"The trustee can sell your home if it's the only way to pay your debts."
+],
+[
+"p",
+null,
+"Before selling your home, the trustee will look at things like:"
+],
+[
+"li",
+1,
+"the home's value"
+],
+[
+"li",
+1,
+"if any children live in it"
+],
+[
+"li",
+1,
+"if you've any loans secured on it"
+],
+[
+"p",
+null,
+"The trustee will discuss all options available to you about your home. They need to do this within the first year of your bankruptcy."
+],
+[
+"h",
+null,
+"If you do not agree to the sale"
+],
+[
+"p",
+null,
+"If you or your partner do not agree to sell your home, the trustee can apply to the Sheriff Court to force its sale."
+],
+[
+"p",
+null,
+"The court could:"
+],
+[
+"li",
+2,
+"grant an order to allow the sale and to evict you"
+],
+[
+"li",
+2,
+"refuse to grant an order"
+],
+[
+"li",
+2,
+"delay granting an order for up to 3 years to let you find somewhere else to live"
+],
+[
+"h",
+null,
+"Joint owners"
+],
+[
+"p",
+null,
+"If you own your home with someone else, the trustee can only take the bankrupt's share of the 'equity'. This is the home's value after the mortgage is taken off."
+],
+[
+"p",
+null,
+"Someone else can buy your share of the equity. For example, the joint owner."
+],
+[
+"h",
+null,
+"If you're made homeless"
+],
+[
+"p",
+null,
+"The local council will consider you ‘homeless’ if the trustee tells you they need to sell your home. This means they need to help find you somewhere else to live."
+],
+[
+"p",
+null,
+"More information if you're homelessness or have nowhere safe to stay ."
+],
+[
+"h",
+null,
+"If you cannot pay your mortgage"
+],
+[
+"p",
+null,
+"If you do not pay your mortgage the lender can repossess your home. The trustee cannot stop the repossession."
+],
+[
+"p",
+null,
+"If the bank sells your home to pay the mortgage, they transfer anything left to the trustee. The trustee will use this towards your debt."
+],
+[
+"p",
+null,
+"If the sale does not cover the mortgage, what's left can be included in your bankruptcy debt."
+],
+[
+"h",
+null,
+"Rented property"
+],
+[
+"p",
+null,
+"If you rent your home you should check your tenancy agreement to see if bankruptcy affects it."
+],
+[
+"p",
+null,
+"If your landlord is a creditor, then the trustee will need to tell them about your bankruptcy."
+]
+],
+"sha": "77794c5fcb38"
 }

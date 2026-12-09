@@ -1,9 +1,335 @@
 {
 "url": "https://www.mygov.scot/council-tax/pay-your-bill",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Paying your Council Tax bill - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Your Council Tax bill tells you:"
+],
+[
+"li",
+1,
+"who is registered for Council Tax in your home"
+],
+[
+"li",
+1,
+"how much you have to pay for the year"
+],
+[
+"li",
+1,
+"how that amount has been worked out"
+],
+[
+"li",
+1,
+"the dates you have to pay"
+],
+[
+"p",
+null,
+"The cost is usually split into 10 monthly payments. You may also be able to pay smaller amounts:"
+],
+[
+"li",
+2,
+"every week"
+],
+[
+"li",
+2,
+"every 2 weeks"
+],
+[
+"li",
+2,
+"over 12 months instead of 10"
+],
+[
+"p",
+null,
+"Ask your local council about the payment options they offer."
+],
+[
+"h",
+null,
+"Working out how much you’ll pay"
+],
+[
+"p",
+null,
+"You’ll need to know 3 things:"
+],
+[
+"li",
+3,
+"the Council Tax band of your home as listed on the Scottish Assessors website"
+],
+[
+"li",
+3,
+"how much your local council charges for that band"
+],
+[
+"li",
+3,
+"if your bill will have a discount, reduction or exemption applied"
+],
+[
+"p",
+null,
+"If you have an empty property or a second home , you may need to pay a rate that’s different from what your council charges for main homes."
+],
+[
+"p",
+null,
+"Contact your local council if you want a full explanation of how they calculate your bill."
+],
+[
+"h",
+null,
+"How to pay and check your balance"
+],
+[
+"p",
+null,
+"Each council offers its own Council Tax services that let you:"
+],
+[
+"li",
+4,
+"check your Council Tax account balance"
+],
+[
+"li",
+4,
+"make Council Tax payments"
+],
+[
+"li",
+4,
+"make Council Tax enquiries"
+],
+[
+"p",
+null,
+"You can usually check your balance and pay online. You can also set up a Direct Debit or a standing order from your bank account."
+],
+[
+"p",
+null,
+"Check your bill to find out which other payment methods you can use."
+],
+[
+"p",
+null,
+"Check your local council's Council Tax service online"
+],
+[
+"li",
+5,
+"Aberdeen City Council"
+],
+[
+"li",
+5,
+"Aberdeenshire Council"
+],
+[
+"li",
+5,
+"Angus Council"
+],
+[
+"li",
+5,
+"Argyll and Bute Council"
+],
+[
+"li",
+5,
+"Clackmannanshire Council"
+],
+[
+"li",
+5,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+5,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+5,
+"Dundee City Council"
+],
+[
+"li",
+5,
+"East Ayrshire Council"
+],
+[
+"li",
+5,
+"East Dunbartonshire Council"
+],
+[
+"li",
+5,
+"East Lothian Council"
+],
+[
+"li",
+5,
+"East Renfrewshire Council"
+],
+[
+"li",
+5,
+"Edinburgh Council"
+],
+[
+"li",
+5,
+"Falkirk Council"
+],
+[
+"li",
+5,
+"Fife Council"
+],
+[
+"li",
+5,
+"Glasgow City Council"
+],
+[
+"li",
+5,
+"Highland Council"
+],
+[
+"li",
+5,
+"Inverclyde Council"
+],
+[
+"li",
+5,
+"Midlothian Council"
+],
+[
+"li",
+5,
+"Moray Council"
+],
+[
+"li",
+5,
+"North Ayrshire Council"
+],
+[
+"li",
+5,
+"North Lanarkshire Council"
+],
+[
+"li",
+5,
+"Orkney Islands Council"
+],
+[
+"li",
+5,
+"Perth and Kinross Council"
+],
+[
+"li",
+5,
+"Renfrewshire Council"
+],
+[
+"li",
+5,
+"Scottish Borders Council"
+],
+[
+"li",
+5,
+"Shetland Islands Council"
+],
+[
+"li",
+5,
+"South Ayrshire Council"
+],
+[
+"li",
+5,
+"South Lanarkshire Council"
+],
+[
+"li",
+5,
+"Stirling Council"
+],
+[
+"li",
+5,
+"West Dunbartonshire Council"
+],
+[
+"li",
+5,
+"West Lothian Council"
+],
+[
+"h",
+null,
+"If you think your bill is wrong"
+],
+[
+"p",
+null,
+"You can challenge your bill or your Council Tax band if you think they’re wrong. You must keep paying your Council Tax while you wait for a response."
+],
+[
+"h",
+null,
+"If you think your bill is calculated wrongly"
+],
+[
+"p",
+null,
+"Contact your local council if you think you should be getting a discount based on your household circumstances ."
+],
+[
+"h",
+null,
+"If you think your Council Tax band is wrong"
+],
+[
+"p",
+null,
+"You can challenge your Council Tax band on the Scottish Assessors website if you think it is wrong."
+],
+[
+"h",
+null,
+"If you want to appeal the decision"
+],
+[
+"p",
+null,
+"If your local council or the Scottish Assessors do not find in your favour you may be able to appeal. To do this, apply to the First-tier Tribunal for Scotland (Local Taxation Chamber) ."
+]
+],
+"sha": "02fa19acdaf9"
 }

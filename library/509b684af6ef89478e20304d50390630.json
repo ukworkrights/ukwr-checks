@@ -1,14 +1,19 @@
 {
 "url": "https://www.gov.uk/universal-credit/eligibility",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
-"kind": "gov.uk guide",
-"title": "Universal Credit",
+"kind": "gov.uk redirect",
+"title": "Universal Credit: Who can get Universal Credit - GOV.UK",
 "blocks": [
 [
 "h",
 null,
-"Eligibility"
+"Universal Credit"
+],
+[
+"h",
+null,
+"Who can get Universal Credit"
 ],
 [
 "p",
@@ -264,7 +269,12 @@ null,
 "p",
 null,
 "If you’re in the armed forces and stationed abroad, you can apply for Universal Credit. You’ll need to use a specific address when you apply ."
+],
+[
+"h",
+null,
+"Related content"
 ]
 ],
-"sha": "448d155f0d8b"
+"sha": "55cd5a79ab21"
 }

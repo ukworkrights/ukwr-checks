@@ -1,9 +1,240 @@
 {
 "url": "https://www.mygov.scot/low-emission-zones/vehicles",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Check if you can drive a vehicle in a Low Emission Zone - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Unless it is exempt, your vehicle must meet specific Euro emission standards to be driven in a Low Emission Zone (LEZ) in Scotland."
+],
+[
+"p",
+null,
+"These are:"
+],
+[
+"li",
+1,
+"Euro 4 for petrol cars and vans"
+],
+[
+"li",
+1,
+"Euro 6 for diesel cars and vans"
+],
+[
+"li",
+1,
+"Euro VI for diesel buses, coaches and HGVs"
+],
+[
+"li",
+1,
+"Euro IV for petrol buses, coaches and HGVs"
+],
+[
+"p",
+null,
+"Vehicles that meet these are called ‘compliant’."
+],
+[
+"h",
+null,
+"Check your vehicle"
+],
+[
+"p",
+null,
+"Use your vehicle’s registration number to check if it can be driven in a LEZ."
+],
+[
+"p",
+null,
+"If your vehicle is not registered in the UK, you cannot use this checker. Check your vehicle’s emissions standards in the vehicle manual or with the manufacturer. You can also contact your national vehicle authority."
+],
+[
+"h",
+null,
+"Vehicles you do not need to check"
+],
+[
+"p",
+null,
+"LEZ restrictions do not apply to these vehicles:"
+],
+[
+"li",
+2,
+"motorbikes"
+],
+[
+"li",
+2,
+"mopeds"
+],
+[
+"li",
+2,
+"fully electric vehicles"
+],
+[
+"p",
+null,
+"Hybrid vehicles are subject to the same restrictions as fully petrol or diesel vehicles. Check if yours is compliant using the vehicle checker before you drive it in a LEZ."
+],
+[
+"h",
+null,
+"If your vehicle is non-compliant"
+],
+[
+"p",
+null,
+"If your vehicle does not meet the emission standards, it may be exempt. If it is, you can drive it in a LEZ. Check which vehicles are exempt ."
+],
+[
+"p",
+null,
+"If it is non-compliant and not exempt, you may get a fine for driving it in a LEZ. Check information on LEZ fines ."
+],
+[
+"h",
+null,
+"Problems with the checker results"
+],
+[
+"h",
+null,
+"You have a Penalty Charge Notice (PCN)"
+],
+[
+"p",
+null,
+"If you have a penalty charge and you believe your vehicle is compliant, you must contact the council that issued the charge. Transport Scotland and the Scottish Government cannot help you if you have a penalty charge."
+],
+[
+"p",
+null,
+"The council will confirm with the DVLA if your vehicle is compliant if you appeal. If it is compliant, the DVLA will update their records to show this."
+],
+[
+"p",
+null,
+"Check how to appeal a LEZ fine ."
+],
+[
+"h",
+null,
+"Your checker result looks incorrect"
+],
+[
+"p",
+null,
+"If you have not yet driven in a LEZ but you think your result is incorrect, contact us by email."
+],
+[
+"p",
+null,
+"Email lowemissionzonesenquiries@gov.scot with the following information:"
+],
+[
+"li",
+3,
+"the owner’s name and address"
+],
+[
+"li",
+3,
+"the vehicle make, model and colour"
+],
+[
+"li",
+3,
+"the vehicle registration number (number plate)"
+],
+[
+"p",
+null,
+"We need this information to check if your vehicle is compliant. We will share this information with the DVLA."
+],
+[
+"p",
+null,
+"If you have received a penalty charge, Transport Scotland and the Scottish Government cannot help you. You must contact the council who gave it to you. Check how to appeal a LEZ fine ."
+],
+[
+"h",
+null,
+"Your vehicle registration number has changed"
+],
+[
+"p",
+null,
+"Your result may not be correct if your registration number has changed in the last 5 years."
+],
+[
+"p",
+null,
+"Contact us by email if you think your result is incorrect."
+],
+[
+"p",
+null,
+"Email lowemissionzonesenquiries@gov.scot with the following information:"
+],
+[
+"li",
+4,
+"the owner’s name and address"
+],
+[
+"li",
+4,
+"the vehicle make, model and colour"
+],
+[
+"li",
+4,
+"the vehicle registration number (number plate)"
+],
+[
+"p",
+null,
+"If you have received a penalty charge, Transport Scotland and the Scottish Government cannot help you. You must contact the council who gave it to you. Check how to appeal a LEZ fine ."
+],
+[
+"h",
+null,
+"If you are buying or selling a vehicle"
+],
+[
+"p",
+null,
+"When buying or selling a vehicle, check if the vehicle meets the emission standards or is exempt."
+],
+[
+"p",
+null,
+"A vehicle that currently has an exemption may not be compliant if it changes ownership or usage."
+],
+[
+"p",
+null,
+"Check vehicle exemptions for LEZs ."
+],
+[
+"h",
+null,
+"Privacy policy"
+],
+[
+"p",
+null,
+"Check how we process and handle your data ."
+]
+],
+"sha": "d34e37a4134a"
 }

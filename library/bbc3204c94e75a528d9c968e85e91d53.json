@@ -1,9 +1,175 @@
 {
 "url": "https://www.mygov.scot/parking-bus-lane-fine/bus-lane-charge-notice",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Bus lane charge notices from the council - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Bus lane charge notices are issued by the following councils in Scotland:"
+],
+[
+"li",
+1,
+"Aberdeen City Council"
+],
+[
+"li",
+1,
+"City of Edinburgh Council"
+],
+[
+"li",
+1,
+"Glasgow City Council"
+],
+[
+"p",
+null,
+"If you have a bus lane charge from another council area, it will either be a:"
+],
+[
+"li",
+2,
+"penalty charge notice from the council"
+],
+[
+"li",
+2,
+"fixed penalty notice from the police"
+],
+[
+"h",
+null,
+"How to pay a bus lane charge notice"
+],
+[
+"p",
+null,
+"You have 28 days to pay or challenge the fine. If you pay within 14 days, the fine is reduced by 50%."
+],
+[
+"p",
+null,
+"Pay online with Aberdeen City Council ."
+],
+[
+"p",
+null,
+"Pay online with City of Edinburgh Council ."
+],
+[
+"p",
+null,
+"Pay or challenge the fine online with Glasgow City Council ."
+],
+[
+"h",
+null,
+"If you do not pay"
+],
+[
+"p",
+null,
+"The fine will be increased by 50% if you do not pay within 28 days."
+],
+[
+"p",
+null,
+"If you do not pay or challenge by this date, the council can register the debt with the court. They can try to recover the money from you."
+],
+[
+"h",
+null,
+"Challenging a charge notice"
+],
+[
+"p",
+null,
+"You can only challenge a bus lane charge notice for certain reasons. These are written on the back of your fine."
+],
+[
+"h",
+null,
+"How to challenge"
+],
+[
+"p",
+null,
+"Contact the local council to challenge it. You must do this within 28 days of the date on the fine."
+],
+[
+"p",
+null,
+"Challenge the fine online with Aberdeen City Council ."
+],
+[
+"p",
+null,
+"Challenge the fine online with City of Edinburgh Council ."
+],
+[
+"p",
+null,
+"Pay or challenge the fine online with Glasgow City Council ."
+],
+[
+"h",
+null,
+"If the council accepts your challenge"
+],
+[
+"p",
+null,
+"The fine will be cancelled. You do not have to pay."
+],
+[
+"h",
+null,
+"If the council rejects your challenge"
+],
+[
+"p",
+null,
+"You’ll get a letter called a ‘Notice of Rejection’. You must then pay the fine or appeal it at a tribunal."
+],
+[
+"p",
+null,
+"You can appeal to the First-tier Tribunal for Scotland (General Regulatory Chamber) if your challenge is unsuccessful."
+],
+[
+"p",
+null,
+"You can only appeal to the tribunal after you’ve challenged the penalty charge with the council and have a ‘Notice of Rejection’ letter."
+],
+[
+"h",
+null,
+"How to appeal to the tribunal"
+],
+[
+"p",
+null,
+"Visit the General Regulatory Chamber website for information on:"
+],
+[
+"li",
+3,
+"how to appeal"
+],
+[
+"li",
+3,
+"getting a decision"
+],
+[
+"li",
+3,
+"how to appeal a tribunal decision"
+]
+],
+"sha": "42e2ecb8d9d6"
 }

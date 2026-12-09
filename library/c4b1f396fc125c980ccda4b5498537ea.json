@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/universal-credit/how-to-claim",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Universal Credit",
@@ -221,6 +221,11 @@ null,
 "Universal Credit helpline Telephone: 0800 328 5644 Welsh language: 0800 328 1744 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 328 5644 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 8am to 6pm Find out about call charges"
 ],
 [
+"p",
+null,
+"Check Christmas and New Year opening times for the helpline ."
+],
+[
 "h",
 null,
 "Help to Claim"
@@ -361,5 +366,5 @@ null,
 "You can challenge a decision about your claim. This is called asking for mandatory reconsideration."
 ]
 ],
-"sha": "353fd392ca0e"
+"sha": "282dcb95c00f"
 }

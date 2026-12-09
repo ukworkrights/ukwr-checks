@@ -1,9 +1,80 @@
 {
 "url": "https://www.mygov.scot/police-complaints",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Complain about the police - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"(Or press Esc key)"
+],
+[
+"p",
+null,
+"You can complain about the police on the Police Scotland website."
+],
+[
+"h",
+null,
+"Help with your complaint"
+],
+[
+"p",
+null,
+"Other organisations that provide advice and guidance on complaints about the police include:"
+],
+[
+"li",
+1,
+"Citizens Advice Scotland"
+],
+[
+"li",
+1,
+"Scottish Refugee Council (SRC)"
+],
+[
+"li",
+1,
+"Equality and Human Rights Commission"
+],
+[
+"li",
+1,
+"Police Investigations and Review Commissioner (PIRC)"
+],
+[
+"li",
+1,
+"Crown Office and Procurator Fiscal Service (COPFS)"
+],
+[
+"h",
+null,
+"If you're unhappy about how your complaint has been handled"
+],
+[
+"p",
+null,
+"Contact the Police Investigations and Review Commissioner (PIRC) for a Complaint Handling Review if you're not satisfied with the way your complaint has been dealt with."
+],
+[
+"p",
+null,
+"The PIRC is independent of the police."
+],
+[
+"p",
+null,
+"You must send your application to the PIRC within 3 months of the police sending you their findings about your complaint."
+],
+[
+"p",
+null,
+"If your application isn't received within 3 months of that date, the PIRC may be unable to accept your case (unless there are exceptional circumstances that you can detail in your application to them)."
+]
+],
+"sha": "469c33ded8c6"
 }

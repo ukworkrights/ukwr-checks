@@ -1,9 +1,425 @@
 {
 "url": "https://www.mygov.scot/parking-bus-lane-fine/penalty-charge-notice",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Penalty charge notices from the council - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"The council can give you a penalty charge notice (PCN) if you:"
+],
+[
+"li",
+1,
+"do not have a valid parking ticket"
+],
+[
+"li",
+1,
+"park on the pavement or in front of a dropped kerb"
+],
+[
+"li",
+1,
+"double park in the street"
+],
+[
+"li",
+1,
+"drive in a bus lane in certain council areas"
+],
+[
+"li",
+1,
+"drive a vehicle in a Low Emission Zone (LEZ) that does not meet LEZ emission standards"
+],
+[
+"h",
+null,
+"How to pay a PCN"
+],
+[
+"p",
+null,
+"You have 28 days to pay. The fine is reduced by 50% if you pay within 14 days."
+],
+[
+"p",
+null,
+"When paying you’ll need:"
+],
+[
+"li",
+2,
+"your fine number"
+],
+[
+"li",
+2,
+"the vehicle registration number"
+],
+[
+"li",
+2,
+"your payment method, such as a debit or credit card"
+],
+[
+"p",
+null,
+"You can check how to pay a PCN on your council’s website if it’s listed below. Otherwise check the back of the ticket for how to pay."
+],
+[
+"p",
+null,
+"Visit your local council's website to pay a PCN"
+],
+[
+"li",
+3,
+"Aberdeen City Council"
+],
+[
+"li",
+3,
+"Angus Council"
+],
+[
+"li",
+3,
+"Argyll and Bute Council"
+],
+[
+"li",
+3,
+"Dundee City Council"
+],
+[
+"li",
+3,
+"East Ayrshire Council"
+],
+[
+"li",
+3,
+"East Dunbartonshire Council"
+],
+[
+"li",
+3,
+"East Lothian Council"
+],
+[
+"li",
+3,
+"East Renfrewshire Council"
+],
+[
+"li",
+3,
+"Edinburgh Council"
+],
+[
+"li",
+3,
+"Falkirk Council"
+],
+[
+"li",
+3,
+"Fife Council"
+],
+[
+"li",
+3,
+"Glasgow City Council"
+],
+[
+"li",
+3,
+"Highland Council"
+],
+[
+"li",
+3,
+"Inverclyde Council"
+],
+[
+"li",
+3,
+"Midlothian Council"
+],
+[
+"li",
+3,
+"Moray Council"
+],
+[
+"li",
+3,
+"North Ayrshire Council"
+],
+[
+"li",
+3,
+"North Lanarkshire Council"
+],
+[
+"li",
+3,
+"Perth and Kinross Council"
+],
+[
+"li",
+3,
+"Renfrewshire Council"
+],
+[
+"li",
+3,
+"South Ayrshire Council"
+],
+[
+"li",
+3,
+"South Lanarkshire Council"
+],
+[
+"li",
+3,
+"Stirling Council"
+],
+[
+"h",
+null,
+"If you do not pay"
+],
+[
+"p",
+null,
+"You’ll get a reminder if you do not pay within 28 days."
+],
+[
+"p",
+null,
+"If you still do not pay, you’ll get a second reminder. This tells you to pay an increased fee by a new date – usually 50% more."
+],
+[
+"p",
+null,
+"If you do not pay or challenge by this date, the council can register the debt with the court. They can try to recover the money from you."
+],
+[
+"h",
+null,
+"If you break LEZ rules more than once"
+],
+[
+"p",
+null,
+"You can be fined extra if you break LEZ rules again within 90 days. Check the rules for LEZ fines ."
+],
+[
+"h",
+null,
+"Challenging a PCN"
+],
+[
+"p",
+null,
+"You can challenge a PCN if it should not have been given to you."
+],
+[
+"p",
+null,
+"For example, you could challenge it if the offence did not happen, or you did not own the vehicle at the time it happened."
+],
+[
+"p",
+null,
+"You can check how to challenge a PCN on your council’s website if it’s listed below. Otherwise check the back of the ticket for how to challenge it."
+],
+[
+"p",
+null,
+"Visit your local council's website to challenge a PCN"
+],
+[
+"li",
+4,
+"Aberdeen City Council"
+],
+[
+"li",
+4,
+"Angus Council"
+],
+[
+"li",
+4,
+"Argyll and Bute Council"
+],
+[
+"li",
+4,
+"Dundee City Council"
+],
+[
+"li",
+4,
+"East Ayrshire Council"
+],
+[
+"li",
+4,
+"East Dunbartonshire Council"
+],
+[
+"li",
+4,
+"East Lothian Council"
+],
+[
+"li",
+4,
+"East Renfrewshire Council"
+],
+[
+"li",
+4,
+"Edinburgh Council"
+],
+[
+"li",
+4,
+"Falkirk Council"
+],
+[
+"li",
+4,
+"Fife Council"
+],
+[
+"li",
+4,
+"Glasgow City Council"
+],
+[
+"li",
+4,
+"Highland Council"
+],
+[
+"li",
+4,
+"Inverclyde Council"
+],
+[
+"li",
+4,
+"Midlothian Council"
+],
+[
+"li",
+4,
+"Moray Council"
+],
+[
+"li",
+4,
+"North Ayrshire Council"
+],
+[
+"li",
+4,
+"North Lanarkshire Council"
+],
+[
+"li",
+4,
+"Perth and Kinross Council"
+],
+[
+"li",
+4,
+"Renfrewshire Council"
+],
+[
+"li",
+4,
+"South Ayrshire Council"
+],
+[
+"li",
+4,
+"South Lanarkshire Council"
+],
+[
+"li",
+4,
+"Stirling Council"
+],
+[
+"h",
+null,
+"If the council accepts your challenge"
+],
+[
+"p",
+null,
+"The fine will be cancelled. You do not have to pay."
+],
+[
+"h",
+null,
+"If the council rejects your challenge"
+],
+[
+"p",
+null,
+"You’ll get a letter called a ‘Notice of Rejection’. You must then pay the fine or appeal it at a tribunal."
+],
+[
+"h",
+null,
+"Appealing a council fine at the tribunal"
+],
+[
+"p",
+null,
+"You can appeal to the First-tier Tribunal for Scotland (General Regulatory Chamber) if your challenge is unsuccessful."
+],
+[
+"p",
+null,
+"You can only appeal to the tribunal after you’ve challenged the penalty charge with the council and have a ‘Notice of Rejection’ letter."
+],
+[
+"h",
+null,
+"How to appeal to the tribunal"
+],
+[
+"p",
+null,
+"Visit the General Regulatory Chamber website for information on:"
+],
+[
+"li",
+5,
+"how to appeal"
+],
+[
+"li",
+5,
+"getting a decision"
+],
+[
+"li",
+5,
+"how to appeal a tribunal decision"
+]
+],
+"sha": "b16097ae5f39"
 }

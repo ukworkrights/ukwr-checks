@@ -1,9 +1,90 @@
 {
 "url": "https://www.mygov.scot/tenant-repairs/problems",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "If your private landlord does not do repairs - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you’ve reported repairs to your landlord, and they have not done the repair work, you can take them to a tribunal."
+],
+[
+"p",
+null,
+"The tribunal is called the First-Tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"h",
+null,
+"What the tribunal can do"
+],
+[
+"p",
+null,
+"The tribunal can:"
+],
+[
+"li",
+1,
+"hold a hearing"
+],
+[
+"li",
+1,
+"inspect the property"
+],
+[
+"li",
+1,
+"decide if the property meets the required standard of repair"
+],
+[
+"p",
+null,
+"The tribunal can give your landlord a Repairing Standard Enforcement Order. This tells them what repair work to do, and when they must do it by."
+],
+[
+"p",
+null,
+"It’s a criminal offence for your landlord to ignore this order."
+],
+[
+"h",
+null,
+"How to apply to the tribunal"
+],
+[
+"p",
+null,
+"Use application form A (Repairs Application) to apply. Get form A and notes on completing it on the tribunal website ."
+],
+[
+"p",
+null,
+"You’ll need to provide copies of:"
+],
+[
+"li",
+2,
+"your tenancy agreement"
+],
+[
+"li",
+2,
+"copies of letters or emails you sent your landlord to report the repairs"
+],
+[
+"li",
+2,
+"any evidence you have, such as photos"
+],
+[
+"p",
+null,
+"There’s no cost to apply to the tribunal."
+]
+],
+"sha": "33b99e05d962"
 }

@@ -1,9 +1,45 @@
 {
 "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/interdicts",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Interdicts - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"An interdict is a court order that tells someone not to do something. For example that they must stay away from:"
+],
+[
+"li",
+1,
+"you"
+],
+[
+"li",
+1,
+"your children"
+],
+[
+"li",
+1,
+"a specific place such as your home"
+],
+[
+"p",
+null,
+"The court may also be able to attach a power of arrest to the interdict. Your solicitor would need to explain to the court why a power of arrest is needed to protect you."
+],
+[
+"p",
+null,
+"If you need protection quickly, your solicitor can ask for a temporary emergency interdict (an 'interim' interdict), to be put in place while the court looks at the case."
+],
+[
+"p",
+null,
+"If someone breaks the order, you can go back to court. The court will decide what to do about a breach of the order. This can include finding the person in contempt of court which could mean they go to jail or be given a fine, or both."
+]
+],
+"sha": "d137797ea018"
 }

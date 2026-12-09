@@ -1,9 +1,135 @@
 {
 "url": "https://www.mygov.scot/bankruptcy-guide/bankruptcy-application-process",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Bankruptcy application process - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You need to apply for bankruptcy through an approved money adviser. You cannot apply yourself."
+],
+[
+"p",
+null,
+"How to go bankrupt: step by step"
+],
+[
+"p",
+null,
+"The money adviser applies online on your behalf. They send it to Accountant in Bankruptcy (AiB)."
+],
+[
+"p",
+null,
+"AiB decides if you should go bankrupt."
+],
+[
+"h",
+null,
+"Financial assessment"
+],
+[
+"p",
+null,
+"The money adviser will ask about things like your:"
+],
+[
+"li",
+1,
+"income"
+],
+[
+"li",
+1,
+"outgoings"
+],
+[
+"li",
+1,
+"any assets you have"
+],
+[
+"li",
+1,
+"your debts"
+],
+[
+"p",
+null,
+"They’ll check if you qualify for bankruptcy."
+],
+[
+"h",
+null,
+"Getting a decision"
+],
+[
+"p",
+null,
+"You usually get a decision within 8 working days."
+],
+[
+"p",
+null,
+"This is as long as AiB has all the information they need."
+],
+[
+"h",
+null,
+"If AiB need more information"
+],
+[
+"p",
+null,
+"AiB will write to you if they need more information to process your application. You have 21 days to send this information."
+],
+[
+"p",
+null,
+"If you do not send it on time AiB can refuse your application."
+],
+[
+"h",
+null,
+"Bankruptcy award letter"
+],
+[
+"p",
+null,
+"AiB will write to you with their decision. If they agree your application, you’ll get an award letter which will confirm:"
+],
+[
+"li",
+2,
+"you’ve been ‘awarded’ bankruptcy"
+],
+[
+"li",
+2,
+"the date it starts"
+],
+[
+"li",
+2,
+"your ‘trustee’ details"
+],
+[
+"li",
+2,
+"the amount of any monthly payments (where it applies)"
+],
+[
+"li",
+2,
+"how long any monthly payments will last for (4 years for most people)"
+],
+[
+"p",
+null,
+"They'll also include a leaflet about bankruptcy rules and your responsibilities."
+]
+],
+"sha": "b5de4249b7a2"
 }

@@ -1,9 +1,165 @@
 {
 "url": "https://www.mygov.scot/tenant-deposits/protection",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "When your tenancy deposit must be protected - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Your landlord must protect your deposit in a tenancy deposit scheme unless they're exempt."
+],
+[
+"p",
+null,
+"They must do this within 30 working days of the tenancy starting."
+],
+[
+"p",
+null,
+"The scheme protects your money until the end of the tenancy. Your landlord cannot access the money or use it during your tenancy."
+],
+[
+"h",
+null,
+"Deposit schemes your landlord can use"
+],
+[
+"p",
+null,
+"There are 3 government-approved schemes in Scotland:"
+],
+[
+"li",
+1,
+"Letting Protection Service Scotland"
+],
+[
+"li",
+1,
+"mydeposits Scotland"
+],
+[
+"li",
+1,
+"SafeDeposits Scotland"
+],
+[
+"p",
+null,
+"If they do not protect the deposit in one of these schemes, they’re breaking the law."
+],
+[
+"h",
+null,
+"Check if your landlord is exempt from protecting your deposit"
+],
+[
+"p",
+null,
+"Your landlord does not need to use a tenancy deposit scheme if any of the following apply:"
+],
+[
+"li",
+2,
+"they return the full deposit to you within 30 working days of the start of the tenancy"
+],
+[
+"li",
+2,
+"they live in the property with you"
+],
+[
+"li",
+2,
+"your landlord is a family member, not including cousins"
+],
+[
+"li",
+2,
+"you're a religious organisation"
+],
+[
+"li",
+2,
+"the property is supported accommodation"
+],
+[
+"li",
+2,
+"you have an agricultural or crofting tenancy"
+],
+[
+"li",
+2,
+"the property is subject to control orders"
+],
+[
+"li",
+2,
+"you're on holiday and staying in a short-term let"
+],
+[
+"h",
+null,
+"Information your landlord must give you"
+],
+[
+"p",
+null,
+"Within 30 days of the tenancy starting, your landlord must tell you in writing:"
+],
+[
+"li",
+3,
+"the address of the rented property"
+],
+[
+"li",
+3,
+"how much deposit you paid and when they got it"
+],
+[
+"li",
+3,
+"the date they paid it into a scheme"
+],
+[
+"li",
+3,
+"the scheme’s name and contact details"
+],
+[
+"li",
+3,
+"that they’re registered as a landlord, or have applied to register"
+],
+[
+"li",
+3,
+"when they would want to keep some or all the deposit at the end of the tenancy"
+],
+[
+"h",
+null,
+"If your landlord fails to protect your deposit"
+],
+[
+"p",
+null,
+"Check what to do if your landlord does not protect your deposit ."
+],
+[
+"h",
+null,
+"At the end of the tenancy"
+],
+[
+"p",
+null,
+"Your landlord must follow rules for returning a deposit ."
+]
+],
+"sha": "1d95b0fb5627"
 }

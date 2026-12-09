@@ -1,9 +1,45 @@
 {
 "url": "https://www.mygov.scot/complain-social-service-worker",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Complain about a social service worker - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"The Scottish Social Services Council (SSSC) is the regulator for social service workers in Scotland."
+],
+[
+"p",
+null,
+"You can raise a concern with the SSSC about a registered member if:"
+],
+[
+"li",
+1,
+"you're an employer and they're your employee"
+],
+[
+"li",
+1,
+"they're a student and you work for the Higher Education Institution they attend"
+],
+[
+"li",
+1,
+"you're a member of the public and you want to complain about a worker"
+],
+[
+"li",
+1,
+"you're a social service worker and you're concerned about a colleague."
+],
+[
+"p",
+null,
+"Visit the SSSC website for more information on when and how to raise a concern about a social service worker."
+]
+],
+"sha": "11c59aea8847"
 }

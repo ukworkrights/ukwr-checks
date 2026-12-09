@@ -1,9 +1,450 @@
 {
 "url": "https://www.mygov.scot/benefit-overpayments",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Benefit overpayments - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You might be overpaid a benefit if:"
+],
+[
+"li",
+1,
+"your circumstances change"
+],
+[
+"li",
+1,
+"you or Social Security Scotland make a mistake"
+],
+[
+"h",
+null,
+"How to repay a benefit"
+],
+[
+"p",
+null,
+"We'll send you a letter telling you what you owe and how to repay it."
+],
+[
+"p",
+null,
+"There are different ways you can pay."
+],
+[
+"h",
+null,
+"Over the phone"
+],
+[
+"p",
+null,
+"You can make a payment over the phone using a debit card by calling 0800 001 4542. We can only accept debit card payments over the phone."
+],
+[
+"h",
+null,
+"Internet banking"
+],
+[
+"p",
+null,
+"Pay into our account and use your Social Security reference number as the payment reference. You can find this on your notice to pay."
+],
+[
+"p",
+null,
+"Social Security account details (if your bank account is in the UK)"
+],
+[
+"p",
+null,
+"Account number"
+],
+[
+"p",
+null,
+"Sort code"
+],
+[
+"p",
+null,
+"Account name"
+],
+[
+"p",
+null,
+"21044612"
+],
+[
+"p",
+null,
+"83-06-08"
+],
+[
+"p",
+null,
+"SSS Debt Management"
+],
+[
+"h",
+null,
+"If you're paying from an overseas account"
+],
+[
+"p",
+null,
+"Use these details:"
+],
+[
+"p",
+null,
+"Social Security account details (if your bank account is overseas)"
+],
+[
+"p",
+null,
+"Account number"
+],
+[
+"p",
+null,
+"Sort code"
+],
+[
+"p",
+null,
+"Account name"
+],
+[
+"p",
+null,
+"IBAN number"
+],
+[
+"p",
+null,
+"21044612"
+],
+[
+"p",
+null,
+"83-06-08"
+],
+[
+"p",
+null,
+"SSS Debt Management"
+],
+[
+"p",
+null,
+"GB81RBOS83060821044612"
+],
+[
+"h",
+null,
+"At a bank branch or post office"
+],
+[
+"p",
+null,
+"Phone free on 0800 001 4542 and ask for a paying-in slip."
+],
+[
+"p",
+null,
+"Fill in the slip and pay at your local bank branch or post office. Make sure you use your Social Security reference number as the payment reference. You can find this on your notice to pay."
+],
+[
+"p",
+null,
+"We cannot accept cash or cheques."
+],
+[
+"h",
+null,
+"Stay safe on the phone"
+],
+[
+"p",
+null,
+"We'll never phone you to take a payment. If you're not sure it is us calling, end the call and contact us on 0800 001 4542. We'll tell you if the call was from us."
+],
+[
+"h",
+null,
+"If you cannot afford to pay the money back"
+],
+[
+"p",
+null,
+"You can ask to repay what you owe over a longer period of time if you're having financial difficulty. Contact us as soon as possible free on 0800 001 4542."
+],
+[
+"p",
+null,
+"We can discuss your options and set up a payment plan."
+],
+[
+"p",
+null,
+"You'll need the reference number that's on the letter we sent you."
+],
+[
+"h",
+null,
+"If you disagree with the overpayment decision"
+],
+[
+"p",
+null,
+"Contact us as soon as possible free on 0800 001 4542. You'll need the reference number that's on the letter we sent you."
+],
+[
+"h",
+null,
+"If you don't tell us about an overpayment"
+],
+[
+"p",
+null,
+"You may be committing benefit fraud if you:"
+],
+[
+"li",
+2,
+"know you've been overpaid but do not do anything about it"
+],
+[
+"li",
+2,
+"deliberately fail to report a change in your personal circumstances"
+],
+[
+"p",
+null,
+"If you're prosecuted for benefit fraud you could be fined or get a prison sentence, as well as having to repay the money."
+],
+[
+"h",
+null,
+"Get free independent advice"
+],
+[
+"h",
+null,
+"Money Advice Scotland"
+],
+[
+"p",
+null,
+"Address: Suite 410 Pentagon Centre 36 Washington Street Glasgow G3 8AZ"
+],
+[
+"p",
+null,
+"Phone: 0141 572 0237 Email: info@moneyadvicescotland.org.uk Web: www.moneyadvicescotland.org.uk"
+],
+[
+"h",
+null,
+"Other help available"
+],
+[
+"p",
+null,
+"Contact Citizens Advice Scotland for independent support and advice. You can either:"
+],
+[
+"li",
+3,
+"call them free on 0800 028 1456"
+],
+[
+"li",
+3,
+"go to cas.org.uk"
+],
+[
+"li",
+3,
+"visit your local branch"
+],
+[
+"p",
+null,
+"Other organisations and services in your area might also be able to help you. Contact your local council to find out more."
+],
+[
+"p",
+null,
+"Contact your local council"
+],
+[
+"li",
+4,
+"Aberdeen City Council"
+],
+[
+"li",
+4,
+"Aberdeenshire Council"
+],
+[
+"li",
+4,
+"Angus Council"
+],
+[
+"li",
+4,
+"Argyll and Bute Council"
+],
+[
+"li",
+4,
+"Clackmannanshire Council"
+],
+[
+"li",
+4,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+4,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+4,
+"Dundee City Council"
+],
+[
+"li",
+4,
+"East Ayrshire Council"
+],
+[
+"li",
+4,
+"East Dunbartonshire Council"
+],
+[
+"li",
+4,
+"East Lothian Council"
+],
+[
+"li",
+4,
+"East Renfrewshire Council"
+],
+[
+"li",
+4,
+"Edinburgh Council"
+],
+[
+"li",
+4,
+"Falkirk Council"
+],
+[
+"li",
+4,
+"Fife Council"
+],
+[
+"li",
+4,
+"Glasgow City Council"
+],
+[
+"li",
+4,
+"Highland Council"
+],
+[
+"li",
+4,
+"Inverclyde Council"
+],
+[
+"li",
+4,
+"Midlothian Council"
+],
+[
+"li",
+4,
+"Moray Council"
+],
+[
+"li",
+4,
+"North Ayrshire Council"
+],
+[
+"li",
+4,
+"North Lanarkshire Council"
+],
+[
+"li",
+4,
+"Orkney Islands Council"
+],
+[
+"li",
+4,
+"Perth and Kinross Council"
+],
+[
+"li",
+4,
+"Renfrewshire Council"
+],
+[
+"li",
+4,
+"Scottish Borders Council"
+],
+[
+"li",
+4,
+"Shetland Islands Council"
+],
+[
+"li",
+4,
+"South Ayrshire Council"
+],
+[
+"li",
+4,
+"South Lanarkshire Council"
+],
+[
+"li",
+4,
+"Stirling Council"
+],
+[
+"li",
+4,
+"West Dunbartonshire Council"
+],
+[
+"li",
+4,
+"West Lothian Council"
+]
+],
+"sha": "60273b40c838"
 }

@@ -1,9 +1,175 @@
 {
 "url": "https://www.mygov.scot/bankruptcy-restrictions-orders",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Bankruptcy Restrictions Orders - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you break bankruptcy rules or do anything dishonest or reckless you could get a Bankruptcy Restriction Order (BRO)."
+],
+[
+"p",
+null,
+"Bankruptcy rules usually last for a year. But a BRO can increase how long the rules last for (for between 2 and 15 years)."
+],
+[
+"h",
+null,
+"How you could get a BRO"
+],
+[
+"p",
+null,
+"You could get a BRO if you:"
+],
+[
+"li",
+1,
+"break bankruptcy rules"
+],
+[
+"li",
+1,
+"do not cooperate with the trustee in any way"
+],
+[
+"li",
+1,
+"have been dishonest or reckless (before or during the bankruptcy)"
+],
+[
+"h",
+null,
+"Dishonest or reckless behaviour"
+],
+[
+"p",
+null,
+"Examples include:"
+],
+[
+"li",
+2,
+"giving away assets or selling them for less than their value"
+],
+[
+"li",
+2,
+"borrowing money you know you cannot repay"
+],
+[
+"li",
+2,
+"giving false details to get credit"
+],
+[
+"li",
+2,
+"deliberately paying off some creditors over others"
+],
+[
+"li",
+2,
+"gambling"
+],
+[
+"li",
+2,
+"being unreasonably extravagant"
+],
+[
+"li",
+2,
+"failing to keep or show records to explain a loss of money or property"
+],
+[
+"li",
+2,
+"fraud or fraudulent breach of trust"
+],
+[
+"li",
+2,
+"increasing debts by neglecting business issues"
+],
+[
+"li",
+2,
+"not supplying goods or services that have been paid for"
+],
+[
+"li",
+2,
+"carrying on a business when you knew or should have known you could not pay your debts"
+],
+[
+"li",
+2,
+"not supplying accurate information to get a certificate for sequestration"
+],
+[
+"p",
+null,
+"This is not a full list. You could get a BRO for anything the trustee thinks is dishonest or reckless."
+],
+[
+"h",
+null,
+"BRO process"
+],
+[
+"p",
+null,
+"If the trustee feels you’ve been dishonest they can report you to Accountant in Bankruptcy (AiB)."
+],
+[
+"p",
+null,
+"AiB will look at any evidence and decide if you should get a BRO."
+],
+[
+"p",
+null,
+"A BRO can last between 2 and 15 years. AiB or a sheriff court can make a BRO."
+],
+[
+"p",
+null,
+"BRO restrictions will stay in place even after you’re discharged from bankruptcy."
+],
+[
+"p",
+null,
+"You’ll break the law if you do not follow a BRO. You could get a fine, go to prison or both."
+],
+[
+"h",
+null,
+"BROs and the Register of Insolvencies"
+],
+[
+"p",
+null,
+"AiB records the restrictions on the Register of Insolvencies . They can show for up to a year from the date:"
+],
+[
+"li",
+3,
+"of trustee discharge (4 years after bankruptcy is awarded for most people)"
+],
+[
+"li",
+3,
+"the BRO ends"
+],
+[
+"p",
+null,
+"The latest date applies."
+]
+],
+"sha": "ce6f9af364e5"
 }

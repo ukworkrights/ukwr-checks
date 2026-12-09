@@ -1,9 +1,50 @@
 {
 "url": "https://www.mygov.scot/whistleblowing",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Whistleblowing - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"'Whistleblowing' is when a worker reports suspected wrongdoing at work. Officially this is called 'making a disclosure in the public interest'."
+],
+[
+"p",
+null,
+"A worker can report things that aren't right, are illegal or if anyone at work is neglecting their duties, including:"
+],
+[
+"li",
+1,
+"someone's health and safety is in danger"
+],
+[
+"li",
+1,
+"damage to the environment"
+],
+[
+"li",
+1,
+"a criminal offence"
+],
+[
+"li",
+1,
+"the company is not obeying the law (like not having the right insurance)"
+],
+[
+"li",
+1,
+"covering up wrongdoing"
+],
+[
+"p",
+null,
+"Find information on whistleblowing on GOV.UK ."
+]
+],
+"sha": "9912fb52236e"
 }

@@ -1,9 +1,75 @@
 {
 "url": "https://www.mygov.scot/manage-pvg/leave",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Leaving the PVG scheme - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"PVG scheme membership lasts for five years. Members are continuously monitored to see if they're suitable for regulated roles ."
+],
+[
+"p",
+null,
+"If you stop doing a regulated role and no longer need PVG membership, you can choose to leave the scheme."
+],
+[
+"h",
+null,
+"How to leave the PVG scheme"
+],
+[
+"p",
+null,
+"To leave the scheme, email dsupdate@disclosurescotland.gov.scot ."
+],
+[
+"p",
+null,
+"Include your:"
+],
+[
+"li",
+1,
+"name"
+],
+[
+"li",
+1,
+"date of birth"
+],
+[
+"li",
+1,
+"mother’s maiden name"
+],
+[
+"p",
+null,
+"Before ending your membership, Disclosure Scotland will contact any employers listed on your membership to confirm you've stopped a regulated role."
+],
+[
+"p",
+null,
+"If you carry out a regulated role in the future you will need to join the scheme again."
+],
+[
+"h",
+null,
+"Information for organisations"
+],
+[
+"p",
+null,
+"You should let Disclosure Scotland know when a PVG member stops doing a regulated role for your organisation. Send an email to dsupdate@disclosurescotland.gov.scot ."
+],
+[
+"p",
+null,
+"Disclosure Scotland can give you a list of PVG members connected with your organisation, so you can check it's up to date."
+]
+],
+"sha": "296ca9e3bdbe"
 }

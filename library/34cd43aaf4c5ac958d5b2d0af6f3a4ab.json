@@ -1,9 +1,35 @@
 {
 "url": "https://www.mygov.scot/finding-will",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Finding a will - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you need help finding a will you could try:"
+],
+[
+"li",
+1,
+"the Scottish Courts and Tribunals Service – if a will has been registered with a court"
+],
+[
+"li",
+1,
+"Registers of Scotland – if a will has been registered in the Books of Council and Session"
+],
+[
+"li",
+1,
+"National Records of Scotland – for information on finding historical wills"
+],
+[
+"li",
+1,
+"GOV.UK – for wills held in the rest of UK"
+]
+],
+"sha": "bb1b2256baed"
 }

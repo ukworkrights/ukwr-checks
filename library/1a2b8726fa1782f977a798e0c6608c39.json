@@ -1,9 +1,30 @@
 {
 "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/interdict-with-power-of-arrest",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Interdict with power of arrest - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"An interdict is a court order that tells someone not to do something. Where an interdict is granted for protection against abuse, the court can attach a power of arrest to it. This means that the police can arrest someone without a warrant if they:"
+],
+[
+"li",
+1,
+"suspect that the person has broken the order"
+],
+[
+"li",
+1,
+"think there is a risk of further abuse that breaks the order if they do not arrest the person"
+],
+[
+"p",
+null,
+"If someone breaks the order, you can ask the court to take action. The court can then find the person in contempt of court which could mean they go to jail, be given a fine, or both."
+]
+],
+"sha": "00fc30b045a3"
 }

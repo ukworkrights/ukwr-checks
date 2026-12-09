@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "eVisas: access and use your online immigration status",
@@ -43,7 +43,7 @@ null,
 [
 "p",
 null,
-"Do not make an NTL application if you have another type of evidence of your settled status in the UK, for example an expired biometric residence permit ( BRP ) or status under the EU Settlement Scheme. There’s a different way to access your eVisa ."
+"Do not make an NTL application if you have another type of evidence of your settled status in the UK, for example status under the EU Settlement Scheme or an expired biometric residence permit ( BRP ). There’s a different way to access your eVisa ."
 ],
 [
 "h",
@@ -146,5 +146,5 @@ null,
 "You can also watch eVisa support videos ."
 ]
 ],
-"sha": "0f611c8916eb"
+"sha": "aa0284597bb9"
 }

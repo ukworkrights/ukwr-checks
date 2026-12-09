@@ -1,9 +1,145 @@
 {
 "url": "https://www.mygov.scot/create-will/sign-witness-will",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Sign and witness your will - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To make a will valid in Scotland, you must:"
+],
+[
+"li",
+1,
+"be 12 years old or over"
+],
+[
+"li",
+1,
+"be able to understand and make decisions about your will"
+],
+[
+"li",
+1,
+"make it voluntarily, without pressure from anyone else"
+],
+[
+"li",
+1,
+"make it in writing"
+],
+[
+"li",
+1,
+"sign the will at the bottom of the last page"
+],
+[
+"p",
+null,
+"You do not need a witness for a will to be legally valid."
+],
+[
+"p",
+null,
+"Having your will properly signed and witnessed makes it ‘self-proving’. This means it will usually be accepted by a court without needing extra evidence that it’s valid."
+],
+[
+"p",
+null,
+"If your will is not witnessed, the executor may need to prove to a court that the signature is yours. This can cause delays and make it more difficult to manage your estate."
+],
+[
+"h",
+null,
+"Make your will self-proving"
+],
+[
+"p",
+null,
+"You must:"
+],
+[
+"li",
+2,
+"sign it on every page"
+],
+[
+"li",
+2,
+"have a witness watch you sign at the bottom of the last page"
+],
+[
+"li",
+2,
+"ask your witness to sign at the bottom of the last page"
+],
+[
+"p",
+null,
+"When they sign the will, your witness must include:"
+],
+[
+"li",
+3,
+"their full name"
+],
+[
+"li",
+3,
+"their address"
+],
+[
+"li",
+3,
+"the place of signing – such as a town or city"
+],
+[
+"li",
+3,
+"the date they witnessed your signature"
+],
+[
+"h",
+null,
+"Who can be a witness"
+],
+[
+"p",
+null,
+"Your witness must be:"
+],
+[
+"li",
+4,
+"at least 16 years old"
+],
+[
+"li",
+4,
+"able to understand and make decisions about your will"
+],
+[
+"li",
+4,
+"someone who knows you"
+],
+[
+"p",
+null,
+"To reduce the risk of your will being challenged, your witness should not be:"
+],
+[
+"li",
+5,
+"someone who will benefit from the will"
+],
+[
+"li",
+5,
+"related to someone who will benefit from the will"
+]
+],
+"sha": "fcbcc01a8531"
 }

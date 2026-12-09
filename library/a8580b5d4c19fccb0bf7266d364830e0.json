@@ -1,9 +1,555 @@
 {
 "url": "https://www.mygov.scot/tenant-eviction/assured",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Eviction if you have an assured tenancy - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To end your assured tenancy, your landlord must send you a notice to quit. This tells you when they need to move out by."
+],
+[
+"p",
+null,
+"If you do not move out by the end of the notice period, they’ll also need to send you a notice of proceedings. This is called an AT6 form."
+],
+[
+"p",
+null,
+"Check what an AT6 form looks like on gov.scot ."
+],
+[
+"p",
+null,
+"Otherwise, they may not be able to get an eviction order from the First-Tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"p",
+null,
+"The process is different if you have a short assured tenancy ."
+],
+[
+"h",
+null,
+"Getting a notice to quit"
+],
+[
+"p",
+null,
+"The notice to quit must be in writing. It must:"
+],
+[
+"li",
+1,
+"say what notice period they are giving you"
+],
+[
+"li",
+1,
+"tie in with the date the tenancy agreement ends – this is sometimes called the ‘ish date’"
+],
+[
+"li",
+1,
+"say that if you do not move out, your landlord must apply for an eviction order"
+],
+[
+"li",
+1,
+"say where to get independent advice on your rights"
+],
+[
+"h",
+null,
+"Getting a notice of proceedings"
+],
+[
+"p",
+null,
+"Your landlord can either give you this with the notice to quit, or separately."
+],
+[
+"p",
+null,
+"It must be in writing and it should tell you:"
+],
+[
+"li",
+2,
+"the amount of notice you’re entitled to"
+],
+[
+"li",
+2,
+"the reason you’re being evicted – this is called an eviction ground"
+],
+[
+"li",
+2,
+"why the eviction ground applies and what evidence they have"
+],
+[
+"h",
+null,
+"Eviction grounds"
+],
+[
+"p",
+null,
+"Your landlord can only evict you for one of the following reasons."
+],
+[
+"p",
+null,
+"The amount of notice you must get depends on the eviction ground."
+],
+[
+"p",
+null,
+"You landlord can use more than one eviction ground. If the grounds have different notice periods, the longer notice period will apply."
+],
+[
+"h",
+null,
+"1. Your landlord wants to move in or it was previously their home"
+],
+[
+"p",
+null,
+"You must get 2 months' notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground when either:"
+],
+[
+"li",
+3,
+"they or their spouse or civil partner wants to move in"
+],
+[
+"li",
+3,
+"they lived there before you moved in and they want to move back in"
+],
+[
+"li",
+3,
+"they became the landlord after your tenancy started (but not through buying the house) and they want to move in"
+],
+[
+"p",
+null,
+"Your landlord cannot use this ground to evict you so they can sell the home. They must move in first."
+],
+[
+"h",
+null,
+"2. The mortgage lender will sell the property"
+],
+[
+"p",
+null,
+"You must get 2 months' notice if this ground is used."
+],
+[
+"p",
+null,
+"This ground can be used when your landlord has mortgage arrears, and their lender wants to sell the home to cover the debt."
+],
+[
+"p",
+null,
+"In these circumstances, you will need to move out."
+],
+[
+"h",
+null,
+"3. Off season holiday let"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"They can use this ground when all the following apply:"
+],
+[
+"li",
+4,
+"they usually rent the property out as a holiday home"
+],
+[
+"li",
+4,
+"in the year before you moved in, the property was rented out as a holiday home"
+],
+[
+"li",
+4,
+"you'd lived in the home for less than 8 months before you were given the notice of proceedings"
+],
+[
+"h",
+null,
+"4. The property is normally for student accommodation"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"They can use this ground when all the following apply:"
+],
+[
+"li",
+5,
+"the property is let to university or college students during term time"
+],
+[
+"li",
+5,
+"it was rented out to students in the year before you moved in"
+],
+[
+"li",
+5,
+"you had lived in the home for less than one year before you were given the notice of proceedings"
+],
+[
+"h",
+null,
+"5. The property is needed for a minister or lay missionary to move in"
+],
+[
+"p",
+null,
+"You must get 2 months’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can evict you from the home if they want to let a minister or lay missionary move in while they are working in the area."
+],
+[
+"h",
+null,
+"6. The property is needed for re-development"
+],
+[
+"p",
+null,
+"You must get 2 months’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"They can use this ground if they want to do major work to the property and either:"
+],
+[
+"li",
+6,
+"the work cannot be done while you are living there"
+],
+[
+"li",
+6,
+"you have said that you do not want to live there while work is being done"
+],
+[
+"p",
+null,
+"Your landlord should pay you reasonable moving expenses if this ground is being used."
+],
+[
+"h",
+null,
+"7. You inherited the tenancy through a will or intestacy"
+],
+[
+"p",
+null,
+"You must get 2 months’ notice if this ground is used."
+],
+[
+"p",
+null,
+"The landlord can use this ground within one year of:"
+],
+[
+"li",
+7,
+"the death of the tenant you inherited the tenancy from"
+],
+[
+"li",
+7,
+"the landlord finding out the tenant had died"
+],
+[
+"p",
+null,
+"The landlord cannot use this eviction ground if both apply:"
+],
+[
+"li",
+8,
+"you inherited the tenancy from a spouse or civil partner"
+],
+[
+"li",
+8,
+"your spouse or civil partner did not inherit the tenancy from someone else"
+],
+[
+"h",
+null,
+"8. No longer in use - You have 3 months' rent arrears"
+],
+[
+"p",
+null,
+"This eviction ground cannot be used."
+],
+[
+"p",
+null,
+"This eviction ground has been repealed by legislation."
+],
+[
+"p",
+null,
+"Your landlord must use a different eviction ground if you have rent arrears, such as ground 12 - ‘You have some rent unpaid’."
+],
+[
+"h",
+null,
+"9. Your landlord wants you to move to other suitable alternative accommodation"
+],
+[
+"p",
+null,
+"You must get 2 months’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they can give you somewhere else to live."
+],
+[
+"p",
+null,
+"The new accommodation must be suitable for you and your family. You must have the same or similar rights as you do in your current home."
+],
+[
+"h",
+null,
+"10. You gave notice to quit to end the tenancy but did not move out"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"They can use this ground if you gave them written notice that you were going to move out but then changed your mind and did not leave."
+],
+[
+"p",
+null,
+"They must give you a notice of proceedings within six months of the date you said you were going to leave."
+],
+[
+"h",
+null,
+"11. You repeatedly delay paying your rent"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you keep paying your rent late."
+],
+[
+"p",
+null,
+"The tribunal must consider if the delay because of problems with your benefits."
+],
+[
+"h",
+null,
+"12. You have some rent unpaid"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you have rent arrears on the day you get the eviction notice."
+],
+[
+"p",
+null,
+"You can only be evicted if you have rent arrears on the day you go to the tribunal."
+],
+[
+"p",
+null,
+"The tribunal must consider if the arrears are because of problems with your benefits."
+],
+[
+"h",
+null,
+"13. You have breached a tenancy condition"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you have broken one of the terms in your tenancy agreement."
+],
+[
+"p",
+null,
+"They cannot use this ground for rent arrears."
+],
+[
+"h",
+null,
+"14. You allowed deterioration of the property or common areas"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if any of the following apply:"
+],
+[
+"li",
+9,
+"you damaged the property or surrounding area"
+],
+[
+"li",
+9,
+"someone living with you damaged the property or surrounding area"
+],
+[
+"li",
+9,
+"you did not report damage to your landlord and the problem became worse"
+],
+[
+"h",
+null,
+"15. You caused or allowed nuisance or annoyance"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you or someone you live with has either:"
+],
+[
+"li",
+10,
+"caused nuisance or annoyance to the neighbours"
+],
+[
+"li",
+10,
+"been convicted of using the home for something illegal"
+],
+[
+"h",
+null,
+"16. You caused or allowed deterioration of the furniture"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you or someone you live with has either:"
+],
+[
+"li",
+11,
+"damaged the furniture"
+],
+[
+"li",
+11,
+"not looked after the furniture properly"
+],
+[
+"h",
+null,
+"17. You’re no longer an employee of your landlord"
+],
+[
+"p",
+null,
+"You must get 2 weeks’ notice if your landlord uses this ground."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you were both:"
+],
+[
+"li",
+12,
+"employed by your landlord"
+],
+[
+"li",
+12,
+"living in the property as part of your job"
+],
+[
+"h",
+null,
+"If you do not move out"
+],
+[
+"p",
+null,
+"Your landlord will need to apply for an eviction order if you do not move out by the end of the notice period ."
+]
+],
+"sha": "02758cd38359"
 }

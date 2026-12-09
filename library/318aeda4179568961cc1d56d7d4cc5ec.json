@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "eVisas: access and use your online immigration status",
@@ -68,12 +68,12 @@ null,
 [
 "li",
 2,
-"biometric residence card ( BRC ) - this can be valid or expired"
+"biometric residence card ( BRC ) number - this can be valid or expired"
 ],
 [
 "li",
 2,
-"expired biometric residence permit ( BRP )"
+"expired biometric residence permit ( BRP ) number"
 ],
 [
 "li",
@@ -143,7 +143,7 @@ null,
 [
 "p",
 null,
-"You can use different services to prove your right to work or prove your right to rent if you cannot access an eVisa."
+"There is a different way to prove your right to work or prove your right to rent if you cannot access an eVisa."
 ],
 [
 "h",
@@ -166,5 +166,5 @@ null,
 "You can also watch eVisa support videos ."
 ]
 ],
-"sha": "c91f5981db1a"
+"sha": "aa5cceb40f60"
 }

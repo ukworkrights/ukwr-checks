@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/universal-credit/how-youre-paid",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Universal Credit",
@@ -93,7 +93,12 @@ null,
 [
 "p",
 null,
-"If your payment date is on a weekend or a bank holiday, you’ll be paid on the working day before."
+"You might get your Universal Credit payment early if it’s due between Thursday 24 December 2026 and Monday 4 January 2027."
+],
+[
+"p",
+null,
+"If your payment date is on a weekend, you’ll be paid on the working day before."
 ],
 [
 "p",
@@ -236,5 +241,5 @@ null,
 "experience of domestic abuse"
 ]
 ],
-"sha": "a022f616c55a"
+"sha": "159d6153e865"
 }

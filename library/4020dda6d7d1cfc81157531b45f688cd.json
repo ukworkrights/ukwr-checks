@@ -1,9 +1,45 @@
 {
 "url": "https://www.mygov.scot/what-is-trust-deed/who-can-get-trust-deed",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Who can sign a trust deed - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To be able to sign a trust deed you must:"
+],
+[
+"li",
+1,
+"live in Scotland"
+],
+[
+"li",
+1,
+"have debts of £5000 or more"
+],
+[
+"li",
+1,
+"not rely on benefits as your only income"
+],
+[
+"li",
+1,
+"not be a director of a company"
+],
+[
+"li",
+1,
+"not have enough disposable income to be able to pay off your debts in full in less than 4 years"
+],
+[
+"p",
+null,
+"You cannot sign a trust deed if you have already been made bankrupt and your trustee has not yet been discharged."
+]
+],
+"sha": "083eaedb1ae5"
 }

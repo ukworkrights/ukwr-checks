@@ -1,9 +1,360 @@
 {
 "url": "https://www.mygov.scot/young-people-police",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "If a young person gets in trouble with the police - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Children and young people are treated differently from adults if they get in trouble with the police. What happens depends on their age and how serious the crime is."
+],
+[
+"h",
+null,
+"Age of criminal responsibility and criminal prosecution"
+],
+[
+"p",
+null,
+"The age of criminal responsibility in Scotland is 12 years old. This means a child under the age of 12 cannot be arrested, charged or prosecuted for a crime. It is not possible for a child under 12 to get a criminal conviction."
+],
+[
+"p",
+null,
+"The age of criminal prosecution is 12 years old. If the behaviour of a child under 12 has been harmful, they will not go to a criminal court. Instead their case may go to a children's hearing . The hearing will focus on the child's behaviour and circumstances. It is not possible for a child under 12 to get a criminal conviction."
+],
+[
+"p",
+null,
+"Children aged 12 to 16 can go to court but only for serious crimes. For most offences they will get an early intervention, such as:"
+],
+[
+"li",
+1,
+"a warning"
+],
+[
+"li",
+1,
+"help from a support organisation"
+],
+[
+"li",
+1,
+"going to a children's hearing"
+],
+[
+"h",
+null,
+"What the police can do"
+],
+[
+"p",
+null,
+"The police can stop and search young people they think have committed a crime."
+],
+[
+"p",
+null,
+"If you're 12 or older the police can arrest you, take you to a police station and ask you questions about what happened."
+],
+[
+"p",
+null,
+"Young people have extra rights if they're arrested. For example, the police must try to contact your parent or guardian if you're under 16."
+],
+[
+"p",
+null,
+"If the police charge you with an offence they'll normally then release you. However, they may keep you in custody if you're 12 or over and you have been charged with a very serious crime."
+],
+[
+"p",
+null,
+"If the police keep you in custody this must be at a 'place of safety' such as a children's home or secure care. They should only keep you at the police station if there are no other options, for example if they think you'll be a danger to yourself or others."
+],
+[
+"p",
+null,
+"The police can only keep you in custody at a station if a senior police officer agrees."
+],
+[
+"p",
+null,
+"What happens next depends on your age and how serious the crime is."
+],
+[
+"h",
+null,
+"If you're aged 12 to 16 (or have a compulsory supervision order)"
+],
+[
+"p",
+null,
+"The procurator fiscal can discuss the case with the Children's Reporter to decide whether to send your case to either:"
+],
+[
+"li",
+2,
+"a children's hearing"
+],
+[
+"li",
+2,
+"a criminal court"
+],
+[
+"h",
+null,
+"If you're 16 or 17 (and do not have a compulsory supervision order)"
+],
+[
+"p",
+null,
+"The procurator fiscal can decide whether or not to send your case to a criminal court."
+],
+[
+"p",
+null,
+"The procurator fiscal is the lawyer who presents the case against you at court. They're also known as prosecutors."
+],
+[
+"p",
+null,
+"If the police cannot charge a young person (for example, because they have not been able to contact them) they can still refer them to a Children's Reporter to decide what should happen."
+],
+[
+"h",
+null,
+"If the crime is not serious"
+],
+[
+"p",
+null,
+"If you've been charged with a minor crime the police can decide to:"
+],
+[
+"li",
+3,
+"send you and your parents a warning letter"
+],
+[
+"li",
+3,
+"get you help for a problem – for example, for drugs or alcohol"
+],
+[
+"li",
+3,
+"give you a restorative police warning – a police officer will help you understand the effect of the crime and take responsibility"
+],
+[
+"li",
+3,
+"give you a recorded police warning – if you're 16 or over and not on a compulsory supervision order"
+],
+[
+"p",
+null,
+"Police warnings or help from a support organisation will not become part of your criminal record. Information about the crime could be included on Level 2 or Protecting Vulnerable Groups (PVG) scheme disclosures as 'other relevant information' by the police."
+],
+[
+"h",
+null,
+"Instead of going to court"
+],
+[
+"p",
+null,
+"If you're 16 or 17 and the police refer your case to the procurator fiscal, they can decide to give you a direct measure (like a fine or warning) if the crime is not serious."
+],
+[
+"p",
+null,
+"The procurator fiscal can also put you on a 'diversion from prosecution' scheme. You'll get help from a social worker or another organisation (for example, mental health support)."
+],
+[
+"p",
+null,
+"Direct measures do not count as convictions but you must admit to the crime. Information about the direct measure could be included on Level 2 or Protecting Vulnerable Groups (PVG) scheme disclosures as 'other relevant information' by the police."
+],
+[
+"p",
+null,
+"If you do not agree to the direct measure, the procurator fiscal can send your case to a criminal court."
+],
+[
+"h",
+null,
+"Children's hearings"
+],
+[
+"p",
+null,
+"A children's hearing is a legal meeting to decide what's best for a child or young person who has a problem in their life - for example, if they're in trouble with the police."
+],
+[
+"p",
+null,
+"Children under 12 can only be referred to a children's hearing on 'non-offence grounds'. This means the hearing will be about caring for and protecting the child, and not about the crime they may have committed. This cannot become part of a criminal record."
+],
+[
+"p",
+null,
+"If the child is 12 or older, they could be referred to a children's hearing on 'offence grounds'. This can become part of a criminal record."
+],
+[
+"h",
+null,
+"If your case goes to court"
+],
+[
+"p",
+null,
+"A court support worker or social worker will help you at court, tell you what to expect and answer any questions you have."
+],
+[
+"p",
+null,
+"If you're under 18 you can use 'special measures' when giving evidence, such as a live TV link or having a supporter to sit next to you."
+],
+[
+"p",
+null,
+"The court will be closed to the public if you're under 16 (or under 18 with a compulsory supervision order)."
+],
+[
+"p",
+null,
+"The police and the courts try to keep young people out of custody when possible, for example:"
+],
+[
+"li",
+4,
+"releasing them on a police undertaking or on bail until a trial or sentencing hearing"
+],
+[
+"li",
+4,
+"giving a community sentence (like Community Payback Orders or tagging) instead of sentencing them to custody"
+],
+[
+"p",
+null,
+"Find out more about what happens if your case goes to court."
+],
+[
+"h",
+null,
+"Remand and custody"
+],
+[
+"p",
+null,
+"If you are held on remand until a court date or sentenced to custody you may go to:"
+],
+[
+"li",
+5,
+"secure care (if you're under 18)"
+],
+[
+"li",
+5,
+"a young offenders institution (if you're aged between 16 and 21)"
+],
+[
+"p",
+null,
+"A child under 12 cannot be held on remand or sentenced to custody."
+],
+[
+"h",
+null,
+"Help and advice"
+],
+[
+"p",
+null,
+"You can get advice from a solicitor if you need legal help after getting in trouble with the police. This is free at a police station ."
+],
+[
+"p",
+null,
+"Generally, if you're 12 or older, you can choose your own legal representation as long as you understand what you're doing."
+],
+[
+"h",
+null,
+"Legal aid"
+],
+[
+"p",
+null,
+"If you need help with your legal costs you might be able to get:"
+],
+[
+"li",
+6,
+"advice and assistance (help with the costs of getting legal advice from a solicitor)"
+],
+[
+"li",
+6,
+"criminal legal aid (if your case is going to a criminal court)"
+],
+[
+"li",
+6,
+"children's hearing legal aid (including representation at a children's hearing or children's hearing court case)"
+],
+[
+"p",
+null,
+"If you are under 12 years old and the police are seeking an order to investigate your behaviour, you might be asked to go to court. You can seek legal help from a lawyer and this could be free. You can contact the Scottish Legal Aid Board on 0131 560 2118 or email civilaa.childrens@slab.org.uk"
+],
+[
+"h",
+null,
+"Support organisations"
+],
+[
+"p",
+null,
+"There are also support organisations who can give you free information and advice, including:"
+],
+[
+"li",
+7,
+"the Scottish Child Law Centre"
+],
+[
+"li",
+7,
+"Young Scot Lawline"
+],
+[
+"li",
+7,
+"Clan ChildLaw"
+],
+[
+"li",
+7,
+"Childline"
+],
+[
+"p",
+null,
+"Citizens Advice can provide information on young people's rights and legal aid."
+],
+[
+"p",
+null,
+"The journey through justice guide gives children and young people information about what happens after you're charged by the police."
+]
+],
+"sha": "faf6e686b9ec"
 }

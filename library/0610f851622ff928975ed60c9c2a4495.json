@@ -1,9 +1,135 @@
 {
 "url": "https://www.mygov.scot/pension-age-disability-payment",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Pension Age Disability Payment - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Pension Age Disability Payment can give you extra money if you have both:"
+],
+[
+"li",
+1,
+"care needs because of a disability or long-term health condition"
+],
+[
+"li",
+1,
+"reached State Pension age"
+],
+[
+"p",
+null,
+"Pension Age Disability Payment is replacing Attendance Allowance in Scotland. You do not need to do anything if you already get Attendance Allowance. You cannot get Pension Age Disability Payment and Attendance Allowance at the same time."
+],
+[
+"p",
+null,
+"It’s paid at 2 different rates, lower and higher. The amount you get depends on your care needs."
+],
+[
+"p",
+null,
+"Lower rate is £76.70 a week. It’s for people who need help or supervision during the day or night."
+],
+[
+"p",
+null,
+"Higher rate is £114.60 a week. It’s for people who need help or supervision during the day and night."
+],
+[
+"p",
+null,
+"If you’re terminally ill you’ll automatically get the higher rate."
+],
+[
+"p",
+null,
+"Pension Age Disability Payment is not means-tested. Your income and savings are not taken into account. They will not affect any award you might get."
+],
+[
+"p",
+null,
+"You do not need to have someone caring for you in order to get Pension Age Disability Payment. If someone does care you for, they could get Carer Support Payment ."
+],
+[
+"h",
+null,
+"What care needs are"
+],
+[
+"p",
+null,
+"Care needs are help and support you need during the day or night."
+],
+[
+"p",
+null,
+"This could be help:"
+],
+[
+"li",
+2,
+"you need but do not already have"
+],
+[
+"li",
+2,
+"you only need sometimes"
+],
+[
+"li",
+2,
+"from a person, or using an aid, tool or adaption"
+],
+[
+"h",
+null,
+"If you already get Attendance Allowance"
+],
+[
+"p",
+null,
+"You do not need to apply for Pension Age Disability Payment if you live in Scotland and get Attendance Allowance."
+],
+[
+"p",
+null,
+"Social Security Scotland will:"
+],
+[
+"li",
+3,
+"move you to Pension Age Disability Payment without you having to do anything in 2025"
+],
+[
+"li",
+3,
+"send you a letter telling you what will happen when you transfer"
+],
+[
+"p",
+null,
+"The Department for Work and Pensions (DWP) will continue to pay you Attendance Allowance until Social Security Scotland start to pay you. You do not need to contact DWP to have your benefit stopped."
+],
+[
+"p",
+null,
+"Find out more about moving to Pension Age Disability Payment ."
+],
+[
+"h",
+null,
+"If you already get Adult Disability Payment"
+],
+[
+"p",
+null,
+"If you already get Adult Disability Payment, you’ll stay on it when you reach State Pension age. You will not transfer to Pension Age Disability Payment."
+]
+],
+"sha": "4fae1a90dedb"
 }

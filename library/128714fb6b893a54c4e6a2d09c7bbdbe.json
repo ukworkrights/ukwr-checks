@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/government/publications/creating-an-action-plan-guidance-for-employers/overview",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk html_publication",
 "title": "Overview",
@@ -89,6 +89,16 @@ null,
 "p",
 null,
 "These reflect our best evidence at the time of writing. We will review and develop the actions to ensure they evolve alongside new evidence."
+],
+[
+"h",
+null,
+"Case studies"
+],
+[
+"p",
+null,
+"See case studies for real examples of how employers have implemented actions to address their gender pay gap and support employees experiencing menopause."
 ],
 [
 "h",
@@ -361,5 +371,5 @@ null,
 "Polyendocrine metabolic ovarian syndrome, the new name for polycystic ovary syndrome: a multistep global consensus process - The Lancet ↩"
 ]
 ],
-"sha": "33b65307b875"
+"sha": "b02327cd9ddd"
 }

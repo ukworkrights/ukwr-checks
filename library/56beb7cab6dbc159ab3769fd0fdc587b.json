@@ -1,9 +1,65 @@
 {
 "url": "https://www.mygov.scot/register-of-insolvencies",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Register of Insolvencies (ROI) - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can search the ROI for details of those who:"
+],
+[
+"li",
+1,
+"are bankrupt"
+],
+[
+"li",
+1,
+"have a trust deed"
+],
+[
+"li",
+1,
+"have a moratorium"
+],
+[
+"p",
+null,
+"The register includes details of both people and businesses."
+],
+[
+"p",
+null,
+"Search Register of Insolvencies"
+],
+[
+"p",
+null,
+"The register is managed by Accountant in Bankruptcy (AiB)."
+],
+[
+"p",
+null,
+"Anyone can search it for free."
+],
+[
+"h",
+null,
+"DAS register"
+],
+[
+"p",
+null,
+"There's also register for anyone in the Debt Arrangement Scheme (DAS)."
+],
+[
+"p",
+null,
+"Search DAS register"
+]
+],
+"sha": "f87260f9c55f"
 }

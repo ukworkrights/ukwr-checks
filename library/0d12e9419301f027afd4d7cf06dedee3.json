@@ -1,9 +1,120 @@
 {
 "url": "https://www.mygov.scot/spent-and-unspent-convictions",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Spent and unspent convictions - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"What a spent conviction is"
+],
+[
+"p",
+null,
+"A conviction becomes spent when a specific period of time has passed since the date of the conviction."
+],
+[
+"p",
+null,
+"This period of time is known as a disclosure period . Once the disclosure period ends and the conviction becomes spent, it is not shown on a Level 1 disclosure."
+],
+[
+"p",
+null,
+"Some spent convictions must be disclosed on Level 2 disclosures (including PVG). There are also some that are disclosed according to rules. These are set out in 2 lists:"
+],
+[
+"li",
+1,
+"offences that must be disclosed"
+],
+[
+"li",
+1,
+"offences that are disclosed according to rules"
+],
+[
+"h",
+null,
+"Offences that must be disclosed"
+],
+[
+"p",
+null,
+"Some offences must be disclosed on Level 2 disclosures (including PVG) regardless of how long it's been since the conviction. This includes serious offences such as culpable homicide."
+],
+[
+"p",
+null,
+"Offences on this list are disclosed even if they resulted in admonishment or absolute discharge. There's guidance on how non-custodial sentences are treated ."
+],
+[
+"h",
+null,
+"Offences that are disclosed according to rules"
+],
+[
+"p",
+null,
+"Some offences are disclosed on Level 2 disclosures (including PVG) for a certain length of time. This depends on what the offence is and your age on the date of the conviction."
+],
+[
+"p",
+null,
+"The list includes offences such as fraud or theft. They appear on your disclosure for:"
+],
+[
+"li",
+2,
+"11 years, if you were 18 or over on the date of the conviction"
+],
+[
+"li",
+2,
+"5 years and 6 months, if you were under 18 on the date of the conviction"
+],
+[
+"p",
+null,
+"You can apply to have certain spent convictions removed from your disclosure. If your spent conviction is on the list of offences that must be disclosed, you need to wait until a certain length of time has passed."
+],
+[
+"h",
+null,
+"What an unspent conviction is"
+],
+[
+"p",
+null,
+"An unspent conviction is a conviction that is still within its disclosure period. It will show on Level 1 and Level 2 disclosures, including PVG scheme disclosures."
+],
+[
+"h",
+null,
+"Help"
+],
+[
+"p",
+null,
+"You can contact Disclosure Scotland for help:"
+],
+[
+"li",
+3,
+"phone: 0300 020 0040"
+],
+[
+"li",
+3,
+"email: response@disclosurescotland.gov.scot"
+],
+[
+"p",
+null,
+"The helpline is open Monday to Thursday 9am to 4pm and Friday 9am to 3.30pm."
+]
+],
+"sha": "1cf71ca4e475"
 }

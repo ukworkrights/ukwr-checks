@@ -1,9 +1,435 @@
 {
 "url": "https://www.mygov.scot/council-tax/empty-and-second-homes",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Council Tax for empty homes and second homes - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Your council can charge more or less than the usual Council Tax rate for empty and second homes."
+],
+[
+"p",
+null,
+"If a council charges extra, it is called a ‘premium’."
+],
+[
+"p",
+null,
+"Until 1 April 2026, premiums were limited to double the usual Council Tax rate. This limit no longer applies, meaning premiums can be higher. The premium amount is decided by individual councils."
+],
+[
+"h",
+null,
+"How your Council Tax is affected"
+],
+[
+"p",
+null,
+"What your council charges you depends on:"
+],
+[
+"li",
+1,
+"how long your property has been empty"
+],
+[
+"li",
+1,
+"whether you are using it as a second home"
+],
+[
+"li",
+1,
+"whether you are renovating it"
+],
+[
+"li",
+1,
+"whether you are trying to sell or let it"
+],
+[
+"li",
+1,
+"whether you recently bought or inherited it"
+],
+[
+"p",
+null,
+"Check with your council to find out how much Council Tax you must pay."
+],
+[
+"p",
+null,
+"Find out about Council Tax discounts and charges for empty or second homes"
+],
+[
+"li",
+2,
+"Aberdeen City Council"
+],
+[
+"li",
+2,
+"Aberdeenshire Council"
+],
+[
+"li",
+2,
+"Angus Council"
+],
+[
+"li",
+2,
+"Argyll and Bute Council"
+],
+[
+"li",
+2,
+"Clackmannanshire Council"
+],
+[
+"li",
+2,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+2,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+2,
+"Dundee City Council"
+],
+[
+"li",
+2,
+"East Ayrshire Council"
+],
+[
+"li",
+2,
+"East Dunbartonshire Council"
+],
+[
+"li",
+2,
+"East Lothian Council"
+],
+[
+"li",
+2,
+"East Renfrewshire Council"
+],
+[
+"li",
+2,
+"Edinburgh Council"
+],
+[
+"li",
+2,
+"Falkirk Council"
+],
+[
+"li",
+2,
+"Fife Council"
+],
+[
+"li",
+2,
+"Glasgow City Council"
+],
+[
+"li",
+2,
+"Highland Council"
+],
+[
+"li",
+2,
+"Inverclyde Council"
+],
+[
+"li",
+2,
+"Midlothian Council"
+],
+[
+"li",
+2,
+"Moray Council"
+],
+[
+"li",
+2,
+"North Ayrshire Council"
+],
+[
+"li",
+2,
+"North Lanarkshire Council"
+],
+[
+"li",
+2,
+"Orkney Islands Council"
+],
+[
+"li",
+2,
+"Perth and Kinross Council"
+],
+[
+"li",
+2,
+"Renfrewshire Council"
+],
+[
+"li",
+2,
+"Scottish Borders Council"
+],
+[
+"li",
+2,
+"Shetland Islands Council"
+],
+[
+"li",
+2,
+"South Ayrshire Council"
+],
+[
+"li",
+2,
+"South Lanarkshire Council"
+],
+[
+"li",
+2,
+"Stirling Council"
+],
+[
+"li",
+2,
+"West Dunbartonshire Council"
+],
+[
+"li",
+2,
+"West Lothian Council"
+],
+[
+"h",
+null,
+"Empty homes"
+],
+[
+"h",
+null,
+"Short-term empty homes"
+],
+[
+"p",
+null,
+"Most empty and unfurnished homes are exempt from Council Tax for 6 months after someone last lived there. This means you do not have to pay Council Tax for them during this time."
+],
+[
+"p",
+null,
+"Homes that are undergoing repair or structural alteration may be exempt for up to 12 months."
+],
+[
+"h",
+null,
+"Long-term empty homes"
+],
+[
+"p",
+null,
+"If your property has been continuously unoccupied for more than 12 months, the council can treat it as a long-term empty home."
+],
+[
+"p",
+null,
+"Your council can either:"
+],
+[
+"li",
+3,
+"charge a premium"
+],
+[
+"li",
+3,
+"apply a discount of up to 50%"
+],
+[
+"p",
+null,
+"If you buy a property that has been empty for over a year, you may not have to pay the premium for the first 6 months. You will need to show evidence to the council that you are renovating it."
+],
+[
+"p",
+null,
+"Your local council may have more rules for different types of empty properties. Check with them if you are eligible for a discount or an exemption."
+],
+[
+"h",
+null,
+"Second homes"
+],
+[
+"p",
+null,
+"If you have a second home, your council can either:"
+],
+[
+"li",
+4,
+"charge a premium"
+],
+[
+"li",
+4,
+"apply a discount of up to 50%"
+],
+[
+"p",
+null,
+"A second home is a property where all the following apply:"
+],
+[
+"li",
+5,
+"it is not anyone’s main home"
+],
+[
+"li",
+5,
+"it is furnished"
+],
+[
+"li",
+5,
+"you use it at least 25 days per year"
+],
+[
+"p",
+null,
+"If you use the property for less than 25 days per year, it will be treated as an empty home instead."
+],
+[
+"p",
+null,
+"Check with your local council what rate you must pay."
+],
+[
+"h",
+null,
+"Premiums if you are selling or renting out a property"
+],
+[
+"p",
+null,
+"If you are actively trying to sell or let a second or empty home, you may not have to pay a premium."
+],
+[
+"p",
+null,
+"This only applies if the property has been empty for less than 2 years."
+],
+[
+"p",
+null,
+"You may need to show evidence. For example, property listing details or an estate agent contract."
+],
+[
+"h",
+null,
+"Inherited property"
+],
+[
+"p",
+null,
+"A property which is part of a deceased person’s estate may be exempt from Council Tax if both the following apply:"
+],
+[
+"li",
+6,
+"it is no one’s only or main home"
+],
+[
+"li",
+6,
+"the responsibility for Council Tax lies solely with the estate"
+],
+[
+"p",
+null,
+"The length of the exemption depends on:"
+],
+[
+"li",
+7,
+"whether grant of confirmation has been made"
+],
+[
+"li",
+7,
+"when it was made"
+],
+[
+"p",
+null,
+"The council can tell you how long the exemption applies."
+],
+[
+"h",
+null,
+"What to do if your circumstances change"
+],
+[
+"p",
+null,
+"Tell your council straight away if:"
+],
+[
+"li",
+8,
+"someone moves into the property"
+],
+[
+"li",
+8,
+"the property becomes your main home"
+],
+[
+"li",
+8,
+"you sell or rent out the property"
+],
+[
+"li",
+8,
+"repair or renovation work is finished"
+],
+[
+"li",
+8,
+"you start or stop marketing the property for sale or rent"
+],
+[
+"p",
+null,
+"Your Council Tax amount may change as a result."
+]
+],
+"sha": "114a1d751895"
 }

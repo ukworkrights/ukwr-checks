@@ -1,9 +1,165 @@
 {
 "url": "https://www.mygov.scot/bankruptcy-guide/bankruptcy-payments",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Bankruptcy payments from your income - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You may need to make payments towards your bankruptcy debt from any ‘disposable income’. This is any money left over after your pay essential living costs like food and bills."
+],
+[
+"p",
+null,
+"The trustee will confirm what counts as essential living costs."
+],
+[
+"h",
+null,
+"Who does not need to make payments"
+],
+[
+"p",
+null,
+"You do not need to make payments if:"
+],
+[
+"li",
+1,
+"you qualify for Minimal Asset Process (MAP)"
+],
+[
+"li",
+1,
+"you've no money left after essential living costs and this is unlikely to change"
+],
+[
+"li",
+1,
+"your only income is from benefits"
+],
+[
+"p",
+null,
+"The trustee needs to do a financial assessment to confirm this."
+],
+[
+"h",
+null,
+"How payments are worked out"
+],
+[
+"p",
+null,
+"All trustees and money advisers work this out the same way using the Common Financial Tool."
+],
+[
+"p",
+null,
+"They'll use the tool to work out if you need to make payments towards your debt and how much."
+],
+[
+"p",
+null,
+"AiB will use this information to set up a Debtor Contribution Order."
+],
+[
+"h",
+null,
+"Debtor Contribution Order (DCO)"
+],
+[
+"p",
+null,
+"A DCO states the amount you need to pay during your bankruptcy. The payments usually last for 4 years."
+],
+[
+"p",
+null,
+"The DCO could last for longer depending on the circumstances of your bankruptcy. The trustee will tell you if this is the case."
+],
+[
+"p",
+null,
+"You'll still get a DCO if you do not need to make payments. But the amount will be set to zero."
+],
+[
+"h",
+null,
+"How you make the payments"
+],
+[
+"p",
+null,
+"You usually make the payments to the trustee."
+],
+[
+"h",
+null,
+"Financial checks"
+],
+[
+"p",
+null,
+"The trustee will do a financial check every 6 months until your bankruptcy ends."
+],
+[
+"p",
+null,
+"They’ll ask you to complete a ‘current state of affairs form’. This is to check you’re still paying the correct amount. A change in your circumstances could affect how much you pay."
+],
+[
+"h",
+null,
+"If your financial circumstances change"
+],
+[
+"p",
+null,
+"You need to tell the trustee right away about any change in your circumstances."
+],
+[
+"p",
+null,
+"Some examples include a change in your:"
+],
+[
+"li",
+2,
+"money"
+],
+[
+"li",
+2,
+"job"
+],
+[
+"li",
+2,
+"name"
+],
+[
+"li",
+2,
+"address"
+],
+[
+"li",
+2,
+"relationship status"
+],
+[
+"p",
+null,
+"If you’re unsure if you need to tell the trustee anything you should always check. You can contact them in any way. But they may ask you to confirm the change in writing or complete a form."
+],
+[
+"p",
+null,
+"The trustee can extend your bankruptcy if you break the rules. This includes if you do not tell them about a change of circumstances."
+]
+],
+"sha": "feebb6168629"
 }

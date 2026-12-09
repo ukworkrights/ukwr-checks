@@ -1,9 +1,135 @@
 {
 "url": "https://www.mygov.scot/contact-police",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Contact the police - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"(Or press Esc key)"
+],
+[
+"h",
+null,
+"Reporting an emergency"
+],
+[
+"p",
+null,
+"Call 999 if you're reporting a crime that is in progress or if someone is in immediate danger."
+],
+[
+"p",
+null,
+"If you're deaf, deafened, hard of hearing or have a speech-impairment, a text phone is available on 18000."
+],
+[
+"p",
+null,
+"If you've registered with emergencySMS – and you have no other option – you can send a text message to 999."
+],
+[
+"h",
+null,
+"Reporting non-emergencies"
+],
+[
+"p",
+null,
+"Call 101 to report crimes that are not an emergency."
+],
+[
+"p",
+null,
+"If you're deaf, deafened, hard of hearing or have a speech-impairment, a text phone is available on 18001 101"
+],
+[
+"p",
+null,
+"You can also call 101 to give information to the police or make an enquiry, or fill in the form for general enquiries."
+],
+[
+"h",
+null,
+"Visit your local police station"
+],
+[
+"p",
+null,
+"Find your local police station on the Police Scotland website"
+],
+[
+"li",
+1,
+"Argyll and West Dunbartonshire"
+],
+[
+"li",
+1,
+"Ayrshire"
+],
+[
+"li",
+1,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+1,
+"Edinburgh"
+],
+[
+"li",
+1,
+"Fife"
+],
+[
+"li",
+1,
+"Forth Valley"
+],
+[
+"li",
+1,
+"Greater Glasgow"
+],
+[
+"li",
+1,
+"Highlands and Islands"
+],
+[
+"li",
+1,
+"Lanarkshire"
+],
+[
+"li",
+1,
+"North East (including Aberdeen)"
+],
+[
+"li",
+1,
+"Renfrewshire and Inverclyde"
+],
+[
+"li",
+1,
+"Tayside"
+],
+[
+"li",
+1,
+"The Lothians and Scottish Borders"
+],
+[
+"p",
+null,
+"The opening hours of police stations are liable to change. You can call 101 before visiting to make sure a member of staff will be there to help you."
+]
+],
+"sha": "5d2aab0e2074"
 }

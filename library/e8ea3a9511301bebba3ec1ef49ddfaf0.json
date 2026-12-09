@@ -1,9 +1,390 @@
 {
 "url": "https://www.mygov.scot/scottish-child-payment/how-to-apply",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "How to apply - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"Apply online"
+],
+[
+"p",
+null,
+"You can apply online here if you want to make a new application for Scottish Child Payment."
+],
+[
+"p",
+null,
+"Once you start, you’ll need to complete the form within 4 hours. It's not possible to save the form and come back to it later."
+],
+[
+"h",
+null,
+"If you already get Scottish Child Payment"
+],
+[
+"p",
+null,
+"If you need to add a child or children to an existing Scottish Child Payment claim, fill in the form to report a change. This lets Social Security Scotland know you're now responsible for additional children."
+],
+[
+"p",
+null,
+"Once you start, you’ll need to complete the form within 4 hours. It's not possible to save the form and come back to it later."
+],
+[
+"p",
+null,
+"To add a child or children you’ll need:"
+],
+[
+"li",
+1,
+"your name, date of birth, address and National Insurance number"
+],
+[
+"li",
+1,
+"the names and dates of birth of the children you want to add"
+],
+[
+"p",
+null,
+"To make a new application, you'll need the above information and:"
+],
+[
+"li",
+2,
+"your partner's details, if you have a partner, including their National Insurance number"
+],
+[
+"li",
+2,
+"your bank details, if you have an account"
+],
+[
+"p",
+null,
+"Most people take around 10 to 20 minutes to complete the form, but it's okay if it takes you longer. You will not be able to save the form and come back to it later, because it has to be completed all at once."
+],
+[
+"p",
+null,
+"If you do not have a bank account, are managing someone else's affairs, or do not have a permanent address you can:"
+],
+[
+"li",
+3,
+"apply by post"
+],
+[
+"li",
+3,
+"call Social Security Scotland free on 0800 182 2222"
+],
+[
+"p",
+null,
+"Apply now"
+],
+[
+"h",
+null,
+"Apply by phone"
+],
+[
+"p",
+null,
+"Call Social Security Scotland free on 0800 182 2222 to make your application over the phone. The opening times are 8am to 5pm, Monday to Friday."
+],
+[
+"p",
+null,
+"If you're a British Sign Language user, use Contact Scotland BSL to contact Social Security Scotland by video call."
+],
+[
+"h",
+null,
+"Apply by post"
+],
+[
+"p",
+null,
+"You can apply by filling in a paper form ."
+],
+[
+"p",
+null,
+"If you'd like a pre-paid envelope to send documents to Social Security Scotland, call them free on 0800 182 2222 and they'll send you one."
+],
+[
+"h",
+null,
+"If you need any help"
+],
+[
+"p",
+null,
+"If you're not able to fill in an online or paper form, you can get help to complete it by calling Social Security Scotland free on 0800 182 2222. The opening times are 8am to 5pm, Monday to Friday."
+],
+[
+"h",
+null,
+"If you need a large print paper form"
+],
+[
+"p",
+null,
+"You can get a large print paper form by calling Social Security Scotland free on 0800 182 2222."
+],
+[
+"h",
+null,
+"If you want to apply in a language that's not English"
+],
+[
+"p",
+null,
+"Contact Social Security Scotland to apply over the phone. You can do this in over 100 languages with an interpreter they’ll give you on the phone. You can also book a call in advance."
+],
+[
+"p",
+null,
+"Find out more about applying for a benefit in a language that's not English ."
+],
+[
+"h",
+null,
+"Further help and advice"
+],
+[
+"p",
+null,
+"You can also go to GOV.UK if you need help to apply for any other UK benefits or payments, such as:"
+],
+[
+"li",
+5,
+"Universal Credit"
+],
+[
+"li",
+5,
+"Child Benefit"
+],
+[
+"h",
+null,
+"Other help available"
+],
+[
+"p",
+null,
+"Contact Citizens Advice Scotland for independent support and advice. You can either:"
+],
+[
+"li",
+6,
+"call them free on 0800 028 1456"
+],
+[
+"li",
+6,
+"go to cas.org.uk"
+],
+[
+"li",
+6,
+"visit your local branch"
+],
+[
+"p",
+null,
+"Other organisations and services in your area might also be able to help you. Contact your local council to find out more."
+],
+[
+"p",
+null,
+"Contact your local council"
+],
+[
+"li",
+7,
+"Aberdeen City Council"
+],
+[
+"li",
+7,
+"Aberdeenshire Council"
+],
+[
+"li",
+7,
+"Angus Council"
+],
+[
+"li",
+7,
+"Argyll and Bute Council"
+],
+[
+"li",
+7,
+"Clackmannanshire Council"
+],
+[
+"li",
+7,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+7,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+7,
+"Dundee City Council"
+],
+[
+"li",
+7,
+"East Ayrshire Council"
+],
+[
+"li",
+7,
+"East Dunbartonshire Council"
+],
+[
+"li",
+7,
+"East Lothian Council"
+],
+[
+"li",
+7,
+"East Renfrewshire Council"
+],
+[
+"li",
+7,
+"Edinburgh Council"
+],
+[
+"li",
+7,
+"Falkirk Council"
+],
+[
+"li",
+7,
+"Fife Council"
+],
+[
+"li",
+7,
+"Glasgow City Council"
+],
+[
+"li",
+7,
+"Highland Council"
+],
+[
+"li",
+7,
+"Inverclyde Council"
+],
+[
+"li",
+7,
+"Midlothian Council"
+],
+[
+"li",
+7,
+"Moray Council"
+],
+[
+"li",
+7,
+"North Ayrshire Council"
+],
+[
+"li",
+7,
+"North Lanarkshire Council"
+],
+[
+"li",
+7,
+"Orkney Islands Council"
+],
+[
+"li",
+7,
+"Perth and Kinross Council"
+],
+[
+"li",
+7,
+"Renfrewshire Council"
+],
+[
+"li",
+7,
+"Scottish Borders Council"
+],
+[
+"li",
+7,
+"Shetland Islands Council"
+],
+[
+"li",
+7,
+"South Ayrshire Council"
+],
+[
+"li",
+7,
+"South Lanarkshire Council"
+],
+[
+"li",
+7,
+"Stirling Council"
+],
+[
+"li",
+7,
+"West Dunbartonshire Council"
+],
+[
+"li",
+7,
+"West Lothian Council"
+],
+[
+"h",
+null,
+"You and your data"
+],
+[
+"p",
+null,
+"Social Security Scotland holds and processes personal data in compliance with UK General Data Protection Regulation (UK GDPR) and the Data Protection Act 2018."
+],
+[
+"p",
+null,
+"If you want to know more about how Social Security Scotland use your data, read the privacy notice ."
+]
+],
+"sha": "3042173c8e3b"
 }

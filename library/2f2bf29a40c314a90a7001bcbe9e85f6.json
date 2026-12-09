@@ -1,6 +1,6 @@
 {
 "url": "https://www.health-ni.gov.uk/articles/mental-capacity-act-faqs",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "web",
 "title": "Mental Capacity Act FAQs | Department of Health",
@@ -23,7 +23,7 @@ null,
 [
 "p",
 null,
-"This section provides a series of frequently asked questions 'FAQs' in relation to the implementation of Phase One of the Mental Capacity Act."
+"This section provides a series of frequently asked questions 'FAQs' in relation to the implementation of the Mental Capacity Act."
 ],
 [
 "h",
@@ -44,6 +44,11 @@ null,
 "li",
 2,
 "‘DoLS’ – the Deprivation of Liberty Safeguards"
+],
+[
+"li",
+2,
+"ECHR – ‘the European Convention on Human Rights’"
 ],
 [
 "li",
@@ -83,37 +88,52 @@ null,
 [
 "p",
 null,
-"European Convention on Human Rights (ECHR) Article 5 provides a right to liberty. This right can only be breached if there is a lawful reason, as provided in Article 5(1). In the health and social care setting what is relied upon is Article 5(1)(e) “unsound mind”. This includes mental illness, the lack of mental capacity and similar."
+"Article 5 of the European Convention on Human Rights (ECHR) protects a person's right to liberty. A person's liberty may only be restricted where there is a lawful basis for doing so, as provided for in Article 5(1). In health and social care settings, the relevant basis is usually Article 5(1)(e), which relates to persons of \"unsound mind\". This may include people with a mental disorder or those who lack capacity to make the relevant decision."
 ],
 [
 "p",
 null,
-"ECHR Article 5 also requires a DoL to be authorised “in accordance with a procedure prescribed by law”. The Act provides such a procedure through the Deprivation of Liberty Safeguards."
+"Article 5 also requires any deprivation of liberty (DoL) to be authorised in accordance with a procedure prescribed by law. The Act provides such a procedure through the Deprivation of Liberty Safeguards (DoLS)."
 ],
 [
 "p",
 null,
-"The UK Supreme Court case known as Cheshire West provided a definition of DoL applicable to the whole UK:"
+"Following the UK Supreme Court judgment of June 2026, there is no single test for determining whether a person is deprived of their liberty. Whether a DoL exists depends on the individual's circumstances and requires consideration of the type, degree, intensity and duration of the restrictions placed on them."
 ],
 [
 "p",
 null,
-"a. is the person under continuous supervision and control?"
+"In considering whether arrangements amount to a DoL, relevant factors may include:"
+],
+[
+"li",
+3,
+"the extent to which the person's freedom of movement is restricted;"
+],
+[
+"li",
+3,
+"the nature and degree of supervision and control exercised over the person;"
+],
+[
+"li",
+3,
+"whether the person is able to leave permanently if they wish to do so;"
+],
+[
+"li",
+3,
+"the duration of the arrangements; and"
+],
+[
+"li",
+3,
+"the cumulative impact of the restrictions on the person's liberty."
 ],
 [
 "p",
 null,
-"and:"
-],
-[
-"p",
-null,
-"b. Is the person not free to leave?"
-],
-[
-"p",
-null,
-"If the answer to both of these questions is 'Yes', then that person is subject to a DoL."
+"No single factor is determinative. Each case must be assessed on its own facts, taking account of the person's individual circumstances."
 ],
 [
 "p",
@@ -123,12 +143,17 @@ null,
 [
 "p",
 null,
-"In England and Wales the Mental Capacity Act 2005 provides a legal framework for deprivation of liberty outside mental health. In Scotland the Adults with Incapacity (Scotland) Act 2000 protects people who lack mental capacity."
+"In England and Wales, the Mental Capacity Act 2005 provides a legal framework for deprivation of liberty outside mental health. In Scotland, the Adults with Incapacity (Scotland) Act 2000 protects people who lack mental capacity."
 ],
 [
 "p",
 null,
-"In Ireland it is expected that the Assisted Decision-Making (Capacity) Act 2015 will be commenced later in 2022, with the Assisted Decision-Making (Capacity) (Amendment) Bill 2022 currently progressing through the legislative process. In tandem, work is ongoing to develop Protection of Liberty Safeguards legislation."
+"In Ireland, the Assisted Decision-Making (Capacity) Act 2015, as amended, provides the statutory framework for supporting decision-making and protecting the rights of people who may have impaired decision-making capacity. Arrangements relating to restrictions on liberty are governed by Irish law and associated safeguards."
+],
+[
+"p",
+null,
+"While the legal frameworks differ between jurisdictions, all are required to operate in a manner that is compatible with the rights protected by the ECHR, including the right to liberty under Article 5."
 ],
 [
 "p",
@@ -143,27 +168,32 @@ null,
 [
 "p",
 null,
-"If a person is suffering from mental illness the Mental Health (NI) Order 1986 allows for detention in hospital and must be used."
+"If a person is suffering from mental illness, the Mental Health (NI) Order 1986 allows for detention in hospital and must be used."
 ],
 [
 "p",
 null,
-"Q. What about DoL intensive care?"
+"Q. What about deprivation of liberty in intensive care?"
 ],
 [
 "p",
 null,
-"If a person is in hospital and is treated for a very serious illness requiring life-saving treatment, the person is not subject to a deprivation of liberty if the circumstances of the treatment for the physical illness for the person who lacks capacity is the same as for a person who has capacity, even if the factual circumstances meet the acid test."
+"A person receiving treatment in an intensive care unit, or in another setting where life-saving treatment is being provided, will not necessarily be deprived of their liberty for the purposes of Article 5 of the ECHR."
 ],
 [
 "p",
 null,
-"If the reason for the DoL is the physical illness and not the lack of capacity, the person is not deprived of his or her liberty and the additional safeguards do not apply."
+"Whether a DoL exists depends on the particular circumstances of the case. Relevant considerations include the nature, degree, intensity and duration of the restrictions imposed, the purpose of the measures, and their overall impact on the person's liberty."
 ],
 [
 "p",
 null,
-"It is not the precise setting which is determinative but the nature of the treatment. This means that, normally, no persons will be deprived of liberty in an intensive care setting but the exemption applies to any life-saving treatment scenario."
+"It is not the setting itself that determines whether a person is deprived of their liberty, but rather the nature and effect of the arrangements in place. While a DoL will arise only rarely in an intensive care setting, each case must be considered on its own facts."
+],
+[
+"p",
+null,
+"Where a DoL is identified, the appropriate legal safeguards and authorisation process must be followed."
 ],
 [
 "p",
@@ -173,12 +203,12 @@ null,
 [
 "p",
 null,
-"The Mental Capacity Act is illness neutral. If a person is over 16 and lacks capacity the Act applies."
+"The Act applies to people aged 16 and over who lack capacity in relation to a particular decision, including people with a mental disorder."
 ],
 [
 "p",
 null,
-"The only exception is during the first phase of implementation when the Mental Health (Northern Ireland) 1986 still applies. The Order can authorise detention in hospital for a mental disorder. If the Order can be used, it must be used and the Mental Capacity Act cannot be used."
+"In some circumstances, the Mental Health (Northern Ireland) Order 1986 may provide the appropriate legal framework for detention and treatment in hospital. Where this is the case, the relevant interface provisions should be considered to determine which legal framework applies. If the Order can be used, it must be used."
 ],
 [
 "p",
@@ -188,7 +218,7 @@ null,
 [
 "p",
 null,
-"If a person has capacity he or she cannot be deprived of liberty."
+"If a person has capacity, he or she cannot be deprived of liberty."
 ],
 [
 "h",
@@ -203,12 +233,12 @@ null,
 [
 "p",
 null,
-"A deprivation of liberty that has been authorised using a short-term detention authorisation must take place in a named hospital."
+"A DoL that has been authorised using a short-term detention authorisation must take place in a named hospital."
 ],
 [
 "p",
 null,
-"A deprivation of liberty that has been authorised using a trust panel authorisation must take place in a named place where care and treatment is available, such as a nursing/residential home, a ward or department in an acute general hospital, a day care centre, or a domiciliary care/home setting (including supported living settings)."
+"A DoL that has been authorised using a Trust Panel authorisation must take place in a named place where care and treatment is available, such as a nursing/residential home, a ward or department in an acute general hospital, a day care centre, or a domiciliary care/home setting (including supported living settings)."
 ],
 [
 "p",
@@ -218,7 +248,7 @@ null,
 [
 "p",
 null,
-"Yes. The Trust Panel can authorise a deprivation of liberty in more than one place, as long as the places are specified on the application."
+"Yes. The Trust Panel can authorise a DoL in more than one place, as long as the places are specified on the application."
 ],
 [
 "p",
@@ -233,7 +263,7 @@ null,
 [
 "p",
 null,
-"No. Preventing access to a room is not a deprivation of liberty. A person is deprived of their liberty if they are prevented from leaving a room and they are under continuous supervision and control. If a person is in a room with a locked door and the locked door is opened on request the person is not prevented from leaving."
+"No. A locked door does not automatically amount to a DoL. Whether a DoL exists depends on the overall circumstances and the impact of the restrictions on the person's freedom. A person who can leave on request is unlikely to be deprived of their liberty solely because a door is locked."
 ],
 [
 "p",
@@ -243,12 +273,12 @@ null,
 [
 "p",
 null,
-"If a person is free to leave and free to go wherever they want whenever they want the person is not deprived of liberty, even if someone walks with them. That is because one of the two conditions that defines a deprivation of liberty (i.e not free to leave) is not met."
+"Not necessarily. Being accompanied by another person does not, by itself, amount to a DoL."
 ],
 [
 "p",
 null,
-"If a person is only allowed to leave when it suits the person accompanying the person who lacks capacity, the person is not free to leave (whenever they wish) and is therefore subject to a deprivation of liberty."
+"Whether a DoL exists depends on the overall circumstances, including the extent of any restrictions on the person's freedom and the cumulative impact of those restrictions. If a person can only leave at certain times or with the agreement of others, this may be a relevant consideration but will not, on its own, determine the outcome."
 ],
 [
 "h",
@@ -263,7 +293,7 @@ null,
 [
 "p",
 null,
-"The Mental Capacity Act does not provide someone with a power to deprive a person of their liberty. Rather, it provides a protection from a liability that would normally occur in relation to a deprivation of liberty where a person aged 16 and over lacks capacity if the criteria for deprivation are met and the safeguards and additional safeguards have been put in place."
+"The Act does not give anyone the power to deprive a person of their liberty. Instead, it provides protection from liability where a DoL would otherwise be unlawful, provided the person is aged 16 or over, lacks capacity, the statutory criteria for a DoL are met, and the required safeguards and additional safeguards have been put in place."
 ],
 [
 "p",
@@ -273,7 +303,7 @@ null,
 [
 "p",
 null,
-"Anyone who is depriving someone of their liberty must either have a lawful authority to act (such as an authorisation under the Mental Health Order) or must be protected from liability under the Act and the Deprivation of Liberty Safeguards."
+"Anyone who is depriving someone of their liberty must either have a lawful authority to act (such as an authorisation under the Mental Health Order) or must be protected from liability under the Act and the DoLS."
 ],
 [
 "p",
@@ -283,7 +313,7 @@ null,
 [
 "p",
 null,
-"As the Mental Capacity Act does not provide powers to act, but rather protection from liability, the persons making the reports, statements, applications and authorisations do not carry any specific liabilities."
+"As the Act does not provide powers to act, but rather protection from liability, the persons making the reports, statements, applications and authorisations do not carry any specific liabilities."
 ],
 [
 "p",
@@ -308,7 +338,7 @@ null,
 [
 "p",
 null,
-"To be suitably qualified the person must be a doctor, nurse, midwife, social worker, occupational therapist, speech and language therapist, dentist or practitioner psychologist with at least 2 years experience and have undergone training approved by the Department of Health."
+"To be suitably qualified the person must be a doctor, nurse, midwife, social worker, occupational therapist, speech and language therapist, dentist or practitioner psychologist with at least 2 years’ experience and have undergone training approved by the Department of Health."
 ],
 [
 "p",
@@ -323,22 +353,42 @@ null,
 [
 "p",
 null,
-"The person can lack capacity to decide on his or her care arrangements, perhaps because of an inability to appreciate particular risks, but still have capacity to decide whether an application should be made to the Review Tribunal for an independent check on the Trust panel authorisation."
+"The person can lack capacity to decide on his or her care arrangements, perhaps because of an inability to appreciate particular risks, but still have capacity to decide whether an application should be made to the Review Tribunal for an independent check on the Trust Panel authorisation."
 ],
 [
 "p",
 null,
-"This distinction is important. This assessment relates to the capacity to decide whether an application should be made or not. Even if the person does not have capacity to understand the details of the Tribunal process, he or she may still have capacity to decide whether or not to apply for an independent check on care arrangements that amount to a deprivation of liberty."
+"This distinction is important. This assessment relates to the capacity to decide whether an application should be made or not. Even if the person does not have capacity to understand the details of the Tribunal process, he or she may still have capacity to decide whether or not to apply for an independent check on care arrangements that amount to a DoL."
 ],
 [
 "p",
 null,
-"The level of decision making ability required in relation to a Tribunal application is in most cases likely to be less than that needed to make a decision about the care arrangements which are being authorised. This is because the decision making process does not, on the whole, involve weighing information about risk."
+"The level of decision-making ability required to apply to the Review Tribunal will, in many cases, be lower than that required to make decisions about the care arrangements themselves. This is because applying to the Tribunal does not generally require the person to weigh up the full range of risks and benefits associated with those arrangements."
 ],
 [
 "p",
 null,
-"If P is able to understand (a) that the care arrangements mean that someone will always be checking on him or her, (b) that he or she cannot leave when he or she wishes to leave, and (c) that a meeting can take place to decide whether or not that should be allowed, then it is likely that the person has the capacity to apply to the Review Tribunal."
+"If the person is able to understand that:"
+],
+[
+"p",
+null,
+"a. restrictions have been placed on their care or living arrangements;"
+],
+[
+"p",
+null,
+"b. those restrictions may affect their freedom or choices; and"
+],
+[
+"p",
+null,
+"c. the Review Tribunal can consider whether those arrangements should continue,"
+],
+[
+"p",
+null,
+"then the person is likely to have the capacity to make an application to the Review Tribunal."
 ],
 [
 "p",
@@ -348,7 +398,7 @@ null,
 [
 "p",
 null,
-"There are no requirements on who can make the financial capacity assessment."
+"There are no requirements regarding who can make the financial capacity assessment."
 ],
 [
 "p",
@@ -358,7 +408,7 @@ null,
 [
 "p",
 null,
-"Q. Is a formal assessment of capacity reagarding finances required for money & valuables in hospitals and residential care and nursing homes?"
+"Q. Is a formal assessment of capacity regarding finances required for money & valuables in hospitals and residential care and nursing homes?"
 ],
 [
 "p",
@@ -368,7 +418,7 @@ null,
 [
 "p",
 null,
-"However, Form 1 provides all the steps required to consider capacity and may be a useful tool in ensuring that all aspects of the Mental Capacity Act is considered."
+"However, Form 1 provides all the steps required to consider capacity and may be a useful tool in ensuring that all aspects of the Act are considered."
 ],
 [
 "h",
@@ -383,7 +433,7 @@ null,
 [
 "p",
 null,
-"There are no formal requirements on who can make best interests assessments of make the statement of best interests on Form 2."
+"There are no formal legal requirements about who can carry out a best interests assessment or complete the statement of best interests on Form 2. However, the person making the assessment should be suitably involved in the person's care, treatment or welfare and have sufficient knowledge of the person and the decision to be made."
 ],
 [
 "p",
@@ -393,7 +443,12 @@ null,
 [
 "p",
 null,
-"When considering best interests regard must be had to a number of factors. Section 7 of the Mental Capacity Act also requires special regard to past and present wishes, feelings, beliefs and values and anything else the person would have considered."
+"When deciding what is in a person's best interests, a range of factors must be considered. The Mental Capacity Act (Northern Ireland) 2016 requires decision-makers to give special regard to the person's past and present wishes and feelings, beliefs and values, and any other factors they would be likely to consider if they had capacity."
+],
+[
+"p",
+null,
+"This means these matters must be given particular weight and careful consideration when determining what is in the person's best interests."
 ],
 [
 "h",
@@ -418,7 +473,7 @@ null,
 [
 "p",
 null,
-"Any doctor that has two years experience (pre or post qualification) that has undergone the DoLS mandatory training approved by the Department of Health can make a medical report."
+"Any doctor that has two years’ experience (pre or post qualification) that has undergone the DoLS mandatory training approved by the Department of Health can make a medical report."
 ],
 [
 "p",
@@ -428,7 +483,7 @@ null,
 [
 "p",
 null,
-"No. Any doctor that has two years experience (pre or post qualification) that has undergone the DoLS mandatory training approved by the Department of Health can make a medical report."
+"No. Any doctor that has two years’ experience (pre or post qualification) that has undergone the DoLS mandatory training approved by the Department of Health can make a medical report."
 ],
 [
 "h",
@@ -483,7 +538,7 @@ null,
 [
 "p",
 null,
-"The Mental Capacity Act applies to anyone who is 16 or over."
+"The Act applies to anyone who is 16 or over."
 ],
 [
 "p",
@@ -493,7 +548,7 @@ null,
 [
 "p",
 null,
-"A parent, or anyone else with parental responsibility, cannot agree or consent to a deprivation of liberty for a 16 or 17 year old. If a 16 or 17 year old is deprived of liberty and no other statutory power can be used, the Act can be used to authorise a deprivation of liberty."
+"A parent, or anyone else with parental responsibility, cannot agree or consent to a deprivation of liberty for a 16 or 17 year old. If a 16 or 17 year old is deprived of liberty and no other statutory power can be used, the Act can be used to authorise a DoL."
 ],
 [
 "p",
@@ -508,7 +563,7 @@ null,
 [
 "p",
 null,
-"In all other settings the Mental Capacity Act can be used. The process and criteria for a DoL in respect of a young person are the same as for anyone over 18."
+"In all other settings the Act can be used. The process and criteria for a DoL in respect of a young person are the same as for anyone over 18."
 ],
 [
 "p",
@@ -533,7 +588,7 @@ null,
 [
 "p",
 null,
-"Yes. A short-term detention authorisation or an interim or full trust panel authorisation can be appealed to the Review Tribunal."
+"Yes. A short-term detention authorisation or an interim or full Trust Panel authorisation can be appealed to the Review Tribunal."
 ],
 [
 "p",
@@ -558,7 +613,7 @@ null,
 [
 "p",
 null,
-"Q. If it is decided that P lacks capacity whether to apply to the tribunal and a Form 7 completed, does this mean that the case will automatically be considered by the Review Tribunal?"
+"Q. If it is decided that a person lacks capacity as to whether to apply to the Tribunal and a Form 7 completed, does this mean that the case will automatically be considered by the Review Tribunal?"
 ],
 [
 "p",
@@ -573,7 +628,7 @@ null,
 [
 "p",
 null,
-"If you have any other queries, you can contact the DoH Mental Capacity Act Unit and Capacity Unit, contact details our avialble on our website via 'Useful Information and Contacts' ."
+"If you have any other queries, you can contact the DoH Mental Capacity Act Unit, contact details are available on our website via 'Useful Information and Contacts' ."
 ],
 [
 "h",
@@ -588,7 +643,7 @@ null,
 [
 "p",
 null,
-"There are a number of different DoLS roles which have different levels and frequencies of training. Full details and resources are provided in the ‘Training’ page."
+"There are a number of different DoLS roles which have different levels and frequencies of training. Full details and resources are provided on the ‘Training’ page."
 ],
 [
 "p",
@@ -596,5 +651,5 @@ null,
 "Back to Homepage"
 ]
 ],
-"sha": "9447999af637"
+"sha": "3e58372c29cd"
 }

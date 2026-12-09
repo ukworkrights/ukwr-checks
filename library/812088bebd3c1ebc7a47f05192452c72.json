@@ -1,9 +1,60 @@
 {
 "url": "https://www.mygov.scot/liquidate-limited-company",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Liquidate your limited company - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can choose to liquidate your limited company (also called winding up a company)."
+],
+[
+"p",
+null,
+"This guide covers company liquidation in Scotland only. Visit GOV.UK for guidance on English and Welsh companies ."
+],
+[
+"p",
+null,
+"This is a general guide only. You should get advice from a solicitor , your accountant or an insolvency practitioner before taking action to liquidate your company."
+],
+[
+"p",
+null,
+"After liquidation, your company will stop doing business and employing people. Once the liquidation is complete, Companies House will remove (strike off) your company from the companies register . After this, your company will no longer exist."
+],
+[
+"p",
+null,
+"The liquidator will realise a company’s assets and use them to pay off its debts. Any money left goes to shareholders."
+],
+[
+"p",
+null,
+"There are 3 kinds of liquidation:"
+],
+[
+"li",
+1,
+"creditors' voluntary liquidation - you and your shareholders choose to liquidate your company because it cannot pay its debts"
+],
+[
+"li",
+1,
+"compulsory liquidation - your company cannot pay its debts and you apply to court to liquidate it"
+],
+[
+"li",
+1,
+"members' voluntary liquidation - your company can pay its debts in full, but you want to close it"
+],
+[
+"p",
+null,
+"Only compulsory liquidation is a court appointed liquidation process. Your company may be forced into compulsory liquidation if it cannot pay its debts."
+]
+],
+"sha": "17071d204e74"
 }

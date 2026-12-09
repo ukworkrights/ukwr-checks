@@ -1,9 +1,335 @@
 {
 "url": "https://www.mygov.scot/create-rent-increase-referral",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Get Rent Service Scotland to check a rent increase - mygov.scot",
+"blocks": [
+[
+"h",
+null,
+"There is a problem"
+],
+[
+"p",
+null,
+"There were some errors found on this page:"
+],
+[
+"p",
+null,
+"If you have a private residential tenancy, Rent Service Scotland can check your rent increase and set the rent your landlord can charge."
+],
+[
+"p",
+null,
+"They can only do this if your landlord has used the correct rent increase notice ."
+],
+[
+"p",
+null,
+"If you do not have a private residential tenancy, there are different rules for rent increases ."
+],
+[
+"h",
+null,
+"How long you have to apply"
+],
+[
+"p",
+null,
+"Rent Service Scotland must receive your application within 21 days of the date you got your rent increase notice."
+],
+[
+"p",
+null,
+"The 21 day deadline includes weekends and bank holidays."
+],
+[
+"p",
+null,
+"They cannot give any extension to this 21 day deadline or accept any late applications."
+],
+[
+"h",
+null,
+"What Rent Service Scotland can do"
+],
+[
+"p",
+null,
+"When you apply, a rent officer will review the rent increase and set your rent."
+],
+[
+"p",
+null,
+"The rent they set may be higher or lower than the increase your landlord asked for."
+],
+[
+"p",
+null,
+"Rent Service Scotland aim to make a decision within 40 days. They’ll write to you with their decision and next steps, including what to do if you disagree."
+],
+[
+"h",
+null,
+"How Rent Service Scotland set rents"
+],
+[
+"p",
+null,
+"Rent Service Scotland assess the rent a private landlord could reasonably expect to charge if they were to rent the property to a new tenant on the open market."
+],
+[
+"p",
+null,
+"This is based on rents private landlords charge for similarly sized properties in your area."
+],
+[
+"p",
+null,
+"Rent Service Scotland must use the same process for any private residential tenancy, including mid-market rents."
+],
+[
+"h",
+null,
+"Before you apply"
+],
+[
+"p",
+null,
+"Before you apply to Rent Service Scotland, you must return part 3 of the rent increase notice to your landlord."
+],
+[
+"p",
+null,
+"This is so your landlord knows that you:"
+],
+[
+"li",
+1,
+"do not accept their proposed rent increase"
+],
+[
+"li",
+1,
+"plan to apply to Rent Service Scotland for them to set the rent"
+],
+[
+"h",
+null,
+"Details you’ll need for the application form"
+],
+[
+"p",
+null,
+"For your application to Rent Service Scotland, you’ll need:"
+],
+[
+"li",
+2,
+"your name"
+],
+[
+"li",
+2,
+"the name of anyone you want to act for you"
+],
+[
+"li",
+2,
+"the property’s address"
+],
+[
+"li",
+2,
+"the current rent"
+],
+[
+"li",
+2,
+"the new rent"
+],
+[
+"li",
+2,
+"your landlord's name and address"
+],
+[
+"li",
+2,
+"the letting agent’s name and address, if there is one"
+],
+[
+"li",
+2,
+"a copy of your inventory, if you have one"
+],
+[
+"p",
+null,
+"You’ll also need to give information about your home, including:"
+],
+[
+"li",
+3,
+"the number of rooms"
+],
+[
+"li",
+3,
+"furniture the landlord has provided"
+],
+[
+"li",
+3,
+"details about heating and glazing"
+],
+[
+"li",
+3,
+"any communal areas or outdoor spaces"
+],
+[
+"li",
+3,
+"any improvements the landlord has made during your tenancy"
+],
+[
+"p",
+null,
+"Someone from Rent Service Scotland may need to visit the property to help them make a decision. The form will ask you for any dates you're not available."
+],
+[
+"h",
+null,
+"Other documents you'll need"
+],
+[
+"p",
+null,
+"As part of sending your application to Rent Service Scotland, you must include copies of both:"
+],
+[
+"li",
+4,
+"your tenancy agreement"
+],
+[
+"li",
+4,
+"the rent increase notice your landlord sent you"
+],
+[
+"p",
+null,
+"Send copies, do not send the original documents."
+],
+[
+"p",
+null,
+"You can send these documents as:"
+],
+[
+"li",
+5,
+"scanned copies"
+],
+[
+"li",
+5,
+"electronic copies, such as a PDF version"
+],
+[
+"li",
+5,
+"photos of the documents taken on your smartphone"
+],
+[
+"li",
+5,
+"photocopies"
+],
+[
+"h",
+null,
+"Start your application"
+],
+[
+"p",
+null,
+"Use our online tool to create a completed application form."
+],
+[
+"p",
+null,
+"You must then download the completed form and send it to Rent Service Scotland, along with the other documents they need."
+],
+[
+"p",
+null,
+"The form you’ll create is called a ‘Referral by a tenant to a rent officer’ form."
+],
+[
+"p",
+null,
+"You must send the completed application form to Rent Service Scotland along with the other documents they need."
+],
+[
+"p",
+null,
+"We do not store any of the details you enter. Find out more about our use of data ."
+],
+[
+"p",
+null,
+"You must enter all details. You cannot save progress and return later."
+],
+[
+"h",
+null,
+"If you need help"
+],
+[
+"p",
+null,
+"You can contact Rent Service Scotland if you need help completing your application."
+],
+[
+"h",
+null,
+"Email"
+],
+[
+"p",
+null,
+"rss.dundee@gov.scot"
+],
+[
+"h",
+null,
+"Phone"
+],
+[
+"p",
+null,
+"0300 244 7000 Monday to Friday, 9:30am to 4:30pm Find out about call charges on GOV.UK ."
+],
+[
+"h",
+null,
+"Feedback"
+],
+[
+"p",
+null,
+"We welcome feedback and use it to help improve our service."
+],
+[
+"p",
+null,
+"However, we will not tolerate aggressive or abusive behaviour. Read our unacceptable behaviour policy on gov.scot ."
+]
+],
+"sha": "17ae88f4d29d"
 }

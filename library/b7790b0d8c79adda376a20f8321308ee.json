@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/prove-right-to-work/using-immigration-documents",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Prove your right to work to an employer",
@@ -198,22 +198,12 @@ null,
 [
 "p",
 null,
-"You can get a share code to prove your right to work if you have:"
-],
-[
-"li",
-5,
-"an expired biometric residence permit (BRP)"
-],
-[
-"li",
-5,
-"a UK Visas and Immigration (UKVI) account"
+"You can get a share code to prove your right to work if you have a UK Visas and Immigration (UKVI) account ."
 ],
 [
 "p",
 null,
-"If you do not have an expired BRP or a UKVI account yet, you can use your passport with an ‘endorsement’ stamp or vignette sticker in."
+"If you do not have a UKVI account yet, you can use your passport with an ‘endorsement’ stamp or vignette sticker in."
 ],
 [
 "p",
@@ -237,22 +227,22 @@ null,
 ],
 [
 "li",
-6,
+5,
 "are from the EU, Switzerland, Norway, Iceland or Liechtenstein"
 ],
 [
 "li",
-6,
+5,
 "live outside the UK"
 ],
 [
 "li",
-6,
+5,
 "started working in the UK (while living elsewhere) by 31 December 2020"
 ],
 [
 "li",
-6,
+5,
 "have worked in the UK at least once every 12 months since you started working here"
 ],
 [
@@ -262,37 +252,37 @@ null,
 ],
 [
 "li",
-7,
+6,
 "your passport or national identity card"
 ],
 [
 "li",
-7,
+6,
 "a utility bill or bank statement that proves your current address is outside the UK"
 ],
 [
 "li",
-7,
+6,
 "utility bills or bank statements that prove you were also living outside the UK when you worked here before"
 ],
 [
 "li",
-7,
+6,
 "a signed and dated job contract that says you must work in the UK"
 ],
 [
 "li",
-7,
+6,
 "letters from employers saying how frequently you need to travel to the UK for work"
 ],
 [
 "li",
-7,
+6,
 "tax returns from HMRC showing you’re self-employed in the UK"
 ],
 [
 "li",
-7,
+6,
 "bank statements or invoices that show payments for work you’ve done in the UK"
 ],
 [
@@ -327,22 +317,22 @@ null,
 ],
 [
 "li",
-8,
+7,
 "you were involuntarily unemployed - for example, you were fired or made redundant"
 ],
 [
 "li",
-8,
+7,
 "you were temporarily unable to work because of illness or an accident"
 ],
 [
 "li",
-8,
+7,
 "you were temporarily unable to work following pregnancy or childbirth"
 ],
 [
 "li",
-8,
+7,
 "you stopped working to start vocational training related to your previous work"
 ],
 [
@@ -361,5 +351,5 @@ null,
 "Your employer can contact the Home Office to check if you can work ."
 ]
 ],
-"sha": "13eb8dc38452"
+"sha": "47dfa7311879"
 }

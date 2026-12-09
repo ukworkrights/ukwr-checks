@@ -1,9 +1,160 @@
 {
 "url": "https://www.mygov.scot/pension-age-winter-heating-payment/check-if-youre-eligible",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Check if you're eligible - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can use the eligibility checker to find out:"
+],
+[
+"li",
+1,
+"if you’re eligible"
+],
+[
+"li",
+1,
+"how much you might be paid"
+],
+[
+"p",
+null,
+"Using this eligibility checker is not part of the application process. You may still need to apply."
+],
+[
+"p",
+null,
+"You can use it for yourself or someone else. Find out more about acting on someone else’s behalf ."
+],
+[
+"h",
+null,
+"Who is eligible"
+],
+[
+"p",
+null,
+"Social Security Scotland looks at your situation during a specific week to see if you’re eligible. This is called the qualifying week."
+],
+[
+"p",
+null,
+"The qualifying week for winter 2026 to 2027 is Monday 21 September to Sunday 27 September 2026."
+],
+[
+"p",
+null,
+"To be eligible, you must have:"
+],
+[
+"li",
+2,
+"been born on, or before, 27 June 1960"
+],
+[
+"li",
+2,
+"lived in Scotland on at least the last day of the qualifying week"
+],
+[
+"h",
+null,
+"Who is not eligible"
+],
+[
+"p",
+null,
+"You will not be eligible if you:"
+],
+[
+"li",
+3,
+"were in hospital getting free treatment for the whole qualifying week and the 52 weeks leading up to it"
+],
+[
+"li",
+3,
+"were in custody, under a sentence imposed by a court, for the whole qualifying week"
+],
+[
+"li",
+3,
+"need permission to enter the UK and your granted leave says you cannot claim public funds"
+],
+[
+"h",
+null,
+"If you live in residential care"
+],
+[
+"p",
+null,
+"Residential care means a care home or a hospital that is not part of the NHS."
+],
+[
+"p",
+null,
+"You will not be eligible for winter 2026 to 2027 if all these apply to you:"
+],
+[
+"li",
+4,
+"you were in residential care for the whole qualifying week"
+],
+[
+"li",
+4,
+"you went into care before 29 June 2026"
+],
+[
+"li",
+4,
+"you got any of these benefits during the qualifying week:"
+],
+[
+"li",
+5,
+"Pension Credit"
+],
+[
+"li",
+5,
+"Income-based Jobseeker’s Allowance (JSA)"
+],
+[
+"li",
+5,
+"Income-related Employment and Support Allowance (ESA)"
+],
+[
+"li",
+5,
+"Income Support"
+],
+[
+"li",
+5,
+"Universal Credit"
+],
+[
+"p",
+null,
+"To be eligible, you still need to:"
+],
+[
+"li",
+6,
+"be born on, or before, 27 June 1960"
+],
+[
+"li",
+6,
+"live in Scotland"
+]
+],
+"sha": "3eb1709fd90a"
 }

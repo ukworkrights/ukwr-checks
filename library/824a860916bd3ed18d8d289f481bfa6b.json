@@ -1,9 +1,100 @@
 {
 "url": "https://www.mygov.scot/tenant-repairs/landlord-access",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Giving a private landlord access for repairs and inspections - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You must let your landlord into the property in certain circumstances."
+],
+[
+"p",
+null,
+"They must get your permission and give you the right amount of notice before they can come in."
+],
+[
+"p",
+null,
+"They cannot enter the property if you refuse them access. They can apply to a housing tribunal if they need access."
+],
+[
+"h",
+null,
+"When you must give your landlord access"
+],
+[
+"p",
+null,
+"You must give your landlord access to:"
+],
+[
+"li",
+1,
+"inspect the property"
+],
+[
+"li",
+1,
+"check if they need to do repairs"
+],
+[
+"li",
+1,
+"do repair work"
+],
+[
+"p",
+null,
+"It’s your choice to let them access the property for any other reason."
+],
+[
+"h",
+null,
+"How much notice you should get"
+],
+[
+"p",
+null,
+"Depending on the type of tenancy you have , your landlord must give you:"
+],
+[
+"li",
+2,
+"48 hours’ notice, if you have a private residential tenancy"
+],
+[
+"li",
+2,
+"24 hours’ notice, if you have an assured or short assured tenancy"
+],
+[
+"p",
+null,
+"Your landlord can only give you less notice in an emergency. For example, stopping flooding into a property below you."
+],
+[
+"h",
+null,
+"If you do not allow access to the property"
+],
+[
+"p",
+null,
+"Your landlord can take you to the First-Tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"p",
+null,
+"The tribunal will decide if your landlord has a legal right to get access. You can give reasons or evidence why you have refused them access."
+],
+[
+"p",
+null,
+"If the tribunal decides in your landlord’s favour, it will arrange a time and date for them to access the property."
+]
+],
+"sha": "6caad89fbc68"
 }

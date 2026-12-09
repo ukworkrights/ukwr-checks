@@ -1,9 +1,65 @@
 {
 "url": "https://www.mygov.scot/cant-afford-pay-mortgage/talk-to-your-lender",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Talk to your lender - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"If you cannot afford to pay your mortgage, talk to your lender right away."
+],
+[
+"p",
+null,
+"You could get help from your lender if they’ve signed up to the Mortgage Charter. Find out about the Mortgage Charter on GOV.UK ."
+],
+[
+"p",
+null,
+"You can ask to change the way you make payments. Your lender must consider your request."
+],
+[
+"p",
+null,
+"You could reduce your monthly payments by:"
+],
+[
+"li",
+1,
+"agreeing a repayment plan"
+],
+[
+"li",
+1,
+"paying the debt over a longer period – this is called extending the term of the mortgage"
+],
+[
+"li",
+1,
+"switching to an interest-only mortgage"
+],
+[
+"li",
+1,
+"taking a break from making repayments – this is called a ‘payment holiday’"
+],
+[
+"p",
+null,
+"Get free advice about your financial situation if you:"
+],
+[
+"li",
+2,
+"are not sure what is the best repayment option for you"
+],
+[
+"li",
+2,
+"cannot come to a repayment agreement with your lender"
+]
+],
+"sha": "2fbc36451343"
 }

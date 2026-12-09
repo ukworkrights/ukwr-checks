@@ -1,9 +1,75 @@
 {
 "url": "https://www.mygov.scot/find-job-with-a-conviction/disclosure-certificates",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Applying for a disclosure - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Organisations may ask you to apply for a disclosure so they can see a record of your convictions. There are different levels of disclosure ."
+],
+[
+"p",
+null,
+"Once your disclosure application is processed, Disclosure Scotland will send you a disclosure. You can then share this disclosure with the organisation you're applying with."
+],
+[
+"p",
+null,
+"All disclosures include:"
+],
+[
+"li",
+1,
+"your name"
+],
+[
+"li",
+1,
+"your date of birth"
+],
+[
+"li",
+1,
+"any convictions which can be disclosed"
+],
+[
+"li",
+1,
+"the date of the convictions"
+],
+[
+"li",
+1,
+"the sentence you got for the convictions"
+],
+[
+"p",
+null,
+"For Level 2 and PVG scheme disclosures, other relevant information (ORI) can also be included. ORI is information that the police decide to disclose."
+],
+[
+"p",
+null,
+"The police can only add ORI if they decide it:"
+],
+[
+"li",
+2,
+"is relevant to the job or type of regulated role you're applying for"
+],
+[
+"li",
+2,
+"should be included on the disclosure"
+],
+[
+"li",
+2,
+"can be disclosed without making it more difficult to prevent or detect a crime"
+]
+],
+"sha": "e87920d49e97"
 }

@@ -1,9 +1,400 @@
 {
 "url": "https://www.mygov.scot/self-directed-support",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Self-directed Support - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Self-directed Support (SDS) is a way of arranging social care that gives you more choice and control over how your support is arranged and delivered."
+],
+[
+"p",
+null,
+"Instead of the council making all the decisions, SDS lets you:"
+],
+[
+"li",
+1,
+"choose the kind of support you get"
+],
+[
+"li",
+1,
+"decide who provides it"
+],
+[
+"li",
+1,
+"arrange it in a way that suits your life"
+],
+[
+"p",
+null,
+"You can choose to manage your support yourself, let the council do it, or a mix of both."
+],
+[
+"h",
+null,
+"Who can get Self-directed Support"
+],
+[
+"p",
+null,
+"You may be able to get SDS if you are:"
+],
+[
+"li",
+2,
+"an adult or child who needs social care support"
+],
+[
+"li",
+2,
+"a carer who needs support to continue caring"
+],
+[
+"li",
+2,
+"a parent or guardian of a child who needs support"
+],
+[
+"p",
+null,
+"Each council sets their own rules for who can get this support. Your local council will ask questions to find out what you need support with. This is known as an assessment of needs. The council will then decide if you can get support through SDS."
+],
+[
+"p",
+null,
+"Visit your local council website to find out if you qualify and how to apply."
+],
+[
+"p",
+null,
+"Contact social and care services"
+],
+[
+"li",
+3,
+"Aberdeen City Council"
+],
+[
+"li",
+3,
+"Aberdeenshire Council"
+],
+[
+"li",
+3,
+"Angus Council"
+],
+[
+"li",
+3,
+"Argyll and Bute Council"
+],
+[
+"li",
+3,
+"Clackmannanshire Council"
+],
+[
+"li",
+3,
+"Comhairle nan Eilean Siar"
+],
+[
+"li",
+3,
+"Dumfries and Galloway Council"
+],
+[
+"li",
+3,
+"Dundee City Council"
+],
+[
+"li",
+3,
+"East Ayrshire Council"
+],
+[
+"li",
+3,
+"East Dunbartonshire Council"
+],
+[
+"li",
+3,
+"East Lothian Council"
+],
+[
+"li",
+3,
+"East Renfrewshire Council"
+],
+[
+"li",
+3,
+"Edinburgh Council"
+],
+[
+"li",
+3,
+"Falkirk Council"
+],
+[
+"li",
+3,
+"Fife Council"
+],
+[
+"li",
+3,
+"Glasgow City Council"
+],
+[
+"li",
+3,
+"Highland Council"
+],
+[
+"li",
+3,
+"Inverclyde Council"
+],
+[
+"li",
+3,
+"Midlothian Council"
+],
+[
+"li",
+3,
+"Moray Council"
+],
+[
+"li",
+3,
+"North Ayrshire Council"
+],
+[
+"li",
+3,
+"North Lanarkshire Council"
+],
+[
+"li",
+3,
+"Orkney Islands Council"
+],
+[
+"li",
+3,
+"Perth and Kinross Council"
+],
+[
+"li",
+3,
+"Renfrewshire Council"
+],
+[
+"li",
+3,
+"Scottish Borders Council"
+],
+[
+"li",
+3,
+"Shetland Islands Council"
+],
+[
+"li",
+3,
+"South Ayrshire Council"
+],
+[
+"li",
+3,
+"South Lanarkshire Council"
+],
+[
+"li",
+3,
+"Stirling Council"
+],
+[
+"li",
+3,
+"West Dunbartonshire Council"
+],
+[
+"li",
+3,
+"West Lothian Council"
+],
+[
+"h",
+null,
+"How it works"
+],
+[
+"p",
+null,
+"There are 4 options for how you can get SDS:"
+],
+[
+"h",
+null,
+"Option 1 - you get a direct payment"
+],
+[
+"p",
+null,
+"You get money from the council to arrange your own support. You can:"
+],
+[
+"li",
+4,
+"hire your own care staff"
+],
+[
+"li",
+4,
+"buy services from a care organisation"
+],
+[
+"p",
+null,
+"This gives you the most control, but also the most responsibility."
+],
+[
+"h",
+null,
+"Option 2 - Individual Service Fund"
+],
+[
+"p",
+null,
+"You choose the support you want, and the council arranges it for you. You do not manage the money, but you still have control over decisions about your care."
+],
+[
+"h",
+null,
+"Option 3 - the council arranges support"
+],
+[
+"p",
+null,
+"The council chooses and arranges the support for you."
+],
+[
+"h",
+null,
+"Option 4 - a mixture of options"
+],
+[
+"p",
+null,
+"You choose which parts you want to manage and which parts the council should handle."
+],
+[
+"p",
+null,
+"If things change or if you decide it’s not right for you, you can request a review at any time if your needs change or if you want to switch to a different option."
+],
+[
+"h",
+null,
+"How to apply"
+],
+[
+"h",
+null,
+"Contact your local council’s social work department"
+],
+[
+"li",
+5,
+"you can ask for a social care assessment"
+],
+[
+"li",
+5,
+"a social worker will talk to you about your needs and what kind of support might help"
+],
+[
+"h",
+null,
+"Take part in the assessment"
+],
+[
+"li",
+6,
+"you’ll be asked about your daily life, what’s working well, and what’s difficult"
+],
+[
+"li",
+7,
+"you can bring someone with you or ask for advocacy support"
+],
+[
+"h",
+null,
+"Get a support plan"
+],
+[
+"li",
+8,
+"if you’re eligible, the council will work with you to create a plan"
+],
+[
+"li",
+9,
+"you’ll choose one of the 4 SDS options"
+],
+[
+"h",
+null,
+"Start your support"
+],
+[
+"li",
+10,
+"you’ll get help to manage your support, depending on the option you choose"
+],
+[
+"h",
+null,
+"Support for carers"
+],
+[
+"p",
+null,
+"If you’re a carer, you can also get SDS to help you continue in your caring role. You’ll need a carer’s assessment from your local council. If the council agrees you need support, you can choose one of the 4 SDS options for yourself."
+],
+[
+"h",
+null,
+"Where to get help"
+],
+[
+"li",
+11,
+"Self-directed Support Scotland"
+],
+[
+"li",
+11,
+"Read ‘A Guide to the Self-directed Support (Scotland) Act 2013’ on gov.scot"
+],
+[
+"li",
+11,
+"Find out about resources available on gov.scot"
+]
+],
+"sha": "112ff951f63b"
 }

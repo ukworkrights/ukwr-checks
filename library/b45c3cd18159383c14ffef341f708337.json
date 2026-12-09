@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/contracted-out/how-contracting-out-affects-your-amount",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Contracted out of the Additional State Pension",
@@ -43,7 +43,7 @@ null,
 [
 "p",
 null,
-"If you were contracted out before 6 April 2016, you might not get the full rate new State Pension of £241.30 a week."
+"If you were contracted out before 6 April 2016, you might not get the full rate of new State Pension of £241.30 a week."
 ],
 [
 "p",
@@ -78,7 +78,22 @@ null,
 [
 "p",
 null,
-"Each full qualifying year from 5 April 2016 until you reach State Pension age will add about £6.89 a week to your new State Pension. You can read more detailed information about how this is calculated in ‘Your new State Pension explained’ ."
+"Each full qualifying year from 6 April 2016 will add about £6.89 a week to your new State Pension until you either:"
+],
+[
+"li",
+2,
+"reach State Pension age"
+],
+[
+"li",
+2,
+"reach the full rate of new State Pension"
+],
+[
+"p",
+null,
+"You can read more detailed information about how this is calculated in ‘Your new State Pension explained’ ."
 ],
 [
 "h",
@@ -98,12 +113,12 @@ null,
 [
 "p",
 null,
-"Sam’s State Pension age is expected to be 67. They were contracted out which has reduced their estimated State Pension to £200 per week. This is less than the full rate of State Pension."
+"Sam was contracted out and is forecast to get £45 less per week than the full rate of new State Pension. He has 10 years until he reaches State Pension age."
 ],
 [
 "p",
 null,
-"Sam is still working and paying National Insurance which adds more qualifying years to their record. Each qualifying year they add is worth £6.89 per week. This means the £30 deduction will be cancelled out by adding 5 more qualifying years before they reach State Pension age."
+"Sam is still working and paying National Insurance which adds more qualifying years to his record. Each qualifying year added before he reaches State Pension age will increase his pension by around £6.89 per week until he reaches the full rate. He would reach the full rate by working an extra 7 years (7 × £6.89 = £48.23)."
 ],
 [
 "h",
@@ -113,13 +128,18 @@ null,
 [
 "p",
 null,
-"Jo is 60 years old and they have just stopped working. They were contracted out which reduced their forecast State Pension to £170 per week. They will reach State Pension age at 67."
+"Jo has stopped working and has 5 years until she reaches State Pension age. Jo was contracted out and her forecast State Pension is £70 less per week than the full rate."
 ],
 [
 "p",
 null,
-"Jo could choose to pay 7 years of voluntary National Insurance contributions, to get qualifying years when they are not working. Each additional qualifying year will increase their amount by £6.89 per week, but Jo will not reach the full rate of the new State Pension."
+"Jo could pay voluntary National Insurance contributions to increase her qualifying years before she reaches State Pension age. Each additional qualifying year increases Jo’s State Pension amount by around £6.89 per week."
+],
+[
+"p",
+null,
+"If Jo gains 5 further qualifying years, she would increase her new State Pension by £34.45 per week (5 × £6.89 = £34.45). This would still be below the full State Pension amount."
 ]
 ],
-"sha": "299625b94333"
+"sha": "ecacb8624279"
 }

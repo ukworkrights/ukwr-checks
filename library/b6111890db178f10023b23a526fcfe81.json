@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/returning-resident-visa",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk answer",
 "title": "Return to the UK if you had indefinite leave to remain",
@@ -53,7 +53,7 @@ null,
 [
 "p",
 null,
-"If you have not accessed your eVisa, you can show the stamp, vignette or biometric residence permit ( BRP ) that originally gave you permission to settle here. You can show your BRP even if it’s expired."
+"If you have not accessed your eVisa, you can show the stamp or vignette that originally gave you permission to settle here."
 ],
 [
 "p",
@@ -63,27 +63,17 @@ null,
 [
 "h",
 null,
-"If you’ve lost your vignette or BRP"
+"If you’ve lost your vignette"
 ],
 [
 "p",
 null,
-"If you do not have your vignette or BRP , you may not be allowed to travel to the UK."
+"If you do not have your vignette, you may not be allowed to travel to the UK."
 ],
 [
 "p",
 null,
-"Find out what to do if:"
-],
-[
-"li",
-2,
-"your vignette was lost or stolen"
-],
-[
-"li",
-2,
-"your BRP was lost or stolen - you’ll need to report it and use another proof of immigration status to enter the UK"
+"Find out what to do if your vignette was lost or stolen ."
 ],
 [
 "h",
@@ -97,17 +87,17 @@ null,
 ],
 [
 "li",
-3,
+2,
 "5 continuous years, if you have settled status under the EU Settlement Scheme (unless you’re a Swiss citizen or their family member)"
 ],
 [
 "li",
-3,
+2,
 "4 continuous years, if you have settled status under the EU Settlement Scheme and you’re a Swiss citizen or their family member"
 ],
 [
 "li",
-3,
+2,
 "2 continuous years for anyone else"
 ],
 [
@@ -132,12 +122,12 @@ null,
 ],
 [
 "li",
-4,
+3,
 "your strong ties to the UK - for example you or your family have lived here most of your life"
 ],
 [
 "li",
-4,
+3,
 "your current circumstances and why you’ve lived outside the UK"
 ],
 [
@@ -182,22 +172,22 @@ null,
 ],
 [
 "li",
-5,
+4,
 "a current passport or other valid travel identification"
 ],
 [
 "li",
-5,
+4,
 "previous passports"
 ],
 [
 "li",
-5,
+4,
 "a passport-sized colour photograph"
 ],
 [
 "li",
-5,
+4,
 "documents that prove you have ties to the UK, for example proof you’ve earned income, or rented or owned property, in the UK"
 ],
 [
@@ -242,12 +232,12 @@ null,
 ],
 [
 "li",
-6,
+5,
 "you’re a member of the British armed forces and have been posted overseas"
 ],
 [
 "li",
-6,
+5,
 "your partner is a member of the British armed forces and you’ve joined them on an overseas posting"
 ],
 [
@@ -267,12 +257,12 @@ null,
 ],
 [
 "li",
-7,
+6,
 "your partner is a British citizen or settled in the UK"
 ],
 [
 "li",
-7,
+6,
 "they or you work for certain UK government departments or the British Council"
 ],
 [
@@ -282,22 +272,22 @@ null,
 ],
 [
 "li",
-8,
+7,
 "a permanent member of the Diplomatic Service"
 ],
 [
 "li",
-8,
+7,
 "a UK-based British Council employee who works outside the UK"
 ],
 [
 "li",
-8,
+7,
 "a Foreign, Commonwealth and Development Office ( FCDO ) employee"
 ],
 [
 "li",
-8,
+7,
 "a Home Office employee"
 ],
 [
@@ -306,5 +296,5 @@ null,
 "If either of you have one of these jobs, you do not need a Returning Resident visa."
 ]
 ],
-"sha": "7d3efb5e9e36"
+"sha": "f56d4699b6f1"
 }

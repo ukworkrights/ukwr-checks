@@ -1,9 +1,120 @@
 {
 "url": "https://www.mygov.scot/arrested",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Being arrested: your rights - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To arrest you the police need reasonable grounds to suspect you're involved in a crime."
+],
+[
+"p",
+null,
+"The police can arrest you because:"
+],
+[
+"li",
+1,
+"you're suspected of committing a crime, and the police want to question you about it"
+],
+[
+"li",
+1,
+"they have enough evidence to charge you with the crime"
+],
+[
+"li",
+1,
+"they have an arrest warrant – for example because you didn't show up to court or you broke your community sentence conditions"
+],
+[
+"li",
+1,
+"you broke conditions of a civil interdict (a court order that stops you doing certain things) with a power to arrest"
+],
+[
+"p",
+null,
+"The police have powers to arrest you anywhere and at any time, including on the street, at home or at work."
+],
+[
+"h",
+null,
+"The police arrest procedure"
+],
+[
+"p",
+null,
+"If you're arrested the police must:"
+],
+[
+"li",
+2,
+"identify themselves as the police, especially if they are not in uniform"
+],
+[
+"li",
+2,
+"tell you that you're being arrested"
+],
+[
+"li",
+2,
+"tell you the crime they think you've committed"
+],
+[
+"li",
+2,
+"explain why it's necessary to arrest you"
+],
+[
+"li",
+2,
+"tell you that you don't need to say anything other than giving your name, address, date and place of birth and nationality"
+],
+[
+"p",
+null,
+"The police have powers to search you when you're arrested."
+],
+[
+"h",
+null,
+"Police powers to use reasonable force"
+],
+[
+"p",
+null,
+"If you try to escape or become violent, the police can use 'reasonable force' – such as holding you down so you can't run away or handcuffing you."
+],
+[
+"h",
+null,
+"Police complaints"
+],
+[
+"p",
+null,
+"You can complain about your treatment by the police ."
+],
+[
+"p",
+null,
+"If you need further information on your rights, or you're unsure of how the law affects you or someone you know, you can contact:"
+],
+[
+"li",
+3,
+"your solicitor"
+],
+[
+"li",
+3,
+"a local Citizens Advice Bureau"
+]
+],
+"sha": "2b22c410dfd6"
 }

@@ -1,9 +1,205 @@
 {
 "url": "https://www.mygov.scot/carer-support-payment/effect-on-other-benefits",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Universal Credit and other income-related benefits - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"Carer Support Payment is counted as income for:"
+],
+[
+"li",
+1,
+"Universal Credit"
+],
+[
+"li",
+1,
+"Income Support"
+],
+[
+"li",
+1,
+"income-based Jobseeker’s Allowance"
+],
+[
+"li",
+1,
+"income-related Employment and Support Allowance"
+],
+[
+"li",
+1,
+"Pension Credit"
+],
+[
+"p",
+null,
+"The Department for Work and Pensions (DWP) will reduce the amount you get from any of these benefits if you also get Carer Support Payment. But it can take DWP some time to reduce your payments. Until they do that, you'll likely be overpaid for any other benefits."
+],
+[
+"h",
+null,
+"Your first Carer Support Payment"
+],
+[
+"p",
+null,
+"Your first Carer Support Payment will always be backdated. This means Social Security Scotland will pay you a lump sum that covers the period from your requested start date to when you receive your first payment. Depending on how far you backdate your start date, this could be a substantial amount."
+],
+[
+"h",
+null,
+"If you get Universal Credit"
+],
+[
+"p",
+null,
+"It's likely DWP will overpay your Universal Credit:"
+],
+[
+"li",
+2,
+"where Social Security Scotland backdates your Carer Support Payment"
+],
+[
+"li",
+2,
+"for your ongoing payments, until DWP reduces your Universal Credit"
+],
+[
+"p",
+null,
+"You'll need to pay this back. DWP may reduce your Universal Credit to recover the overpayments. You will not usually need to pay anything back directly."
+],
+[
+"h",
+null,
+"If you live with a partner who gets Universal Credit"
+],
+[
+"p",
+null,
+"If you get Carer Support Payment, DWP will reduce your partner's Universal Credit."
+],
+[
+"p",
+null,
+"Until that happens, DWP will likely have overpaid your partner. They will need to pay this back."
+],
+[
+"h",
+null,
+"If you get other income-related benefits"
+],
+[
+"p",
+null,
+"When you apply for Carer Support Payment you can choose to reduce your first payment. This means you will not be overpaid for any of the following benefits:"
+],
+[
+"li",
+3,
+"Income Support"
+],
+[
+"li",
+3,
+"income-based Jobseeker’s Allowance"
+],
+[
+"li",
+3,
+"income-related Employment and Support Allowance"
+],
+[
+"li",
+3,
+"Pension Credit"
+],
+[
+"p",
+null,
+"After that, DWP will reduce your payments for your other benefit."
+],
+[
+"h",
+null,
+"If you live with a partner who gets income-related benefits"
+],
+[
+"p",
+null,
+"When you apply for Carer Support Payment, you'll be asked if:"
+],
+[
+"li",
+4,
+"you live with a partner"
+],
+[
+"li",
+4,
+"your partner gets one of the 4 income-related benefits"
+],
+[
+"p",
+null,
+"Your partner's income or benefits do not affect your Carer Support Payment. But your Carer Support Payment will affect any income-related benefits they get."
+],
+[
+"p",
+null,
+"If you choose to reduce your first payment, it means your partner will not be overpaid."
+],
+[
+"p",
+null,
+"After that, DWP will reduce your partner's payments for their income-related benefit."
+],
+[
+"h",
+null,
+"Why you'll be better off overall"
+],
+[
+"p",
+null,
+"You'll usually be better off overall if you get Carer Support Payment and other income-related benefits. This is because:"
+],
+[
+"li",
+5,
+"you'll get Scottish Carer Supplement"
+],
+[
+"li",
+5,
+"you might be able to get Carer Additional Person Payment"
+],
+[
+"li",
+5,
+"you might also be able to get more from other benefits because you're recognised as a carer"
+],
+[
+"p",
+null,
+"DWP does not count Scottish Carer Supplement and Carer Additional Person Payment as income. This means they do not affect any other benefits you get."
+],
+[
+"h",
+null,
+"Benefits advice"
+],
+[
+"p",
+null,
+"If you’re unsure how you might be affected by anything on this page, you should speak to a benefits advisor ."
+]
+],
+"sha": "53fb9221e3e9"
 }

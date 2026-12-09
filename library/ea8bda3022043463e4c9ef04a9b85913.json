@@ -1,9 +1,755 @@
 {
 "url": "https://www.mygov.scot/tenant-eviction/private-residential-tenancy",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Eviction if you have a private residential tenancy - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"To end your private residential tenancy, your landlord must send you a notice to leave. This is a legal document that includes the date they want you to move out."
+],
+[
+"p",
+null,
+"If you do not agree to move out by the end of the notice period, they can apply to a housing tribunal for an eviction order. The tribunal is called the First-Tier Tribunal for Scotland (Housing and Property Chamber)."
+],
+[
+"h",
+null,
+"Getting a notice to leave"
+],
+[
+"p",
+null,
+"The notice to leave must be in writing. Your landlord can give you this by email, post or by hand."
+],
+[
+"p",
+null,
+"It must tell you:"
+],
+[
+"li",
+1,
+"that you must leave the property"
+],
+[
+"li",
+1,
+"the reason you’re being asked to leave – called an ‘eviction ground’"
+],
+[
+"li",
+1,
+"how long they’re giving you to move out – called your ‘notice period’"
+],
+[
+"p",
+null,
+"Your landlord must give you a correct notice to leave. If they do not, they may not be able to get an eviction order from the tribunal."
+],
+[
+"p",
+null,
+"Check what a notice to leave looks like on gov.scot ."
+],
+[
+"h",
+null,
+"If you sublet to someone"
+],
+[
+"p",
+null,
+"Your landlord will also need to send the subtenant a notice to leave."
+],
+[
+"h",
+null,
+"The notice period your landlord must give you"
+],
+[
+"p",
+null,
+"The notice period you must get depends on the eviction ground, and how long you’ve lived in the property. It will either be:"
+],
+[
+"li",
+2,
+"28 days (4 weeks)"
+],
+[
+"li",
+2,
+"84 days (12 weeks)"
+],
+[
+"h",
+null,
+"Eviction grounds"
+],
+[
+"p",
+null,
+"Your landlord cannot evict you for no reason. They must use one of the following grounds."
+],
+[
+"p",
+null,
+"Checking the eviction grounds will make sure you know:"
+],
+[
+"li",
+3,
+"any conditions of using the relevant ground to end the tenancy"
+],
+[
+"li",
+3,
+"how much notice you must get"
+],
+[
+"p",
+null,
+"Your landlord can use more than one eviction ground. If the grounds have different notice periods, the longer notice period will apply."
+],
+[
+"h",
+null,
+"1. Your landlord intends to sell the property"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+4,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+4,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they plan to put the property up for sale within 3 months of you moving out."
+],
+[
+"p",
+null,
+"They’ll need evidence to prove this, such as a home report or letter from a solicitor or an estate agent."
+],
+[
+"h",
+null,
+"2. The property is to be sold by the mortgage lender"
+],
+[
+"p",
+null,
+"For this ground, you must get:"
+],
+[
+"li",
+5,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+5,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"This ground can be used if:"
+],
+[
+"li",
+6,
+"the property is being repossessed by the lender"
+],
+[
+"li",
+6,
+"the lender needs you to leave so they can sell the property"
+],
+[
+"h",
+null,
+"3. Your landlord intends to refurbish the property"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+7,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+7,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"They can use this ground if they want to carry out major work that’s so disruptive you cannot live there at the same time."
+],
+[
+"p",
+null,
+"They’ll need evidence to prove this, such as:"
+],
+[
+"li",
+8,
+"planning permission documents"
+],
+[
+"li",
+8,
+"contracts with architects or builders"
+],
+[
+"h",
+null,
+"4. Your landlord intends to live in the property"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+9,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+9,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they intend to live there as their main home for at least 3 months."
+],
+[
+"p",
+null,
+"They’ll need evidence to prove this, such as an affidavit saying this is what they are going to do. An affidavit is a written statement, signed under oath in the presence of a Notary Public or a Justice of the Peace."
+],
+[
+"h",
+null,
+"5. Your landlord’s family member intends to live in the property"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+10,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+10,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if a member of their family will live there as their main home for at least 3 months."
+],
+[
+"p",
+null,
+"They’ll need evidence to prove this, such as an affidavit saying this is what they are going to do. An affidavit is a written statement, signed under oath in the presence of a Notary Public or a Justice of the Peace."
+],
+[
+"p",
+null,
+"A family member means:"
+],
+[
+"li",
+11,
+"spouse"
+],
+[
+"li",
+11,
+"civil partner"
+],
+[
+"li",
+11,
+"someone living with them as though they were married to them"
+],
+[
+"li",
+11,
+"parent or grandparent"
+],
+[
+"li",
+11,
+"child or grandchild"
+],
+[
+"li",
+11,
+"brother or sister"
+],
+[
+"li",
+11,
+"step or half relatives, such as a stepson or half-sister"
+],
+[
+"li",
+11,
+"person being treated as someone's child, even if they aren't related biologically or legally"
+],
+[
+"li",
+11,
+"any family member (as listed above) of your landlord's spouse, civil partner or person living with them as though they were married"
+],
+[
+"li",
+11,
+"the spouse or civil partner of any family members listed above, or someone living with them as though they were married"
+],
+[
+"h",
+null,
+"6. Your landlord intends to use the property for non-residential purpose"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+12,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+12,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they want to use the property for something other than a home."
+],
+[
+"p",
+null,
+"They’ll need evidence to prove this, such as planning permission to change use of the property."
+],
+[
+"h",
+null,
+"7. The property is required for a religious purpose"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+13,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+13,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if both:"
+],
+[
+"li",
+14,
+"the property is needed for a religious worker, such as a priest, nun, monk, imam, lay missionary, minister or rabbi"
+],
+[
+"li",
+14,
+"the property has been used for this purpose before"
+],
+[
+"h",
+null,
+"8. You’ve ceased to be or failed to become an employee of your landlord"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+15,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+15,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they let you move in because you were, or were going to be, their employee but now you are not."
+],
+[
+"h",
+null,
+"9. You no longer need supported accommodation"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+16,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+16,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if both the following apply:"
+],
+[
+"li",
+17,
+"the property was rented to you because you needed community care"
+],
+[
+"li",
+17,
+"you have been assessed as no longer needing community care"
+],
+[
+"h",
+null,
+"10. You’re no longer occupying the property"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you 28 days’ notice (4 weeks). It does not matter how long you’ve lived there."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they believe you do not live in the property as your main home."
+],
+[
+"p",
+null,
+"They cannot use this ground if you’re not living in the property because it does not meet the required standard of repairs ."
+],
+[
+"h",
+null,
+"11. You’ve breached a term of your tenancy agreement"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you 28 days’ notice (4 weeks). It does not matter how long you’ve lived there."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you have not followed the terms of your tenancy agreement."
+],
+[
+"p",
+null,
+"Your landlord cannot use this ground if you have not paid your rent. There’s a separate eviction ground for rent arrears."
+],
+[
+"h",
+null,
+"12. You’re in rent arrears over 3 consecutive months"
+],
+[
+"p",
+null,
+"If you’ve missed any rent payments, this debt is called rent arrears."
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you 28 days’ notice (4 weeks). It does not matter how long you’ve lived there."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you’ve had rent arrears for at least 3 months in a row."
+],
+[
+"p",
+null,
+"The tribunal will consider whether you’re only in arrears because you were not getting a benefit that you qualified for. This can be because you did not get the benefit at all, or there was a delay in getting it."
+],
+[
+"h",
+null,
+"13. You have a relevant criminal conviction"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you 28 days’ notice (4 weeks). It does not matter how long you’ve lived there."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you’re convicted of an offence that is punishable by imprisonment. This applies whether you:"
+],
+[
+"li",
+18,
+"used the property for illegal reasons"
+],
+[
+"li",
+18,
+"let someone use the property for illegal reasons"
+],
+[
+"li",
+18,
+"committed a crime within or near the property"
+],
+[
+"p",
+null,
+"Your landlord has to apply to the tribunal within a year of you being convicted, unless they have a reasonable excuse for not applying before then."
+],
+[
+"h",
+null,
+"14. You’ve engaged in relevant antisocial behaviour"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you 28 days’ notice (4 weeks). It does not matter how long you’ve lived there."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you’ve behaved antisocially to another person. This means you’ve either done something to:"
+],
+[
+"li",
+19,
+"cause someone alarm or distress"
+],
+[
+"li",
+19,
+"cause someone nuisance or annoyance"
+],
+[
+"li",
+19,
+"harass someone"
+],
+[
+"p",
+null,
+"To use this ground, your landlord has to apply to the tribunal within a year of the behaviour taking place, unless they have a reasonable excuse."
+],
+[
+"h",
+null,
+"15. You've associated in the property with someone who has a relevant criminal conviction or has engaged in relevant antisocial behaviour"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you 28 days’ notice (4 weeks). It does not matter how long you’ve lived there."
+],
+[
+"p",
+null,
+"Your landlord can use this ground if you allowed someone into the property and they caused antisocial behaviour."
+],
+[
+"p",
+null,
+"This person could be:"
+],
+[
+"li",
+20,
+"a sub-tenant"
+],
+[
+"li",
+20,
+"a lodger"
+],
+[
+"li",
+20,
+"someone you let into the property on more than one occasion"
+],
+[
+"p",
+null,
+"To use this ground, your landlord has to apply to the tribunal within a year of the conviction or behaviour taking place, unless they have a reasonable excuse."
+],
+[
+"h",
+null,
+"16. Your landlord has had their registration refused or revoked"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+21,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+21,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if they’re not registered as a landlord with the local council."
+],
+[
+"p",
+null,
+"This can be because the local council has either:"
+],
+[
+"li",
+22,
+"refused to enter them in the register"
+],
+[
+"li",
+22,
+"removed them from the register"
+],
+[
+"p",
+null,
+"This means continuing to rent the property to you is illegal."
+],
+[
+"h",
+null,
+"17. Your landlord’s HMO licence has been revoked or renewal has been refused"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+23,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+23,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if the local council removes your landlord’s HMO (house in multiple occupation) licence. This means continuing to rent the property to you is illegal."
+],
+[
+"h",
+null,
+"18. An overcrowding statutory notice has been served on your landlord"
+],
+[
+"p",
+null,
+"To use this ground, your landlord must give you:"
+],
+[
+"li",
+24,
+"84 days’ notice (12 weeks), if you’ve lived there for 6 months or more"
+],
+[
+"li",
+24,
+"28 days’ notice (4 weeks), if you’ve lived there for less than 6 months"
+],
+[
+"p",
+null,
+"Your landlord can use this ground if the local council gives them an overcrowding notice. Councils can issue these notices if a property is so overcrowded it could affect the health of people living there."
+],
+[
+"h",
+null,
+"If you do not move out"
+],
+[
+"p",
+null,
+"Your landlord will need to apply for an eviction order if you do not move out by the end of the notice period ."
+],
+[
+"h",
+null,
+"If your landlord uses false information"
+],
+[
+"p",
+null,
+"Check what you can do if your landlord uses false information to get you to leave ."
+]
+],
+"sha": "1ce76b7cc058"
 }

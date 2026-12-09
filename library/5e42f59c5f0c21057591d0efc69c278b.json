@@ -1,9 +1,135 @@
 {
 "url": "https://www.mygov.scot/parking-bus-lane-fine",
-"read_at": "2026-12-09T01:46:14+00:00",
-"status": "202",
+"read_at": "2026-12-09T21:16:06+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Parking and bus lane fines - mygov.scot",
+"blocks": [
+[
+"p",
+null,
+"You can get a fine for:"
+],
+[
+"li",
+1,
+"parking illegally"
+],
+[
+"li",
+1,
+"parking in a metered bay without a ticket"
+],
+[
+"li",
+1,
+"driving in a bus lane when you should not"
+],
+[
+"li",
+1,
+"drive a vehicle in a Low Emission Zone (LEZ) that does not meet LEZ emission standards"
+],
+[
+"p",
+null,
+"How you pay or challenge a fine depends on who it’s from and the type of fine you get."
+],
+[
+"p",
+null,
+"If you lose your fine, contact the issuer to check how to pay or challenge it."
+],
+[
+"h",
+null,
+"Council fines"
+],
+[
+"p",
+null,
+"The council can give you a:"
+],
+[
+"li",
+2,
+"penalty charge notice , for on street parking fines or breaking LEZ rules"
+],
+[
+"li",
+2,
+"excess charge notice , for some council-owned car park fines"
+],
+[
+"li",
+2,
+"bus lane charge notice , for driving in a bus lane in Aberdeen, Edinburgh or Glasgow city council areas"
+],
+[
+"h",
+null,
+"Police fines and penalty points"
+],
+[
+"p",
+null,
+"The police can give you a fixed penalty notice for:"
+],
+[
+"li",
+3,
+"parking illegally – such as on double yellow lines"
+],
+[
+"li",
+3,
+"driving in a bus lane in certain council areas in Scotland"
+],
+[
+"h",
+null,
+"Penalty points on your driver’s licence"
+],
+[
+"p",
+null,
+"You can only get penalty points for serious offences, such as parking a vehicle in a dangerous position."
+],
+[
+"p",
+null,
+"Check what you can get penalty points for on GOV.UK ."
+],
+[
+"h",
+null,
+"Parking fines in private car parks"
+],
+[
+"p",
+null,
+"Private companies can give you a parking charge notice if you break parking rules on private land. This can include car parks at:"
+],
+[
+"li",
+4,
+"supermarkets"
+],
+[
+"li",
+4,
+"some hospitals"
+],
+[
+"li",
+4,
+"airports"
+],
+[
+"p",
+null,
+"Get advice on private land parking fines on the Citizens Advice Scotland website ."
+]
+],
+"sha": "60f58817603d"
 }

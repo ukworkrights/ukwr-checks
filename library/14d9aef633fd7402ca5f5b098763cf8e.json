@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/evisa/update-ukvi-account",
-"read_at": "2026-12-09T01:46:14+00:00",
+"read_at": "2026-12-09T21:16:06+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "eVisas: access and use your online immigration status",
@@ -138,12 +138,12 @@ null,
 [
 "li",
 4,
-"biometric residence card ( BRC ) - this can be valid or expired"
+"biometric residence card ( BRC ) number - this can be valid or expired"
 ],
 [
 "li",
 4,
-"expired biometric residence permit ( BRP )"
+"expired biometric residence permit ( BRP ) number"
 ],
 [
 "li",
@@ -241,5 +241,5 @@ null,
 "You can also watch eVisa support videos ."
 ]
 ],
-"sha": "e6ccba180fbb"
+"sha": "2e75d56df1a5"
 }
