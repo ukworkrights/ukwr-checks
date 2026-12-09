@@ -68,6 +68,22 @@ try:
     a, rec, log, rc = sweep([issue(85, 'Token end dates: renew "UKWR Checks tab" by 26 Feb 2027', '0000000000', [looked('0000000000', 'added to v900')])])
     check('an issue that is not a check finding is left alone', not a, a)
 
+    # A2. a finding the check itself now says is fine (Site up, Site links, Site SEO: nobody is woken for these)
+    SL = issue(103, 'Site links 2026-12-09: 2 broken', 'cccccccccc', created='2026-12-09T04:10:00Z')
+    a, rec, log, rc = sweep([SL], rows={'site-links': {'job': 'site-links', 'ran_at': '2026-12-09T17:47:00+00:00', 'result': 'ok'}})
+    check('a Site links finding is closed once a later run of the check is OK', len(did(a, 'close', issue=103, job='site-links')) == 1, a)
+    a, rec, log, rc = sweep([SL], rows={'site-links': {'job': 'site-links', 'ran_at': '2026-12-09T17:47:00+00:00', 'result': 'findings'}})
+    check('not closed while the check still finds something', not did(a, 'close'), a)
+    a, rec, log, rc = sweep([SL], rows={'site-links': {'job': 'site-links', 'ran_at': '2026-12-09T04:09:00+00:00', 'result': 'ok'}})
+    check('not closed by an OK run from before the finding', not did(a, 'close'), a)
+    a, rec, log, rc = sweep([issue(102, 'Site up 2026-12-09: down twice in a row', 'dddddddddd', created='2026-12-09T18:00:00Z'), issue(104, 'Site SEO 2026-12-06: 3 pages', 'eeeeeeeeee', created='2026-12-06T04:50:00Z')],
+                            rows={'site-up': {'ran_at': '2026-12-09T19:00:00+00:00', 'result': 'ok'}, 'site-seo': {'ran_at': '2026-12-09T19:05:00+00:00', 'result': 'ok'}})
+    check('Site up and Site SEO findings close the same way', len(did(a, 'close')) == 2 and not did(a, 'open'), a)
+    a, rec, log, rc = sweep([issue(105, SP, 'ffffffffff', created='2026-12-09T04:50:00Z')], rows={'site-pages': {'ran_at': '2026-12-09T19:00:00+00:00', 'result': 'ok'}})
+    check('a Site pages finding is NOT closed by an OK run (that check only reports new faults)', not did(a, 'close'), a)
+    a, rec, log, rc = sweep([issue(106, 'Page watch 2026-12-09: 31 official pages changed, 0 gone', '9d6b361bf2', created='2026-12-09T07:28:00Z')], rows={'page-watch': {'ran_at': '2026-12-09T19:00:00+00:00', 'result': 'ok'}})
+    check('a page watch finding is NOT closed by an OK run', not did(a, 'close'), a)
+
     # B. re-run
     a, rec, log, rc = sweep([], rows={'site-pages': ROW}, rec=dict(SEEN, reruns={'site-pages': 'v942'}))
     check('no second re-run for the same live build', not did(a, 'rerun'), a)
