@@ -144,6 +144,10 @@ body = '\n\n'.join(lines + [
      'What happens next: if a page on the site quotes the file, the build from finding task has been woken to update it from the new document '
      'as a preview for you to merge. If no page quotes it yet, nothing is built: the new document is saved for when one does. '
      'If you hear nothing within an hour, say "look at the download watch" in a UKWR chat.' if job == 'download-watch' else
+     # 9 Dec 2026 (the owner's yes): only Site pages wakes the site and law task (below). Site up, Site links and Site SEO wake nobody,
+     # and the loose ends sweep closes their issue once the check is OK again, so the first message says exactly that.
+     'What happens next: no Claude task is woken for this check. It runs again at its next time (and after every new build), and this '
+     'issue closes by itself once the check finds nothing wrong. To have it fixed now, say "look at the site check" in a UKWR chat.' if job in ('site-up', 'site-links', 'site-seo') else
      'What happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, '
      'or sends you a wording file. If you hear nothing within an hour, say "look at the site check" in a UKWR chat.' if job.startswith('site-') else
      'What happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. '
