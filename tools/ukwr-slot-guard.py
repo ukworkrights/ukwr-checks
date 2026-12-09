@@ -15,6 +15,12 @@ never skipped: it is wanted. It writes nothing anywhere.
    ukwr-slot-guard.py --runs WORKFLOW_FILE HOURS skips when another run of that workflow already ended "success" at or
    after the newest timetabled time (and within HOURS).
 
+9 Dec 2026 (the owner's yes, "no more surprises"): GitHub delivered the 06:07 dates check at 20:43, 14.6 hours late and past
+the 13-hour window, so it ran again after the watcher's 06:30 run, raised the same dated line a second time and woke Claude
+a second time. When the timetable can be read, the timetable test now decides alone: a check that finished at or after the
+newest timetabled time has done that time's run, however late GitHub's own run turns up. HOURS is used only when the
+timetable cannot be read.
+
 Usage: ukwr-slot-guard.py JOB HOURS
        ukwr-slot-guard.py --runs WORKFLOW_FILE HOURS
 Reads: GITHUB_EVENT_NAME, GITHUB_TOKEN, GITHUB_REPOSITORY, GITHUB_OUTPUT, GITHUB_WORKFLOW_REF, GITHUB_RUN_ID (set by Actions).
@@ -138,7 +144,8 @@ def main():
                 if str(r.get('id')) == me or r.get('conclusion') != 'success': continue
                 t = when(r.get('created_at'))
                 age = (now - t).total_seconds() / 3600
-                if 0 <= age < hours and (slot is None or t >= slot - datetime.timedelta(minutes=1)):
+                # 9 Dec 2026: with the timetable read, the timetable test alone decides (see the note in the docstring)
+                if age >= 0 and ((slot is not None and t >= slot - datetime.timedelta(minutes=1)) or (slot is None and age < hours)):
                     out(True, '%s already ran %.1f hours ago (%s)%s; this one is a repeat' % (job, age, r.get('created_at'), slot_words))
         except SystemExit:
             raise
@@ -168,9 +175,11 @@ def main():
     except Exception as e:
         out(False, 'status row could not be read (%s)' % str(e)[:60])
     usable = row.get('result') in ('ok', 'findings', 'baseline', 'heads-up')
-    if usable and 0 <= age < hours and slot is not None and t < slot:
+    if usable and age >= 0 and slot is not None and t < slot:
         out(False, '%s last finished %.1f hours ago (%s), before this run\'s own time%s: this run is the one for that time' % (job, age, ran, slot_words))
-    if usable and 0 <= age < hours:
+    # 9 Dec 2026: with the timetable read, a finish at or after the newest timetabled time makes this run a repeat however late
+    # GitHub delivers it; the hours test is only for when the timetable cannot be read.
+    if usable and age >= 0 and (slot is not None or age < hours):
         out(True, '%s already finished %.1f hours ago (%s, %s)%s; the next timetabled run is wanted, this one is a repeat' % (job, age, ran, row.get('result'), slot_words))
     out(False, '%s last finished %.1f hours ago (%s)%s' % (job, age, row.get('result'), slot_words))
 

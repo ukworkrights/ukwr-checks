@@ -2,6 +2,7 @@
 # against the GOV.UK pages our guides quote, then checks our boxes on those pages word for word. Saves to the "status"
 # branch and opens an issue only when one of our quoted boxes no longer matches, or a page has gone.
 # It only LOOKS: it cannot edit, build or publish the website.
+# 9 Dec 2026: its last step is the loose ends sweep, which tidies the checks' own issues and re-runs (never the website).
 name: UKWR GOV.UK quick check
 
 on:
@@ -63,3 +64,16 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run ukwr-quote-check.yml --repo "$GITHUB_REPOSITORY" --ref main -f recheck=flagged || echo "could not start the re-check"
+
+      # 9 Dec 2026 (the owner's yes, "no more surprises"): the loose ends sweep (tools/ukwr-loose-ends.py), free, a few seconds.
+      # It closes a finding whose fix is live (GitHub does not close it when the merge job, not the owner, merges the preview),
+      # starts Site pages, Site links or Site SEO again when their findings are older than the live build, and keeps ONE
+      # "Loose ends" item for anything that has sat for days with nobody due to look at it. It never wakes a Claude task,
+      # never builds and never fails this check.
+      - name: Loose ends sweep
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -rf /tmp/st-loose && git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-loose || true
+          python3 tools/ukwr-loose-ends.py /tmp/st-loose || echo "loose ends sweep could not run"

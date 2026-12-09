@@ -202,6 +202,26 @@ except SystemExit:
     raise
 except Exception as e:
     print('notify: could not list issues', e)
+# 9 Dec 2026 (the owner's yes, "no more surprises"): the dates check found the same dated line twice in one day (06:35, closed
+# by Claude as a pass at 06:36; then GitHub's own run turned up at 20:43 and raised it again as a new issue and woke Claude
+# again). A dated line is the same finding all day, so when a "Dates check" issue with the SAME findings mark was closed in
+# the last 20 hours, nothing is sent and nobody is woken. Only this check: for the others a finding that comes back after
+# its issue was closed can mean the fix did not work, and that must be raised.
+if job == 'dated-lines' and not old_issue:
+    try:
+        import datetime as _dt
+        _since = (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=20)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        _tf = os.environ.get('UKWR_NOTIFY_CLOSED')      # tests only: a file holding the closed issues, each with "texts"
+        _closed = json.load(open(_tf, encoding='utf-8')) if _tf else gh('/issues?state=closed&per_page=30&since=' + _since)
+        for _i in _closed:
+            if _i.get('pull_request') or not (_i.get('title') or '').startswith(PREFIX) or str(_i.get('closed_at') or '') < _since: continue
+            _texts = _i.get('texts') if _tf else [_i.get('body') or ''] + [cm.get('body') or '' for cm in gh('/issues/%d/comments?per_page=100' % _i['number'])]
+            if any(('Findings mark: ' + sig) in t for t in _texts):
+                print('notify: same dated line as #%s, closed today: nothing sent, nobody woken' % _i.get('number')); sys.exit(0)
+    except SystemExit:
+        raise
+    except Exception as e:
+        print('notify: closed issues not read', str(e)[:80])
 try:
     if old_issue:
         gh('/issues/%d/comments' % old_issue['number'], {'body': 'New findings on this run (' + title + ').\n\n' + body})
