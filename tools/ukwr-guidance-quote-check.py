@@ -41,12 +41,18 @@ def strip(h):
     h=re.sub(r'(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>',' ',h); return re.sub(r'(?s)<[^>]+>',' ',h)
 def get(url,binary=False):
     code='000'; body=b''
-    if not polite.allowed(url): return 'robots',(b'' if binary else '')   # 9 Dec 2026: the site's robots.txt says no: listed as unread
+    if not polite.allowed(url):   # 9 Dec 2026: the site's robots.txt says no: listed as unread
+        hb=polite.home_copy(url) if polite.closed(url) else None   # 10 Dec 2026: robots.txt unreadable from GitHub only (read again at home)
+        if hb is not None: return '200',(hb if binary else hb.decode('utf-8',errors='ignore'))
+        return 'robots',(b'' if binary else '')
     for a in range(3):
         with polite.slot(url): r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
         b=r.stdout; i=b.rfind(b'\n'); code=b[i+1:].decode(errors='ignore').strip(); body=b[:i]
         if code in('200','202','404','410','403'): break   # 202 = a bot check page: do not hammer it
         time.sleep(4*(a+1))
+    if code in('202','403','000'):   # 10 Dec 2026: GitHub was turned away; use the copy read from the owner's home connection if it is fresh
+        hb=polite.home_copy(url)
+        if hb is not None: code,body='200',hb
     return code,(body if binary else body.decode('utf-8',errors='ignore'))
 def pdftext(fn):
     out=[]

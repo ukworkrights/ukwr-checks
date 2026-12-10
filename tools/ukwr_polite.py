@@ -160,6 +160,12 @@ class slot:
         return False
 
 
+def closed(url):
+    """True when this site's robots.txt could not be read this run (so nothing on it was read from GitHub)."""
+    s = _site(url)
+    return bool(s and s.state == 'closed')
+
+
 def gap(url):
     s = _site(url)
     return s.gap if s else 0.0
@@ -175,6 +181,56 @@ def spread(urls):
         for l in lists:
             if i < len(l): out.append(l[i])
     return out
+
+
+# ---- Home reads (10 Dec 2026, the owner's yes) ----
+# Some sites turn GitHub's servers away (202 robot check, 403 refusal) though their robots.txt lets us read the page.
+# tools/ukwr-home-reader.py reads only those pages once a night from the owner's home connection (same honest name, same
+# robots.txt rules) and saves them to the "home-reads" branch. A check that got 202 or 403 asks home_copy(url): it gives
+# the page as read from home when that copy is under HOME_MAX_HOURS old, otherwise None (the page stays unread, as before).
+# It is never used for a page robots.txt says no to (allowed() stops those first). Nothing here can fail a run.
+HOME_RAW = os.environ.get('UKWR_HOME_RAW', 'https://raw.githubusercontent.com/ukworkrights/ukwr-checks/home-reads/')
+HOME_MAX_HOURS = float(os.environ.get('UKWR_HOME_MAX_HOURS', '48'))
+_home = {'index': None}
+home_used = []   # urls a check took from the home reads this run (for the run log)
+
+
+def _home_log():
+    if home_used: print('home reads: %d page(s) the checks could not read were taken from the copy read at home' % len(home_used))
+
+
+import atexit
+atexit.register(_home_log)
+
+
+def _raw(url):
+    try:
+        import urllib.request
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=30) as r: return r.read()
+    except Exception:
+        return None
+
+
+def home_copy(url):
+    """The page as read from the owner's home connection (bytes) when that copy is fresh, otherwise None."""
+    try:
+        import json, hashlib, datetime
+        with _big:
+            if _home['index'] is None:
+                b = _raw(HOME_RAW + 'index.json')
+                try: _home['index'] = json.loads(b.decode('utf-8')) if b else {}
+                except ValueError: _home['index'] = {}
+        p = (_home['index'].get('pages') or {}).get(url)
+        if not p or str(p.get('code')) != '200': return None
+        at = datetime.datetime.fromisoformat(p['at'])
+        age = (datetime.datetime.now(datetime.timezone.utc) - at).total_seconds()
+        if age > HOME_MAX_HOURS * 3600 or age < -3600: return None   # too old, or dated in the future (a wrong clock)
+        body = _raw(HOME_RAW + p['file'])
+        if not body or hashlib.sha256(body).hexdigest() != p.get('sha256'): return None
+        home_used.append(url)
+        return body
+    except Exception:
+        return None
 
 
 if __name__ == '__main__':
