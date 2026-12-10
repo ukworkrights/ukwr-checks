@@ -20,32 +20,15 @@ concurrency:
 
 jobs:
   dates:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    # 10 Dec 2026 (single source plan step 10): the shared steps live in ukwr-check-run.yml; the slot guard hours and the
+    # "due again" days come from the registry (tools/ukwr-checks-registry.json). Only the keys listed here reach the check.
+    uses: ./.github/workflows/ukwr-check-run.yml
+    with:
+      job: dated-lines
+      run: 'python3 tools/ukwr-dated-lines.py live $OUT $ST'
+      out: /tmp/dl
+      log_lines: 20
+      timeout: 30
+    secrets:
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
       ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-      - name: Slot guard (5 Dec 2026, fix plan 11c; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
-        id: guard
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/ukwr-slot-guard.py dated-lines 13
-
-      - name: Status branch (for the list so far)
-        if: steps.guard.outputs.skip != 'true'
-        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
-      - name: Dates check
-        if: steps.guard.outputs.skip != 'true'
-        id: run
-        run: |
-          set +e
-          python3 tools/ukwr-dated-lines.py live /tmp/dl /tmp/st-read > /tmp/dl.log 2>&1
-          RC=$?; tail -20 /tmp/dl.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
-      - name: Save to the status branch
-        if: (always()) && steps.guard.outputs.skip != 'true'
-        run: bash tools/ukwr-status-save.sh dated-lines /tmp/dl "${{ steps.run.outputs.rc || 1 }}" 1 none

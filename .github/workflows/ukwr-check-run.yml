@@ -1,0 +1,119 @@
+# UKWR check run (10 Dec 2026, single source plan step 10): THE shared steps of the plain checks.
+# Ten checks were the same five steps copied ten times: checkout, slot guard, read the status branch, run the check, save
+# its row. They now call this file and say only what differs (their own workflow keeps its name, timetable, concurrency group
+# and the keys it is given). The four locked checks (page watch, quote check, law box check, site pages) and the GOV.UK quick
+# check and library keep their own files: they have extra steps, and the smoke test pins their lock lines.
+# Read from the registry (tools/ukwr-checks-registry.json), never written here: the slot guard hours (no guard when the
+# registry has none, as for site up) and the "due again" days each row carries.
+# The slot guard finds the calling workflow's timetable through GITHUB_WORKFLOW_REF, which in a called workflow names the
+# caller, so nothing changes for it.
+name: UKWR check run (shared steps)
+
+on:
+  workflow_call:
+    inputs:
+      job:
+        description: 'The check id in the registry, e.g. site-seo'
+        type: string
+        required: true
+      run:
+        description: 'The check command. $OUT is its report folder, $ST the status branch as it was before this run'
+        type: string
+        required: true
+      out:
+        description: 'The report folder, e.g. /tmp/sh'
+        type: string
+        required: true
+      log_lines:
+        description: 'Lines of the log to show at the end (0 = all of it)'
+        type: number
+        default: 20
+      timeout:
+        type: number
+        default: 30
+      test_fail:
+        description: 'The test switch (site links): fail on purpose before the status row'
+        type: boolean
+        default: false
+    # Only the keys a check is given by its own workflow reach it; the rest are empty here.
+    secrets:
+      ANTHROPIC_API_KEY:
+        required: false
+      GROQ_API_KEY:
+        required: false
+      ROUTINE_FIRE_URL:
+        required: false
+      ROUTINE_FIRE_TOKEN:
+        required: false
+      ROUTINE_C_URL:
+        required: false
+      ROUTINE_C_TOKEN:
+        required: false
+      ROUTINE_INBOX_URL:
+        required: false
+      ROUTINE_INBOX_TOKEN:
+        required: false
+      GMAIL_USER:
+        required: false
+      GMAIL_APP_PASSWORD:
+        required: false
+      UKWR_SITE_READ_TOKEN:
+        required: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: ${{ inputs.timeout }}
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
+      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
+      ROUTINE_INBOX_URL: ${{ secrets.ROUTINE_INBOX_URL }}
+      ROUTINE_INBOX_TOKEN: ${{ secrets.ROUTINE_INBOX_TOKEN }}
+      GMAIL_USER: ${{ secrets.GMAIL_USER }}
+      GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+      UKWR_SITE_READ_TOKEN: ${{ secrets.UKWR_SITE_READ_TOKEN }}
+      JOB: ${{ inputs.job }}
+      OUT: ${{ inputs.out }}
+      ST: /tmp/st-read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Registry (slot guard hours and due days)
+        id: reg
+        run: |
+          H=$(python3 tools/ukwr_registry.py guard "$JOB")
+          D=$(python3 tools/ukwr_registry.py due "$JOB")
+          echo "hours=$H" >> "$GITHUB_OUTPUT"; echo "due=$D" >> "$GITHUB_OUTPUT"
+      - name: Slot guard (a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
+        id: guard
+        if: steps.reg.outputs.hours != ''
+        run: python3 tools/ukwr-slot-guard.py "$JOB" "${{ steps.reg.outputs.hours }}"
+      - name: Status branch (the run before)
+        if: steps.guard.outputs.skip != 'true'
+        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$ST" || mkdir -p "$ST"
+      - name: Test switch (fail on purpose)
+        if: ${{ inputs.test_fail && steps.guard.outputs.skip != 'true' }}
+        run: |
+          echo "Test switch is on: this run fails on purpose before the status row (fix plan step 4c)."
+          exit 1
+      - name: Run the check
+        if: steps.guard.outputs.skip != 'true'
+        id: run
+        env:
+          CHECK_RUN: ${{ inputs.run }}
+          LOG_LINES: ${{ inputs.log_lines }}
+        run: |
+          set +e
+          bash -c "$CHECK_RUN" > /tmp/check.log 2>&1
+          RC=$?
+          if [ "$LOG_LINES" = "0" ]; then cat /tmp/check.log; else tail -n "$LOG_LINES" /tmp/check.log; fi
+          echo "rc=$RC" >> "$GITHUB_OUTPUT"
+      - name: Save to the status branch (never main)
+        if: ${{ always() && !inputs.test_fail && steps.guard.outputs.skip != 'true' && steps.reg.outputs.due != '' }}
+        run: bash tools/ukwr-status-save.sh "$JOB" "$OUT" "${{ steps.run.outputs.rc || 1 }}" "${{ steps.reg.outputs.due }}" none

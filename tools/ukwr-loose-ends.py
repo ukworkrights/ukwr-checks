@@ -11,7 +11,7 @@ Why. On 9 Dec the Checks tab showed Site pages "Found changes" two hours after i
 
 What it does, every 15 minutes at the end of the GOV.UK quick check (a few seconds, GitHub requests only):
   A. CLOSE WHAT IS FIXED AND LIVE. An open finding issue is closed with a note when Claude's "Claude looked at findings
-     mark ..." comment for its newest findings names the build the fix went into ("added to v942", "PR #305 (v940, ...)"),
+     mark ..." comment for its newest findings names the build the fix went into in its fixed line (build=v942),
      every findings mark on the issue has been looked at, and the live site's build is that build or a later one (a later
      build contains it). Nothing else is ever closed: a pass, a question to the owner or a wording file is left alone.
   A2. CLOSE WHAT THE CHECK ITSELF NOW SAYS IS FINE (v2, 9 Dec 2026). Site up, Site links and PDFs and Site SEO read the whole of
@@ -34,8 +34,8 @@ What it does, every 15 minutes at the end of the GOV.UK quick check (a few secon
 
 10 Dec 2026 (single source plan step 5, D4): this sweep is the ONLY closer after a build is live and the ONLY chaser. The rules
 for reading Claude's comments, closing and chasing live in tools/ukwr-finding.py (one copy); this sweep runs them. Claude's
-comment is read in both forms: the fixed line "ukwr-finding: looked mark=M build=vNNN ..." (written by ukwr-finding.py looked)
-and today's prose "Claude looked at findings mark M: added to vNNN ...", until tasks A and C switch over (step 6).
+comment's build is read only from the fixed line "ukwr-finding: looked mark=M build=vNNN ..." (written by ukwr-finding.py
+looked). Step 10 (10 Dec 2026): an old prose comment with no fixed line counts as looked at, never as a fix in a build.
 "Fixes ukworkrights/ukwr-checks#N" lines in previews stay harmless; nothing here relies on them.
 
 It never edits a page, never builds and never merges; D is the only thing that wakes a Claude task. Its own record is

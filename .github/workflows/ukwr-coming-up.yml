@@ -18,32 +18,15 @@ concurrency:
 
 jobs:
   watch:
-    runs-on: ubuntu-latest
-    timeout-minutes: 25   # 5 Dec 2026: was 15; room for the free model shadow run (waits at most 10 minutes)
-    env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    # 10 Dec 2026 (single source plan step 10): the shared steps live in ukwr-check-run.yml; the slot guard hours and the
+    # "due again" days come from the registry (tools/ukwr-checks-registry.json). Only the keys listed here reach the check.
+    uses: ./.github/workflows/ukwr-check-run.yml
+    with:
+      job: coming-up
+      run: 'python3 tools/ukwr-coming-up.py $OUT $ST'
+      out: /tmp/cu
+      log_lines: 0
+      timeout: 25
+    secrets:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-      - name: Slot guard (5 Dec 2026, fix plan 11c; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
-        id: guard
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/ukwr-slot-guard.py coming-up 24
-
-      - name: Status branch (for the list so far)
-        if: steps.guard.outputs.skip != 'true'
-        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
-      - name: Coming up watch
-        if: steps.guard.outputs.skip != 'true'
-        id: run
-        run: |
-          set +e
-          python3 tools/ukwr-coming-up.py /tmp/cu /tmp/st-read > /tmp/cu.log 2>&1
-          RC=$?; cat /tmp/cu.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
-      - name: Save to the status branch
-        if: (always()) && steps.guard.outputs.skip != 'true'
-        run: bash tools/ukwr-status-save.sh coming-up /tmp/cu "${{ steps.run.outputs.rc || 1 }}" 7 none
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}

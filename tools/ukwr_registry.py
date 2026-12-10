@@ -16,7 +16,7 @@ who wakes whom, the "What happens next" words and the timetables were typed in 7
     R.carry()                    # the status writer: {id: prefix} for carried findings
 
 It only reads. Task names come from tools/ukwr_wake.py (the one place that knows the tasks)."""
-import json, os
+import json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(HERE, 'ukwr-checks-registry.json')
@@ -117,6 +117,18 @@ def guard_hours(job, runs=False):
     return None
 
 
+def due_days(job):
+    """The "due again" days a check's status row carries (tools/ukwr-status-save.sh DUE_DAYS), or None."""
+    c = check(job)
+    return None if not c or c.get('due_days') is None else c['due_days']
+
+
 if __name__ == '__main__':
+    # 10 Dec 2026 (single source plan step 10): the shared check workflow (.github/workflows/ukwr-check-run.yml) asks here
+    # for a check's slot guard hours and due days, so they are written once, in the registry. Prints nothing when none.
+    if len(sys.argv) == 3 and sys.argv[1] in ('guard', 'due'):
+        if not check(sys.argv[2]): print('registry: no check called %s' % sys.argv[2], file=sys.stderr); sys.exit(2)
+        v = guard_hours(sys.argv[2]) if sys.argv[1] == 'guard' else due_days(sys.argv[2])
+        print('' if v is None else ('%g' % v)); sys.exit(0)
     r = load()
     print('registry: %d checks, %d other jobs' % (len(r['checks']), len(r['other_jobs'])))
