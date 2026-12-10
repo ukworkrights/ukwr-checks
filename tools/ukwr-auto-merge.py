@@ -56,7 +56,7 @@ def load_rules(path=RULES_FILE):
             raise SystemExit('the auto-merge rules for %s are not complete: nothing merges' % name)
     for k in ('held_title', 'urgent_title', 'undo_title'):
         if not isinstance(r.get(k), dict) or not isinstance(r[k].get('pattern'), str): raise SystemExit('the auto-merge rules have no %s: nothing merges' % k)
-    if not isinstance(r.get('publish_hour'), int) or not 0 <= r['publish_hour'] <= 23 or not isinstance(r.get('max_files'), int):
+    if not isinstance(r.get('publish_hour'), int) or not 0 <= r['publish_hour'] <= 23 or not isinstance(r.get('max_files'), int) or not isinstance(r.get('publish_zone'), str):
         raise SystemExit('the auto-merge rules have no publish hour or file limit: nothing merges')
     g = r.get('gates') or {}
     if not (g.get('site') or {}).get('status_context') or not (g.get('checks') or {}).get('check_run') or not (g.get('checks') or {}).get('app'):
@@ -291,7 +291,7 @@ def git(*args, check=True):
 def london_now():
     try:
         from zoneinfo import ZoneInfo
-        return datetime.datetime.now(ZoneInfo('Europe/London'))
+        return datetime.datetime.now(ZoneInfo(RULES.get('publish_zone') or 'Europe/London'))   # step 8: the zone from the rules file
     except Exception:
         return datetime.datetime.utcnow()
 
