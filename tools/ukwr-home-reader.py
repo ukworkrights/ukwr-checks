@@ -24,7 +24,7 @@ Only the standard Python library is used.
 """
 import os, re, sys, json, time, base64, hashlib, datetime, urllib.request, urllib.error, urllib.parse, collections
 
-VERSION = 'home-reader v2 (10 Dec 2026, after the independent review)'
+VERSION = 'home-reader v3 (10 Dec 2026, self-updating through tools/ukwr-home-launcher.py)'
 NAME = 'UKWorkRightsChecker'
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 REPO = 'ukworkrights/ukwr-checks'
@@ -251,6 +251,8 @@ def save(token, got, tried):
 
 
 def main():
+    if '--selftest' in sys.argv:   # the launcher runs this before it uses a new copy from GitHub
+        print(VERSION, 'ok'); return 0
     test = '--test' in sys.argv
     say('UKWR', VERSION, '- test run, nothing is saved' if test else '- nightly run')
     todo = blocked_list()
