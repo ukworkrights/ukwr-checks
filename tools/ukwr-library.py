@@ -26,13 +26,19 @@ BULLET = re.compile(r'^\s*(?:[•●▪■‣⁃∙➢–—\-\*o](?
 
 def get(url, binary=False):
     code, body = '000', b''
-    if not polite.allowed(url): return 'robots', (body if binary else '')   # 9 Dec 2026: the site's robots.txt says no
+    if not polite.allowed(url):   # 9 Dec 2026: the site's robots.txt says no
+        hb = polite.home_copy(url) if polite.closed(url) else None   # 10 Dec 2026: robots.txt unreadable from GitHub only (read again at home)
+        if hb is not None: return '200', (hb if binary else hb.decode('utf-8', errors='ignore'))
+        return 'robots', (body if binary else '')
     for a in range(3):
         with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '90', '-A', UA, '-H', 'Accept-Language: en-GB,en',
                             '-w', '\n%{http_code}', url], capture_output=True)
         b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip(); body = b[:i]
         if code in ('200', '202', '403', '404', '410'): break
         time.sleep(4 * (a + 1))
+    if code in ('202', '403', '000'):   # 10 Dec 2026: GitHub was turned away; use the copy read from the owner's home connection if it is fresh
+        hb = polite.home_copy(url)
+        if hb is not None: code, body = '200', hb
     return code, (body if binary else body.decode('utf-8', errors='ignore'))
 
 

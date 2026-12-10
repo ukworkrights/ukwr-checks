@@ -43,13 +43,18 @@ def paras(text):
     return out
 def get(url):
     code='000'; body=''
-    if not polite.allowed(url): return 'robots',b''   # 9 Dec 2026: the site's robots.txt says no: listed as unread
+    if not polite.allowed(url):   # 9 Dec 2026: the site's robots.txt says no: listed as unread
+        hb=polite.home_copy(url) if polite.closed(url) else None   # 10 Dec 2026: robots.txt unreadable from GitHub only (read again at home)
+        return ('200',hb) if hb is not None else ('robots',b'')
     for a in range(3):
         with polite.slot(url): r=subprocess.run(['curl','-sL','--compressed','-m','60','-A',UA,'-H','Accept-Language: en-GB,en','-w','\n%{http_code}',url],capture_output=True)
         b=r.stdout; i=b.rfind(b'\n'); code=b[i+1:].decode(errors='ignore').strip(); body=b[:i]
         if r.returncode!=0 and code=='200': code='000'   # v3: a cut-off download (timeout) is not a read page
         if code in('200','202','403','404','410'): break
         time.sleep(4*(a+1))
+    if code in('202','403','000'):   # 10 Dec 2026: GitHub was turned away; use the copy read from the owner's home connection if it is fresh
+        hb=polite.home_copy(url)
+        if hb is not None: code,body='200',hb
     return code,body
 def pieces(bqh):
     """v4: the box's pieces, split exactly as the quote check splits them: (norm, readable) pairs of 20+ letters."""
