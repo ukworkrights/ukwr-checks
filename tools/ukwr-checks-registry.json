@@ -701,6 +701,24 @@
    "own": false
   },
   {
+   "id": "brief",
+   "name": "Brief",
+   "repo": "site",
+   "workflow": "ukwr-brief.yml",
+   "crons": [
+    "47 14 * * *",
+    "52 7 * * 1"
+   ],
+   "guard_mode": null,
+   "guard_hours": null,
+   "max": 5,
+   "when": "",
+   "grace": null,
+   "start": true,
+   "tab": true,
+   "own": false
+  },
+  {
    "id": "site-data",
    "name": "Site data copy",
    "repo": "site",
