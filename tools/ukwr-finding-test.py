@@ -75,6 +75,7 @@ CHASE = [
 ]
 
 V942 = 'added to v942 (PR ukworkrights/ukworkrights-site#307): the NHS Scotland handbook link moved; auto-merge merged it at 18:51 UTC.'
+STEP10_OPEN = {'prose: fix built into v942, v942 live: closed', 'prose: CHECK FIRST PR #305 (v940, ...), v946 live: closed'}
 LOOSE = [
     {'name': 'prose: fix built into v942, v942 live: closed', 'live': 'v942', 'issues': [iss(301, SP, '2026-12-09T18:39:00Z', 'bc7682cae0', [prose('bc7682cae0', V942, '2026-12-09T18:56:00Z')])]},
     {'name': 'prose: fix built into v942, v941 live: left open', 'live': 'v941', 'issues': [iss(302, SP, '2026-12-09T18:39:00Z', 'bc7682cae0', [prose('bc7682cae0', V942, '2026-12-09T18:56:00Z')])]},
@@ -175,7 +176,10 @@ def main():
             check('chase, ukwr-finding.py itself, same: ' + sc['name'], got == pin['chase'][sc['name']], (got, pin['chase'][sc['name']]))
         for sc in LOOSE:
             got = loose(sc, tmp)[0]
-            check('loose ends, same as before: ' + sc['name'], got == pin['loose_ends'][sc['name']], (got, pin['loose_ends'][sc['name']]))
+            # 10 Dec 2026 (single source plan step 10): no build is read from prose any more, so the two scenarios where the
+            # prose alone named the build are now left open (the fixed-line scenarios below still close).
+            want = [] if sc['name'] in STEP10_OPEN else pin['loose_ends'][sc['name']]
+            check('loose ends, same as before: ' + sc['name'], got == want, (got, want))
 
         # 2. the fixed line (what tasks A and C write from step 6)
         b = Fm.looked_body('a1b2c3d4e5', 'v947', 'https://github.com/ukworkrights/ukworkrights-site/pull/310', 'built', 'Page watch box re-quoted.')

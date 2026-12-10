@@ -21,29 +21,12 @@ concurrency:
 
 jobs:
   count:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-      - name: Slot guard (6 Dec 2026, review list B4 and B6; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
-        id: guard
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/ukwr-slot-guard.py part-quote-count 24
-      - name: Status branch (the nightly check's running list)
-        if: steps.guard.outputs.skip != 'true'
-        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
-      - name: Count
-        if: steps.guard.outputs.skip != 'true'
-        id: run
-        run: |
-          set +e
-          python3 tools/ukwr-part-quote-count.py /tmp/pq /tmp/st-read > /tmp/pq.log 2>&1
-          RC=$?; tail -3 /tmp/pq.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
-      - name: Save to the status branch (never main)
-        if: (always()) && steps.guard.outputs.skip != 'true'
-        run: bash tools/ukwr-status-save.sh part-quote-count /tmp/pq "${{ steps.run.outputs.rc || 1 }}" 7 none
+    # 10 Dec 2026 (single source plan step 10): the shared steps live in ukwr-check-run.yml; the slot guard hours and the
+    # "due again" days come from the registry (tools/ukwr-checks-registry.json). Only the keys listed here reach the check.
+    uses: ./.github/workflows/ukwr-check-run.yml
+    with:
+      job: part-quote-count
+      run: 'python3 tools/ukwr-part-quote-count.py $OUT $ST'
+      out: /tmp/pq
+      log_lines: 3
+      timeout: 5

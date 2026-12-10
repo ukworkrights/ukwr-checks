@@ -13,6 +13,10 @@ def check(name, cond, extra=''):
     if not cond: fails.append(name)
 
 tmp = tempfile.mkdtemp(prefix='ukwr-guard-test-')
+def sg_mod():
+    import importlib.util
+    sp = importlib.util.spec_from_file_location('ukwr_slot_guard_cases', os.path.join(HERE, 'ukwr-slot-guard.py'))
+    m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); return m
 # 9 Dec 2026: the page watch now runs every 2 hours and the quote check every day, so the timetable tests below use fixed
 # copies of the old timetables (daily 05:47; Mondays and Thursdays 09:41) instead of the live workflow files.
 PW_FIX = os.path.join(tmp, 'fixture-page-watch.yml'); open(PW_FIX, 'w').write("on:\n  schedule:\n    - cron: '47 5 */1 * *'\n")
@@ -83,19 +87,56 @@ try:
         check('due again by for a %s-day check is %.1f hours after the run' % (due, want), abs(h - want) < 0.01, h)
 
     # the workflows
-    guarded = [p for p in sorted(glob.glob(os.path.join(WF, 'ukwr-*.yml'))) if 'id: guard' in open(p, encoding='utf-8').read()]
-    check('15 workflows carry the guard', len(guarded) == 15, len(guarded))
-    for p in guarded:
+    # 10 Dec 2026 (single source plan step 10): ten plain checks call the shared .github/workflows/ukwr-check-run.yml, which
+    # runs the guard with the hours the registry gives the check (none for site up). A caller counts as guarded when the
+    # registry gives its check hours; its window is checked against its own timetable just as before.
+    SHARED = os.path.join(WF, 'ukwr-check-run.yml')
+    sys.path.insert(0, HERE); import ukwr_registry
+    def caller_job(s):
+        m = re.search(r'uses: \./\.github/workflows/ukwr-check-run\.yml[\s\S]*?\n      job: (\S+)', s)
+        return m.group(1) if m else None
+    own, callers = [], []
+    for p in sorted(glob.glob(os.path.join(WF, 'ukwr-*.yml'))):
+        if p == SHARED: continue
+        s = open(p, encoding='utf-8').read(); j = caller_job(s)
+        if j and ukwr_registry.guard_hours(j) is not None: callers.append((p, j))
+        elif 'id: guard' in s: own.append(p)
+    check('15 workflows carry the guard (own copy or the shared steps)', len(own) + len(callers) == 15, (len(own), len(callers)))
+    for p in own + [c[0] for c in callers] + [SHARED]:
         s = open(p, encoding='utf-8').read(); n = os.path.basename(p)
-        m = re.search(r'ukwr-slot-guard\.py (?:--runs )?\S+ (\d+)', s)
-        cr = re.findall(r"cron:\s*'([^']+)'", s)[0].split()
-        weekly = cr[4] not in ('*',) and ',' not in cr[4]
-        check('%s: window is %s hours' % (n, '24' if weekly else '13'), m and int(m.group(1)) == (24 if weekly else 13), m and m.group(1))
+        if p != SHARED:
+            j = dict(callers).get(p)
+            if j: hrs = ukwr_registry.guard_hours(j)
+            else:
+                m = re.search(r'ukwr-slot-guard\.py (?:--runs )?\S+ (\d+)', s); hrs = m and int(m.group(1))
+            cr = re.findall(r"cron:\s*'([^']+)'", s)[0].split()
+            weekly = cr[4] not in ('*',) and ',' not in cr[4]
+            check('%s: window is %s hours' % (n, '24' if weekly else '13'), hrs is not None and int(hrs) == (24 if weekly else 13), hrs)
+            if j: continue
         steps = re.split(r'(?m)^(?=      - )', s.split('\n    steps:\n', 1)[1])
         after = steps[[i for i, b in enumerate(steps) if 'id: guard' in b][0] + 1:]
         bare = [b.split('\n', 1)[0] for b in after if "steps.guard.outputs.skip != 'true'" not in b and 'steps.fp.outcome' not in b]
         check('%s: every step after the guard waits on it (a skipped run saves no row)' % n, not bare, bare)
         check('%s: no bare "if: always()" left' % n, not re.search(r'(?m)^\s+if: always\(\)\s*$', s.split('id: guard', 1)[1]))
+    check('shared steps: the guard takes its hours from the registry', 'tools/ukwr_registry.py guard "$JOB"' in open(SHARED).read())
+
+    # 10 Dec 2026 (single source plan step 10): THE cron cases. The Netlify watcher's reader (netlify/lib/ukwr-checks-start.js
+    # on the site) is tested against the same file by the site's own test.
+    cc = json.load(open(os.path.join(HERE, 'ukwr-cron-cases.json'), encoding='utf-8'))
+    G = sg_mod()
+    wrong = []
+    for c in cc['cases']:
+        t = G.last_slot([c['cron']], datetime.datetime.fromisoformat(c['before'].replace('Z', '+00:00')))
+        got = t.isoformat().replace('+00:00', 'Z') if t else None
+        if got != c['last']: wrong.append((c['cron'], c['before'], got, c['last']))
+    check('cron cases: all %d give the agreed newest slot' % len(cc['cases']), not wrong and len(cc['cases']) >= 100, wrong[:3])
+    refused = []
+    for b in cc['bad']:
+        try: G.parse_cron(b)
+        except ValueError: refused.append(b)
+    check('cron cases: all %d bad lines are refused' % len(cc['bad']), len(refused) == len(cc['bad']), sorted(set(cc['bad']) - set(refused)))
+    reg_crons = {x for c in ukwr_registry.load()['checks'] + ukwr_registry.load()['other_jobs'] for x in (c.get('crons') or [])}
+    check('cron cases: every timetable in the registry has cases', reg_crons <= {c['cron'] for c in cc['cases']}, sorted(reg_crons - {c['cron'] for c in cc['cases']}))
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
 print('%d failed' % len(fails) if fails else 'all passed')

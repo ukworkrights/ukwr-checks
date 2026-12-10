@@ -47,6 +47,13 @@ r, o = run('check'); t('check fresh 2', r == 2)
 r, o = run('next'); t('next counts the marker', o.strip() == 'v811')
 f.prs = [{'title': 'v812: something'}, {'title': 'HELD: do not merge - v743: parking'}]
 r, o = run('next'); t('next counts open PRs, not held', o.strip() == 'v813')
+f.prs = [{'title': 'HELD: v815 draft, not finished'}]
+r, o = run('next'); t('next counts a HELD preview too: it still holds its number (step 10, 10 Dec 2026)', o.strip() == 'v816')
+nb = b.next_build
+t('next_build: main, titles, branch builds, numbers given out this run', nb('v952', [{'title': 'v953 + v955: x', 'branch_build': 'v954'}], None, ['v956']) == 'v957')
+t('next_build: a stale marker is ignored, a fresh one counts',
+  nb('v952', [], {'build': 'v990', 'started': b.iso(b.now() - datetime.timedelta(hours=4))}) == 'v953'
+  and nb('v952', [], {'build': 'v990', 'started': b.iso(b.now())}) == 'v991')
 f.prs = [{'title': 'v944 + v946 + v947: waiting changes (15)'}]
 r, o = run('next'); t('next reads every number in a title (stack PR #310, 10 Dec 2026)', o.strip() == 'v948')
 f.prs = [{'title': 'waiting changes (2)', 'head': {'sha': 'abc'}}]; keep = f.site_build

@@ -4,8 +4,9 @@ Claude saying it looked, closing it, and chasing it when nobody did.
 
 Before this, 5 places closed finding issues and 2 chased them, and the link between Claude and the scripts was a sentence of
 prose ("Claude looked at findings mark <mark>: added to vNNN ...") read with a pattern: a reworded task text broke both
-without an error. Now Claude runs a command that writes a FIXED line the scripts read, and the scripts read the old prose too
-until tasks A and C switch over (single source plan step 6).
+without an error. Now Claude runs a command that writes a FIXED line the scripts read. Since step 10 (10 Dec 2026) a build
+number is read ONLY from that fixed line: an old prose comment still counts as "looked at" (so it is not chased), never as
+a fix in a build (tasks A and C switched to the command in step 6).
 
     python3 tools/ukwr-finding.py looked --issue N --mark M --build vNNN|none [--pr URL] [--what WHAT] [--note TEXT]
     python3 tools/ukwr-finding.py close  --issue N --reason REASON [--build vNNN] [--pr URL] [--note TEXT]
@@ -41,13 +42,11 @@ CHECKS = 'ukworkrights/ukwr-checks'
 UTC = datetime.timezone.utc
 
 # ── the words the scripts read ──
-LOOKED = 'Claude looked at findings mark '            # today's prose, still written first so old readers keep working
+LOOKED = 'Claude looked at findings mark '            # the plain words for the owner, written before the fixed line
 OWN = 'Loose ends'
 MARK_RE = re.compile(r'Findings mark: ([0-9a-f]{10})')
 LINE_RE = re.compile(r'(?m)^ukwr-finding: looked mark=([0-9a-f]{10}) build=(v\d{3,4}|none) pr=(\S+)(?: what=([a-z-]+))?[ \t]*$')
 CLOSED_RE = re.compile(r'(?m)^ukwr-finding: closed reason=([a-z-]+) build=(v\d{3,4}|none) pr=(\S+)[ \t]*$')
-# the prose reader (loose ends v2, 9 Dec 2026): the build a fix went into, as Claude wrote it
-BUILD_RE = re.compile(r'(?:\b(?:added to|fixed in|built in|built as|included in|part of|went into)\s+|\bPR\s+#?\d+\s+\()v(\d{3,4})\b', re.I)
 WHATS = {   # --what: the plain words for the owner
     'built': 'added to {build}{pr}.',
     'check-first': 'CHECK FIRST preview {pr_plain} ({build}).',
@@ -118,11 +117,12 @@ CLOSING_WHATS = ('built', 'check-first', 'waiting')   # the only kinds that name
 
 
 def said_in(b):
-    """[(mark, [build numbers])] Claude said it looked at in one comment: the fixed line(s) if there are any, else the prose."""
+    """[(mark, [build numbers])] Claude said it looked at in one comment: the fixed line(s). An old prose comment with no
+    fixed line (before step 6) counts as looked at with no build (step 10, 10 Dec 2026: no build is read from prose)."""
     lines = LINE_RE.findall(b)
     # review 10 Dec 2026: only a line that says the fix is in a build (built, check-first, waiting, or no what) counts that build
     if lines: return [(m, [bnum(bd)] if bd != 'none' and (what or 'built') in CLOSING_WHATS else []) for m, bd, pr, what in lines]
-    if b.startswith(LOOKED): return [(b[len(LOOKED):len(LOOKED) + 10], [int(n) for n in BUILD_RE.findall(b)])]
+    if b.startswith(LOOKED): return [(b[len(LOOKED):len(LOOKED) + 10], [])]
     return []
 
 

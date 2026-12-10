@@ -23,31 +23,15 @@ concurrency:
 
 jobs:
   look:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env:
-      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    # 10 Dec 2026 (single source plan step 10): the shared steps live in ukwr-check-run.yml; the slot guard hours and the
+    # "due again" days come from the registry (tools/ukwr-checks-registry.json). Only the keys listed here reach the check.
+    uses: ./.github/workflows/ukwr-check-run.yml
+    with:
+      job: download-watch
+      run: 'python3 tools/ukwr-download-watch.py $OUT $ST'
+      out: /tmp/dw
+      log_lines: 8
+      timeout: 10
+    secrets:
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
       ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
-      - name: Slot guard (6 Dec 2026, review list B4 and B6; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
-        id: guard
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/ukwr-slot-guard.py download-watch 13
-      - name: Status branch (for yesterday's report)
-        if: steps.guard.outputs.skip != 'true'
-        run: git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-read || mkdir -p /tmp/st-read
-      - name: Read the official downloads
-        if: steps.guard.outputs.skip != 'true'
-        id: run
-        run: |
-          set +e
-          python3 tools/ukwr-download-watch.py /tmp/dw /tmp/st-read > /tmp/dw.log 2>&1
-          RC=$?; tail -8 /tmp/dw.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
-      - name: Save to the status branch (never main)
-        if: (always()) && steps.guard.outputs.skip != 'true'
-        run: bash tools/ukwr-status-save.sh download-watch /tmp/dw "${{ steps.run.outputs.rc || 1 }}" 1 none

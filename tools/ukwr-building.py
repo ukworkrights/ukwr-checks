@@ -17,8 +17,9 @@ Every Claude build uses it: the scheduled tasks AND chat builds (D2). Run from a
   python3 tools/ukwr-building.py check
         Print the marker. Exit 0 = none, 2 = fresh marker, 3 = stale marker (D4: older than 3 hours; start takes it over).
   python3 tools/ukwr-building.py next
-        Print the next free build number: one more than the highest of main's ukwr-build.json, every open pull request title
-        on ukworkrights/ukworkrights-site, and a fresh marker. Needs read access to the site repo.
+        Print the next free build number (the rule is next_build(), also used by the site's after-publish action): one more
+        than the highest of main's ukwr-build.json, every vNNN in every open site pull request title, the build each open
+        branch carries, and a fresh marker. Needs read access to the site repo.
 Needs a token in GH_TOKEN or GITHUB_TOKEN (push access to this repo), or a logged-in gh. One file only; never touches main.
 Only one marker can be put on at a time: GitHub refuses to create the file when it is already there."""
 import sys, os, json, base64, datetime, subprocess, time, re, urllib.request, urllib.error
@@ -166,30 +167,41 @@ def check(o):
     print(('stale marker: ' if stale(m) else 'build running: ') + line(m))
     return 3 if stale(m) else 2
 
+def next_build(main_build, prs, marker=None, taken=()):
+    """THE rule for the next free build number (single source plan step 10, 10 Dec 2026; the site's after-publish action calls
+    it too, with the data it reads itself, instead of keeping its own copy). One more than the highest of: main's build,
+    EVERY vNNN in every open site pull request title (the stack PR #310 was titled "v944 + v946 + v947"), the build each
+    open branch carries (its ukwr-build.json), a fresh build marker, and numbers the caller has already given out this run.
+    prs: [{'title': ..., 'branch_build': 'vNNN' or ''}]. A HELD preview counts too: it still holds its number (step 10;
+    before, this command left held previews out and the after-publish action counted them)."""
+    num = lambda x: int(re.sub(r'\D', '', str(x or '')) or 0)
+    nums = [num(main_build)] + [num(t) for t in taken]
+    for p in prs or []:
+        nums += [int(x) for x in re.findall(r'\bv(\d{3,4})\b', p.get('title') or '')]
+        nums.append(num(p.get('branch_build')))
+    if marker and not stale(marker): nums.append(num(marker.get('build', 'v0')))
+    return 'v%d' % (max(nums) + 1)
+
+
 def nxt(o):
-    nums = []
     st, j = api('GET', '/contents/ukwr-build.json?ref=main', repo=SITE)
     if st != 200 or not j: print('could not read main\'s ukwr-build.json (%s)' % st); return 1
-    nums.append(int(re.sub(r'\D', '', json.loads(base64.b64decode(j['content']))['build'])))
+    main_build = json.loads(base64.b64decode(j['content']))['build']
     st, prs = api('GET', '/pulls?state=open&per_page=100', repo=SITE)
     if st != 200: print('could not list open pull requests (%s)' % st); return 1
+    rows = []
     for p in prs or []:
-        title = p.get('title') or ''
-        if re.search(r'\bHELD\b|do not merge', title, re.I): continue
-        # 10 Dec 2026: EVERY number in the title, not only the first. The stack PR #310 is titled "v944 + v946 + v947: ...",
-        # and reading only v944 made next say v946, a number already taken (found in the single source step 6 chat).
-        nums += [int(x) for x in re.findall(r'\bv(\d{3,4})\b', title)]
-        # and the build the branch itself carries (its ukwr-build.json), in case the title was not renamed
+        bb = ''
         sha = (p.get('head') or {}).get('sha')
-        if sha:
+        if sha:   # the build the branch itself carries, in case the title was not renamed
             st2, j2 = api('GET', '/contents/ukwr-build.json?ref=' + sha, repo=SITE)
             try:
-                if st2 == 200 and j2: nums.append(int(re.sub(r'\D', '', json.loads(base64.b64decode(j2['content']))['build'])))
+                if st2 == 200 and j2: bb = json.loads(base64.b64decode(j2['content']))['build']
             except Exception: pass
+        rows.append({'title': p.get('title') or '', 'branch_build': bb})
     try: m, _ = read()
     except RuntimeError: m = None
-    if m and not stale(m): nums.append(int(re.sub(r'\D', '', m.get('build', 'v0')) or 0))
-    print('v%d' % (max(nums) + 1)); return 0
+    print(next_build(main_build, rows, m)); return 0
 
 def main(argv):
     if len(argv) < 2 or argv[1] not in ('start', 'wait', 'done', 'check', 'next'): print(__doc__); return 1

@@ -133,6 +133,12 @@ def guard_in(path):
     return ('runs' if m.group(1) else 'status', m.group(2), float(m.group(3)) if m.group(3) else None)
 
 
+def shared_job(path):
+    """The check id a workflow gives the shared steps (ukwr-check-run.yml), or None when it has its own steps."""
+    m = re.search(r'uses: \./\.github/workflows/ukwr-check-run\.yml[\s\S]*?\n      job: (\S+)', open(path, encoding='utf-8').read())
+    return m.group(1) if m else None
+
+
 def due_in(path, job):
     """The DUE_DAYS each ukwr-status-save.sh call for this job passes (a set: page watch passes 1 on both its calls)."""
     return {float(m.group(1)) for m in re.finditer(r'ukwr-status-save\.sh\s+%s\s+\S+\s+(?:"[^"]*"|\S+)\s+([\d.]+)' % re.escape(job), open(path, encoding='utf-8').read())}
@@ -262,6 +268,12 @@ def main():
         p = os.path.join(wfdir, c['workflow'])
         if not os.path.exists(p): check('%s: workflow %s exists' % (c['id'], c['workflow']), False); continue
         check('%s: cron lines equal the workflow file' % c['id'], crons_in(p) == c['crons'], (crons_in(p), c['crons']))
+        sj = shared_job(p)
+        if sj is not None:
+            # 10 Dec 2026 (step 10): a caller of the shared steps (ukwr-check-run.yml) names its check; the guard hours and the
+            # due days are then read from this registry by the shared steps, so they cannot differ.
+            check('%s: the shared steps are given this check\'s id' % c['id'], sj == c['id'], sj)
+            continue
         g = guard_in(p)
         want = None if c.get('guard_hours') is None else (c['guard_mode'], c['workflow'] if c['guard_mode'] == 'runs' else c['id'], float(c['guard_hours']))
         check('%s: slot guard hours equal the workflow file' % c['id'], g == want, (g, want))
@@ -270,7 +282,18 @@ def main():
     listed = {c['workflow'] for c in reg['checks'] + reg['other_jobs'] if c.get('repo') == 'checks' and c.get('workflow')}
     timed = {os.path.basename(p) for p in glob.glob(os.path.join(wfdir, '*.yml')) if crons_in(p)}
     check('every timetabled workflow in this repo is in the registry', timed <= listed, sorted(timed - listed))
-    guarded = {os.path.basename(p) for p in glob.glob(os.path.join(wfdir, '*.yml')) if guard_in(p)}
+    guarded = {os.path.basename(p) for p in glob.glob(os.path.join(wfdir, '*.yml')) if guard_in(p)} - {'ukwr-check-run.yml'}
+    sh = open(os.path.join(wfdir, 'ukwr-check-run.yml'), encoding='utf-8').read()
+    check('shared steps: guard hours and due days are read from the registry, never written in the file',
+          'ukwr_registry.py guard "$JOB"' in sh and 'ukwr_registry.py due "$JOB"' in sh and not re.search(r'ukwr-slot-guard\.py\s+\S+\s+\d', sh)
+          and not re.search(r'ukwr-status-save\.sh\s+\S+\s+\S+\s+\S+\s+[\d.]+\s', sh))
+    callers = {os.path.basename(p): shared_job(p) for p in glob.glob(os.path.join(wfdir, '*.yml')) if shared_job(p)}
+    check('shared steps: ten checks use them, each a check in the registry', len(callers) == 10 and all(R.check(j) for j in callers.values()), callers)
+    for j in ('nope', 'site-up'):
+        r = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr_registry.py'), 'guard', j], capture_output=True, text=True)
+        check('registry command line: guard %s' % j, (r.returncode == 2) if j == 'nope' else (r.returncode == 0 and r.stdout.strip() == ''), (r.returncode, r.stdout))
+    r = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr_registry.py'), 'due', 'site-up'], capture_output=True, text=True)
+    check('registry command line: due site-up is 0.0625', r.stdout.strip() == '0.0625', r.stdout)
     check('every workflow with a slot guard is in the registry', guarded <= listed, sorted(guarded - listed))
 
     # 3. the slot guard takes its hours from the registry
