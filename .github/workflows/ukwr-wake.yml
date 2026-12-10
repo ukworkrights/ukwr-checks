@@ -13,10 +13,9 @@ on:
 
 permissions:
   contents: read
+  issues: write
 
-concurrency:
-  group: ukwr-wake
-  cancel-in-progress: false
+# No concurrency group (review, 10 Dec 2026): each wake is its own event, and a group would cancel a pending one.
 
 jobs:
   wake:
@@ -36,3 +35,13 @@ jobs:
           WAKE_TEXT: ${{ github.event.client_payload.text }}
           WAKE_FROM: ${{ github.event.client_payload.from }}
         run: python3 tools/ukwr_wake.py --dispatch
+      - name: Say so if the wake failed (review, 10 Dec 2026)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WAKE_TASK: ${{ github.event.client_payload.task }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue create -R "$GITHUB_REPOSITORY" \
+            --title "Wake failed: could not wake Claude task $WAKE_TASK (UKWR wake)" \
+            --body "The UKWR wake run failed, so the Claude task was not woken. Run: $RUN_URL. Say \"look at the UKWR wake\" in a UKWR chat."
