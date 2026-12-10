@@ -146,19 +146,9 @@ else:
 # changed nidirect page to the owner. One try each: the endpoint has no idempotency key, so a retry could start two runs.
 repo = os.environ.get('GITHUB_REPOSITORY', 'ukworkrights/ukwr-checks')
 run_url = '%s/%s/actions/runs/%s' % (os.environ.get('GITHUB_SERVER_URL', 'https://github.com'), repo, os.environ.get('GITHUB_RUN_ID', ''))
-def secret(u, k):
-    u = os.environ.get(u, '').strip(); k = os.environ.get(k, '').strip()
-    return (u, k) if k and u.startswith('https://api.anthropic.com/v1/claude_code/routines/') else None
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_wake   # 10 Dec 2026: single source plan step 2
 def wake(target, text):
-    import urllib.request
-    s = secret('ROUTINE_FIRE_URL', 'ROUTINE_FIRE_TOKEN') if target == 'A' else secret('ROUTINE_C_URL', 'ROUTINE_C_TOKEN')
-    if not s: return 'no secrets for task %s: not woken' % target
-    rq = urllib.request.Request(s[0], method='POST', data=json.dumps({'text': text}).encode(),
-                                headers={'Authorization': 'Bearer ' + s[1], 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-    try:
-        with urllib.request.urlopen(rq, timeout=30) as r: return 'task %s woken: %s' % (target, json.load(r).get('claude_code_session_url', ''))
-    except Exception as e:
-        return 'task %s could not be woken: %s' % (target, str(e)[:100])
+    return ukwr_wake.wake(target, text)['why']
 rep['woken'] = []
 a_items = [x for x in new_findings if x['state'] == 'applied_todo']
 c_items = [x for x in new_findings if x['state'] == 'changed']

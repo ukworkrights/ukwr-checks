@@ -76,6 +76,7 @@ jobs:
           python3 -I tools/ukwr-auto-merge-test.py   # 6 Dec 2026 (auto-merge: the rules the merge job checks again)
           python3 tools/ukwr-building-test.py
           python3 tools/ukwr-usage-test.py
+          python3 tools/ukwr-wake-test.py   # 10 Dec 2026: single source plan step 2, one wake helper and no copies
       - name: Law box check on the downloaded guides, 5 links
         run: |
           UKWR_PAUSE=2 python3 tools/ukwr-law-box-check.py /tmp/pw/pages /tmp/lb /tmp/none 5 | tail -n 1

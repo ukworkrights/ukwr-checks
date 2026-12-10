@@ -40,16 +40,13 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
         run: |
           python3 - <<'PY'
-          import os, json, urllib.request, datetime
-          url = os.environ.get('ROUTINE_R_URL', '').strip(); tok = os.environ.get('ROUTINE_R_TOKEN', '').strip()
-          if not url.startswith('https://api.anthropic.com/v1/claude_code/routines/') or not tok:
+          import sys, datetime
+          sys.path.insert(0, 'tools'); import ukwr_wake   # 10 Dec 2026: single source plan step 2
+          if not ukwr_wake.ready('records'):
               print('records wake: no ROUTINE_R_URL / ROUTINE_R_TOKEN secrets, Claude not woken'); raise SystemExit(0)
           now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-          rq = urllib.request.Request(url, method='POST',
-              data=json.dumps({'text': 'Records wake %s: copy today\'s brief and cost lines from the dashboard.' % now}).encode(),
-              headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-          try:
-              with urllib.request.urlopen(rq, timeout=30) as r: print('records wake: Claude woken', json.load(r).get('claude_code_session_url', ''))
-          except Exception as e:
-              print('records wake: could not wake Claude', str(e)[:160]); raise SystemExit(1)
+          w = ukwr_wake.wake('records', 'Records wake %s: copy today\'s brief and cost lines from the dashboard.' % now)
+          if not w['ok']:
+              print('records wake: could not wake Claude', w['why']); raise SystemExit(1)
+          print('records wake: Claude woken', w['session'])
           PY

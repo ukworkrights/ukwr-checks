@@ -25,6 +25,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      # 10 Dec 2026 (single source plan step 2): the wake itself is tools/ukwr_wake.py, so the repo is checked out first.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
       - name: Wake the build task (API)
         env:
           ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
@@ -32,26 +36,21 @@ jobs:
           ISSUE: ${{ github.event.inputs.issue }}
         shell: python
         run: |
-          import json, os, re, urllib.request
+          import json, os, re, sys, datetime
+          sys.path.insert(0, 'tools'); import ukwr_wake
           n = os.environ.get('ISSUE', '').strip()
           if not re.fullmatch(r'[1-9][0-9]{0,6}', n):
               print('answer wake: bad issue number, nothing done'); raise SystemExit(1)
-          url = os.environ.get('ROUTINE_FIRE_URL', '').strip(); tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
-          if not url.startswith('https://api.anthropic.com/v1/claude_code/routines/') or not tok:
+          if not ukwr_wake.ready('A'):
               print('answer wake: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets, Claude not woken'); raise SystemExit(1)
-          text = ('Owner answered a question on the admin page: ukworkrights/ukworkrights-site issue #%s. '
-                  'Follow the OWNER ANSWERS section of your instructions.' % n)
-          rq = urllib.request.Request(url, method='POST', data=json.dumps({'text': text}).encode(),
-              headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-          try:
-              with urllib.request.urlopen(rq, timeout=30) as r:
-                  link = json.load(r).get('claude_code_session_url', '')
-                  print('answer wake: Claude woken', link)
-              if link.startswith('https://claude.ai/'):
-                  import datetime
-                  open('/tmp/wake.json', 'w').write(json.dumps({'issue': int(n), 'session_url': link, 'at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}))
-          except Exception as e:
-              print('answer wake: could not wake Claude', str(e)[:160]); raise SystemExit(1)
+          w = ukwr_wake.wake('A', 'Owner answered a question on the admin page: ukworkrights/ukworkrights-site issue #%s. '
+                                  'Follow the OWNER ANSWERS section of your instructions.' % n)
+          if not w['ok']:
+              print('answer wake: could not wake Claude', w['why']); raise SystemExit(1)
+          link = w['session']
+          print('answer wake: Claude woken', link)
+          if link.startswith('https://claude.ai/'):
+              open('/tmp/wake.json', 'w').write(json.dumps({'issue': int(n), 'session_url': link, 'at': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}))
       # 3 Dec 2026 (owner: "put a link to the chat so I can check there's nothing holding it back"): keep the build chat's link
       # where the admin Checks tab can read it (status branch, wakes/last.json and wakes/<issue>.json). The link opens only for
       # the owner's own Claude account. Same one-commit, no-history push as ukwr-status-save.sh; a failure here never fails the wake.
