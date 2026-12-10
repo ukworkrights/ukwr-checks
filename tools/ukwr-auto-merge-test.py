@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Tests for tools/ukwr-auto-merge.py (v902, 6 Dec 2026): the rules the merge job checks again. No network.
+Single source plan step 8 (10 Dec 2026): the one copy of the job and of this test (the site copies are gone); the rules
+come from tools/ukwr-auto-merge-rules.json, pinned below to the values the three old copies held.
 Usage: python3 -I tools/ukwr-auto-merge-test.py"""
 import importlib.util, os, sys
 here = os.path.dirname(os.path.abspath(__file__))
@@ -93,5 +95,45 @@ am.api = lambda m, p_, b=None: (calls.append((m, p_)) or (500, {}))
 said = []; am.say = said.append
 ok(am.do_sweep(SITE, False, {'on': False, 'paused': [], 'known': True}) == 0 and calls == [] and 'switch is off' in said[-1], '46 switch off: ends green and GitHub is not asked')
 ok(am.do_sweep(SITE, False, {'on': True, 'paused': ['Site up'], 'known': True}) == 0 and calls == [], '47 paused: ends green and GitHub is not asked')
+# v932 (8 Dec 2026, the owner: "1 deployment goes out at like 6pm"): site pull requests wait for 18:00 London
+import datetime
+AM, PM = datetime.datetime(2026, 12, 8, 9, 30), datetime.datetime(2026, 12, 8, 18, 5)
+ok(hasattr(am, 'evening_wait') and any('18:00' in w for w in v(SITE, pr(), F, GREEN, None, SHA, AM)), 'v932-1 a green site pull request at 09:30 waits for the 18:00 publish')
+ok(hasattr(am, 'evening_wait') and v(SITE, pr(), F, GREEN, None, SHA, PM) == [], 'v932-2 the same pull request at 18:05 may merge')
+ok(hasattr(am, 'evening_wait') and v(SITE, pr(title='v940 URGENT: law starts today'), F, GREEN, None, SHA, AM) == [], 'v932-3 URGENT in the title goes straight out')
+ok(hasattr(am, 'evening_wait') and v(CHK, pr(CHK), [{'filename': 'tools/x.py'}], None, SMOKE('success'), SHA, AM) == [], 'v932-4 a checks repo pull request never waits')
+ok(hasattr(am, 'evening_wait') and am.evening_wait(SITE, pr(title='v941: undo of v940 (pull request #300)'), AM) == '', 'v932-5 the owner\'s Undo never waits')
+ok(hasattr(am, 'evening_wait') and v(SITE, pr(), F, GREEN, None, SHA) == [], 'v932-6 no time given: no time rule (older checks unchanged)')
+# Single source plan step 8 (10 Dec 2026): THE rules file. Pinned to what the three old copies held on 10 Dec 2026, plus the
+# rules file itself and the site's copy of it on the protected lists.
+import json, tempfile
+R = am.RULES
+OLD_SITE = ['netlify.toml', 'tools/ukwr-gate.js', '.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', 'netlify/lib/ukwr-auto-merge.js', 'netlify/functions/ukwr-auto-state.js']
+OLD_CHK = ['.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', '.github/workflows/ukwr-checks-smoke-test.yml']
+ok(am.CFG[SITE]['protected'] == OLD_SITE + ['netlify/lib/ukwr-auto-merge-rules.json'], 's8-1 the site list is the old list plus the site copy of the rules')
+ok(am.CFG[CHK]['protected'] == OLD_CHK + ['tools/ukwr-auto-merge-rules.json'], 's8-2 the checks list is the old list plus the rules file')
+ok(am.CFG[SITE]['held'] == [6] and am.CFG[CHK]['held'] == [] and am.OWNER == 'ukworkrights', 's8-3 held pull requests and the owner')
+ok(am.PUBLISH_HOUR == 18 and R['publish_zone'] == 'Europe/London' and am.CFG[SITE]['evening'] is True and am.CFG[CHK]['evening'] is False, 's8-4 the 18:00 publish, site only')
+ok(am.HELD_RX.pattern == r'\bHELD\b|do not merge' and am.HELD_RX.flags & 2 and am.URGENT_RX.pattern == r'\bURGENT\b' and not am.URGENT_RX.flags & 2 and am.UNDO_RX.pattern == r'^v\d+: undo of ' and am.UNDO_RX.flags & 2, 's8-5 the title rules and their case')
+ok(am.NETLIFY_RX.pattern == r'^netlify/[^/]+/deploy-preview$' and (am.SMOKE_NAME, am.SMOKE_APP) == ('smoke', 'github-actions') and am.MAX_FILES == 3000, 's8-6 the gates and the file limit')
+ok(any('urgent' in w.lower() for w in v(SITE, pr(title='v950: urgent fix'), F, GREEN, None, SHA, AM)), 's8-7 lower-case urgent does not send it now (as before)')
+ok(any('HELD' in w for w in v(SITE, pr(title='v950: please Do Not Merge'), F, GREEN, None, SHA)), 's8-8 do not merge in any case stops it (as before)')
+ok(any('ukwr-auto-merge-rules.json' in w for w in v(CHK, pr(CHK), [{'filename': 'tools/ukwr-auto-merge-rules.json'}], None, SMOKE('success'), SHA)), 's8-9 a change to the rules file waits for the owner')
+ok(any('ukwr-auto-merge-rules.json' in w for w in v(SITE, pr(), [{'filename': 'netlify/lib/ukwr-auto-merge-rules.json'}], GREEN, None, SHA)), 's8-10 a change to the site copy of the rules waits for the owner')
+def broken(fix):
+    d = json.loads(json.dumps(R)); fix(d)
+    with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as t: json.dump(d, t)
+    try: am.load_rules(t.name); return False
+    except SystemExit: return True
+    finally: os.unlink(t.name)
+ok(broken(lambda d: d.pop('repos')), 's8-11 no repos: the job stops')
+ok(broken(lambda d: d['repos'][SITE].__setitem__('protected', [])), 's8-12 an empty protected list: the job stops')
+ok(broken(lambda d: d['repos'][SITE].pop('evening_publish')), 's8-13 no evening rule: the job stops')
+ok(broken(lambda d: d.pop('held_title')), 's8-14 no HELD rule: the job stops')
+ok(broken(lambda d: d.__setitem__('publish_hour', 25)), 's8-15 a publish hour that is not an hour: the job stops')
+ok(broken(lambda d: d['gates'].pop('site')), 's8-16 no site gate: the job stops')
+ok(not broken(lambda d: None), 's8-17 the real file loads')
+src = open(os.path.join(here, 'ukwr-auto-merge.py'), encoding='utf-8').read()
+ok("'netlify.toml'" not in src and "'smoke'" not in src and 'PUBLISH_HOUR = 18' not in src, 's8-18 no rule is typed in the job itself')
 print('auto-merge test: %d/%d' % (ok_n, ok_n + len(bad)))
 sys.exit(1 if bad else 0)

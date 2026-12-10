@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """UKWR auto-merge: the GitHub half (v902, 6 Dec 2026, the owner's picks of 6 Dec 2026 12:15 and 12:58).
 
-The same file is in both repos (ukworkrights/ukworkrights-site and ukworkrights/ukwr-checks). It is run only by
-.github/workflows/ukwr-auto-merge.yml, which the Netlify watcher starts (netlify/lib/ukwr-auto-merge.js) when the owner's
+ONE copy (single source plan step 8, 10 Dec 2026). This file lives only in ukworkrights/ukwr-checks. The site repo's
+workflow checks out this public repo's main and runs this file inside the site's own checkout (the working folder), so
+GITHUB_REPOSITORY says which repo it works on. THE rules (protected files, HELD, URGENT, Undo, the 18:00 publish, the
+gates) are in tools/ukwr-auto-merge-rules.json beside this file; the Netlify watcher reads the site's copy of that file.
+Before step 8 the same rules were typed in 3 places (this file in each repo and the watcher) and had already drifted.
+
+It is run only by .github/workflows/ukwr-auto-merge.yml (in either repo), which the Netlify watcher starts (netlify/lib/ukwr-auto-merge.js) when the owner's
 auto-merge switch is on, no check is failed or late, and a pull request's gate is green; since v911 GitHub also starts it itself
 in the site repo when Netlify reports a publish gate as passed (mode sweep, below). This job checks everything again
 from GitHub's own answers before it merges; if any rule fails it stops, merges nothing and the run ends red (the Checks tab
@@ -37,24 +42,56 @@ Standard library only. Needs GITHUB_TOKEN and GITHUB_REPOSITORY (the workflow gi
 import argparse, datetime, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 API = 'https://api.github.com'
-OWNER = 'ukworkrights'
-CFG = {
-    'ukworkrights/ukworkrights-site': {
-        'kind': 'site', 'held': [6],
-        'protected': ['netlify.toml', 'tools/ukwr-gate.js', '.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', 'netlify/lib/ukwr-auto-merge.js',
-                      'netlify/functions/ukwr-auto-state.js'],   # v911: the address the sweep asks
-    },
-    'ukworkrights/ukwr-checks': {
-        'kind': 'checks', 'held': [],
-        'protected': ['.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', '.github/workflows/ukwr-checks-smoke-test.yml'],
-    },
-}
-HELD_RX = re.compile(r'\bHELD\b|do not merge', re.I)
-NETLIFY_RX = re.compile(r'^netlify/[^/]+/deploy-preview$')
+RULES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ukwr-auto-merge-rules.json')
+
+
+def load_rules(path=RULES_FILE):
+    """THE rules file, checked for every field this job needs. A missing or broken file stops the job (nothing merges)."""
+    with open(path, encoding='utf-8') as f: r = json.load(f)
+    if not isinstance(r, dict) or not isinstance(r.get('owner'), str) or not isinstance(r.get('repos'), dict) or not r['repos']:
+        raise SystemExit('the auto-merge rules file has no owner or repos: nothing merges')
+    for name, c in r['repos'].items():
+        if not isinstance(c, dict) or c.get('kind') not in ('site', 'checks') or not isinstance(c.get('protected'), list) or not c['protected'] \
+                or not isinstance(c.get('held'), list) or not isinstance(c.get('evening_publish'), bool):
+            raise SystemExit('the auto-merge rules for %s are not complete: nothing merges' % name)
+    for k in ('held_title', 'urgent_title', 'undo_title'):
+        if not isinstance(r.get(k), dict) or not isinstance(r[k].get('pattern'), str): raise SystemExit('the auto-merge rules have no %s: nothing merges' % k)
+    if not isinstance(r.get('publish_hour'), int) or not 0 <= r['publish_hour'] <= 23 or not isinstance(r.get('max_files'), int):
+        raise SystemExit('the auto-merge rules have no publish hour or file limit: nothing merges')
+    g = r.get('gates') or {}
+    if not (g.get('site') or {}).get('status_context') or not (g.get('checks') or {}).get('check_run') or not (g.get('checks') or {}).get('app'):
+        raise SystemExit('the auto-merge rules have no gates: nothing merges')
+    return r
+
+
+def rx(rule):
+    return re.compile(rule['pattern'], re.I if rule.get('ignore_case') else 0)
+
+
+RULES = load_rules()
+OWNER = RULES['owner']
+CFG = {name: {'kind': c['kind'], 'held': list(c['held']), 'protected': list(c['protected']), 'evening': c['evening_publish']} for name, c in RULES['repos'].items()}
+HELD_RX = rx(RULES['held_title'])
+# v932 (8 Dec 2026, the owner: "let's try and set it up so they just stack all day and 1 deployment goes out at like 6pm"):
+# every site publish costs Netlify credits, so a site pull request merges itself only from 18:00 London (until midnight).
+# URGENT in the title (a law or dated line that starts today) and the owner's Undo go straight out. Checks repo: no wait.
+PUBLISH_HOUR = RULES['publish_hour']
+URGENT_RX = rx(RULES['urgent_title'])
+UNDO_RX = rx(RULES['undo_title'])
+
+
+def evening_wait(repo, pr, now):
+    """'' = it may go now. Otherwise why a site pull request waits for the evening publish. now None = no time rule. Pure."""
+    if now is None or not (CFG.get(repo) or {}).get('evening'): return ''
+    t = str(pr.get('title') or '')
+    if URGENT_RX.search(t) or UNDO_RX.search(t) or now.hour >= PUBLISH_HOUR: return ''
+    return ('it waits for the %02d:00 publish (London),' % PUBLISH_HOUR) + ' so the day\'s changes go out as one deploy; URGENT in its title sends it now'
+NETLIFY_RX = re.compile(RULES['gates']['site']['status_context'])
+SMOKE_NAME, SMOKE_APP = RULES['gates']['checks']['check_run'], RULES['gates']['checks']['app']
 # v911: where the sweep asks for the owner's switch and the failed or late checks. No key: it answers on/off and row names only.
 STATE_URL = 'https://ukworkrights.co.uk/.netlify/functions/ukwr-auto-state'
 STATE_TRIES, STATE_WAIT = 3, 240   # asked up to 3 times, 4 minutes apart, while the site has no look newer than 25 minutes
-MAX_FILES = 3000   # GitHub lists at most 3,000 files of a pull request: a bigger one cannot be checked, so it waits for the owner
+MAX_FILES = RULES['max_files']   # GitHub lists at most 3,000 files of a pull request: a bigger one cannot be checked, so it waits for the owner
 
 
 def api(method, path, body=None):
@@ -78,12 +115,12 @@ def gate(kind, statuses, check_runs):
         if not rows: return 'waiting'
         st = rows[0].get('state')
         return 'green' if st == 'success' else 'red' if st in ('failure', 'error') else 'waiting'
-    rows = sorted([c for c in (check_runs or []) if c.get('name') == 'smoke' and (c.get('app') or {}).get('slug') == 'github-actions'], key=lambda c: str(c.get('started_at') or ''), reverse=True)
+    rows = sorted([c for c in (check_runs or []) if c.get('name') == SMOKE_NAME and (c.get('app') or {}).get('slug') == SMOKE_APP], key=lambda c: str(c.get('started_at') or ''), reverse=True)
     if not rows or rows[0].get('status') != 'completed': return 'waiting'
     return 'green' if rows[0].get('conclusion') == 'success' else 'red'
 
 
-def verdict(repo, pr, files, statuses, check_runs, sha):
+def verdict(repo, pr, files, statuses, check_runs, sha, now=None):
     """Every reason this pull request must NOT be merged by the job. An empty list means it may merge. Pure."""
     cfg = CFG.get(repo)
     if not cfg: return ['this repo is not one auto-merge works in']
@@ -103,6 +140,8 @@ def verdict(repo, pr, files, statuses, check_runs, sha):
     g = gate(cfg['kind'], statuses, check_runs)
     if g != 'green': why.append(('the publish gate' if cfg['kind'] == 'site' else 'the smoke test') + ' is ' + ('red' if g == 'red' else 'not finished') + ' on this commit')
     if pr.get('mergeable') is False or pr.get('mergeable_state') == 'dirty': why.append('GitHub says it conflicts with main')
+    w = evening_wait(repo, pr, now)   # v932
+    if w: why.append(w)
     return why
 
 
@@ -151,7 +190,7 @@ def do_merge(repo, n, sha, dry):
         time.sleep(8); st, pr = api('GET', '/repos/%s/pulls/%d' % (repo, n))
     head = (pr.get('head') or {}).get('sha') or ''
     statuses, runs = gate_inputs(repo, head) if head else ([], [])
-    why = verdict(repo, pr, all_files(repo, n), statuses, runs, sha)
+    why = verdict(repo, pr, all_files(repo, n), statuses, runs, sha, london_now())   # v932: the 18:00 publish
     if why:
         say('NOT merged: #%d %s' % (n, pr.get('title')))
         for w in why: say('- ' + w)
@@ -201,11 +240,11 @@ def stop_reason(state):
     return ''
 
 
-def pick(repo, rows):
+def pick(repo, rows, now=None):
     """rows: [(pr, files, statuses, check_runs)], oldest first. Returns (the first that passes or None, [(number, title, reasons)] for the rest). Pure."""
     chosen, left = None, []
     for pr, files, statuses, runs in rows:
-        why = verdict(repo, pr, files, statuses, runs, (pr.get('head') or {}).get('sha') or '')
+        why = verdict(repo, pr, files, statuses, runs, (pr.get('head') or {}).get('sha') or '', now)
         if not why and chosen is None: chosen = pr
         elif not why: left.append((pr.get('number'), pr.get('title'), ['it passes every rule: it merges in the next run, once it is up to date with main']))
         else: left.append((pr.get('number'), pr.get('title'), why))
@@ -231,7 +270,7 @@ def do_sweep(repo, dry, state=None):
         head = (pr.get('head') or {}).get('sha') or ''
         statuses, runs = gate_inputs(repo, head) if head else ([], [])
         rows.append((pr, all_files(repo, n), statuses, runs))
-    chosen, left = pick(repo, rows)
+    chosen, left = pick(repo, rows, london_now())   # v932: the 18:00 publish
     for n, title, why in left:
         say('Left: #%s %s' % (n, title))
         for w in why: say('- ' + w)
