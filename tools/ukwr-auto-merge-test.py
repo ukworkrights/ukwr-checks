@@ -110,7 +110,11 @@ import json, tempfile
 R = am.RULES
 OLD_SITE = ['netlify.toml', 'tools/ukwr-gate.js', '.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', 'netlify/lib/ukwr-auto-merge.js', 'netlify/functions/ukwr-auto-state.js']
 OLD_CHK = ['.github/workflows/ukwr-auto-merge.yml', 'tools/ukwr-auto-merge.py', '.github/workflows/ukwr-checks-smoke-test.yml']
-ok(am.CFG[SITE]['protected'] == OLD_SITE + ['netlify/lib/ukwr-auto-merge-rules.json'], 's8-1 the site list is the old list plus the site copy of the rules')
+# 10 Dec 2026 (single source plan step 9): the on/paused answer's own small file and the store helper join the site list.
+ok(am.CFG[SITE]['protected'] == OLD_SITE + ['netlify/lib/ukwr-auto-merge-rules.json', 'netlify/lib/ukwr-auto-store.js', 'netlify/lib/ukwr-redis.js'], 's8-1 the site list is the old list plus the site copy of the rules, and (step 9) the auto-merge store file and the store helper')
+for _f in ('netlify/lib/ukwr-auto-store.js', 'netlify/lib/ukwr-redis.js'):
+    c, left = am.pick(SITE, [row(p2(21), files=F + [{'filename': _f}])])
+    ok(c is None and any(_f.split('/')[-1] in w for w in left[0][2]), 's9-1 a site change to %s waits for the owner' % _f)
 ok(am.CFG[CHK]['protected'] == OLD_CHK + ['tools/ukwr-auto-merge-rules.json'], 's8-2 the checks list is the old list plus the rules file')
 ok(am.CFG[SITE]['held'] == [6] and am.CFG[CHK]['held'] == [] and am.OWNER == 'ukworkrights', 's8-3 held pull requests and the owner')
 ok(am.PUBLISH_HOUR == 18 and R['publish_zone'] == 'Europe/London' and am.CFG[SITE]['evening'] is True and am.CFG[CHK]['evening'] is False, 's8-4 the 18:00 publish, site only')
