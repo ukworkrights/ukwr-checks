@@ -115,7 +115,8 @@ ok(am.CFG[SITE]['protected'] == OLD_SITE + ['netlify/lib/ukwr-auto-merge-rules.j
 for _f in ('netlify/lib/ukwr-auto-store.js', 'netlify/lib/ukwr-redis.js'):
     c, left = am.pick(SITE, [row(p2(21), files=F + [{'filename': _f}])])
     ok(c is None and any(_f.split('/')[-1] in w for w in left[0][2]), 's9-1 a site change to %s waits for the owner' % _f)
-ok(am.CFG[CHK]['protected'] == OLD_CHK + ['tools/ukwr-auto-merge-rules.json'], 's8-2 the checks list is the old list plus the rules file')
+ok(am.CFG[CHK]['protected'] == OLD_CHK + ['tools/ukwr-auto-merge-rules.json', 'tools/ukwr-home-reader.py', 'tools/ukwr-home-launcher.py'], 's8-2 the checks list is the old list plus the rules file and (10 Dec 2026) the two scripts that run on the owner\'s PC')
+ok(any('ukwr-home-reader.py' in w for w in v(CHK, pr(CHK), [{'filename': 'tools/ukwr-home-reader.py'}], None, SMOKE('success'), SHA)), 'h-1 a change to the home reader (runs on the owner\'s PC) waits for the owner')
 ok(am.CFG[SITE]['held'] == [6] and am.CFG[CHK]['held'] == [] and am.OWNER == 'ukworkrights', 's8-3 held pull requests and the owner')
 ok(am.PUBLISH_HOUR == 18 and R['publish_zone'] == 'Europe/London' and am.CFG[SITE]['evening'] is True and am.CFG[CHK]['evening'] is False, 's8-4 the 18:00 publish, site only')
 ok(am.HELD_RX.pattern == r'\bHELD\b|do not merge' and am.HELD_RX.flags & 2 and am.URGENT_RX.pattern == r'\bURGENT\b' and not am.URGENT_RX.flags & 2 and am.UNDO_RX.pattern == r'^v\d+: undo of ' and am.UNDO_RX.flags & 2, 's8-5 the title rules and their case')

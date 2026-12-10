@@ -25,7 +25,9 @@
     ".github/workflows/ukwr-auto-merge.yml",
     "tools/ukwr-auto-merge.py",
     ".github/workflows/ukwr-checks-smoke-test.yml",
-    "tools/ukwr-auto-merge-rules.json"
+    "tools/ukwr-auto-merge-rules.json",
+    "tools/ukwr-home-reader.py",
+    "tools/ukwr-home-launcher.py"
    ],
    "evening_publish": false
   }
@@ -45,6 +47,7 @@
   "6 Dec 2026 (v911): netlify/functions/ukwr-auto-state.js joins the site list (the address the sweep asks).",
   "8 Dec 2026 (v932, the owner: \"1 deployment goes out at like 6pm\"): site pull requests wait for 18:00 London; URGENT and Undo go straight out; the checks repo never waits.",
   "10 Dec 2026 (single source plan step 8): the rules move here from 3 copies; this file and the site's copy of it join the protected lists.",
-  "10 Dec 2026 (single source plan step 9, the owner's pick \"Move it to a small protected file\"): netlify/lib/ukwr-auto-store.js (the switch and the saved look, read by ukwr-auto-state.js instead of the whole Checks tab code) and netlify/lib/ukwr-redis.js (the one store helper it reads through) join the site list, so a site change that merges itself cannot change the on/paused answer."
+  "10 Dec 2026 (single source plan step 9, the owner's pick \"Move it to a small protected file\"): netlify/lib/ukwr-auto-store.js (the switch and the saved look, read by ukwr-auto-state.js instead of the whole Checks tab code) and netlify/lib/ukwr-redis.js (the one store helper it reads through) join the site list, so a site change that merges itself cannot change the on/paused answer.",
+  "10 Dec 2026 (home reader, independent review): tools/ukwr-home-reader.py and tools/ukwr-home-launcher.py join the checks list: they run on the owner's PC, so a change always waits for his Merge. The site copy (netlify/lib/ukwr-auto-merge-rules.json) is remade in the next site build."
  ]
 }
