@@ -1,5 +1,7 @@
 # UKWR law box check (29 Nov 2026). It only LOOKS: it reads the law boxes on the live site and legislation.gov.uk, politely
 # (one request every 6 seconds since 9 Dec 2026, 300 links a night, stops if asked to slow down). Results go to the "status" branch.
+# 10 Dec 2026 (owner's yes): it first reads legislation.gov.uk's Publication Log for yesterday, and reads the law links of any
+# quoted law updated that day first. The feed pages count inside the same 300, so legislation.gov.uk gets no more requests.
 # Every finding is a question for the owner (a wording file). It never wakes the build task and never changes the site.
 name: UKWR law box check
 
@@ -27,7 +29,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: '35cc55cb11cc'   # 9 Dec 2026: every site's robots.txt rules (tools/ukwr_polite.py). Was 53684f5bf6ac
+      EXPECTED_FINGERPRINT: 'ff81b607b0b4'   # 10 Dec 2026: reads the Publication Log first (laws updated yesterday go first). Was 35cc55cb11cc
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UKWR_PAUSE: '6'   # 9 Dec 2026: legislation.gov.uk robots.txt asks for Crawl-delay: 5 (the script default of 2 was too fast)
     steps:
