@@ -21,6 +21,10 @@ a second time. When the timetable can be read, the timetable test now decides al
 newest timetabled time has done that time's run, however late GitHub's own run turns up. HOURS is used only when the
 timetable cannot be read.
 
+10 Dec 2026 (single source plan step 3a): HOURS comes from the one list of checks, tools/ukwr-checks-registry.json
+("guard_hours"). The number in the workflow is only used for a job the registry does not know, or if the registry cannot be
+read; tools/ukwr-registry-test.py fails if the two ever differ.
+
 Usage: ukwr-slot-guard.py JOB HOURS
        ukwr-slot-guard.py --runs WORKFLOW_FILE HOURS
 Reads: GITHUB_EVENT_NAME, GITHUB_TOKEN, GITHUB_REPOSITORY, GITHUB_OUTPUT, GITHUB_WORKFLOW_REF, GITHUB_RUN_ID (set by Actions).
@@ -93,6 +97,16 @@ def crons_in(yml):
     return [m.group(1).strip() for m in re.finditer(r'''^\s*-\s*cron:\s*['"]([^'"]+)['"]''', yml, re.M)]
 
 
+def registry_hours(job, runs=False):
+    """The slot guard hours the registry gives this job (or, in --runs mode, this workflow file), or None."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ukwr_registry
+        return ukwr_registry.guard_hours(job, runs=runs)
+    except Exception:
+        return None
+
+
 def workflow_file():
     p = os.environ.get('UKWR_GUARD_WORKFLOW', '').strip()
     if p: return p
@@ -112,6 +126,8 @@ def main():
     job = args[0] if args else ''
     try: hours = float(args[1]) if len(args) > 1 else 13
     except ValueError: hours = 13
+    reg_h = registry_hours(job, runs=runs_mode) if job else None
+    if reg_h is not None: hours = reg_h
     if not job:
         out(False, 'no job name given')
     if os.environ.get('GITHUB_EVENT_NAME', '') != 'schedule':

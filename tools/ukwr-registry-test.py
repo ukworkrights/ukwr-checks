@@ -22,8 +22,10 @@ def check(name, ok, why=''):
     if ok: P += 1; print('ok  ', name)
     else: F += 1; print('FAIL', name, str(why)[:600])
 
-URL_A = 'https://api.anthropic.com/v1/claude_code/routines/trig_a/fire'
-URL_C = 'https://api.anthropic.com/v1/claude_code/routines/trig_c/fire'
+sys.path.insert(0, HERE)
+import ukwr_wake
+URL_A = ukwr_wake.URL_START + 'trig_a/fire'      # built from the wake helper, so this file holds no task address of its own
+URL_C = ukwr_wake.URL_START + 'trig_c/fire'
 
 # Runs ukwr-notify.py with GitHub answered by a stand-in: no open or closed issues; a new issue is recorded, not sent.
 RUNNER = r'''
@@ -125,7 +127,7 @@ def guard_in(path):
 
 def due_in(path, job):
     """The DUE_DAYS each ukwr-status-save.sh call for this job passes (a set: page watch passes 1 on both its calls)."""
-    return {float(m.group(1)) for m in re.finditer(r'ukwr-status-save\.sh\s+%s\s+\S+\s+\S+\s+([\d.]+)' % re.escape(job), open(path, encoding='utf-8').read())}
+    return {float(m.group(1)) for m in re.finditer(r'ukwr-status-save\.sh\s+%s\s+\S+\s+(?:"[^"]*"|\S+)\s+([\d.]+)' % re.escape(job), open(path, encoding='utf-8').read())}
 
 
 def current():
@@ -219,7 +221,7 @@ def main():
     need = set(R.FIELDS)
     miss = {c['id']: sorted(need - set(c)) for c in reg['checks'] if need - set(c)}
     check('registry: every check has every field', not miss, miss)
-    check('registry: wakes name known tasks only', all(t in reg['tasks'] for c in reg['checks'] for t in c['wakes']), [c['wakes'] for c in reg['checks']])
+    check('registry: wakes name tasks tools/ukwr_wake.py knows', all(t in __import__('ukwr_wake').TASKS for c in reg['checks'] for t in c['wakes']), [c['wakes'] for c in reg['checks']])
     check('registry: a check that opens an issue has words for what happens next and a chat phrase',
           all(c['next'].startswith('What happens next: ') and c['chat'] and c['chat'] in c['next'] for c in reg['checks'] if c['issue'] and c['chat']), '')
     check('registry: a check whose next words say Claude was asked wakes a task, and one that says nobody is woken wakes none',
@@ -232,7 +234,7 @@ def main():
 
     # 2. the registry and the workflow files agree (GitHub needs the timetable in the file; this keeps them equal)
     wfdir = os.path.join(ROOT, '.github', 'workflows')
-    for c in reg['checks'] + reg['timed_jobs']:
+    for c in reg['checks'] + reg['other_jobs']:
         if c.get('repo') != 'checks' or not c.get('workflow'): continue
         p = os.path.join(wfdir, c['workflow'])
         if not os.path.exists(p): check('%s: workflow %s exists' % (c['id'], c['workflow']), False); continue
@@ -242,7 +244,7 @@ def main():
         check('%s: slot guard hours equal the workflow file' % c['id'], g == want, (g, want))
         if 'due_days' in c and c['due_days'] is not None:
             check('%s: "due again" days equal the workflow file' % c['id'], due_in(p, c['id']) == {float(c['due_days'])}, (due_in(p, c['id']), c['due_days']))
-    listed = {c['workflow'] for c in reg['checks'] + reg['timed_jobs'] if c.get('repo') == 'checks' and c.get('workflow')}
+    listed = {c['workflow'] for c in reg['checks'] + reg['other_jobs'] if c.get('repo') == 'checks' and c.get('workflow')}
     timed = {os.path.basename(p) for p in glob.glob(os.path.join(wfdir, '*.yml')) if crons_in(p)}
     check('every timetabled workflow in this repo is in the registry', timed <= listed, sorted(timed - listed))
     guarded = {os.path.basename(p) for p in glob.glob(os.path.join(wfdir, '*.yml')) if guard_in(p)}

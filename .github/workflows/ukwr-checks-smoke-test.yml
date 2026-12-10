@@ -77,6 +77,7 @@ jobs:
           python3 tools/ukwr-building-test.py
           python3 tools/ukwr-usage-test.py
           python3 tools/ukwr-wake-test.py   # 10 Dec 2026: single source plan step 2, one wake helper and no copies
+          python3 tools/ukwr-registry-test.py   # 10 Dec 2026: single source plan step 3a, one check registry; workflows' timetables equal it
       - name: Law box check on the downloaded guides, 5 links
         run: |
           UKWR_PAUSE=2 python3 tools/ukwr-law-box-check.py /tmp/pw/pages /tmp/lb /tmp/none 5 | tail -n 1

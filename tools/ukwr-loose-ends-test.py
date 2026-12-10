@@ -133,8 +133,11 @@ try:
     # the dates check: the same dated line twice in one day (ukwr-notify.py)
     src = open(os.path.join(HERE, 'ukwr-notify.py'), encoding='utf-8').read()
     check('notify: the closed-today rule is for the dates check only', "if job == 'dated-lines' and not old_issue:" in src)
+    # 10 Dec 2026 (single source plan step 3a): the words and who is woken live in tools/ukwr-checks-registry.json; notify reads them.
+    sys.path.insert(0, HERE); import ukwr_registry as R_
     check('notify: Site up, Site links and Site SEO issues never say Claude was asked (nobody is woken for them)',
-          "no Claude task is woken for this check" in src and "if job in ('site-up', 'site-links', 'site-seo') else" in src)
+          all('no Claude task is woken for this check' in R_.next_words(j) and not R_.check(j)['wakes'] for j in ('site-up', 'site-links', 'site-seo'))
+          and 'ukwr_registry.next_words(job' in src)
     st = tempfile.mkdtemp(dir=tmp); os.makedirs(os.path.join(st, 'status')); os.makedirs(os.path.join(st, 'dated-lines'))
     row = {'job': 'dated-lines', 'ran_at': '2026-12-09T20:48:12+00:00', 'result': 'findings', 'why': '1 dated line in our quote boxes reached today',
            'counts': {'today': 1, 'changed': 1}, 'run_url': 'local', 'report': 'dated-lines/reports/2026-12-09.json'}

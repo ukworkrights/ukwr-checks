@@ -1,5 +1,5 @@
 {
-  "_about": "UKWR running cost bars (30 Nov 2026). 10 Dec 2026 (single source plan step 1): dailyUpdate taken out; it expected the weekly update every day, and tools/ukwr-claude-tasks.json already says when it is due (watch the watcher raises a missed run). Monthly bills in GBP and the settings tools/ukwr-usage-bars.py uses. Change a bill here (one line) when it changes. The Claude plan is shared with the owner's other projects, so the bars count only the share of it that site upkeep uses (once readings let us measure that share).",
+  "_about": "UKWR running cost bars (30 Nov 2026). 10 Dec 2026 (single source plan step 3a): the \"wakes\" list is gone; which checks wake which Claude task is read from tools/ukwr-checks-registry.json (\"wakes\"), the one list of checks. 10 Dec 2026 (single source plan step 1): dailyUpdate taken out; it expected the weekly update every day, and tools/ukwr-claude-tasks.json already says when it is due (watch the watcher raises a missed run). Monthly bills in GBP and the settings tools/ukwr-usage-bars.py uses. Change a bill here (one line) when it changes. The Claude plan is shared with the owner's other projects, so the bars count only the share of it that site upkeep uses (once readings let us measure that share).",
   "start": "2026-12-01T00:00:00Z",
   "tz": "Europe/London",
   "weeklyReset": {"weekday": "Sunday", "time": "07:59"},
@@ -15,6 +15,5 @@
   ],
   "netlifyCreditsPerDeploy": 15,
   "deployWho": "after publish",
-  "wakes": {"govuk-quick": "UKWR build from GitHub finding (API)", "page-watch": "UKWR build from GitHub finding (API)", "quote-check": "UKWR build from GitHub finding (API)", "whole-passage": "UKWR build from GitHub finding (API)", "law-box-check": "UKWR site and law findings (API)", "site-pages": "UKWR site and law findings (API)"},
   "unloggedGraceHours": 3
 }

@@ -73,7 +73,13 @@ def unlogged(status_dir, cfg, rows, now, start, tz):
     findings wakes a Claude task, and the daily update runs every morning. A run is flagged when no line from that
     task is in the log within the grace window. The after publish task is started from the private site repo, which
     this public repo can't see, so the daily update catches up its runs instead."""
-    wake = cfg.get('wakes', {})
+    # 10 Dec 2026 (single source plan step 3a): which checks wake which task comes from the one list of checks
+    # (tools/ukwr-checks-registry.json "wakes"), not from a list in ukwr-costs-config.json. That list had left out the dates
+    # check, the download watch and the 30 Nov law changes. A check that can wake either of two tasks (the 30 Nov law changes:
+    # A or C) counts as logged when either task logged a line.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import ukwr_registry
+    wake = ukwr_registry.cost_wakes()
     grace = datetime.timedelta(hours=cfg.get('unloggedGraceHours', 3))
     since = max(start, now - datetime.timedelta(days=7))
     by_who = {}
@@ -81,13 +87,13 @@ def unlogged(status_dir, cfg, rows, now, start, tz):
     def logged(who, a, b): return any(a - datetime.timedelta(minutes=10) <= t <= b for t in by_who.get(who, []))
     out = []
     for g in jsonl(os.path.join(status_dir, 'status', 'runs.jsonl')):
-        who = wake.get(g.get('job'))
-        if not who or g.get('result') != 'findings': continue
+        whos = wake.get(g.get('job'))
+        if not whos or g.get('result') != 'findings': continue
         try: t = parse(g['ran_at'])
         except Exception: continue
         if t < since or t + grace > now: continue
-        if not logged(who, t, t + grace):
-            out.append({'who': who, 'expectedAt': iso(t), 'why': '%s found something at %s' % (g['job'], t.astimezone(tz).strftime('%a %d %b %H:%M'))})
+        if not any(logged(w, t, t + grace) for w in whos):
+            out.append({'who': ' or '.join(whos), 'expectedAt': iso(t), 'why': '%s found something at %s' % (g['job'], t.astimezone(tz).strftime('%a %d %b %H:%M'))})
     du = cfg.get('dailyUpdate')
     if du:
         hh, mm = map(int, du['time'].split(':'))
