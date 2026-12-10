@@ -114,10 +114,14 @@ def texts_of(iss):
     return [(iss.get('created_at') or '', iss.get('body') or '')] + [(c.get('created_at') or '', c.get('body') or '') for c in iss.get('comments') or []]
 
 
+CLOSING_WHATS = ('built', 'check-first', 'waiting')   # the only kinds that name the build the fix went into
+
+
 def said_in(b):
     """[(mark, [build numbers])] Claude said it looked at in one comment: the fixed line(s) if there are any, else the prose."""
     lines = LINE_RE.findall(b)
-    if lines: return [(m, [bnum(bd)] if bd != 'none' else []) for m, bd, pr, what in lines]
+    # review 10 Dec 2026: only a line that says the fix is in a build (built, check-first, waiting, or no what) counts that build
+    if lines: return [(m, [bnum(bd)] if bd != 'none' and (what or 'built') in CLOSING_WHATS else []) for m, bd, pr, what in lines]
     if b.startswith(LOOKED): return [(b[len(LOOKED):len(LOOKED) + 10], [int(n) for n in BUILD_RE.findall(b)])]
     return []
 
@@ -252,6 +256,7 @@ def cmd_looked(a):
     if a.pr != 'none' and not re.fullmatch(r'https://github\.com/ukworkrights/[\w.-]+/pull/\d+|#?\d+', a.pr): print('finding: refused, --pr is a pull request address'); return 2
     if a.what and a.what not in WHATS: print('finding: refused, --what is one of ' + ', '.join(WHATS)); return 2
     if a.what in ('built', 'check-first', 'waiting') and a.build == 'none': print('finding: refused, --what %s needs --build vNNN' % a.what); return 2
+    if a.build != 'none' and (a.what or 'built') not in CLOSING_WHATS: print('finding: refused, --what %s takes --build none (only built, check-first and waiting name a build)' % a.what); return 2
     gh = _gh_bound()
     try:
         iss = gh('/issues/%d' % a.issue)
@@ -306,11 +311,13 @@ def cmd_chase(a):
 def save_seen(gh, seen, now):
     data = {'message': 'backup wake ' + now.strftime('%Y-%m-%d'), 'branch': 'status',
             'content': base64.b64encode(json.dumps(seen, indent=1, sort_keys=True).encode()).decode()}
-    try:
-        try: data['sha'] = gh('/contents/status/backup-wake.json?ref=status')['sha']
-        except Exception: pass
-        gh('/contents/status/backup-wake.json', data, 'PUT'); print('backup: record saved')
-    except Exception as e: print('backup: record not saved', str(e)[:120])
+    for n in (1, 2):   # review 10 Dec 2026: two tries, like save_record, so a failed write does not repeat the wake in 15 minutes
+        try:
+            try: data['sha'] = gh('/contents/status/backup-wake.json?ref=status')['sha']
+            except Exception: data.pop('sha', None)
+            gh('/contents/status/backup-wake.json', data, 'PUT'); print('backup: record saved'); return True
+        except Exception as e: print('backup: record not saved (try %d)' % n, str(e)[:120])
+    return False
 
 
 def main(argv=None):

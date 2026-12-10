@@ -189,6 +189,11 @@ def main():
         check('the fixed line wins over words in the note ("added to v999")', Fm.said_in(tricky) == [('a1b2c3d4e5', [])])
         only = 'ukwr-finding: looked mark=a1b2c3d4e5 build=v950 pr=none what=built'
         check('a comment with only the fixed line is read too', Fm.said_in(only) == [('a1b2c3d4e5', [950])])
+        # review 10 Dec 2026: a build on a question, wording, mistake or pass line never closes the issue
+        for w in ('question', 'wording', 'mistake', 'pass'):
+            check('a %s line with a build is read as no build' % w, Fm.said_in('ukwr-finding: looked mark=a1b2c3d4e5 build=v950 pr=none what=%s' % w) == [('a1b2c3d4e5', [])])
+        for w in ('check-first', 'waiting'):
+            check('a %s line names its build' % w, Fm.said_in('ukwr-finding: looked mark=a1b2c3d4e5 build=v950 pr=none what=%s' % w) == [('a1b2c3d4e5', [950])])
         c = Fm.close_body('pass')
         check('close: a plain sentence and the fixed close line', c.endswith('\n\nukwr-finding: closed reason=pass build=none pr=none') and Fm.CLOSED_RE.search(c) and c.startswith('Closed as a pass'), c)
         check('close: the reasons', set(Fm.REASONS) == {'pass', 'built', 'clean-run', 'closed-without-merge', 'owner'})
@@ -243,7 +248,8 @@ def main():
         rc, out, calls = cli(['looked', '--issue', '96', '--mark', '2222222222', '--build', 'none'], issue=I)
         check('cli looked: a mark that is not on the issue is refused, nothing written', rc == 1 and 'not on issue' in out and not [c for c in calls if c['method'] != 'GET'], (rc, out))
         for bad in (['--mark', 'XYZ', '--build', 'v947'], ['--mark', '1111111111', '--build', '947'], ['--mark', '1111111111', '--build', 'none', '--what', 'built'],
-                    ['--mark', '1111111111', '--build', 'v947', '--pr', 'https://evil.example/pull/1'], ['--mark', '1111111111', '--build', 'v947', '--what', 'shipped']):
+                    ['--mark', '1111111111', '--build', 'v947', '--pr', 'https://evil.example/pull/1'], ['--mark', '1111111111', '--build', 'v947', '--what', 'shipped'],
+                    ['--mark', '1111111111', '--build', 'v947', '--what', 'question'], ['--mark', '1111111111', '--build', 'v947', '--what', 'pass']):   # review 10 Dec 2026
             rc, out, calls = cli(['looked', '--issue', '96'] + bad, issue=I)
             check('cli looked: refused %s' % ' '.join(bad[1::2]), rc == 2 and not calls, (rc, out))
         rc, out, calls = cli(['close', '--issue', '96', '--reason', 'pass'], issue=I)
