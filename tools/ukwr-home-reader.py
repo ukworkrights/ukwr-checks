@@ -19,7 +19,7 @@ Use:
   python ukwr-home-reader.py --test     read 10 of the blocked pages and show what came back; saves nothing
   python ukwr-home-reader.py            the nightly run: read the blocked pages and save them to the home-reads branch
 The GitHub key (fine-grained, ukwr-checks only, Contents: read and write) is read from
-%LOCALAPPDATA%\\UKWR\\home-reader-token.txt. The log is %LOCALAPPDATA%\\UKWR\\home-reader.log.
+%USERPROFILE%\\.ukwr-home-reader\\home-reader-token.txt. The log is home-reader.log in the same folder.
 Only the standard Python library is used.
 """
 import os, re, sys, json, time, base64, hashlib, datetime, urllib.request, urllib.error, urllib.parse, collections
@@ -41,7 +41,7 @@ SKIP_HOSTS = ('legislation.gov.uk', 'caa.co.uk', 'niassembly.gov.uk', 'nhsemploy
 # SKIP list (tools/ukwr-library.py) plus SSSC (quoted with its permission, and it asked us to keep the amount small).
 CHALLENGE = re.compile(rb'(?i)captcha|just a moment|access denied|request unsuccessful|incapsula|are you a robot|verify you are human|cf-chl|attention required')
 READ_LIMIT = 90 * 60   # seconds; then save what was read (the scheduled task stops at 2 hours)
-HOME = os.path.join(os.environ.get('LOCALAPPDATA') or os.path.expanduser('~'), 'UKWR')
+HOME = os.path.join(os.path.expanduser('~'), '.ukwr-home-reader')   # not AppData: Microsoft Store Python keeps a private copy of AppData
 os.makedirs(HOME, exist_ok=True)
 LOG = os.path.join(HOME, 'home-reader.log')
 
