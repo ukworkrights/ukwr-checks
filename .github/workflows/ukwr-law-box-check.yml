@@ -1,5 +1,10 @@
 # UKWR law box check (29 Nov 2026). It only LOOKS: it reads the law boxes on the live site and legislation.gov.uk, politely
-# (one request every 6 seconds since 9 Dec 2026, 300 links a night, stops if asked to slow down). Results go to the "status" branch.
+# (one request every 6 seconds since 9 Dec 2026, stops if asked to slow down). Results go to the "status" branch.
+# 10 Dec 2026 (owner's yes, after legislation.gov.uk's data team replied the same day that the plan is "well within our Fair
+# Use Policy" and advised running overnight): every law link is read every night, outside office hours. Four runs, 17:17,
+# 21:02, 00:47 and 04:32 UTC, each reading the next 2,000 links from where the last run stopped (8,000 a night, enough for
+# the 7,809 links on 10 Dec 2026 plus the Publication Log pages). Each run takes about 3 hours 40 minutes, so the night's
+# reading ends about 08:10 UTC. Never two at once (concurrency group). Was one run a night of 300 links (every 26 nights).
 # 10 Dec 2026 (owner's yes): it first reads legislation.gov.uk's Publication Log for yesterday, and reads the law links of any
 # quoted law updated that day first. The feed pages count inside the same 300, so legislation.gov.uk gets no more requests.
 # Every finding is a question for the owner (a wording file). It never wakes the build task and never changes the site.
@@ -7,12 +12,15 @@ name: UKWR law box check
 
 on:
   schedule:
-    - cron: '17 1 */1 * *'   # every night 01:17 UTC, a quiet hour for legislation.gov.uk
+    - cron: '17 17 * * *'   # 10 Dec 2026: four runs a night outside office hours (was once a night at 01:17)
+    - cron: '2 21 * * *'
+    - cron: '47 0 * * *'
+    - cron: '32 4 * * *'
   workflow_dispatch:
     inputs:
       max_requests:
         description: 'links to read (trial run: 20)'
-        default: '300'
+        default: '2000'
 
 permissions:
   contents: write
@@ -25,7 +33,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
@@ -65,7 +73,7 @@ jobs:
         id: run
         run: |
           set +e
-          python3 tools/ukwr-law-box-check.py live /tmp/lb /tmp/st-read "${{ inputs.max_requests || '300' }}" > /tmp/lb.log 2>&1
+          python3 tools/ukwr-law-box-check.py live /tmp/lb /tmp/st-read "${{ inputs.max_requests || '2000' }}" > /tmp/lb.log 2>&1
           RC=$?; tail -n 3 /tmp/lb.log; echo "rc=$RC" >> "$GITHUB_OUTPUT"
       - name: Save to the status branch (never main)
         if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true'
