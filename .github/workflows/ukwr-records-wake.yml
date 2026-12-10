@@ -1,8 +1,10 @@
-# UKWR records wake (1 Dec 2026, owner's yes 12:32). Every morning, after the daily update (07:24 London), wakes the Claude
-# Code task "UKWR records (API)". The daily update runs as an app task with no working GitHub sign-in, so it saves the brief
-# and its cost lines to the Performance Dashboard; the records task (woken here, with GitHub's own key) copies them to the
-# records branch of the private site repo and the running cost log. Free: public repo. One try only: the wake endpoint has
-# no idempotency key, so a retry could start two sessions. Secrets ROUTINE_R_URL and ROUTINE_R_TOKEN (set by the owner).
+# UKWR records wake (1 Dec 2026, owner's yes 12:32). On Monday mornings, after the weekly update (07:24 London), wakes the
+# Claude Code task "UKWR records (API)". The weekly update runs as an app task with no working GitHub sign-in, so it saves its
+# cost lines (its own run, and the runs of tasks that do not log themselves) to the Performance Dashboard; the records task
+# (woken here, with GitHub's own key) writes them to the running cost log. 10 Dec 2026 (single source plan step 9, D9): the
+# records task no longer copies the Brief: brief.json has one writer, the free workflow ukwr-brief.yml in the site repo.
+# Free: public repo. One try only: the wake endpoint has no idempotency key, so a retry could start two sessions.
+# Secrets ROUTINE_R_URL and ROUTINE_R_TOKEN (set by the owner).
 name: UKWR records wake
 
 on:
@@ -45,7 +47,7 @@ jobs:
           if not ukwr_wake.ready('records'):
               print('records wake: no ROUTINE_R_URL / ROUTINE_R_TOKEN secrets, Claude not woken'); raise SystemExit(0)
           now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-          w = ukwr_wake.wake('records', 'Records wake %s: copy today\'s brief and cost lines from the dashboard.' % now)
+          w = ukwr_wake.wake('records', 'Records wake %s: log the weekly update\'s cost lines from the dashboard.' % now)
           if not w['ok']:
               print('records wake: could not wake Claude', w['why']); raise SystemExit(1)
           print('records wake: Claude woken', w['session'])

@@ -1,7 +1,10 @@
 """UKWR afternoon Brief (5 Dec 2026, phone-first plan part 5, the owner's yes 5 Dec 09:33).
 Rebuilds brief.json on the records branch of the private site repo from GitHub alone, so the admin Brief tab shows the
-same day's state. Run by the Claude task "UKWR inbox (API)" (its STEP 5): an API task cannot read another task's prompt
-(no list_triggers), so the old STEP 5 was skipped and brief.json stayed at 4 Dec.
+same day's state.
+THE ONE BRIEF WRITER (10 Dec 2026, single source plan step 9, D9, the owner's pick "One free workflow"): run only by the free
+workflow .github/workflows/ukwr-brief.yml in the private site repo (when an inbox item or a preview opens or closes, every day at
+14:47 UTC after the inbox task, Mondays at 07:52 UTC, and by hand). Before that it was run by the Claude task "UKWR inbox (API)"
+(its STEP 5), and on Mondays the weekly update wrote a second Brief to the dashboard for "UKWR records (API)" to copy over it.
 needsYou, in order: rows a chat added (any link that is not a github.com issue or pull request), kept as they are; one row
 per open ukwr-inbox issue; one per open preview into main (not HELD); one per open ukwr-checks pull request.
 checks: the status rows on the ukwr-checks status branch (red: failed or past its due_again_by; amber: findings; green: the rest).
@@ -33,7 +36,7 @@ def main():
     if not a:
         print(__doc__); sys.exit(2)
     path, dry = a[0], '--dry' in a
-    by = a[a.index('--by') + 1] if '--by' in a else 'UKWR inbox (API) (afternoon update)'
+    by = a[a.index('--by') + 1] if '--by' in a else 'UKWR brief (free workflow)'
     try:
         old = json.load(open(path, encoding='utf-8'))
     except Exception:
