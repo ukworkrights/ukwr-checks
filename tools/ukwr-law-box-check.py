@@ -22,7 +22,14 @@ part_quote findings, and any finding from a long box, stay quiet (open, no alert
 A finding is NEW the first night it is seen. The run only counts as "findings" when there is a new one.
 The first trip through the whole list is a baseline: everything it finds goes in the report as a backlog, with no alert.
 Stops early, politely, if legislation.gov.uk asks it to slow down (429, 503, 403) or stops answering. Never retries a refusal.
-Writes OUT_DIR/report.json and OUT_DIR/state.json (kept on the status branch as law-box-check/state.json)."""
+Writes OUT_DIR/report.json and OUT_DIR/state.json (kept on the status branch as law-box-check/state.json).
+10 Dec 2026 (owner's yes, "Can we start reading both"): before the round, in live runs only, it reads legislation.gov.uk's
+Publication Log for each finished day since the last night it read (yesterday, up to 3 days back): the revised wording
+published that day (legislation feed) and the changes recorded against each law (changes/affected feed). Every law link on
+the guides whose Act or SI is in those feeds is read first tonight, after the dates check's links, so a change to a quoted
+law is looked at the night after it is published, not up to 26 nights later. The feed pages count inside the same nightly
+limit (max_requests), so legislation.gov.uk gets no more requests than before; at most UKWR_FEED_MAX pages (100) a night.
+Links it could not reach tonight are kept in state.json (upd_left) and read first the next night."""
 import re, sys, os, glob, html, json, subprocess, time, unicodedata, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 import xml.etree.ElementTree as ET
@@ -129,6 +136,42 @@ def get(url):
     with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
     b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip()
     return ('000' if r.returncode != 0 else code), b[:i].decode('utf-8', 'ignore')
+# 10 Dec 2026: the Publication Log (see the top of this file). Live runs only, never in the smoke test.
+def item_of(u):   # "ukpga/1996/18": the Act or SI a law link or a feed identifier belongs to
+    m = re.search(r'legislation\.gov\.uk/(?:id/)?([a-z]{2,6})/([0-9]{4}|[A-Z][A-Za-z]+[0-9]*/[0-9-]+)/([0-9]+)', u)
+    return '/'.join(m.groups()) if m else ''
+FEED_MAX = int(os.environ.get('UKWR_FEED_MAX', '100'))
+feed_last = state.get('feed_done', '')
+feed_days = []; feed_done = feed_last; feed_pages = 0; feed_note = ''; updated = {}
+if sys.argv[1] == 'live' and FEED_MAX > 0:
+    d_ = now.date() - datetime.timedelta(days=1)
+    while len(feed_days) < 3 and d_.isoformat() > feed_last:
+        feed_days.insert(0, d_.isoformat()); d_ -= datetime.timedelta(days=1)
+    quoted = {item_of(u) for u in urls} - {''}
+    for day in feed_days:
+        whole = True
+        for kind, path in (('wording', 'legislation/data.feed?format=xml&event=published'), ('changes', 'changes/affected/data.feed?event=published')):
+            page = 1
+            while whole:
+                if feed_pages >= FEED_MAX: whole = False; feed_note = 'feed cut short at %d pages on %s: carries on tomorrow' % (feed_pages, day); break
+                code, x = get('https://www.legislation.gov.uk/update/%s/%s&page=%d' % (day, path, page)); feed_pages += 1
+                if code != '200' or '<feed' not in x[:1000]:
+                    whole = False; feed_note = 'the feed answered %s on %s: carries on tomorrow' % (code, day)
+                    if code in ('429', '503', '403'): stopped = 'legislation.gov.uk answered %s on the Publication Log: stopped for tonight' % code
+                    break
+                ids = re.findall(r'<dc:identifier>([^<]+)</dc:identifier>', x)
+                for i_ in ids:
+                    k_ = item_of(i_)
+                    if k_ in quoted: updated.setdefault(k_, kind)
+                if len(ids) < 20: break
+                page += 1
+            if not whole: break
+        if not whole: break
+        feed_done = day
+url_set = set(urls)
+upd = [u for u in state.get('upd_left', []) if u in url_set and u not in set(soon)]
+upd += [u for u in urls if item_of(u) in updated and u not in set(soon) and u not in set(upd)]
+todo = soon + upd + [u for u in todo if u not in set(soon) and u not in set(upd)]
 def body_text(x):
     x = re.sub(r'(?s)<ukm:Metadata\b.*?</ukm:Metadata>', ' ', x)
     x = re.sub(r'(?s)<Commentaries\b.*?</Commentaries>', ' ', x)
@@ -190,7 +233,7 @@ def uncovered(U, pieces):
 by_url = {}
 for b in boxes: by_url.setdefault(b['url'], []).append(b)
 for u in todo:
-    if requests >= MAXR: break
+    if requests >= MAXR or stopped: break
     code, x = get(u + '/data.xml')
     if code in ('404', '410'):
         code2, _ = get(u)                                   # the page itself, once more, before calling it dead
@@ -263,16 +306,19 @@ for f_ in found:
     if f_['key'] not in seen and not (pq_quiet and f_.pop('quiet', False)): new.append(f_)
     f_.pop('quiet', None)
 baseline = rounds == 0                                      # tonight is part of the first trip (even if it finishes it)
-reg = [u for u in checked if u not in set(soon)]           # the round carries on from the last link read in its own order
+reg = [u for u in checked if u not in set(soon) and u not in set(upd)]   # the round carries on from the last link read in its own order
 if stopped or requests >= MAXR: nxt = reg[-1] if reg else after     # carry on from here tomorrow
 else: nxt = ''; rounds += 1                                 # reached the end of the list: start again tomorrow
-state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds, 'pq_from': pq_from}
+upd_left = [u for u in upd if u not in done]               # 10 Dec 2026: updated laws not reached tonight go first tomorrow
+state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds, 'pq_from': pq_from, 'feed_done': feed_done, 'upd_left': upd_left}
 json.dump(state, open(O + '/state.json', 'w'), ensure_ascii=False)
 kinds = {}
 for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
 rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_tonight': len(checked), 'requests': requests,
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
-       'kinds': kinds, 'read_first_for_dates': len(soon), 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
+       'kinds': kinds, 'read_first_for_dates': len(soon),
+       'law_updates': {'days': feed_days, 'feed_done': feed_done, 'feed_pages': feed_pages, 'laws_updated_quoted': sorted(updated),
+                       'links_read_first': len([u for u in upd if u in done]), 'left_for_tomorrow': len(upd_left), 'note': feed_note}, 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
 # 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
 # ukwr-status-write.py, same rules) and its notice block (the issue's words, moved here from ukwr-notify.py, same words)
 # go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
