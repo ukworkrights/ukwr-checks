@@ -130,6 +130,39 @@ counts = {'guides': guides, 'boxes': boxes, 'dates': len(upcoming), 'today': len
 rep = {'at': now.isoformat(), 'today': today.isoformat(), 'guides': guides, 'boxes': boxes, 'dates': upcoming, 'due': due, 'due_table': due_table,
        'new': [dict(x, key=x['id'] + '|' + today.isoformat()) for x in due], 'told': sorted(told | {x['id'] for x in due}),
        'law_soon': law_soon, 'counts': counts}
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
+# ukwr-status-write.py, same rules) and its notice block (the issue's words, moved here from ukwr-notify.py, same words)
+# go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ukwr_notice
+
+
+def verdict_for(job, rep, now):
+    # 2 Dec 2026 (owner's yes, dated lines plan D1 D2): a finding only on the day (or for a date a missed run never reached):
+    # the build from finding task is woken to check those official pages today.
+    counts = dict(rep.get('counts') or {})
+    result, why = 'ok', ''
+    if counts.get('guides', 0) < 100 or counts.get('boxes', 0) < 5000:
+        result = 'check looks broken'; why = 'fewer than 100 guides or 5,000 boxes read'
+    elif rep.get('due'):
+        result = 'findings'
+        why = '%d dated line%s in our quote boxes reached today' % (len(rep['due']), '' if len(rep['due']) == 1 else 's')
+    elif counts.get('next'):
+        why = 'next date %s; %d in the next 7 days' % (counts['next'], counts.get('next_7_days', 0))
+    return result, why, counts
+
+
+def notice_for(job, rep):
+    lines = ['These quote boxes have a date that is today (or one a missed run did not reach). Each official page should be read today to see whether its words have changed.']
+    lines += [ukwr_notice.text('- %s: %s, "%s" (%s). %s' % (x.get('date', ''), x.get('guide', ''), x.get('box_title') or x.get('heading', ''), x.get('url', ''), x.get('words', '')[:220]))
+              for x in (rep.get('due') or [])[:20]]
+    # 9 Dec 2026 (the owner's yes, "no more surprises"): a dated line is the same finding all day, so the same findings mark on a
+    # Dates check issue closed in the last 20 hours sends nothing and wakes nobody (only this check: for the others a finding
+    # that comes back after its issue was closed can mean the fix did not work, and that must be raised).
+    return ukwr_notice.make('{changed} dated line{s:changed} in our quote boxes reached today', lines, mark={'first': ['new']}, quiet_closed_hours=20)
+
+
+ukwr_notice.attach(rep, 'dated-lines', notice_for, verdict_for)
 json.dump(rep, open(O + '/report.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('dates check: guides', guides, 'boxes', boxes, 'upcoming', len(upcoming), 'next 7 days', counts['next_7_days'], 'today', len(due), 'law soon', len(law_soon))
 if guides < 100 or boxes < 5000: print('STOP: too few guides or boxes read'); sys.exit(1)

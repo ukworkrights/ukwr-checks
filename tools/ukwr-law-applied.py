@@ -166,6 +166,23 @@ else:
                 'law-applied/report-latest.json. This is an ASK item: ' % (', '.join(c_items[0].get('guides', [])), run_url)
                 + ' '.join('[%s] %s Plan: %s' % (x['id'], x['detail'], x['plan']) for x in c_items))
         rep['woken'].append(wake('C', text))
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
+# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
+# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written.
+import ukwr_notice
+
+
+def notice_for(job, rep):
+    # 5 Dec 2026 (phone-first plan part 7a): the plan (owner's choice C, 30 Nov 2026): re-quote the old box from today's text and
+    # take the amending box off, as one change; the nidirect item is for the owner to decide.
+    lines = ['legislation.gov.uk (or nidirect, item 4) has moved on one of the four changes watched since 30 Nov 2026.']
+    lines += [ukwr_notice.text('- %s: %s. Guide%s: %s. %s Plan (owner, 30 Nov 2026): %s' % (x.get('name', ''), x.get('detail', ''), 's' if len(x.get('guides', [])) > 1 else '', ', '.join(x.get('guides', [])), x.get('url', ''), x.get('plan', '')))
+              for x in (rep.get('new') or [])[:6]]
+    lines += [ukwr_notice.text('Woken by the check itself: ' + '; '.join(rep.get('woken') or ['nobody'])), '{not_yet} of 4 not yet applied, {done} done.']
+    return ukwr_notice.make('{changed} to deal with', lines, mark={'first': ['new']})
+
+
+ukwr_notice.attach(rep, 'law-applied', notice_for)
 json.dump(rep, open(os.path.join(OUT, 'report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('law-applied', rep['result'], json.dumps(counts, sort_keys=True), rep['why'], '|', '; '.join(rep['woken']) or 'nobody to wake')
 sys.exit(0 if rep['result'] != 'check looks broken' else 1)

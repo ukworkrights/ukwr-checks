@@ -267,5 +267,25 @@ for b in boxes:
 gone=[dict(url=u,why=w.replace('__HTTP_','HTTP '),boxes=n,guides=sorted({b['guide'] for b in boxes if b['url']==u})) for u,(w,n) in unread.items() if w[-3:] in('404','410')]
 unr=[dict(url=u,why=w.replace('__HTTP_','HTTP ').replace('__',''),boxes=n) for u,(w,n) in unread.items() if w[-3:] not in('404','410')]
 rep=dict(boxes=len(boxes),urls=len(ul),checked=ok+len(changed),ok=ok,changed=changed,gone=gone,unread=unr,not_on_linked_page=elsewhere,only_in_child_page=child)
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
+# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
+# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written (after the waiting list is sorted).
+import ukwr_notice
+
+
+def notice_for(job, rep):
+    return ukwr_notice.make('{changed} boxes no longer match, {gone} sources gone',
+        ['{checked} boxes checked, {ok} matched.',
+         '{changed} boxes on {changed_pages} pages no longer match, {gone} source pages gone, {unread} pages could not be read ({unread_boxes} boxes).'],
+        variants=[
+            {'if': {'result': 'heads-up'}, 'title': 'some official sites have not been read for 14 days',
+             'lines': ['{row:why}', 'Nothing changed on the site. These boxes are simply not being checked until the site lets the checker read it.']},
+            {'if': {'zero': ['changed', 'gone'], 'nonzero': ['new_not_on_linked_page']}, 'title': '{new_not_on_linked_page} boxes whose words are not on the page they link',
+             'lines': ['{new_not_on_linked_page} boxes newly found whose words are in GOV.UK data or a child page, not on the linked page as a visitor sees it. A link may need moving to the right part (a chat job, never automatic).']}],
+        mark={'all': ['changed', 'gone', 'not_on_linked_page', 'only_in_child_page']},
+        summary={'from': 'changed', 'pick': {'guide': 'guide', 'ours': 'ours', 'page_now': 'now'}, 'limit': 10})
+
+
+ukwr_notice.attach(rep, 'quote-check', notice_for)
 json.dump(rep,open(O+'/report.json','w'),ensure_ascii=False,indent=1)
 print('boxes',len(boxes),'source pages',len(ul),'checked',rep['checked'],'ok',ok,'changed',len(changed),'on',len({c['url'] for c in changed}),'pages; source gone',len(gone),'pages',sum(g['boxes'] for g in gone),'boxes; unread',len(unr),'pages',sum(g['boxes'] for g in unr),'boxes; not on the linked page',len(elsewhere),'only in a child page or attachment',len(child))

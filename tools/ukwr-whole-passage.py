@@ -127,6 +127,20 @@ for (g, hd, u), e in sorted(groups.items()):
         bad = True
         rep['paragraph'].append(dict(key=k, guide=g, heading=hd, url=u, whole=pt))
     if not bad: rep['complete'] += 1
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
+# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
+# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written (the status writer finds which are new since last week).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ukwr_notice
+
+
+def notice_for(job, rep):
+    return ukwr_notice.make('{changed} boxes leave out official words',
+        ['{changed} new this week. In all: {lists} lists with items left out, {paragraphs} paragraphs only partly quoted (long lists, the kept exception, not counted: {long_lists}). {complete} of {headings} guide headings complete.'],
+        mark={'first': ['new']})
+
+
+ukwr_notice.attach(rep, 'whole-passage', notice_for)
 json.dump(rep, open(O + '/report.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('headings', rep['headings'], 'complete', rep['complete'], '| lists with items left out', len(rep['list']),
       '(long lists', sum(x['long_list'] for x in rep['list']), ') | paragraphs only partly quoted', len(rep['paragraph']),

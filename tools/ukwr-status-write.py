@@ -17,9 +17,16 @@ Exit code: 0 = ran (with or without findings), 1 = the check failed or looks bro
 import sys, os, re, json, gzip, shutil, datetime, glob
 # 10 Dec 2026 (single source plan step 3a): which checks are carried, use the waiting list, write their own result or keep
 # state.json comes from the one list of checks, tools/ukwr-checks-registry.json (flags "carry", "waiting_list", "self_report",
-# "keeps_state"), not from lists typed here. The per-check branches below stay until single source plan step 4.
+# "keeps_state"), not from lists typed here.
+# 10 Dec 2026 (single source plan step 4, D6): a check that decides its own result writes result, why and counts into its
+# report.json (registry "self_report"; tools/ukwr_notice.py), and this script copies them. Site up, site links, site SEO,
+# coming up, the dates check, the law box check and site pages moved there, word for word. Four checks keep their branch
+# here because their result depends on what only the status branch holds: the page watch and the GOV.UK quick check
+# (carried findings, the waiting list), the quote check (the waiting list, its earlier runs and unread sites) and the whole
+# passage check (last week's report).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ukwr_registry
+from ukwr_gh import gh
 
 job, out, st, rc, run_url, due_days, fpr = sys.argv[1:8]
 rc = int(rc); due_days = float(due_days)   # days; may be a fraction for hourly jobs
@@ -50,11 +57,7 @@ def _alert_open(prefix):
     tok = os.environ.get('GITHUB_TOKEN', ''); repo = os.environ.get('GITHUB_REPOSITORY', '')
     if not tok or not repo: return True          # cannot tell: keep (the 3-day limit still applies)
     try:
-        import urllib.request
-        rq = urllib.request.Request('https://api.github.com/repos/%s/issues?state=open&per_page=50' % repo,
-                                    headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'User-Agent': 'UKWorkRightsChecker'})
-        with urllib.request.urlopen(rq, timeout=20) as f:
-            return any((i.get('title') or '').startswith(prefix) and not i.get('pull_request') for i in json.load(f))
+        return any((i.get('title') or '').startswith(prefix) and not i.get('pull_request') for i in gh('/issues?state=open&per_page=50', timeout=20))
     except Exception:
         return True
 carried_n = 0
@@ -188,65 +191,6 @@ elif job == 'govuk-quick':
     if rep['changed'] and (bc.get('error') or not bc or bc.get('changed') or bc.get('gone')):
         result = 'findings'
         if bc.get('error'): why = bc['error']
-elif job == 'site-up':
-    counts = {'pages': len(rep['pages']), 'failed_now': len(rep['failed']), 'slowest_ms': rep['slowestMs'], 'live_build': rep.get('liveBuild', ''), 'pages_tested': len(rep['pages'])}
-    if rep['down']:      # checked first: when the site is down its sitemap is down too (review 29 Nov 2026)
-        result = 'findings'; why = 'down twice in a row: ' + ', '.join(rep['failed'])[:200]
-    elif len(rep['pages']) < 4:
-        result = 'check looks broken'; why = 'only %d pages tested' % len(rep['pages'])
-elif job == 'site-links':
-    counts = {'pages': rep['pages'], 'pages_bad': len(rep['pagesBad']), 'links_checked': rep['linksChecked'], 'pdfs_checked': rep['pdfsChecked'],
-              'broken': len(rep['broken']), 'broken_pdfs': len(rep['brokenPdfs']), 'changed': len(rep['pagesBad']) + len(rep['broken'])}
-    if rep['pages'] < 100:
-        result = 'check looks broken'; why = 'fewer than 100 pages in the sitemap'
-    elif rep['pagesBad'] or rep['broken']:
-        result = 'findings'
-elif job == 'site-seo':
-    counts = {'pages': rep['pages'], 'issues': rep['issueCount'], 'cert_days_left': rep.get('certDaysLeft'), 'changed': rep['issueCount']}
-    if rep.get('certDaysLeft') is not None and rep['certDaysLeft'] < 21:
-        result = 'findings'; why = 'security certificate has %s days left' % rep['certDaysLeft']
-    elif rep['issueCount']:
-        result = 'findings'
-elif job == 'coming-up':
-    counts = {'items': len(rep['items']), 'new_7d': rep['new_7d'], 'added_today': rep['added_today'],
-              'sources_failed': rep['sources_failed'], 'sources_total': rep['sources_total']}
-    au = rep.get('ai_usage') or {}
-    counts.update(ai_calls=au.get('calls', 0), ai_input_tokens=au.get('input_tokens', 0), ai_output_tokens=au.get('output_tokens', 0), ai_dropped=rep.get('ai_dropped', 0), ai_credit_low=bool(au.get('credit_low')))
-    if au.get('credit_low'):
-        result = 'check looks broken'; why = 'Claude API credit has run out: top it up at console.anthropic.com (Billing). The list still works without the AI step.'
-    # A heads-up list only: never a finding. Mondays with new items get "heads-up" (one Monday alert on the Checks tab).
-    if result == 'check looks broken':
-        pass
-    elif rep['sources_failed'] * 2 > rep['sources_total']:
-        result = 'check looks broken'; why = 'more than half the official lists could not be read'
-    elif now.weekday() == 0 and rep['new_7d']:
-        result = 'heads-up'
-elif job == 'dated-lines':
-    # 2 Dec 2026 (owner's yes, dated lines plan D1 D2): every date in a quote box that is today or later. A finding only on the day
-    # (or for a date a missed run never reached): the build from finding task is woken to check those official pages today.
-    counts = dict(rep.get('counts') or {})
-    if counts.get('guides', 0) < 100 or counts.get('boxes', 0) < 5000:
-        result = 'check looks broken'; why = 'fewer than 100 guides or 5,000 boxes read'
-    elif rep.get('due'):
-        result = 'findings'
-        why = '%d dated line%s in our quote boxes reached today' % (len(rep['due']), '' if len(rep['due']) == 1 else 's')
-    elif counts.get('next'):
-        why = 'next date %s; %d in the next 7 days' % (counts['next'], counts.get('next_7_days', 0))
-elif job == 'law-box-check':
-    counts = {'boxes': rep['boxes'], 'links': rep['links'], 'checked_tonight': rep['checked_tonight'], 'requests': rep['requests'],
-              'left_this_round': rep['left_this_round'], 'open': rep['open'], 'changed': rep['new_count'], 'kinds': rep['kinds'], 'baseline': rep['baseline']}
-    if rep['boxes'] < 10000:
-        result = 'check looks broken'; why = 'fewer than 10,000 law boxes found'
-    else:
-        if rep.get('stopped'): why = rep['stopped']          # stopped politely for the night: still "ok", it carries on tomorrow
-        if rep['baseline']: result = 'baseline'
-        elif rep['new_count']: result = 'findings'
-elif job == 'site-pages':
-    counts = {'pages': rep['pages'], 'guides': rep['guides'], 'open': rep['open'], 'changed': rep['new_count'], 'kinds': rep['kinds'],
-              'nation_mix_sections': rep['nation_mix_sections'], 'help_links': rep['help_links'], 'help_unread': rep['help_unread'], 'baseline': rep['baseline']}
-    if rep['pages'] < 100: result = 'check looks broken'; why = 'fewer than 100 pages read'
-    elif rep['baseline']: result = 'baseline'
-    elif rep['new_count']: result = 'findings'
 elif job == 'whole-passage':
     # 1 Dec 2026 (owner's yes): weekly scan of every guide box for official words left out. NEW = a finding whose key was not
     # in last week's report. Long lists (owner's exception) are counted but never new. First run on the status branch = baseline.
@@ -269,10 +213,12 @@ elif job == 'whole-passage':
     if counts['headings'] < 5000: result = 'check looks broken'; why = 'fewer than 5,000 guide headings checked'
     elif baseline: result = 'baseline'
     elif new: result = 'findings'
-elif job in ukwr_registry.ids('self_report'):   # registry "self_report": inbox look, 30 Nov law changes, part-quote count, download watch, free second check (5 Dec 2026, shadow, a count only)
+elif job in ukwr_registry.ids('self_report'):   # registry "self_report": the checks that write their own result, why and counts
     # 5 Dec 2026 (owner's yes, phone-first plan parts 5 and 7): these looks decide their own result (they know whether a Claude
     # task was woken, whether a law change has been applied, or that a count is only a count) and write result, why and counts
     # into report.json. "failed" and "check looks broken" turn the run red like any other check.
+    # 10 Dec 2026 (single source plan step 4): site up, site links, site SEO, coming up, the dates check, the law box check and
+    # site pages joined them (their verdict_for, moved from here word for word).
     counts = dict(rep.get('counts') or {})
     result = rep.get('result') or 'ok'
     if result not in ('ok', 'findings', 'failed', 'check looks broken', 'heads-up', 'baseline'): result = 'ok'

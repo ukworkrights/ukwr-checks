@@ -171,6 +171,25 @@ elif a_items and ukwr_wake.ready('A'):
     rep['woken'].append(ukwr_wake.wake('A', text)['why'])
 elif a_items:
     rep['woken'].append('no ROUTINE_FIRE secrets: task A not woken')
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
+# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
+# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written.
+import ukwr_notice
+
+
+def notice_for(job, rep):
+    # 5 Dec 2026 (owner's answer to card #229): the new document is saved on the status branch so the page that quotes it can be updated from it.
+    lines = ['An official template that is only given as a Word download is not the same as when we last read it.']
+    for x in (rep.get('new') or [])[:6]:
+        lines.append(ukwr_notice.text('- %s: %s. Official page: %s. New document: %s (its words: %s). Quoted on: %s.' % (
+            x.get('name', ''), x.get('detail', ''), x.get('page', ''), x.get('new_document', ''), x.get('new_words', ''), ', '.join(x.get('pages') or []) or 'no page yet')))
+        if x.get('taken_out'): lines.append(ukwr_notice.text('  Taken out: ' + ' | '.join(x['taken_out'][:6])))
+        if x.get('added'): lines.append(ukwr_notice.text('  Added: ' + ' | '.join(x['added'][:6])))
+    lines.append(ukwr_notice.text('Woken by the check itself: ' + '; '.join(rep.get('woken') or ['nobody (no page quotes these files yet)'])))
+    return ukwr_notice.make('{changed} official download{s:changed} changed', lines, mark={'first': ['new']})
+
+
+ukwr_notice.attach(rep, 'download-watch', notice_for)
 json.dump(rep, open(os.path.join(OUT, 'report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('download-watch', rep['result'], json.dumps(counts, sort_keys=True), rep['why'], '|', '; '.join(rep['woken']) or 'nobody to wake')
 sys.exit(0 if rep['result'] != 'check looks broken' else 1)

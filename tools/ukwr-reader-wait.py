@@ -27,10 +27,8 @@ def runs(wf):
     repo, tok = os.environ.get('GITHUB_REPOSITORY', ''), os.environ.get('GITHUB_TOKEN', '')
     out = []
     for status in ('in_progress', 'queued'):
-        rq = urllib.request.Request('https://api.github.com/repos/%s/actions/workflows/%s/runs?status=%s&per_page=20' % (repo, wf, status),
-                                    headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'User-Agent': 'ukwr-reader-wait'})
-        with urllib.request.urlopen(rq, timeout=30) as r:
-            out += json.load(r).get('workflow_runs', [])
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
+        out += ukwr_gh.gh('/actions/workflows/%s/runs?status=%s&per_page=20' % (wf, status), repo=repo, token=tok).get('workflow_runs', [])
     return out
 
 

@@ -39,13 +39,9 @@ jobs:
       - name: Is Site up still running?
         run: |
           python3 - <<'PY'
-          import json, os, urllib.request, datetime
-          repo = os.environ['GITHUB_REPOSITORY']; tok = os.environ['GITHUB_TOKEN']
-          def gh(path, data=None):
-              rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method='POST' if data else 'GET',
-                  data=json.dumps(data).encode() if data else None,
-                  headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
-              with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
+          import json, os, sys, urllib.request, datetime
+          repo = os.environ['GITHUB_REPOSITORY']
+          sys.path.insert(0, 'tools'); from ukwr_gh import gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
           url = 'https://raw.githubusercontent.com/%s/status/status/site-up.json' % repo
           age = None
           try:
@@ -69,14 +65,10 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os, re, base64, urllib.request, urllib.error, datetime
-          repo = os.environ['GITHUB_REPOSITORY']; tok = os.environ['GITHUB_TOKEN']
+          repo = os.environ['GITHUB_REPOSITORY']
           now = datetime.datetime.now(datetime.timezone.utc); today = now.strftime('%Y-%m-%d')
-          def gh(path, data=None, method=None):
-              rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method=method or ('POST' if data is not None else 'GET'),
-                  data=json.dumps(data).encode() if data is not None else None,
-                  headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
-              with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
           import sys; sys.path.insert(0, 'tools'); import ukwr_wake   # 10 Dec 2026: single source plan step 2
+          from ukwr_gh import gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
           # 10 Dec 2026 (single source plan step 3a): which findings get a backup wake, their title and their task come from the
           # one list of checks (tools/ukwr-checks-registry.json, "wakes" with "woken_by": "notify"), the same list notify wakes from.
           import ukwr_registry

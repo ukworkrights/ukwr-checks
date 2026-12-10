@@ -115,10 +115,9 @@ counts['new_site_items'] = None
 if site_tok:
     try:
         since = last_at or (now - datetime.timedelta(days=1)).isoformat()
-        rq = urllib.request.Request('https://api.github.com/repos/ukworkrights/ukworkrights-site/issues?state=open&labels=ukwr-inbox&per_page=100&since=' + since,
-                                    headers={'Authorization': 'Bearer ' + site_tok, 'Accept': 'application/vnd.github+json', 'User-Agent': UA})
-        with urllib.request.urlopen(rq, timeout=30) as f:
-            items = [i for i in json.load(f) if not i.get('pull_request') and str(i.get('created_at', '')) > since]
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
+        items = [i for i in ukwr_gh.gh('/issues?state=open&labels=ukwr-inbox&per_page=100&since=' + since, repo='ukworkrights/ukworkrights-site', token=site_tok)
+                 if not i.get('pull_request') and str(i.get('created_at', '')) > since]
         counts['new_site_items'] = len(items)
     except Exception as e:
         counts['new_site_items'] = None; counts['site_items_note'] = 'could not read the private repo: ' + str(e)[:80]

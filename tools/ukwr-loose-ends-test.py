@@ -132,7 +132,13 @@ try:
 
     # the dates check: the same dated line twice in one day (ukwr-notify.py)
     src = open(os.path.join(HERE, 'ukwr-notify.py'), encoding='utf-8').read()
-    check('notify: the closed-today rule is for the dates check only', "if job == 'dated-lines' and not old_issue:" in src)
+    # 10 Dec 2026 (single source plan step 4): the rule is the dates check's own notice ("quiet_closed_hours": 20), read by notify.
+    sys.path.insert(0, HERE); import ukwr_notice as N_, ukwr_registry as R0_
+    dl_notice = N_.load(os.path.join(HERE, 'ukwr-dated-lines.py'))['notice_for']
+    others = [c['id'] for c in R0_.checks() if c.get('script') and c['issue'] and c['id'] != 'dated-lines']
+    check('notify: the closed-today rule is for the dates check only',
+          "notice.get('quiet_closed_hours')" in src and dl_notice('dated-lines', {}).get('quiet_closed_hours') == 20
+          and not any((N_.load(os.path.join(HERE, os.path.basename(R0_.check(j)['script'])))['notice_for'](j, {}) or {}).get('quiet_closed_hours') for j in others), others)
     # 10 Dec 2026 (single source plan step 3a): the words and who is woken live in tools/ukwr-checks-registry.json; notify reads them.
     sys.path.insert(0, HERE); import ukwr_registry as R_
     check('notify: Site up, Site links and Site SEO issues never say Claude was asked (nobody is woken for them)',
@@ -142,7 +148,9 @@ try:
     row = {'job': 'dated-lines', 'ran_at': '2026-12-09T20:48:12+00:00', 'result': 'findings', 'why': '1 dated line in our quote boxes reached today',
            'counts': {'today': 1, 'changed': 1}, 'run_url': 'local', 'report': 'dated-lines/reports/2026-12-09.json'}
     json.dump(row, open(os.path.join(st, 'status', 'dated-lines.json'), 'w'))
-    json.dump({'due': [{'date': '2026-12-09', 'guide': 'guide-x.html', 'words': 'from 9 December 2026'}]}, open(os.path.join(st, 'dated-lines', 'report-latest.json'), 'w'))
+    dl_rep = {'due': [{'date': '2026-12-09', 'guide': 'guide-x.html', 'words': 'from 9 December 2026'}]}
+    dl_rep['notice'] = dl_notice('dated-lines', dl_rep)       # 10 Dec 2026: the notice the dates check writes (single source plan step 4)
+    json.dump(dl_rep, open(os.path.join(st, 'dated-lines', 'report-latest.json'), 'w'))
     mark = hashlib.sha1(json.dumps([row['result'], row['why'], json.dumps(row['counts'], sort_keys=True)], ensure_ascii=False).encode()).hexdigest()[:10]
     import datetime
     recent = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=14)).strftime('%Y-%m-%dT%H:%M:%SZ')

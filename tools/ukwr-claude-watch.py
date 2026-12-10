@@ -34,11 +34,9 @@ table = json.load(open(os.path.join(HERE, 'ukwr-claude-tasks.json'), encoding='u
 
 def ts(x):
     return datetime.datetime.fromisoformat(str(x).replace('Z', '+00:00'))
+sys.path.insert(0, HERE); import ukwr_gh   # 10 Dec 2026 (single source plan step 4): GitHub through the one helper
 def gh(path, data=None, method=None, repo_=None, token=None):
-    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo_ or repo, path), method=method or ('POST' if data is not None else 'GET'),
-        data=json.dumps(data).encode() if data is not None else None,
-        headers={'Authorization': 'Bearer ' + (token or tok), 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': UA})
-    with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
+    return ukwr_gh.gh(path, data, method, repo=repo_ or repo, token=token or tok)
 def raw(path):
     with urllib.request.urlopen(urllib.request.Request('https://raw.githubusercontent.com/%s/status/%s' % (repo, path), headers={'User-Agent': UA}), timeout=30) as r:
         return r.read().decode('utf-8', 'ignore')

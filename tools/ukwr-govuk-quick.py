@@ -79,5 +79,19 @@ if changed:
     except Exception as e:
         box_check = {'error': 'box check did not run: %s' % e}
 rep = {'box_check': box_check, 'since': since.isoformat(), 'until': now.isoformat(), 'ourGovukPages': sum(len(v) for v in ours.values()), 'seen': seen, 'changed': changed}
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
+# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
+# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written (after carried findings and the waiting list are sorted).
+import ukwr_notice
+
+
+def notice_for(job, rep):
+    return ukwr_notice.make('{changed} of our boxes no longer match, {gone} pages gone',
+        ['GOV.UK changed {our_pages_changed} of our source pages since {since|}. Their boxes were checked word for word: {boxes_checked} checked, {changed} no longer match, {gone} pages gone.'],
+        when='minute', mark={'all': ['box_check.changed', 'box_check.gone']},
+        summary={'from': 'box_check.changed', 'pick': {'guide': 'guide', 'ours': 'ours', 'page_now': 'now'}, 'limit': 10})
+
+
+ukwr_notice.attach(rep, 'govuk-quick', notice_for)
 json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
 print('govuk quick: since', since.isoformat(), 'GOV.UK changes', seen, 'our pages', rep['ourGovukPages'], 'changed', len(changed), 'boxes no longer matching', len((box_check or {}).get('changed', [])))

@@ -52,10 +52,8 @@ def recent_runs():
     else:
         tok = os.environ.get('GITHUB_TOKEN', ''); repo = os.environ.get('GITHUB_REPOSITORY', '')
         if not tok or not repo: return None
-        rq = urllib.request.Request('https://api.github.com/repos/%s/actions/workflows/ukwr-quote-check.yml/runs?per_page=10' % repo,
-                                    headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'User-Agent': 'UKWorkRightsChecker'})
-        try:
-            with urllib.request.urlopen(rq, timeout=20) as f: runs = json.load(f).get('workflow_runs', [])
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
+        try: runs = ukwr_gh.gh('/actions/workflows/ukwr-quote-check.yml/runs?per_page=10', repo=repo, token=tok, timeout=20).get('workflow_runs', [])
         except Exception: return None
     now = datetime.datetime.now(datetime.timezone.utc)
     busy = []

@@ -132,5 +132,48 @@ elif MODE == 'seo':
 else:
     print('unknown mode'); sys.exit(2)
 
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
+# ukwr-status-write.py, same rules) and its notice block (the issue's words and what the findings mark is made from, moved
+# here from ukwr-notify.py, same words) go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
+import ukwr_notice
+
+
+def verdict_for(job, rep, now):
+    result, why = 'ok', ''
+    if job == 'site-up':
+        counts = {'pages': len(rep['pages']), 'failed_now': len(rep['failed']), 'slowest_ms': rep['slowestMs'], 'live_build': rep.get('liveBuild', ''), 'pages_tested': len(rep['pages'])}
+        if rep['down']:      # checked first: when the site is down its sitemap is down too (review 29 Nov 2026)
+            result = 'findings'; why = 'down twice in a row: ' + ', '.join(rep['failed'])[:200]
+        elif len(rep['pages']) < 4:
+            result = 'check looks broken'; why = 'only %d pages tested' % len(rep['pages'])
+    elif job == 'site-links':
+        counts = {'pages': rep['pages'], 'pages_bad': len(rep['pagesBad']), 'links_checked': rep['linksChecked'], 'pdfs_checked': rep['pdfsChecked'],
+                  'broken': len(rep['broken']), 'broken_pdfs': len(rep['brokenPdfs']), 'changed': len(rep['pagesBad']) + len(rep['broken'])}
+        if rep['pages'] < 100:
+            result = 'check looks broken'; why = 'fewer than 100 pages in the sitemap'
+        elif rep['pagesBad'] or rep['broken']:
+            result = 'findings'
+    else:
+        counts = {'pages': rep['pages'], 'issues': rep['issueCount'], 'cert_days_left': rep.get('certDaysLeft'), 'changed': rep['issueCount']}
+        if rep.get('certDaysLeft') is not None and rep['certDaysLeft'] < 21:
+            result = 'findings'; why = 'security certificate has %s days left' % rep['certDaysLeft']
+        elif rep['issueCount']:
+            result = 'findings'
+    return result, why, counts
+
+
+def notice_for(job, rep):
+    if job == 'site-up':
+        return ukwr_notice.make('the site did not answer twice in a row', ['{row:why}'], when='minute')
+    if job == 'site-links':
+        return ukwr_notice.make('{changed} broken links or pages',
+            ['{pages} sitemap pages, {links_checked} internal links and {pdfs_checked} PDFs checked. {pages_bad} pages and {broken} links do not answer ({broken_pdfs} PDFs).'],
+            mark={'first': ['broken', 'pagesBad']})
+    return ukwr_notice.make('{issues} pages with problems',
+        ['{pages} pages checked for title, description, canonical, noindex and one h1. Certificate days left: {cert_days_left|None}.'],
+        mark={'first': ['issues']})
+
+
+ukwr_notice.attach(rep, {'up': 'site-up', 'links': 'site-links', 'seo': 'site-seo'}.get(MODE, MODE), notice_for, verdict_for)
 json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
 print('site health', MODE, json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in rep.items() if k not in ('at', 'mode')})[:400])

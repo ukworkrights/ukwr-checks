@@ -92,6 +92,14 @@ def run_notify(tmp, name, job, fields, report):
     st = os.path.join(tmp, re.sub(r'\W+', '_', name)); os.makedirs(os.path.join(st, 'status')); os.makedirs(os.path.join(st, job))
     row = dict({'job': job, 'ran_at': '2026-12-10T04:47:00+00:00', 'why': '', 'run_url': 'local', 'report': '%s/reports/2026-12-10.json' % job}, **fields)
     rp = os.path.join(st, 'status', job + '.json'); json.dump(row, open(rp, 'w'))
+    # 10 Dec 2026 (single source plan step 4): each check now writes its own notice block in its report (the issue's words and
+    # the lists its findings mark is made from); notify only posts it. The sample report gets the notice the check's own
+    # notice_for writes, and the output must still equal the pin written before the registry and before step 4.
+    c_ = __import__('ukwr_registry').check(job)
+    if c_ and c_.get('script') and c_['issue']:
+        import ukwr_notice
+        nf = ukwr_notice.load(os.path.join(HERE, os.path.basename(c_['script'])))['notice_for']
+        if nf: report = dict(report, notice=nf(job, report))
     if report: json.dump(report, open(os.path.join(st, job, 'report-latest.json'), 'w'))
     cap = os.path.join(st, 'wakes.jsonl'); outp = os.path.join(st, 'out')
     runner = os.path.join(tmp, 'runner.py')
@@ -174,7 +182,9 @@ def compare(pin, now):
 
 def main():
     if '--pin' in sys.argv:
-        json.dump(current(), open(PIN, 'w', encoding='utf-8'), indent=1, ensure_ascii=False, sort_keys=True)
+        keep = json.load(open(PIN, encoding='utf-8')) if os.path.exists(PIN) else {}      # 10 Dec 2026: keep the step 4 pin ("step4")
+        keep.update(current())
+        json.dump(keep, open(PIN, 'w', encoding='utf-8'), indent=1, ensure_ascii=False, sort_keys=True)
         print('pin written:', PIN); return 0
     sys.path.insert(0, HERE)
     import ukwr_registry as R
@@ -193,7 +203,11 @@ def main():
     check('watch the watcher: baseline checks come from the registry', 'ukwr_registry.has_baseline(' in wtw and "job in ('law-box-check', 'site-pages')" not in wtw)
     check('status writer: carried findings, as before', R.carry() == {'govuk-quick': 'GOV.UK quick check', 'page-watch': 'Page watch'}, R.carry())
     check('status writer: waiting list checks, as before', set(R.ids('waiting_list')) == {'govuk-quick', 'quote-check', 'page-watch'}, R.ids('waiting_list'))
-    check('status writer: checks that write their own result, as before', set(R.ids('self_report')) == {'inbox-look', 'law-applied', 'part-quote-count', 'download-watch', 'second-check'}, R.ids('self_report'))
+    # 10 Dec 2026 (single source plan step 4): seven more checks decide their own result (verdict_for in their script, moved
+    # from the status writer word for word; tools/ukwr-notice-test.py pins the rows they give).
+    check('status writer: checks that write their own result: the five as before, plus the seven moved in step 4',
+          set(R.ids('self_report')) == {'inbox-look', 'law-applied', 'part-quote-count', 'download-watch', 'second-check',
+                                        'site-up', 'site-links', 'site-seo', 'coming-up', 'dated-lines', 'law-box-check', 'site-pages'}, R.ids('self_report'))
     check('status writer: checks that carry on from where they stopped, as before', set(R.ids('keeps_state')) == {'law-box-check', 'site-pages', 'second-check'}, R.ids('keeps_state'))
     sw = open(os.path.join(HERE, 'ukwr-status-write.py'), encoding='utf-8').read()
     check('status writer reads the registry (no lists of its own)', 'ukwr_registry' in sw and "CARRY = {'govuk-quick'" not in sw and "WAIT_JOBS = ('govuk-quick'" not in sw)
