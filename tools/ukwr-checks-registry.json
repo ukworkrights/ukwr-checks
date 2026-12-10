@@ -273,13 +273,16 @@
    "script": "tools/ukwr-law-box-check.py",
    "repo": "checks",
    "crons": [
-    "17 1 */1 * *"
+    "17 17 * * *",
+    "2 21 * * *",
+    "47 0 * * *",
+    "32 4 * * *"
    ],
    "guard_mode": "status",
    "guard_hours": 13,
    "due_days": 1,
-   "max": 45,
-   "when": "every night 01:17 UTC",
+   "max": 240,
+   "when": "every night, four runs 17:17, 21:02, 00:47 and 04:32 UTC (2,000 links each)",
    "grace": null,
    "quiet": false,
    "pc": false,
