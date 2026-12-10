@@ -1,0 +1,47 @@
+{
+ "about": "THE auto-merge rules (single source plan step 8, 10 Dec 2026). Read by tools/ukwr-auto-merge.py (the one merge job, run by the workflow in this repo and by the site repo's workflow) and, through the copy the site ships (netlify/lib/ukwr-auto-merge-rules.json, made by the site's tools/ukwr-registry-copy.py --auto-merge), by the Netlify watcher (netlify/lib/ukwr-auto-merge.js). Change a rule here only, then remake the site copy. This file is on both protected lists: a change always waits for the owner's Merge.",
+ "owner": "ukworkrights",
+ "repos": {
+  "ukworkrights/ukworkrights-site": {
+   "kind": "site",
+   "held": [6],
+   "protected": [
+    "netlify.toml",
+    "tools/ukwr-gate.js",
+    ".github/workflows/ukwr-auto-merge.yml",
+    "tools/ukwr-auto-merge.py",
+    "netlify/lib/ukwr-auto-merge.js",
+    "netlify/functions/ukwr-auto-state.js",
+    "netlify/lib/ukwr-auto-merge-rules.json"
+   ],
+   "evening_publish": true
+  },
+  "ukworkrights/ukwr-checks": {
+   "kind": "checks",
+   "held": [],
+   "protected": [
+    ".github/workflows/ukwr-auto-merge.yml",
+    "tools/ukwr-auto-merge.py",
+    ".github/workflows/ukwr-checks-smoke-test.yml",
+    "tools/ukwr-auto-merge-rules.json"
+   ],
+   "evening_publish": false
+  }
+ },
+ "held_title": {"pattern": "\\bHELD\\b|do not merge", "ignore_case": true},
+ "urgent_title": {"pattern": "\\bURGENT\\b", "ignore_case": false},
+ "undo_title": {"pattern": "^v\\d+: undo of ", "ignore_case": true},
+ "publish_hour": 18,
+ "publish_zone": "Europe/London",
+ "gates": {
+  "site": {"status_context": "^netlify/[^/]+/deploy-preview$"},
+  "checks": {"check_run": "smoke", "app": "github-actions"}
+ },
+ "max_files": 3000,
+ "history": [
+  "6 Dec 2026 (v902, the owner's picks of 12:15 and 12:58): auto-merge; protected files, HELD, the gates.",
+  "6 Dec 2026 (v911): netlify/functions/ukwr-auto-state.js joins the site list (the address the sweep asks).",
+  "8 Dec 2026 (v932, the owner: \"1 deployment goes out at like 6pm\"): site pull requests wait for 18:00 London; URGENT and Undo go straight out; the checks repo never waits.",
+  "10 Dec 2026 (single source plan step 8): the rules move here from 3 copies; this file and the site's copy of it join the protected lists."
+ ]
+}
