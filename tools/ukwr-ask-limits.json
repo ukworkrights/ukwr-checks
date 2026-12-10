@@ -1,0 +1,12 @@
+{
+  "_about": "THE limits of a question card (single source plan step 6, 10 Dec 2026). Read by tools/ukwr-ask.py (the card format the Claude tasks follow, and the check they run before posting) and, through the copy tools/ukwr-registry-copy.py makes in the site repo (netlify/lib/ukwr-ask-limits.json), by the admin page's parser in netlify/lib/ukwr-checks-core.js. Change a limit here, then run the copy tool in the next site build.",
+  "questions_max": 4,
+  "options_min": 2,
+  "options_max": 4,
+  "id": 20,
+  "label": 80,
+  "desc": 240,
+  "q": 400,
+  "why": 400,
+  "then": 400
+}

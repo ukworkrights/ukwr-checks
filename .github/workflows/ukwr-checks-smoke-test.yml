@@ -68,7 +68,7 @@ jobs:
           python3 tools/ukwr-guidance-quote-check.py /tmp/pw/pages /tmp/qc 25 | tail -n 1
           mkdir -p /tmp/st && python3 tools/ukwr-status-write.py quote-check /tmp/qc /tmp/st 0 local 7 test || true
           cat /tmp/st/status/quote-check.json
-          python3 -m py_compile tools/ukwr-notify.py tools/ukwr-waiting.py tools/ukwr-status-write.py tools/ukwr-govuk-quick.py tools/ukwr-law-box-check.py tools/ukwr-site-pages.py tools/ukwr-site-health.py tools/ukwr-building.py tools/ukwr-usage.py tools/ukwr-usage-bars.py tools/ukwr-dated-lines.py tools/ukwr-inbox-look.py tools/ukwr-law-applied.py tools/ukwr-download-watch.py tools/ukwr-part-quote-count.py tools/ukwr-claude-watch.py tools/ukwr_notice.py tools/ukwr_gh.py tools/ukwr-coming-up.py tools/ukwr-whole-passage.py tools/ukwr-loose-ends.py tools/ukwr-reader-wait.py tools/ukwr-quote-recheck.py && echo scripts compile
+          python3 -m py_compile tools/ukwr-notify.py tools/ukwr-waiting.py tools/ukwr-status-write.py tools/ukwr-govuk-quick.py tools/ukwr-law-box-check.py tools/ukwr-site-pages.py tools/ukwr-site-health.py tools/ukwr-building.py tools/ukwr-usage.py tools/ukwr-usage-bars.py tools/ukwr-dated-lines.py tools/ukwr-inbox-look.py tools/ukwr-law-applied.py tools/ukwr-download-watch.py tools/ukwr-part-quote-count.py tools/ukwr-claude-watch.py tools/ukwr_notice.py tools/ukwr_gh.py tools/ukwr-coming-up.py tools/ukwr-whole-passage.py tools/ukwr-loose-ends.py tools/ukwr-reader-wait.py tools/ukwr-quote-recheck.py tools/ukwr-ask.py && echo scripts compile
           python3 tools/ukwr-looks-test.py
           python3 tools/ukwr-slot-guard-test.py   # 6 Dec 2026 (review list B4 and B6)
           python3 tools/ukwr-quote-recheck-test.py   # 7 Dec 2026: quote check re-check after a fix
@@ -80,6 +80,7 @@ jobs:
           python3 tools/ukwr-finding-test.py   # 10 Dec 2026: single source plan step 5, one place for a finding's life (looked, close, chase)
           python3 tools/ukwr-registry-test.py   # 10 Dec 2026: single source plan step 3a, one check registry; workflows' timetables equal it
           python3 tools/ukwr-notice-test.py   # 10 Dec 2026: single source plan step 4, each check writes its own notice; same issues, rows and marks as before
+          python3 tools/ukwr-ask-test.py   # 10 Dec 2026: single source plan step 6, one question card format and one set of limits
       - name: Law box check on the downloaded guides, 5 links
         run: |
           UKWR_PAUSE=2 python3 tools/ukwr-law-box-check.py /tmp/pw/pages /tmp/lb /tmp/none 5 | tail -n 1
