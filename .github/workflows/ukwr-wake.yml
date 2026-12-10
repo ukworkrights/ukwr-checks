@@ -1,0 +1,38 @@
+# UKWR wake (10 Dec 2026, single source plan step 2, follow-up). Started only by a repository_dispatch event "ukwr-wake",
+# sent by the site repo's after-publish action (tools/ukwr-after-publish.py, v946) with the checks token it already has.
+# It wakes one Claude findings task through tools/ukwr_wake.py, the one place that wakes Claude tasks, with this repo's
+# own ROUTINE secrets. Once this is on main, the site repo no longer needs its own copy of ROUTINE_FIRE_URL / TOKEN, and
+# after-publish's old direct wake (the fallback) can go.
+# Safety: the event's task and text reach the script through env only (never written into the script); ukwr_wake.py
+# accepts only task A or C (DISPATCH_TASKS) and caps the text. One try only: the endpoint has no idempotency key.
+name: UKWR wake
+
+on:
+  repository_dispatch:
+    types: [ukwr-wake]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ukwr-wake
+  cancel-in-progress: false
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Wake the Claude task named in the event
+        env:
+          ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+          ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+          ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
+          ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
+          WAKE_TASK: ${{ github.event.client_payload.task }}
+          WAKE_TEXT: ${{ github.event.client_payload.text }}
+          WAKE_FROM: ${{ github.event.client_payload.from }}
+        run: python3 tools/ukwr_wake.py --dispatch
