@@ -2,12 +2,12 @@
 # started a run so far. If that watcher stops, nothing runs and nothing says so. This workflow does not depend on Netlify:
 # every 6 hours it reads the Site up row (due every hour) and opens ONE issue if it is over 3 hours old.
 # GitHub then emails the owner. Free; it changes nothing.
-# 30 Nov 2026 (owner's yes, cost cuts): second step, the free backup for the Claude task "UKWR build from GitHub finding (API)".
-# It replaces the daily Chat backup task. For page watch, GOV.UK quick check and quote check: if the open alert issue's newest
-# findings mark is 6+ hours old and Claude has not commented "Claude looked at findings mark <mark>", it wakes the API task again,
-# at most once per mark per day (record: status branch status/backup-wake.json). The task stops in a minute if a preview exists.
-# 30 Nov 2026 (owner's yes, review leftover 2): the same backup for law box check and site pages, waking task C "UKWR site and law
-# findings (API)" (secrets ROUTINE_C_URL/TOKEN). Marks from a baseline run ("Baseline run:" line) are left alone, as notify does.
+# 30 Nov 2026 (owner's yes, cost cuts) to 10 Dec 2026: a second step here was the free backup wake for the Claude findings tasks
+# A and C (a findings mark with no "Claude looked" comment after 6 hours woke the task again, once per mark per day).
+# 10 Dec 2026 (single source plan step 5, D4): that backup wake MOVED to the loose ends sweep
+# (tools/ukwr-loose-ends.py, rule D, using tools/ukwr-finding.py chase), which runs every 15 minutes in the GOV.UK quick check
+# and does the backup wake at most once every 6 hours with the same rule, the same text and the same record. This workflow keeps
+# only what must not depend on Netlify: the Site up age and the Claude task watch. It no longer holds the Claude task keys.
 # 5 Dec 2026 (owner's yes, phone-first plan part 8): third step, a free watch over the Claude tasks themselves (tools/ukwr-claude-watch.py
 # and the table tools/ukwr-claude-tasks.json): a task that should have logged a run and has not gets ONE issue, closed when it turns up.
 name: UKWR watch the watcher
@@ -27,12 +27,8 @@ jobs:
     timeout-minutes: 5
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
-      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
-      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
-      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
     steps:
-      # 10 Dec 2026 (single source plan step 2): the backup wake below uses tools/ukwr_wake.py, so the repo is checked out first.
+      # 10 Dec 2026: the repo is checked out for tools/ukwr_gh.py (single source plan step 4).
       - uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -60,68 +56,6 @@ jobs:
                   '(Netlify function, or its GitHub key UKWR_GH_READ_TOKEN). To act on it: in a UKWR chat say "the watcher has stopped". '
                   'Close this issue once the checks run again.' % ('an unknown number of' if age is None else '%.1f' % age))
           print('issue opened', gh('/issues', {'title': title, 'body': body}).get('html_url'))
-          PY
-      - name: Wake the build task again for findings nobody has looked at
-        run: |
-          python3 - <<'PY'
-          import json, os, re, base64, urllib.request, urllib.error, datetime
-          repo = os.environ['GITHUB_REPOSITORY']
-          now = datetime.datetime.now(datetime.timezone.utc); today = now.strftime('%Y-%m-%d')
-          import sys; sys.path.insert(0, 'tools'); import ukwr_wake   # 10 Dec 2026: single source plan step 2
-          from ukwr_gh import gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
-          # 10 Dec 2026 (single source plan step 3a): which findings get a backup wake, their title and their task come from the
-          # one list of checks (tools/ukwr-checks-registry.json, "wakes" with "woken_by": "notify"), the same list notify wakes from.
-          import ukwr_registry
-          PREFIX = ukwr_registry.backup_wake(ready=ukwr_wake.ready)
-          if not PREFIX:
-              print('backup: no ROUTINE secrets, nothing to do'); raise SystemExit(0)
-          def ts(x): return datetime.datetime.fromisoformat(x.replace('Z', '+00:00'))
-          # 30 Nov 2026 (owner D3): while a Claude build has a fresh marker on (status/building.json, under 3 hours old), nobody
-          # is woken: that build takes the next free number when it finishes, and this backup looks again in 6 hours.
-          try:
-              bm = json.loads(base64.b64decode(gh('/contents/status/building.json?ref=status')['content']))
-              if (now - ts(bm['started'])).total_seconds() < 3 * 3600:
-                  print('backup: a build is running (%s by %s, started %s), nobody woken' % (bm.get('build'), bm.get('by'), bm.get('started'))); raise SystemExit(0)
-              print('backup: build marker is stale (%s by %s), going on' % (bm.get('build'), bm.get('by')))
-          except SystemExit: raise
-          except Exception: pass   # no marker
-          try:
-              f = gh('/contents/status/backup-wake.json?ref=status'); sha = f['sha']; seen = json.loads(base64.b64decode(f['content']))
-          except Exception:
-              sha = None; seen = {}
-          seen = {k: v for k, v in seen.items() if v >= (now - datetime.timedelta(days=14)).strftime('%Y-%m-%d')}
-          issues = [i for i in gh('/issues?state=open&per_page=50') if not i.get('pull_request')]
-          woke = []
-          for job, (pre, task) in PREFIX.items():
-              iss = next((i for i in issues if (i.get('title') or '').startswith(pre)), None)
-              if not iss: continue
-              if ukwr_registry.has_baseline(job):   # registry "baseline" (10 Dec 2026: the whole passage check too, as notify already treated it)
-                  try:
-                      with urllib.request.urlopen('https://raw.githubusercontent.com/%s/status/status/%s.json' % (repo, job), timeout=30) as r: last = json.load(r)
-                      if last.get('result') == 'baseline' or (last.get('counts') or {}).get('baseline'):
-                          print('backup: %s is still on its baseline, nobody woken' % job); continue
-                  except Exception as e:
-                      print('backup: %s status row not read (%s), going on' % (job, str(e)[:60]))
-              texts = [(iss['created_at'], iss.get('body') or '')] + [(c['created_at'], c.get('body') or '') for c in gh('/issues/%d/comments?per_page=100' % iss['number'])]
-              marks = [(t, m) for t, b in texts for m in re.findall(r'Findings mark: ([0-9a-f]{10})', b) if not b.startswith('Claude looked') and 'have not been read for 14 days' not in b and 'have not been checked since' not in b and 'Baseline run:' not in b]
-              if not marks: continue
-              at, mark = marks[-1]
-              hours = (now - ts(at)).total_seconds() / 3600
-              looked = any(('Claude looked at findings mark ' + mark) in b for t, b in texts)
-              key = job + ':' + mark
-              print('backup: %s #%d mark %s, %.1f hours old, looked %s, woken today %s' % (job, iss['number'], mark, hours, looked, seen.get(key) == today))
-              if looked or hours < 6 or seen.get(key) == today: continue
-              text = ('Backup wake (watch the watcher): %s finding still not looked at after %.0f hours. Job: %s. Alert issue: https://github.com/%s/issues/%d. '
-                      'Report: status branch %s/report-latest.json. Findings mark: %s' % (pre, hours, job, repo, iss['number'], job, mark))
-              w = ukwr_wake.wake(task, text)   # one try only: the endpoint has no idempotency key
-              print('backup: Claude woken', w['session']) if w['ok'] else print('backup: could not wake Claude', w['why'])
-              seen[key] = today; woke.append(key)
-          if woke:
-              data = {'message': 'backup wake ' + today, 'branch': 'status', 'content': base64.b64encode(json.dumps(seen, indent=1, sort_keys=True).encode()).decode()}
-              if sha: data['sha'] = sha
-              try: gh('/contents/status/backup-wake.json', data, 'PUT'); print('backup: record saved')
-              except Exception as e: print('backup: record not saved', str(e)[:120])
-          print('backup: woke %d' % len(woke))
           PY
       # 5 Dec 2026 (owner's yes, phone-first plan part 8): the Claude tasks themselves. Every Claude upkeep run logs a line in
       # usage/usage.jsonl; tools/ukwr-claude-tasks.json says which lines should be there by when. A missed run opens ONE issue

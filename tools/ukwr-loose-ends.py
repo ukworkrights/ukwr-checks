@@ -26,18 +26,31 @@ What it does, every 15 minutes at the end of the GOV.UK quick check (a few secon
      things need a look" (a Needs you row on the Checks tab; the watcher buzzes once). It is edited in place when the list
      changes, commented on only when something NEW joins the list, and closed by this script when the list is empty.
 
-It never edits a page, never builds, never merges and never wakes a Claude task. Its own record is status/loose-ends.json
-on the status branch (written only when something changed). It never fails the check it runs in (exit 0 always).
+  D. CHASE WHAT NOBODY LOOKED AT (10 Dec 2026, single source plan step 5: moved here from watch the watcher, same rule and
+     same wake text). A finding issue whose newest findings mark is 6+ hours old with no "Claude looked" for it wakes task A
+     or C again (the registry's backup_wake table), at most once per mark per day (status/backup-wake.json), never while a
+     build marker under 3 hours old is on, never for a check still on its baseline. Run at most once every 6 hours, as watch
+     the watcher did, so nobody is woken more often than before.
+
+10 Dec 2026 (single source plan step 5, D4): this sweep is the ONLY closer after a build is live and the ONLY chaser. The rules
+for reading Claude's comments, closing and chasing live in tools/ukwr-finding.py (one copy); this sweep runs them. Claude's
+comment is read in both forms: the fixed line "ukwr-finding: looked mark=M build=vNNN ..." (written by ukwr-finding.py looked)
+and today's prose "Claude looked at findings mark M: added to vNNN ...", until tasks A and C switch over (step 6).
+"Fixes ukworkrights/ukwr-checks#N" lines in previews stay harmless; nothing here relies on them.
+
+It never edits a page, never builds and never merges; D is the only thing that wakes a Claude task. Its own record is
+status/loose-ends.json on the status branch (written only when something changed). It never fails the check it runs in.
 
 Usage: ukwr-loose-ends.py STATUS_DIR [--dry-run]
        STATUS_DIR = a checkout of the status branch.
-Environment: GITHUB_TOKEN, GITHUB_REPOSITORY.
+Environment: GITHUB_TOKEN, GITHUB_REPOSITORY; for D the ROUTINE secrets of tasks A and C (tools/ukwr_wake.py).
 Tests only: UKWR_LOOSE_NOW (a time), UKWR_LOOSE_LIVE (the live build), UKWR_LOOSE_ISSUES (a file: open issues, each with
 "comments"), UKWR_LOOSE_RUNS (a file: {workflow file: [runs]}), UKWR_LOOSE_OUT (a file the planned actions are written to;
-with it set nothing is sent to GitHub)."""
+with it set nothing is sent to GitHub and nobody is woken: D's wakes are only planned). D then reads status/building.json and
+status/backup-wake.json from STATUS_DIR."""
 import sys, os, re, json, base64, hashlib, datetime, urllib.request, urllib.error
 
-VERSION = 'loose-ends v2 (9 Dec 2026)'
+VERSION = 'loose-ends v3 (10 Dec 2026)'
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 UTC = datetime.timezone.utc
 # 10 Dec 2026 (single source plan step 3a): the names, the re-run list and the clean-closes list come from the one list of
@@ -55,12 +68,15 @@ PREFIX = ukwr_registry.prefixes('issue')
 RERUN = {j: ukwr_registry.check(j)['workflow'] for j in ukwr_registry.ids('rerun_after_build')}
 CLEAN_CLOSES = tuple(ukwr_registry.ids('clean_closes'))
 OWN = 'Loose ends'
-STALE_ISSUE_HOURS = 48
 OLD_FAULT_DAYS = 5
 WAITING_DAYS = 3
-BUILD_RE = re.compile(r'(?:\b(?:added to|fixed in|built in|built as|included in|part of|went into)\s+|\bPR\s+#?\d+\s+\()v(\d{3,4})\b', re.I)
-MARK_RE = re.compile(r'Findings mark: ([0-9a-f]{10})')
-LOOKED = 'Claude looked at findings mark '
+# 10 Dec 2026 (single source plan step 5): reading Claude's comments, closing, the 6-hour chase and the 48-hour rule come from
+# the one copy, tools/ukwr-finding.py.
+import importlib.util
+_spec = importlib.util.spec_from_file_location('ukwr_finding', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ukwr-finding.py'))
+F = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(F)
+import ukwr_wake
+STALE_ISSUE_HOURS = F.STALE_ISSUE_HOURS
 
 DRY = '--dry-run' in sys.argv
 args = [a for a in sys.argv[1:] if not a.startswith('--')]
@@ -127,57 +143,98 @@ def busy(wf):
 
 
 def looked_at(iss):
-    """(marks in order, {mark: Claude's comment about it}, time of the newest findings) for one finding issue."""
-    texts = [(iss.get('created_at') or '', iss.get('body') or '')] + [(c.get('created_at') or '', c.get('body') or '') for c in iss.get('comments') or []]
-    marks, newest = [], iss.get('created_at') or ''
-    for t, b in texts:
-        if b.startswith(LOOKED) or b.startswith(OWN): continue
-        for m in MARK_RE.findall(b):
-            if m not in marks: marks.append(m)
-            newest = max(newest, t)
-    said = {}
-    for t, b in texts:
-        if b.startswith(LOOKED):
-            m = b[len(LOOKED):len(LOOKED) + 10]
-            said[m] = b          # a later comment about the same mark wins
-    return marks, said, newest
+    return F.looked_at(iss)
+
+
+def chase_step(issues, rec):
+    """D. The 6-hour backup wake (tools/ukwr-finding.py chase), at most once every 6 hours."""
+    last = (rec.get('chase') or {}).get('at')
+    try:
+        if last and (now - when(last)).total_seconds() < F.CHASE_EVERY_HOURS * 3600: return
+    except Exception: pass
+    prefix = ukwr_registry.backup_wake(ready=ukwr_wake.ready)
+    if not prefix:
+        print('backup: no ROUTINE secrets, nothing to do'); return
+    def stfile(name):
+        return load(os.path.join(st, 'status', name))
+    if OFFLINE:
+        building, seen = stfile('building.json'), stfile('backup-wake.json') or {}
+    else:
+        try: building = json.loads(base64.b64decode(gh('/contents/status/building.json?ref=status')['content']))
+        except Exception: building = None      # no marker
+        try: seen = json.loads(base64.b64decode(gh('/contents/status/backup-wake.json?ref=status')['content']))
+        except Exception: seen = {}
+    def row(job):
+        r = stfile(job + '.json')
+        if r is None: raise ValueError('no status row for %s' % job)
+        return r
+    wakes, seen2, held = F.chase(issues, now, prefix, seen, building, row, None if (OFFLINE or DRY) else ukwr_wake.wake, repo=repo)
+    rec['chase'] = {'at': now.isoformat(), 'woke': len(wakes), 'held_by_build': held}
+    for w in wakes:
+        actions.append({'do': 'wake', 'job': w['job'], 'issue': w['issue'], 'mark': w['mark'], 'task': w['task'], 'text': w['text']})
+    if wakes and OFFLINE: rec['chase']['record'] = seen2      # tests: the backup wake record it would save
+    if wakes and not (OFFLINE or DRY): F.save_seen(gh, seen2, now)
+
+
+def save_record(rec, before):
+    for a in actions:
+        if a['do'] in ('close', 'rerun', 'wake'):
+            rec.setdefault('log', []).insert(0, {k: v for k, v in dict(a, at=now.isoformat()).items() if k != 'text'})
+    rec['log'] = (rec.get('log') or [])[:40]
+    rec['version'] = VERSION
+    changed = json.dumps(rec, sort_keys=True) != before
+    if changed: rec['at'] = now.isoformat()
+    if OUT:
+        json.dump({'actions': actions, 'record': rec, 'changed': changed}, open(OUT, 'w', encoding='utf-8'), indent=1)
+    elif changed and not DRY:
+        data = {'message': 'loose ends ' + now.strftime('%Y-%m-%dT%H:%MZ'), 'branch': 'status',
+                'content': base64.b64encode(json.dumps(rec, indent=1, sort_keys=True).encode()).decode()}
+        for attempt in (1, 2):                       # the status branch moves often: read the file's sha again and try once more
+            try:
+                try: data['sha'] = gh('/contents/status/loose-ends.json?ref=status')['sha']
+                except urllib.error.HTTPError as e:
+                    if e.code != 404: raise
+                gh('/contents/status/loose-ends.json', data, 'PUT'); break
+            except Exception as e:
+                if attempt == 2: print('loose ends: record not saved (%s)' % str(e)[:60])
+    return changed
 
 
 def main():
     if not st or not os.path.isdir(st):
         print('loose ends: no status folder given'); return
-    live = live_build()
-    if not bnum(live):
-        print('loose ends: live build could not be read, nothing done'); return
     rec_path = os.path.join(st, 'status', 'loose-ends.json')
     rec = load(rec_path, {}) or {}
     before = json.dumps(rec, sort_keys=True)
+    try: issues = open_issues()
+    except Exception as e:
+        print('loose ends: issues could not be read (%s), nothing done' % str(e)[:60]); return
+    # D first: the backup wake does not need the live build
+    try: chase_step(issues, rec)
+    except Exception as e: print('loose ends: backup wake stopped (%s)' % str(e)[:80])
+    live = live_build()
+    if not bnum(live):
+        save_record(rec, before)
+        print('loose ends: live build could not be read, nothing closed or re-run'); return
     if (rec.get('live') or {}).get('build') != live:
         rec['live'] = {'build': live, 'first_seen': now.isoformat()}
     seen_live = when(rec['live']['first_seen'])
     rec.setdefault('reruns', {})
-    try: issues = open_issues()
-    except Exception as e:
-        print('loose ends: issues could not be read (%s), nothing done' % str(e)[:60]); return
     closed_now = set()
 
     # A. close what is fixed and live
     for job, pre in PREFIX.items():
         for iss in [i for i in issues if (i.get('title') or '').startswith(pre)]:
-            marks, said, newest = looked_at(iss)
-            if not marks or any(m not in said for m in marks): continue          # something on it has not been looked at
-            builds = [int(n) for m in marks for n in BUILD_RE.findall(said[m])]
-            last = [int(n) for n in BUILD_RE.findall(said[marks[-1]])]
-            if not last or bnum(live) < max(builds): continue                   # a pass or a question, or not live yet
+            b = F.fixed_in(iss, live)       # every mark looked at, the newest named a build, and that build (or later) is live
+            if b is None: continue          # something not looked at, a pass or a question, or not live yet
             note = ('Closed by the loose ends sweep: the fix went into v%d and the live site is on %s, which contains it. '
-                    '(GitHub does not close a finding named in a preview when the merge job, not the owner, merges it.)' % (max(builds), live))
-            actions.append({'do': 'close', 'job': job, 'issue': iss['number'], 'build': 'v%d' % max(builds), 'live': live})
+                    '(GitHub does not close a finding named in a preview when the merge job, not the owner, merges it.)' % (b, live))
+            actions.append({'do': 'close', 'job': job, 'issue': iss['number'], 'build': 'v%d' % b, 'live': live})
             closed_now.add(iss['number'])
             if OFFLINE or DRY: continue
             try:
-                gh('/issues/%d/comments' % iss['number'], {'body': note})
-                gh('/issues/%d' % iss['number'], {'state': 'closed'}, 'PATCH')
-                print('loose ends: closed #%d (%s): v%d is live' % (iss['number'], pre, max(builds)))
+                F.close_issue(gh, iss['number'], 'built', 'v%d' % b, sentence=note)
+                print('loose ends: closed #%d (%s): v%d is live' % (iss['number'], pre, b))
             except Exception as e:
                 print('loose ends: could not close #%d (%s)' % (iss['number'], str(e)[:60]))
 
@@ -194,8 +251,7 @@ def main():
             closed_now.add(iss['number'])
             if OFFLINE or DRY: continue
             try:
-                gh('/issues/%d/comments' % iss['number'], {'body': 'Closed by the loose ends sweep: the check ran again at %s and found nothing wrong. %s' % (row.get('ran_at'), row.get('run_url', ''))})
-                gh('/issues/%d' % iss['number'], {'state': 'closed'}, 'PATCH')
+                F.close_issue(gh, iss['number'], 'clean-run', sentence='Closed by the loose ends sweep: the check ran again at %s and found nothing wrong. %s' % (row.get('ran_at'), row.get('run_url', '')))
                 print('loose ends: closed #%d (%s): its newest run is OK' % (iss['number'], PREFIX[job]))
             except Exception as e:
                 print('loose ends: could not close #%d (%s)' % (iss['number'], str(e)[:60]))
@@ -220,17 +276,7 @@ def main():
             print('loose ends: could not start %s (%s)' % (job, str(e)[:60]))
 
     # C. one item for what only a person can sort
-    need = []
-    for job, pre in PREFIX.items():
-        for iss in [i for i in issues if (i.get('title') or '').startswith(pre) and i['number'] not in closed_now]:
-            marks, said, newest = looked_at(iss)
-            try: hours = (now - when(newest)).total_seconds() / 3600
-            except Exception: continue
-            if hours < STALE_ISSUE_HOURS: continue
-            lookedall = bool(marks) and all(m in said for m in marks)
-            need.append({'key': 'issue:%d' % iss['number'],
-                         'text': '%s (#%d) has had nothing new for %d days. %s' % (iss.get('title', '')[:110], iss['number'], int(hours // 24),
-                                 'Claude looked at it; it is waiting for a decision or a publish.' if lookedall else 'Nobody has looked at it.')})
+    need = F.stale(issues, PREFIX, now, skip=closed_now)      # the 48-hour rule (tools/ukwr-finding.py)
     rep = load(os.path.join(st, 'site-pages', 'report-latest.json'), {}) or {}
     newkeys = {x.get('key') for x in rep.get('new') or []}
     for x in rep.get('found') or []:
@@ -283,28 +329,9 @@ def main():
     rec['needs'] = {'keys': keys, 'count': len(need)}
 
     # the record: written only when something changed
-    for a in actions:
-        if a['do'] in ('close', 'rerun'):
-            rec.setdefault('log', []).insert(0, dict(a, at=now.isoformat()))
-    rec['log'] = (rec.get('log') or [])[:40]
-    rec['version'] = VERSION
-    changed = json.dumps(rec, sort_keys=True) != before
-    if changed: rec['at'] = now.isoformat()
-    if OUT:
-        json.dump({'actions': actions, 'record': rec, 'changed': changed}, open(OUT, 'w', encoding='utf-8'), indent=1)
-    elif changed and not DRY:
-        data = {'message': 'loose ends ' + now.strftime('%Y-%m-%dT%H:%MZ'), 'branch': 'status',
-                'content': base64.b64encode(json.dumps(rec, indent=1, sort_keys=True).encode()).decode()}
-        for attempt in (1, 2):                       # the status branch moves often: read the file's sha again and try once more
-            try:
-                try: data['sha'] = gh('/contents/status/loose-ends.json?ref=status')['sha']
-                except urllib.error.HTTPError as e:
-                    if e.code != 404: raise
-                gh('/contents/status/loose-ends.json', data, 'PUT'); break
-            except Exception as e:
-                if attempt == 2: print('loose ends: record not saved (%s)' % str(e)[:60])
-    print('loose ends: live %s, %d closed, %d re-run, %d on the needs-a-look list%s' % (
-        live, sum(a['do'] == 'close' for a in actions), sum(a['do'] == 'rerun' for a in actions), len(need), ' (dry run)' if DRY or OFFLINE else ''))
+    save_record(rec, before)
+    print('loose ends: live %s, %d closed, %d re-run, %d woken by the backup wake, %d on the needs-a-look list%s' % (
+        live, sum(a['do'] == 'close' for a in actions), sum(a['do'] == 'rerun' for a in actions), sum(a['do'] == 'wake' for a in actions), len(need), ' (dry run)' if DRY or OFFLINE else ''))
 
 
 if __name__ == '__main__':

@@ -10,7 +10,7 @@ Every Claude build uses it: the scheduled tasks AND chat builds (D2). Run from a
         Exit 0 = marker on, go ahead. Exit 2 = another build has a fresh marker (its line is printed). Exit 1 = not saved.
   python3 tools/ukwr-building.py wait  (same options as start)
         D3: look every 5 minutes for up to 45 minutes, then put the marker on (exit 0). Still busy after 45 minutes: exit 2;
-        leave a note on the finding and stop (the watch-the-watcher backup wakes it again later).
+        leave a note on the finding and stop (the backup wake in the loose ends sweep wakes it again later).
   python3 tools/ukwr-building.py done [--build vNNN]
         Take the marker off: straight after the preview pull request opens, or when the build gives up. With --build, only
         a marker for that build is taken off. Exit 0 = off (or there was none).

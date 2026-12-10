@@ -198,9 +198,11 @@ def main():
         'law-box-check': ('Law box check', 'C'), 'site-pages': ('Site pages', 'C')}, R.backup_wake())
     check('watch the watcher: a task without its secrets is left out, as before',
           R.backup_wake(ready=lambda t: t == 'C') == {'law-box-check': ('Law box check', 'C'), 'site-pages': ('Site pages', 'C')})
-    wtw = open(os.path.join(ROOT, '.github/workflows/ukwr-watch-the-watcher.yml'), encoding='utf-8').read()
-    check('watch the watcher reads the registry (no table of its own)', 'ukwr_registry.backup_wake(' in wtw and "('Page watch', 'A')" not in wtw)
-    check('watch the watcher: baseline checks come from the registry', 'ukwr_registry.has_baseline(' in wtw and "job in ('law-box-check', 'site-pages')" not in wtw)
+    # 10 Dec 2026 (single source plan step 5): the backup wake moved from watch the watcher to the loose ends sweep, which runs
+    # tools/ukwr-finding.py chase; both still read the table and the baseline list from the registry.
+    wtw = open(os.path.join(HERE, 'ukwr-loose-ends.py'), encoding='utf-8').read() + open(os.path.join(HERE, 'ukwr-finding.py'), encoding='utf-8').read()
+    check('the backup wake reads the registry (no table of its own)', 'ukwr_registry.backup_wake(' in wtw and "('Page watch', 'A')" not in wtw)
+    check('the backup wake: baseline checks come from the registry', 'ukwr_registry.has_baseline(' in wtw and "job in ('law-box-check', 'site-pages')" not in wtw)
     check('status writer: carried findings, as before', R.carry() == {'govuk-quick': 'GOV.UK quick check', 'page-watch': 'Page watch'}, R.carry())
     check('status writer: waiting list checks, as before', set(R.ids('waiting_list')) == {'govuk-quick', 'quote-check', 'page-watch'}, R.ids('waiting_list'))
     # 10 Dec 2026 (single source plan step 4): seven more checks decide their own result (verdict_for in their script, moved

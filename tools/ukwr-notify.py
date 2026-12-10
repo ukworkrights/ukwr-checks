@@ -97,7 +97,7 @@ else:
     sig_src = [row.get('result', ''), row.get('why', ''), json.dumps(c, sort_keys=True)]
 sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()[:10]
 # 30 Nov 2026 (owner's yes, review leftover 2): a law box check or site pages run that wakes nobody (baseline) says so, so the
-# backup wake in watch the watcher leaves it alone.
+# backup wake leaves it alone (the loose ends sweep's chase since 10 Dec 2026; watch the watcher before).
 if ukwr_registry.has_baseline(job) and c.get('baseline'):      # registry "baseline": law box check, site pages, whole passage
     body = re.sub(r'What happens next: [^\n]*', lambda _m: ukwr_registry.notify_word('baseline_next'), body)
     body += '\n\n' + ukwr_registry.notify_word('baseline_line')

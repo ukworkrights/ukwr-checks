@@ -68,12 +68,18 @@ jobs:
       # 9 Dec 2026 (the owner's yes, "no more surprises"): the loose ends sweep (tools/ukwr-loose-ends.py), free, a few seconds.
       # It closes a finding whose fix is live (GitHub does not close it when the merge job, not the owner, merges the preview),
       # starts Site pages, Site links or Site SEO again when their findings are older than the live build, and keeps ONE
-      # "Loose ends" item for anything that has sat for days with nobody due to look at it. It never wakes a Claude task,
-      # never builds and never fails this check.
+      # "Loose ends" item for anything that has sat for days with nobody due to look at it. It never builds and never fails
+      # this check. 10 Dec 2026 (single source plan step 5): it is also the backup wake, moved here from watch the watcher with
+      # the same rule (a findings mark nobody looked at for 6 hours wakes task A or C again, once per mark per day), run at
+      # most once every 6 hours as before; hence the task A and C secrets below (read only by tools/ukwr_wake.py).
       - name: Loose ends sweep
         if: always()
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+          ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+          ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
+          ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
         run: |
           rm -rf /tmp/st-loose && git clone -q --depth 1 --branch status --single-branch "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/st-loose || true
           python3 tools/ukwr-loose-ends.py /tmp/st-loose || echo "loose ends sweep could not run"

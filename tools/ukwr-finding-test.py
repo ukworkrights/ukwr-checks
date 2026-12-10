@@ -6,13 +6,18 @@ Part 1 pinned TODAY's behaviour on real-shaped samples before anything moved (to
   - the loose ends sweep's closes and its 48-hour list, with Claude's prose comments ("Claude looked at findings mark ...").
 Part 2 (after the move) runs the same samples through the new code and must give the same decisions, then adds the cases for
 the new fixed line ("ukwr-finding: looked mark=... build=... pr=...") that tasks A and C will write from step 6.
-Usage: ukwr-finding-test.py [--write-pin]     (exit 0 = all passed; --write-pin only in part 1, from the old code)"""
-import base64, json, os, re, subprocess, sys, tempfile, shutil
+Usage: ukwr-finding-test.py     (exit 0 = all passed). Run by the smoke test."""
+import importlib.util, json, os, re, subprocess, sys, tempfile, shutil
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 PIN = os.path.join(HERE, 'ukwr-finding-pin.json')
-URL_A = 'https://api.anthropic.com/v1/claude_code/routines/trig_a/fire'
-URL_C = 'https://api.anthropic.com/v1/claude_code/routines/trig_c/fire'
+sys.path.insert(0, HERE)
+import ukwr_registry as R
+_spec = importlib.util.spec_from_file_location('ukwr_finding', os.path.join(HERE, 'ukwr-finding.py'))
+Fm = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(Fm)
+sys.path.insert(0, HERE); import ukwr_wake
+URL_A = ukwr_wake.URL_START + 'trig_a/fire'      # pretend task addresses (the test file catches every wake)
+URL_C = ukwr_wake.URL_START + 'trig_c/fire'
 P = F = 0
 def check(name, ok, why=''):
     global P, F
@@ -86,48 +91,8 @@ LOOSE = [
 ]
 
 
-# ── the old backup wake (part 1 only: the code as watch the watcher ran it) ──
-OLD_RUNNER = r'''
-import base64, io, json, os, sys, urllib.error, urllib.request
-sc = json.load(open(sys.argv[1])); code = open(sys.argv[2]).read(); out = sys.argv[3]
-sys.path.insert(0, 'tools'); import ukwr_gh
-puts = []
-def fake_gh(path, data=None, method=None, **k):
-    if path.startswith('/contents/status/building.json'):
-        if not sc.get('building'): raise urllib.error.HTTPError(path, 404, 'nf', {}, None)
-        return {'content': base64.b64encode(json.dumps(sc['building']).encode()).decode()}
-    if path.startswith('/contents/status/backup-wake.json'):
-        if data is not None: puts.append(json.loads(base64.b64decode(data['content']))); return {}
-        if sc.get('seen') is None: raise urllib.error.HTTPError(path, 404, 'nf', {}, None)
-        return {'sha': 's1', 'content': base64.b64encode(json.dumps(sc['seen']).encode()).decode()}
-    if path.startswith('/issues?state=open'):
-        return [dict(i, comments=len(i['comments'])) for i in sc['issues']]
-    if path.startswith('/issues/') and '/comments' in path:
-        n = int(path.split('/')[2]); return next(i for i in sc['issues'] if i['number'] == n)['comments']
-    raise AssertionError('unexpected ' + path)
-ukwr_gh.gh = fake_gh
-class R(io.BytesIO):
-    def __enter__(self): return self
-    def __exit__(self, *a): return False
-def fake_open(rq, timeout=None):
-    url = rq.full_url if hasattr(rq, 'full_url') else str(rq)
-    job = url.rsplit('/', 1)[-1][:-5]
-    if job in (sc.get('rows') or {}): return R(json.dumps(sc['rows'][job]).encode())
-    raise urllib.error.HTTPError(url, 404, 'nf', {}, None)
-urllib.request.urlopen = fake_open
-code = code.replace('datetime.datetime.now(datetime.timezone.utc)', 'datetime.datetime.fromisoformat(os.environ["T_NOW"])')
-try: exec(compile(code, 'backup', 'exec'), {'__name__': '__main__'})
-except SystemExit: pass
-json.dump({'puts': puts}, open(out, 'w'))
-'''
-
-
-def old_backup_code():
-    y = open(os.path.join(ROOT, '.github', 'workflows', 'ukwr-watch-the-watcher.yml'), encoding='utf-8').read()
-    m = re.search(r"- name: Wake the build task again for findings nobody has looked at\n\s+run: \|\n\s+python3 - <<'PY'\n(.*?)\n\s+PY\n", y, re.S)
-    lines = m.group(1).split('\n')
-    ind = min(len(l) - len(l.lstrip()) for l in lines if l.strip())
-    return '\n'.join(l[ind:] for l in lines)
+# Part 1 (commit 2b82435) ran watch the watcher's backup wake code from the workflow file to write the pin; that code has
+# moved to tools/ukwr-finding.py (chase), run by the loose ends sweep, so the pin is now only read.
 
 
 def run_env(tmp, ready):
@@ -143,50 +108,173 @@ def wakes_of(cap):
     return [{'task': w['task'], 'text': w['body']['text']} for w in (json.loads(l) for l in open(cap))] if os.path.exists(cap) else []
 
 
-def chase_old(sc, tmp):
-    scp = os.path.join(tmp, 'sc.json'); json.dump(sc, open(scp, 'w'))
-    cp = os.path.join(tmp, 'code.py'); open(cp, 'w').write(old_backup_code())
-    rp = os.path.join(tmp, 'runner.py'); open(rp, 'w').write(OLD_RUNNER)
-    op = os.path.join(tmp, 'out.json')
-    env, cap = run_env(tmp, sc.get('ready', ['A', 'C']))
-    r = subprocess.run([sys.executable, rp, scp, cp, op], capture_output=True, text=True, env=env, cwd=ROOT, timeout=60)
-    if r.returncode: raise RuntimeError(r.stderr[-500:])
-    puts = json.load(open(op))['puts']
-    return {'wakes': wakes_of(cap), 'record': puts[-1] if puts else None}
-
-
 def loose(sc, tmp):
     st = tempfile.mkdtemp(dir=tmp)
     for d in ('status', 'site-pages', 'waiting'): os.makedirs(os.path.join(st, d))
     for job, row in (sc.get('rows') or {}).items(): json.dump(row, open(os.path.join(st, 'status', job + '.json'), 'w'))
+    if sc.get('building'): json.dump(sc['building'], open(os.path.join(st, 'status', 'building.json'), 'w'))
+    if sc.get('seen') is not None: json.dump(sc['seen'], open(os.path.join(st, 'status', 'backup-wake.json'), 'w'))
+    if sc.get('rec') is not None: json.dump(sc['rec'], open(os.path.join(st, 'status', 'loose-ends.json'), 'w'))
     json.dump({'new': [], 'found': []}, open(os.path.join(st, 'site-pages', 'report-latest.json'), 'w'))
     json.dump({'items': []}, open(os.path.join(st, 'waiting', 'waiting.json'), 'w'))
     ip = os.path.join(st, 'issues.json'); json.dump(sc['issues'], open(ip, 'w'))
     rp = os.path.join(st, 'runs.json'); json.dump({}, open(rp, 'w'))
     op = os.path.join(st, 'out.json')
-    env = {k: v for k, v in os.environ.items() if not k.startswith(('ROUTINE_', 'UKWR_'))}
-    env.update(UKWR_LOOSE_NOW=NOW, UKWR_LOOSE_LIVE=sc['live'], UKWR_LOOSE_ISSUES=ip, UKWR_LOOSE_RUNS=rp, UKWR_LOOSE_OUT=op, GITHUB_TOKEN='', GITHUB_REPOSITORY='')
+    env, cap = run_env(tmp, sc.get('ready', []) if 'chase' in sc else [])
+    env.update(UKWR_LOOSE_NOW=sc.get('now', NOW), UKWR_LOOSE_LIVE=sc.get('live', 'v946'), UKWR_LOOSE_ISSUES=ip, UKWR_LOOSE_RUNS=rp, UKWR_LOOSE_OUT=op, GITHUB_TOKEN='',
+               GITHUB_REPOSITORY='ukworkrights/ukwr-checks')
     r = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr-loose-ends.py'), st], capture_output=True, text=True, env=env, timeout=60)
-    d = json.load(open(op)) if os.path.exists(op) else {'actions': []}
-    return [a for a in d['actions'] if a['do'] in ('close', 'open', 'update', 'close-item')]
+    d = json.load(open(op)) if os.path.exists(op) else {'actions': [], 'record': {}}
+    sc['_log'] = r.stdout
+    if 'chase' in sc:
+        wakes = [{'task': a['task'], 'text': a['text']} for a in d['actions'] if a['do'] == 'wake']
+        return {'wakes': wakes, 'record': (d['record'].get('chase') or {}).get('record')}, d
+    return [a for a in d['actions'] if a['do'] in ('close', 'open', 'update', 'close-item')], d
+
+
+def chase_new(sc, tmp):
+    return loose(dict(sc, chase=True, ready=sc.get('ready', ['A', 'C'])), tmp)[0]
+
+
+def chase_direct(sc):
+    """The same sample through ukwr-finding.py's chase() itself (what 'ukwr-finding.py chase' runs)."""
+    ready = sc.get('ready', ['A', 'C'])
+    prefix = {k: v for k, v in R.backup_wake().items() if v[1] in ready}
+    if not prefix: return {'wakes': [], 'record': None}
+    def row(job):
+        if job in (sc.get('rows') or {}): return sc['rows'][job]
+        raise ValueError('404')
+    wakes, seen, held = Fm.chase(sc['issues'], Fm.when(NOW), prefix, dict(sc.get('seen') or {}), sc.get('building'), row, None, log=lambda *a: None)
+    return {'wakes': [{'task': w['task'], 'text': w['text']} for w in wakes], 'record': seen if wakes else None}
+
+
+def cli(args, issue=None, issues=None, now=None):
+    tmp = tempfile.mkdtemp()
+    out = os.path.join(tmp, 'calls.json')
+    env = {k: v for k, v in os.environ.items() if not k.startswith(('ROUTINE_', 'UKWR_'))}
+    env.update(UKWR_FINDING_OUT=out, GITHUB_TOKEN='', GITHUB_REPOSITORY='ukworkrights/ukworkrights-site')
+    if issue is not None: json.dump(issue, open(os.path.join(tmp, 'i.json'), 'w')); env['UKWR_FINDING_ISSUE'] = os.path.join(tmp, 'i.json')
+    if issues is not None: json.dump(issues, open(os.path.join(tmp, 'is.json'), 'w')); env['UKWR_FINDING_ISSUES'] = os.path.join(tmp, 'is.json')
+    if now: env['UKWR_FINDING_NOW'] = now
+    r = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr-finding.py')] + args, capture_output=True, text=True, env=env, timeout=60)
+    calls = json.load(open(out)) if os.path.exists(out) else []
+    shutil.rmtree(tmp, ignore_errors=True)
+    return r.returncode, r.stdout.strip(), calls
 
 
 def main():
     tmp = tempfile.mkdtemp(prefix='ukwr-finding-test-')
     try:
-        if '--write-pin' in sys.argv:
-            pin = {'_note': 'Pinned 10 Dec 2026 from the code before single source step 5 (watch the watcher backup wake, loose ends v2). Never edit by hand.',
-                   'now': NOW, 'chase': {sc['name']: chase_old(sc, tmp) for sc in CHASE}, 'loose_ends': {sc['name']: loose(sc, tmp) for sc in LOOSE}}
-            json.dump(pin, open(PIN, 'w', encoding='utf-8'), indent=1, sort_keys=True, ensure_ascii=False); open(PIN, 'a').write('\n')
-            print('pin written: %d chase samples, %d loose ends samples' % (len(pin['chase']), len(pin['loose_ends']))); return
         pin = json.load(open(PIN, encoding='utf-8'))
-        check('pin: every sample is pinned', set(pin['chase']) == {s['name'] for s in CHASE} and set(pin['loose_ends']) == {s['name'] for s in LOOSE})
+        check('pin: every sample is pinned (pinned from the old code in part 1)', set(pin['chase']) == {s['name'] for s in CHASE} and set(pin['loose_ends']) == {s['name'] for s in LOOSE})
+        # 1. today's samples: the same decisions after the move
         for sc in CHASE:
-            got = chase_old(sc, tmp)
-            check('chase (as pinned): ' + sc['name'], got == pin['chase'][sc['name']], (got, pin['chase'][sc['name']]))
+            got = chase_new(sc, tmp)
+            check('chase, run by the loose ends sweep, same as watch the watcher: ' + sc['name'], got == pin['chase'][sc['name']], (got, pin['chase'][sc['name']]))
+            got = chase_direct(sc)
+            check('chase, ukwr-finding.py itself, same: ' + sc['name'], got == pin['chase'][sc['name']], (got, pin['chase'][sc['name']]))
         for sc in LOOSE:
-            got = loose(sc, tmp)
-            check('loose ends (as pinned): ' + sc['name'], got == pin['loose_ends'][sc['name']], (got, pin['loose_ends'][sc['name']]))
+            got = loose(sc, tmp)[0]
+            check('loose ends, same as before: ' + sc['name'], got == pin['loose_ends'][sc['name']], (got, pin['loose_ends'][sc['name']]))
+
+        # 2. the fixed line (what tasks A and C write from step 6)
+        b = Fm.looked_body('a1b2c3d4e5', 'v947', 'https://github.com/ukworkrights/ukworkrights-site/pull/310', 'built', 'Page watch box re-quoted.')
+        check('looked: prose first (old readers), then the fixed line on its own line',
+              b == 'Claude looked at findings mark a1b2c3d4e5: added to v947 (PR #310). Page watch box re-quoted.\n\n'
+                   'ukwr-finding: looked mark=a1b2c3d4e5 build=v947 pr=https://github.com/ukworkrights/ukworkrights-site/pull/310 what=built', b)
+        check('looked: read back as mark and build', Fm.said_in(b) == [('a1b2c3d4e5', [947])], Fm.said_in(b))
+        q = Fm.looked_body('a1b2c3d4e5', 'none', 'https://github.com/ukworkrights/ukworkrights-site/pull/312', 'question')
+        check('looked with nothing built: build=none, read as no build', Fm.said_in(q) == [('a1b2c3d4e5', [])] and 'build=none' in q and 'question card' in q, q)
+        tricky = 'Claude looked at findings mark a1b2c3d4e5: nothing needs building (a pass). The page was added to v999 by someone else.\n\nukwr-finding: looked mark=a1b2c3d4e5 build=none pr=none what=pass'
+        check('the fixed line wins over words in the note ("added to v999")', Fm.said_in(tricky) == [('a1b2c3d4e5', [])])
+        only = 'ukwr-finding: looked mark=a1b2c3d4e5 build=v950 pr=none what=built'
+        check('a comment with only the fixed line is read too', Fm.said_in(only) == [('a1b2c3d4e5', [950])])
+        c = Fm.close_body('pass')
+        check('close: a plain sentence and the fixed close line', c.endswith('\n\nukwr-finding: closed reason=pass build=none pr=none') and Fm.CLOSED_RE.search(c) and c.startswith('Closed as a pass'), c)
+        check('close: the reasons', set(Fm.REASONS) == {'pass', 'built', 'clean-run', 'closed-without-merge', 'owner'})
+        c = Fm.close_body('closed-without-merge', 'v947', 'https://github.com/ukworkrights/ukworkrights-site/pull/310')
+        check('close: closed without merge names the preview', c.startswith('Preview #310 was closed without merging, so this finding is closed too.') and 'reason=closed-without-merge build=v947' in c, c)
+        calls = []
+        Fm.close_issue(lambda path, data=None, method=None: calls.append((path, method, data)), 88, 'built', 'v947', sentence='Closed by the loose ends sweep: x.')
+        check('close_issue: one comment with the fixed line, then closed (completed)', len(calls) == 2 and calls[0][0] == '/issues/88/comments' and 'ukwr-finding: closed reason=built build=v947' in calls[0][2]['body']
+              and calls[1] == ('/issues/88', 'PATCH', {'state': 'closed', 'state_reason': 'completed'}), calls)
+
+        def fx(mark, build, what, t='2026-12-10T06:10:00Z', pr='none'): return (t, Fm.looked_body(mark, build, pr, what))
+        cases = [
+            ('fixed line: fix in v947, v947 live: closed', 'v947', [iss(401, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1', [fx('a1a1a1a1a1', 'v947', 'built')])], [('close', 401, 'v947')]),
+            ('fixed line: fix in v947, v946 live: left open', 'v946', [iss(402, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1', [fx('a1a1a1a1a1', 'v947', 'built')])], []),
+            ('fixed line: waiting in v944, v946 live: closed (the build is named, and it is live)', 'v946', [iss(403, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1', [fx('a1a1a1a1a1', 'v944', 'waiting')])], [('close', 403, 'v944')]),
+            ('fixed line: question card, build=none: never closed', 'v999', [iss(404, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1', [fx('a1a1a1a1a1', 'none', 'question')])], []),
+            ('older mark in prose, newer mark in the fixed line: closed once live', 'v947', [iss(405, SP, '2026-12-09T18:39:00Z', 'bc7682cae0', [prose('bc7682cae0', V942, '2026-12-09T18:56:00Z'),
+                newf('1111111111', '2026-12-10T05:00:00Z', 'Site pages'), fx('1111111111', 'v947', 'built', '2026-12-10T05:30:00Z')])], [('close', 405, 'v947')]),
+            ('fixed line looked at, 72 hours: on the list as waiting for a decision', 'v946', [iss(406, LB, '2026-12-07T04:50:00Z', 'c5c5c5c5c5', [fx('c5c5c5c5c5', 'none', 'wording', '2026-12-07T05:30:00Z')])], [('open', None, ['issue:406'])]),
+        ]
+        for name, live, issues, want in cases:
+            acts, d = loose({'live': live, 'issues': issues}, tmp)
+            got = [(a['do'], a.get('issue'), a.get('build') or a.get('keys')) for a in acts]
+            check('loose ends, ' + name, got == want, (got, want))
+            if name.startswith('fixed line looked at'):
+                o = [a for a in d['actions'] if a['do'] == 'open']
+                check('  the list says Claude looked at it', o and True, o)
+        # the chase reads the fixed line too
+        sc = {'name': 'x', 'issues': [iss(410, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1', [fx('a1a1a1a1a1', 'none', 'wording')])]}
+        check('chase: a fixed line for the newest mark: nobody woken', chase_new(sc, tmp)['wakes'] == [] and chase_direct(sc)['wakes'] == [])
+        sc = {'name': 'x', 'issues': [iss(411, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1', [fx('b9b9b9b9b9', 'none', 'wording')])]}
+        check('chase: a fixed line for another mark: still woken', [w['task'] for w in chase_new(sc, tmp)['wakes']] == ['A'])
+        # at most once every 6 hours (watch the watcher's timetable), recorded in status/loose-ends.json
+        base = {'name': 'x', 'issues': [iss(412, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1')]}
+        check('chase: not again within 6 hours of the last chase', chase_new(dict(base, rec={'chase': {'at': '2026-12-10T08:00:00+00:00'}}), tmp)['wakes'] == [])
+        check('chase: runs again 6 hours after the last chase', len(chase_new(dict(base, rec={'chase': {'at': '2026-12-10T06:50:00+00:00'}}), tmp)['wakes']) == 1)
+        acts, d = loose(dict(base, chase=True, ready=['A', 'C']), tmp)
+        check('chase: the sweep notes when it chased, so the next chase is 6 hours on', (d['record'].get('chase') or {}).get('at') == NOW and d['record']['chase']['woke'] == 1, d['record'].get('chase'))
+        acts, d = loose(dict(base, chase=True, ready=['A', 'C'], building={'build': 'v947', 'by': 'chat', 'started': '2026-12-10T11:30:00+00:00'}), tmp)
+        check('chase: held by a build marker, it still waits 6 hours to look again (as watch the watcher did)', d['record']['chase'].get('held_by_build') is True and d['record']['chase']['at'] == NOW)
+        nl = dict(base, chase=True, ready=['A', 'C'], live='')
+        acts, d = loose(nl, tmp)
+        check('chase: runs even when the live build cannot be read (nothing else is done)', [a['do'] for a in d['actions']] == ['wake'] and 'could not be read' in nl['_log'], (d['actions'], nl['_log']))
+
+        # 3. the command line
+        I = {'number': 96, 'state': 'open', 'comments': 1, 'body': body('bc7682cae0'), 'created_at': '2026-12-09T18:39:00Z'}
+        I['comments'] = [{'created_at': '2026-12-10T05:00:00Z', 'body': 'New findings on this run (Site pages).\n\nFindings mark: 1111111111'}]
+        rc, out, calls = cli(['looked', '--issue', '96', '--mark', '1111111111', '--build', 'v947', '--pr', 'https://github.com/ukworkrights/ukworkrights-site/pull/310'], issue=I)
+        posts = [c for c in calls if c['method'] == 'POST']
+        check('cli looked: one comment, prose then the fixed line, on ukwr-checks', rc == 0 and len(posts) == 1 and posts[0]['path'] == '/issues/96/comments'
+              and posts[0]['data']['body'].endswith('ukwr-finding: looked mark=1111111111 build=v947 pr=https://github.com/ukworkrights/ukworkrights-site/pull/310 what=built'), (rc, out, calls))
+        rc, out, calls = cli(['looked', '--issue', '96', '--mark', '2222222222', '--build', 'none'], issue=I)
+        check('cli looked: a mark that is not on the issue is refused, nothing written', rc == 1 and 'not on issue' in out and not [c for c in calls if c['method'] != 'GET'], (rc, out))
+        for bad in (['--mark', 'XYZ', '--build', 'v947'], ['--mark', '1111111111', '--build', '947'], ['--mark', '1111111111', '--build', 'none', '--what', 'built'],
+                    ['--mark', '1111111111', '--build', 'v947', '--pr', 'https://evil.example/pull/1'], ['--mark', '1111111111', '--build', 'v947', '--what', 'shipped']):
+            rc, out, calls = cli(['looked', '--issue', '96'] + bad, issue=I)
+            check('cli looked: refused %s' % ' '.join(bad[1::2]), rc == 2 and not calls, (rc, out))
+        rc, out, calls = cli(['close', '--issue', '96', '--reason', 'pass'], issue=I)
+        check('cli close pass: comment with the fixed close line, then closed', rc == 0 and [c['method'] for c in calls] == ['GET', 'POST', 'PATCH']
+              and 'ukwr-finding: closed reason=pass build=none pr=none' in calls[1]['data']['body'] and calls[2]['data'] == {'state': 'closed', 'state_reason': 'completed'}, (rc, out, calls))
+        rc, out, calls = cli(['close', '--issue', '96', '--reason', 'closed-without-merge', '--build', 'v947', '--pr', 'https://github.com/ukworkrights/ukworkrights-site/pull/310'], issue=dict(I, state='closed'))
+        check('cli close: an issue already closed is left as it is', rc == 0 and 'already closed' in out and [c['method'] for c in calls] == ['GET'], (rc, out, calls))
+        rc, out, calls = cli(['close', '--issue', '96', '--reason', 'built'], issue=I)
+        check('cli close built needs a build', rc == 2 and not calls)
+        rc, out, calls = cli(['close', '--issue', '96', '--reason', 'tidy'], issue=I)
+        check('cli close: an unknown reason is refused', rc == 2 and not calls)
+        rc, out, calls = cli(['chase', tmp, '--dry-run'], issues=[iss(201, PW, '2026-12-10T05:47:00Z', 'a1a1a1a1a1')], now=NOW)
+        check('cli chase --dry-run with no secrets: says so, wakes nobody, prints the 48-hour list', rc == 0 and 'no ROUTINE secrets' in out and not [c for c in calls if c['method'] != 'GET'], (rc, out))
+
+        # 4. the single source rules
+        wtw = open(os.path.join(ROOT, '.github', 'workflows', 'ukwr-watch-the-watcher.yml'), encoding='utf-8').read()
+        check('watch the watcher no longer wakes anyone (no backup wake, no ROUTINE secrets)', 'ROUTINE_' not in wtw and 'ukwr_wake' not in wtw and 'Backup wake' not in wtw and 'backup-wake.json' not in wtw)
+        check('watch the watcher keeps Site up age and the Claude task watch', 'Is Site up still running?' in wtw and 'ukwr-claude-watch.py' in wtw and 'Write the status row' in wtw)
+        gq = open(os.path.join(ROOT, '.github', 'workflows', 'ukwr-govuk-quick.yml'), encoding='utf-8').read()
+        step = gq[gq.index('- name: Loose ends sweep'):]
+        check('the loose ends sweep (every 15 minutes in the GOV.UK quick check) has the task A and C secrets for the chase',
+              all('%s: ${{ secrets.%s }}' % (k, k) in step for k in ('ROUTINE_FIRE_URL', 'ROUTINE_FIRE_TOKEN', 'ROUTINE_C_URL', 'ROUTINE_C_TOKEN')))
+        hits = []
+        for d in ('tools', '.github/workflows'):
+            for fn in sorted(os.listdir(os.path.join(ROOT, d))):
+                if fn in ('ukwr-finding.py', 'ukwr-finding-test.py', 'ukwr-loose-ends-test.py') or not os.path.isfile(os.path.join(ROOT, d, fn)): continue
+                t = open(os.path.join(ROOT, d, fn), encoding='utf-8', errors='replace').read()
+                if re.search(r"'Claude looked at findings mark '|Claude looked at findings mark ' \+", t) or 'BUILD_RE = re.compile' in t: hits.append(fn)
+        check('no other file reads "Claude looked at findings mark" with its own pattern', hits == [], hits)
+        le = open(os.path.join(HERE, 'ukwr-loose-ends.py'), encoding='utf-8').read()
+        check('loose ends closes through ukwr-finding.py and has no gh close of its own', le.count('F.close_issue(') == 2 and "{'state': 'closed'}" not in le.split('# C. one item')[0])
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 

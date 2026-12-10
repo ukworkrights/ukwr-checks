@@ -11,7 +11,7 @@ who wakes whom, the "What happens next" words and the timetables were typed in 7
     R.ids('rerun_after_build')   # ids whose flag is true, in registry order
     R.wakers('A', 'notify')      # ids whose finding ukwr-notify.py wakes task A for
     R.next_words(job, heads_up)  # the What happens next line of a finding issue
-    R.backup_wake(ready)         # watch the watcher: {id: (prefix, task)} for the tasks whose secrets are set
+    R.backup_wake(ready)         # the backup wake (loose ends sweep, tools/ukwr-finding.py chase): {id: (prefix, task)} for the tasks whose secrets are set
     R.cost_wakes()               # the cost bars: {id: [task names]}
     R.carry()                    # the status writer: {id: prefix} for carried findings
 
@@ -88,7 +88,7 @@ def task_name(task):
 
 
 def backup_wake(ready=None):
-    """watch the watcher's backup wake table: {id: (prefix, task)} for findings ukwr-notify.py wakes task A or C for,
+    """the backup wake table (10 Dec 2026: run by the loose ends sweep through tools/ukwr-finding.py chase; was watch the watcher): {id: (prefix, task)} for findings ukwr-notify.py wakes task A or C for,
     left out when that task's secrets are not set (ready(task) False)."""
     out = {}
     for task in ('A', 'C'):
