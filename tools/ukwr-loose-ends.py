@@ -85,13 +85,9 @@ def load(p, default=None):
     except Exception: return default
 
 
-def gh(path, data=None, method=None):
-    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method=method or ('POST' if data is not None else 'GET'),
-        data=json.dumps(data).encode() if data is not None else None,
-        headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json', 'User-Agent': 'UKWorkRightsChecker'})
-    with urllib.request.urlopen(rq, timeout=30) as r:
-        b = r.read()
-        return json.loads(b) if b else {}
+# 10 Dec 2026 (single source plan step 4): GitHub through the one helper, tools/ukwr_gh.py (this repo and token, as before).
+import functools, ukwr_gh
+gh = functools.partial(ukwr_gh.gh, repo=repo, token=tok)
 
 
 def live_build():

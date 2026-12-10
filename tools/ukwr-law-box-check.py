@@ -273,5 +273,32 @@ for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
 rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_tonight': len(checked), 'requests': requests,
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
        'kinds': kinds, 'read_first_for_dates': len(soon), 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
+# ukwr-status-write.py, same rules) and its notice block (the issue's words, moved here from ukwr-notify.py, same words)
+# go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
+import ukwr_notice
+
+
+def verdict_for(job, rep, now):
+    result, why = 'ok', ''
+    counts = {'boxes': rep['boxes'], 'links': rep['links'], 'checked_tonight': rep['checked_tonight'], 'requests': rep['requests'],
+              'left_this_round': rep['left_this_round'], 'open': rep['open'], 'changed': rep['new_count'], 'kinds': rep['kinds'], 'baseline': rep['baseline']}
+    if rep['boxes'] < 10000:
+        result = 'check looks broken'; why = 'fewer than 10,000 law boxes found'
+    else:
+        if rep.get('stopped'): why = rep['stopped']          # stopped politely for the night: still "ok", it carries on tomorrow
+        if rep['baseline']: result = 'baseline'
+        elif rep['new_count']: result = 'findings'
+    return result, why, counts
+
+
+def notice_for(job, rep):
+    return ukwr_notice.make('{changed} new things to look at',
+        ['{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.',
+         'Every one of these is a question for the owner (a wording file), never an automatic change.'],
+        mark={'first': ['new']})
+
+
+ukwr_notice.attach(rep, 'law-box-check', notice_for, verdict_for)
 json.dump(rep, open(O + '/report.json', 'w'), ensure_ascii=False, indent=1)
 print('law box check: boxes', len(boxes), 'links', len(urls), 'read tonight', len(checked), 'requests', requests, 'new', len(new), 'open', len(keep), kinds, stopped)

@@ -183,6 +183,30 @@ rep = {'at': now.isoformat(), 'items': lst, 'added_today': added, 'new_7d': sum(
 if ukwr_ai.SHADOW:   # 5 Dec 2026: free model shadow run (comparison only, never used)
     rep['ai_shadow'] = dict(ukwr_ai.shadow_summary('relevant'), rows=ukwr_ai.SHADOW)
     print('ai shadow:', json.dumps({k: v for k, v in rep['ai_shadow'].items() if k != 'rows'}))
+# 10 Dec 2026 (single source plan step 4): the check decides its own result (moved here from ukwr-status-write.py, same
+# rules) and writes result, why and counts into report.json (tools/ukwr_notice.py). It opens no issue, so it writes no notice.
+import ukwr_notice
+
+
+def verdict_for(job, rep, now):
+    result, why = 'ok', ''
+    counts = {'items': len(rep['items']), 'new_7d': rep['new_7d'], 'added_today': rep['added_today'],
+              'sources_failed': rep['sources_failed'], 'sources_total': rep['sources_total']}
+    au = rep.get('ai_usage') or {}
+    counts.update(ai_calls=au.get('calls', 0), ai_input_tokens=au.get('input_tokens', 0), ai_output_tokens=au.get('output_tokens', 0), ai_dropped=rep.get('ai_dropped', 0), ai_credit_low=bool(au.get('credit_low')))
+    if au.get('credit_low'):
+        result = 'check looks broken'; why = 'Claude API credit has run out: top it up at console.anthropic.com (Billing). The list still works without the AI step.'
+    # A heads-up list only: never a finding. Mondays with new items get "heads-up" (one Monday alert on the Checks tab).
+    if result == 'check looks broken':
+        pass
+    elif rep['sources_failed'] * 2 > rep['sources_total']:
+        result = 'check looks broken'; why = 'more than half the official lists could not be read'
+    elif now.weekday() == 0 and rep['new_7d']:
+        result = 'heads-up'
+    return result, why, counts
+
+
+ukwr_notice.attach(rep, 'coming-up', None, verdict_for)
 json.dump(rep, open(os.path.join(O, 'report.json'), 'w'), ensure_ascii=False, indent=1)
 print('coming up: read', len(items), 'items, on our topics', len(lst), 'new today', added, 'new in 7 days', rep['new_7d'], 'sources failed', len(bad), bad[:5])
 if len(bad) == len(sources): sys.exit(1)

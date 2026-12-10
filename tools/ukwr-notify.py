@@ -5,40 +5,40 @@ Stand-in until the website management page sends its own phone notifications (au
 Usage: ukwr-notify.py JOB STATUS_ROW_JSON
 Opens an issue only for result "findings". Failed or broken runs go red, and GitHub emails about those itself.
 Needs GITHUB_TOKEN and GITHUB_REPOSITORY. Never fails the run (exit 0 always)."""
-import sys, os, json, hashlib, re, urllib.request
+import sys, os, json, hashlib, re
 # 10 Dec 2026 (single source plan step 3a): the title prefix, who is woken and the "What happens next" words come from the one
-# list of checks, tools/ukwr-checks-registry.json (read through tools/ukwr_registry.py). This file keeps only how each check's
-# report is read and turned into a title and lines (single source plan step 4 moves that into the checks).
+# list of checks, tools/ukwr-checks-registry.json (read through tools/ukwr_registry.py).
+# 10 Dec 2026 (single source plan step 4, D6): the check says what it found, this script only says it. Each check writes a
+# "notice" block in its own report.json (tools/ukwr_notice.py: the title, the lines, the lists the findings mark is made
+# from); there is no branch per check here any more. GitHub is called through tools/ukwr_gh.py.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import ukwr_registry
+import ukwr_registry, ukwr_notice
+from ukwr_gh import gh
 
 job, row_path = sys.argv[1], sys.argv[2]
 try:
     row = json.load(open(row_path, encoding='utf-8'))
 except Exception as e:
     print('notify: no status row', e); sys.exit(0)
+PREFIX = ukwr_registry.prefix(job)      # 10 Dec 2026: the registry's "prefix" (the job id for a job it does not know)
 # 7 Dec 2026 (owner's yes): a quote check RE-CHECK after a fix went live (tools/ukwr-quote-recheck.py) wakes nobody: its
 # findings were sent when the full run found them. When nothing is left flagged it closes the open "Quote check" issue.
-if job == 'quote-check' and row.get('recheck'):
+if row.get('recheck'):
     c_ = row.get('counts', {})
     if c_.get('changed') or c_.get('gone') or row.get('result') in ('failed', 'check looks broken'):
         print('notify: re-check, %s still flagged: nobody woken (already sent)' % ((c_.get('changed') or 0) + (c_.get('gone') or 0))); sys.exit(0)
     try:
-        repo_ = os.environ['GITHUB_REPOSITORY']
-        def gh_(path, data=None, method=None):
-            rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo_, path), method=method or ('POST' if data is not None else 'GET'),
-                data=json.dumps(data).encode() if data is not None else None,
-                headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
-            with urllib.request.urlopen(rq, timeout=30) as resp: return json.load(resp)
-        for i in gh_('/issues?state=open&per_page=50'):
-            if (i.get('title') or '').startswith('Quote check') and not i.get('pull_request'):
-                gh_('/issues/%d/comments' % i['number'], {'body': row.get('why', 'Re-checked after the fix went live: all clear.') + '\n\nClosed by the re-check: ' + row.get('run_url', '')})
-                gh_('/issues/%d' % i['number'], {'state': 'closed'}, 'PATCH')
+        for i in gh('/issues?state=open&per_page=50'):
+            if (i.get('title') or '').startswith(PREFIX) and not i.get('pull_request'):
+                gh('/issues/%d/comments' % i['number'], {'body': row.get('why', 'Re-checked after the fix went live: all clear.') + '\n\nClosed by the re-check: ' + row.get('run_url', '')})
+                gh('/issues/%d' % i['number'], {'state': 'closed'}, 'PATCH')
                 print('notify: re-check all clear, closed', i.get('html_url'))
     except Exception as e:
         print('notify: re-check all clear, issue not closed', str(e)[:80])
     sys.exit(0)
-if row.get('result') not in ('findings', 'heads-up') or (row.get('result') == 'heads-up' and job != 'quote-check'):
+# A heads-up raises an issue only for a check with heads-up words in the registry ("next_heads_up": the quote check).
+heads_up = row.get('result') == 'heads-up'
+if row.get('result') not in ('findings', 'heads-up') or (heads_up and not (ukwr_registry.check(job) or {}).get('next_heads_up')):
     print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
 # 5 Dec 2026 (phone-first plan parts 5 and 7b): the inbox look wakes its own Claude task and the part-quote count is a count;
 # neither opens an issue (the Checks tab shows their row and its "why").
@@ -46,96 +46,32 @@ if ukwr_registry.check(job) and not ukwr_registry.check(job)['issue']:   # regis
     print('notify: %s raises no issue (%s)' % (job, row.get('why', '')[:100])); sys.exit(0)
 c = row.get('counts', {})
 repo = os.environ['GITHUB_REPOSITORY']
-day = row['ran_at'][:10]
 report = 'https://github.com/%s/blob/status/%s' % (repo, row['report']) if row.get('report') else ''
-if job == 'page-watch':
-    title = 'Page watch %s: %d official pages changed, %d gone' % (day, c.get('changed', 0), c.get('gone', 0))
-    lines = ['%d pages read of %d.' % (c.get('read', 0), c.get('pages', 0)),
-             '%d changed (%d where one of our boxes is no longer on the page), %d gone, %d could not be read.'
-             % (c.get('changed', 0), c.get('with_lost_boxes', 0), c.get('gone', 0), c.get('unread', 0)),
-             'This only opens when one of our quoted boxes is no longer on its page, or a page has gone.']
-elif job == 'govuk-quick':
-    title = 'GOV.UK quick check %s: %d of our boxes no longer match, %d pages gone' % (row['ran_at'][:16].replace('T', ' '), c.get('changed', 0), c.get('gone', 0))
-    lines = ['GOV.UK changed %d of our source pages since %s. Their boxes were checked word for word: %d checked, %d no longer match, %d pages gone.' % (c.get('our_pages_changed', 0), c.get('since', ''), c.get('boxes_checked', 0), c.get('changed', 0), c.get('gone', 0))]
-elif job == 'dated-lines':
-    title = 'Dates check %s: %d dated line%s in our quote boxes reached today' % (day, c.get('changed', 0), '' if c.get('changed', 0) == 1 else 's')
-    try: _dr = json.load(open(os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json'), encoding='utf-8'))
-    except Exception: _dr = {}
-    lines = ['These quote boxes have a date that is today (or one a missed run did not reach). Each official page should be read today to see whether its words have changed.']
-    lines += ['- %s: %s, "%s" (%s). %s' % (x.get('date', ''), x.get('guide', ''), x.get('box_title') or x.get('heading', ''), x.get('url', ''), x.get('words', '')[:220]) for x in (_dr.get('due') or [])[:20]]
-elif job == 'site-up':
-    title = 'Site up %s: the site did not answer twice in a row' % row['ran_at'][:16].replace('T', ' ')
-    lines = [row.get('why', '')]
-elif job == 'site-links':
-    title = 'Site links %s: %d broken links or pages' % (day, c.get('changed', 0))
-    lines = ['%d sitemap pages, %d internal links and %d PDFs checked. %d pages and %d links do not answer (%d PDFs).' % (c.get('pages', 0), c.get('links_checked', 0), c.get('pdfs_checked', 0), c.get('pages_bad', 0), c.get('broken', 0), c.get('broken_pdfs', 0))]
-elif job == 'law-box-check':
-    title = 'Law box check %s: %d new things to look at' % (day, c.get('changed', 0))
-    lines = ['%d law boxes on %d links. Read tonight: %d. New: %d. Open in all: %d. By kind tonight: %s.' % (c.get('boxes', 0), c.get('links', 0), c.get('checked_tonight', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {}))),
-             'Every one of these is a question for the owner (a wording file), never an automatic change.']
-elif job == 'whole-passage':
-    title = 'Whole passage check %s: %d boxes leave out official words' % (day, c.get('changed', 0))
-    lines = ['%d new this week. In all: %d lists with items left out, %d paragraphs only partly quoted (long lists, the kept exception, not counted: %d). %d of %d guide headings complete.'
-             % (c.get('changed', 0), c.get('lists', 0), c.get('paragraphs', 0), c.get('long_lists', 0), c.get('complete', 0), c.get('headings', 0))]
-elif job == 'site-pages':
-    title = 'Site pages %s: %d new faults on our own pages' % (day, c.get('changed', 0))
-    lines = ['%d pages read. New: %d. Open in all: %d. By kind: %s.' % (c.get('pages', 0), c.get('changed', 0), c.get('open', 0), json.dumps(c.get('kinds', {})))]
-elif job == 'law-applied':
-    # 5 Dec 2026 (phone-first plan part 7a): one of the four 30 Nov 2026 law changes has been applied on legislation.gov.uk, or the
-    # nidirect page item 4 quotes has changed its words. The plan (owner's choice C, 30 Nov 2026): re-quote the old box from today's
-    # text and take the amending box off, as one change; the nidirect item is for the owner to decide.
-    title = '30 Nov law changes %s: %d to deal with' % (day, c.get('changed', 0))
-    try: _lr = json.load(open(os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json'), encoding='utf-8'))
-    except Exception: _lr = {}
-    lines = ['legislation.gov.uk (or nidirect, item 4) has moved on one of the four changes watched since 30 Nov 2026.']
-    lines += ['- %s: %s. Guide%s: %s. %s Plan (owner, 30 Nov 2026): %s' % (x.get('name', ''), x.get('detail', ''), 's' if len(x.get('guides', [])) > 1 else '', ', '.join(x.get('guides', [])), x.get('url', ''), x.get('plan', '')) for x in (_lr.get('new') or [])[:6]]
-    lines += ['Woken by the check itself: ' + '; '.join(_lr.get('woken') or ['nobody'])]
-    lines += ['%d of 4 not yet applied, %d done.' % (c.get('not_yet', 0), c.get('done', 0))]
-elif job == 'download-watch':
-    # 5 Dec 2026 (owner's answer to card #229): an official template given only as a Word download changed. The new document is
-    # saved on the status branch so the page that quotes it can be updated from it.
-    title = 'Download watch %s: %d official download%s changed' % (day, c.get('changed', 0), '' if c.get('changed', 0) == 1 else 's')
-    try: _dr = json.load(open(os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json'), encoding='utf-8'))
-    except Exception: _dr = {}
-    lines = ['An official template that is only given as a Word download is not the same as when we last read it.']
-    for x in (_dr.get('new') or [])[:6]:
-        lines.append('- %s: %s. Official page: %s. New document: %s (its words: %s). Quoted on: %s.' % (
-            x.get('name', ''), x.get('detail', ''), x.get('page', ''), x.get('new_document', ''), x.get('new_words', ''), ', '.join(x.get('pages') or []) or 'no page yet'))
-        if x.get('taken_out'): lines.append('  Taken out: ' + ' | '.join(x['taken_out'][:6]))
-        if x.get('added'): lines.append('  Added: ' + ' | '.join(x['added'][:6]))
-    lines += ['Woken by the check itself: ' + '; '.join(_dr.get('woken') or ['nobody (no page quotes these files yet)'])]
-elif job == 'quote-check' and row.get('result') == 'heads-up':
-    title = 'Quote check %s: some official sites have not been read for 14 days' % day
-    lines = [row.get('why', ''), 'Nothing changed on the site. These boxes are simply not being checked until the site lets the checker read it.']
-elif job == 'site-seo':
-    title = 'Site SEO %s: %d pages with problems' % (day, c.get('issues', 0))
-    lines = ['%d pages checked for title, description, canonical, noindex and one h1. Certificate days left: %s.' % (c.get('pages', 0), c.get('cert_days_left'))]
-elif job == 'quote-check' and not c.get('changed') and not c.get('gone') and c.get('new_not_on_linked_page'):
-    title = 'Quote check %s: %d boxes whose words are not on the page they link' % (day, c.get('new_not_on_linked_page', 0))
-    lines = ['%d boxes newly found whose words are in GOV.UK data or a child page, not on the linked page as a visitor sees it. A link may need moving to the right part (a chat job, never automatic).' % c.get('new_not_on_linked_page', 0)]
+try:
+    rp = os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json')
+    r = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else {}
+except Exception:
+    r = {}
+notice = r.get('notice') if isinstance(r, dict) else None
+if notice:
+    title, lines = ukwr_notice.render(notice, row, PREFIX)
 else:
-    title = 'Quote check %s: %d boxes no longer match, %d sources gone' % (day, c.get('changed', 0), c.get('gone', 0))
-    lines = ['%d boxes checked, %d matched.' % (c.get('checked', 0), c.get('ok', 0)),
-             '%d boxes on %d pages no longer match, %d source pages gone, %d pages could not be read (%d boxes).'
-             % (c.get('changed', 0), c.get('changed_pages', 0), c.get('gone', 0), c.get('unread', 0), c.get('unread_boxes', 0))]
+    # a report written before its check wrote a notice (or a check that writes none): a plain issue from the row
+    print('notify: no notice in the report, plain issue')
+    title, lines = '%s %s: %s' % (PREFIX, row['ran_at'][:10], row.get('why') or row.get('result')), [row.get('why', '')]
+    notice = {'mark': {'first': ['new', 'broken', 'pagesBad', 'issues']}}
 # 28 Nov 2026 (owner's yes): a one-line plain-English summary of what changed, written by a small AI model with the owner's
 # API credit (repo secret ANTHROPIC_API_KEY). No key or any error: no summary, the issue is the same as before.
 try:
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import ukwr_ai
-    rp = os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json')
-    r = json.load(open(rp, encoding='utf-8')) if os.path.exists(rp) else {}
-    items = []
-    if job == 'quote-check': items = [{'guide': x.get('guide'), 'ours': x.get('ours'), 'page_now': x.get('now')} for x in r.get('changed', [])[:10]]
-    elif job == 'govuk-quick': items = [{'guide': x.get('guide'), 'ours': x.get('ours'), 'page_now': x.get('now')} for x in (r.get('box_check') or {}).get('changed', [])[:10]]
-    elif job == 'page-watch': items = [{'page': x.get('url'), 'boxes_gone': x.get('boxes_no_longer_on_page', [])[:3], 'new_lines': x.get('added', [])[:5]} for x in r.get('changed', []) if x.get('boxes_no_longer_on_page')][:10]
+    items = ukwr_notice.summary_items(notice, r)
     gone = [g.get('url') for g in (r.get('gone') or (r.get('box_check') or {}).get('gone') or [])][:5]
     if items or gone:
         summ = ukwr_ai.ask('These are findings from an automatic check of official UK government pages quoted word for word on a rights website. '
             'In at most 2 short plain-English sentences, say what changed on the official pages (for example a new rate, a reworded sentence, a page moved). '
             'No advice, no guesses beyond what is shown.\n\n' + json.dumps({'changed': items, 'pages_gone': gone}, ensure_ascii=False)[:12000], 200)
         if summ: lines.insert(0, 'In short: ' + summ)
-        fr = [r for r in ukwr_ai.SHADOW if r.get('free')]   # 5 Dec 2026: free model shadow run, shown for comparison only
+        fr = [x for x in ukwr_ai.SHADOW if x.get('free')]   # 5 Dec 2026: free model shadow run, shown for comparison only
         if summ and fr: lines.append('Free model trial (Groq, comparison only, not checked and not used): ' + ' '.join(fr[-1]['free'].split())[:500])
 except Exception as e:
     print('notify: no AI summary', str(e)[:80])
@@ -147,26 +83,13 @@ body = '\n\n'.join(lines + [
     # loose ends sweep closes their issue once the check is OK again, so the first message says exactly that.
     # 10 Dec 2026 (single source plan step 3a): the words are the registry's "next" for the check ("next_heads_up" for the quote
     # check's 14-day heads-up, which wakes nobody), the same list the Checks tab reads.
-    ukwr_registry.next_words(job, heads_up=(row.get('result') == 'heads-up')),
+    ukwr_registry.next_words(job, heads_up=heads_up),
     'Close this issue once it is dealt with.'])
 # 29 Nov 2026 (audit fix 5): one open issue per check, but a NEW finding is never hidden behind an old open issue.
 # Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
 # as a comment (GitHub tells the owner) and the wake step below runs.
-PREFIX = ukwr_registry.prefix(job)      # 10 Dec 2026: the registry's "prefix" (the job id for a job it does not know)
-try: r
-except NameError: r = {}
-try:
-    rp_ = os.path.join(os.path.dirname(os.path.dirname(row_path)), job, 'report-latest.json')
-    r = json.load(open(rp_, encoding='utf-8')) if os.path.exists(rp_) else {}
-except Exception: r = {}
-if job == 'govuk-quick':
-    bc_ = r.get('box_check') or {}; lst = (bc_.get('changed') or []) + (bc_.get('gone') or [])
-elif job == 'quote-check':
-    lst = (r.get('changed') or []) + (r.get('gone') or []) + (r.get('not_on_linked_page') or []) + (r.get('only_in_child_page') or [])
-elif job == 'page-watch':
-    lst = [x for x in (r.get('changed') or []) if x.get('boxes_no_longer_on_page')] + (r.get('gone') or [])
-else:
-    lst = (r.get('new') or r.get('broken') or r.get('pagesBad') or r.get('issues') or [])
+# 10 Dec 2026 (single source plan step 4): the lists the mark is made from are the check's own (its notice "mark").
+lst = ukwr_notice.mark_items(notice, r)
 if isinstance(lst, list) and lst and isinstance(lst[0], dict):
     sig_src = sorted(str(x.get('url', x.get('page', ''))) + str(x.get('ours', x.get('key', x.get('detail', ''))))[:60]
                      + ('|again:' + str(x['changed_again_since_built']) if x.get('changed_again_since_built') else '') for x in lst)   # 30 Nov 2026: a page that changed again after its fix was built is a NEW mark, so Claude is woken
@@ -179,11 +102,6 @@ if ukwr_registry.has_baseline(job) and c.get('baseline'):      # registry "basel
     body = re.sub(r'What happens next: [^\n]*', lambda _m: ukwr_registry.notify_word('baseline_next'), body)
     body += '\n\n' + ukwr_registry.notify_word('baseline_line')
 body += '\n\nFindings mark: ' + sig
-def gh(path, data=None):
-    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method='POST' if data is not None else 'GET',
-        data=json.dumps(data).encode() if data is not None else None,
-        headers={'Authorization': 'Bearer ' + os.environ['GITHUB_TOKEN'], 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
-    with urllib.request.urlopen(rq, timeout=30) as resp: return json.load(resp)
 old_issue = None
 try:
     old_issue = next((i for i in gh('/issues?state=open&per_page=50') if (i.get('title') or '').startswith(PREFIX) and not i.get('pull_request')), None)
@@ -197,13 +115,14 @@ except Exception as e:
     print('notify: could not list issues', e)
 # 9 Dec 2026 (the owner's yes, "no more surprises"): the dates check found the same dated line twice in one day (06:35, closed
 # by Claude as a pass at 06:36; then GitHub's own run turned up at 20:43 and raised it again as a new issue and woke Claude
-# again). A dated line is the same finding all day, so when a "Dates check" issue with the SAME findings mark was closed in
-# the last 20 hours, nothing is sent and nobody is woken. Only this check: for the others a finding that comes back after
-# its issue was closed can mean the fix did not work, and that must be raised.
-if job == 'dated-lines' and not old_issue:
+# again). A check whose notice says "quiet_closed_hours" (the dates check: 20) sends nothing and wakes nobody when an issue of
+# its own with the SAME findings mark was closed within those hours. For the other checks a finding that comes back after its
+# issue was closed can mean the fix did not work, and that must be raised.
+quiet_h = notice.get('quiet_closed_hours')
+if quiet_h and not old_issue:
     try:
         import datetime as _dt
-        _since = (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=20)).strftime('%Y-%m-%dT%H:%M:%SZ')
+        _since = (_dt.datetime.now(_dt.timezone.utc) - _dt.timedelta(hours=quiet_h)).strftime('%Y-%m-%dT%H:%M:%SZ')
         _tf = os.environ.get('UKWR_NOTIFY_CLOSED')      # tests only: a file holding the closed issues, each with "texts"
         _closed = json.load(open(_tf, encoding='utf-8')) if _tf else gh('/issues?state=closed&per_page=30&since=' + _since)
         for _i in _closed:

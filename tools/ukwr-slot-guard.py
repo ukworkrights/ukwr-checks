@@ -152,9 +152,8 @@ def main():
                 data = json.load(open(os.environ['UKWR_GUARD_RUNS'], encoding='utf-8'))
             else:
                 if not tok or not repo: out(False, 'no GitHub token in the environment')
-                rq = urllib.request.Request('https://api.github.com/repos/%s/actions/workflows/%s/runs?status=success&per_page=10' % (repo, job),
-                                            headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'User-Agent': 'ukwr-slot-guard'})
-                with urllib.request.urlopen(rq, timeout=30) as r: data = json.load(r)
+                sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
+                data = ukwr_gh.gh('/actions/workflows/%s/runs?status=success&per_page=10' % job, repo=repo, token=tok)
             me = str(os.environ.get('GITHUB_RUN_ID', ''))
             for r in data.get('workflow_runs') or []:
                 if str(r.get('id')) == me or r.get('conclusion') != 'success': continue

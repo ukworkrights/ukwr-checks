@@ -38,21 +38,12 @@ def token():
 
 def api(method, path, data=None, repo=REPO):
     """GitHub REST call. Returns (status, json or None). Tests replace this function."""
-    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method=method,
-        data=json.dumps(data).encode() if data is not None else None,
-        headers={'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json',
-                 'User-Agent': 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'})
-    try:
-        with urllib.request.urlopen(rq, timeout=30) as r:
-            body = r.read()
-            return r.status, (json.loads(body) if body else None)
-    except urllib.error.HTTPError as e:
-        if e.code in (401, 403) and repo == REPO and path.startswith('/contents/'): return git_contents(method, path, data)
-        try: return e.code, json.loads(e.read() or b'null')
-        except Exception: return e.code, None
-    except Exception:
-        if repo == REPO and path.startswith('/contents/'): return git_contents(method, path, data)
-        return 0, None
+    # 10 Dec 2026 (single source plan step 4): through the one GitHub helper, tools/ukwr_gh.py. A refused (401, 403) or failed
+    # (0) call on the status branch's files still falls back to git, as before.
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh
+    st, j = ukwr_gh.call(method, path, data, repo=repo, token=token())
+    if st in (401, 403, 0) and repo == REPO and path.startswith('/contents/'): return git_contents(method, path, data)
+    return st, j
 
 def git_contents(method, path, data=None):
     """30 Nov 2026: cloud sessions (chats and scheduled tasks) are refused the contents API (403), so the marker fell back to

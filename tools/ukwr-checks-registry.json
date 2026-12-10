@@ -5,6 +5,7 @@
   "name": "the Checks tab name",
   "prefix": "the start of its finding issue title",
   "workflow": "its workflow file",
+  "script": "its check script, which writes report.json with its notice block (tools/ukwr_notice.py); null = no script in this repo",
   "repo": "checks = this repo, site = the private site repo, null = not a GitHub workflow",
   "crons": "its timetable, exactly as in the workflow file (UTC)",
   "guard_mode": "status = the slot guard reads status/<id>.json; runs = it reads the run list; null = no slot guard",
@@ -21,7 +22,7 @@
   "baseline": "it has baseline runs that wake nobody",
   "carry": "an unfixed finding is carried until its issue closes (status writer)",
   "waiting_list": "a finding already built into the waiting preview is moved aside (status writer)",
-  "self_report": "the check writes its own result, why and counts",
+  "self_report": "the check writes its own result, why and counts (verdict_for in its script, 10 Dec 2026 single source plan step 4: site up, site links, site SEO, coming up, dates check, law box check and site pages joined the five that already did)",
   "keeps_state": "state.json is kept between runs",
   "rerun_after_build": "loose ends starts it again once a new build is live (RERUN)",
   "clean_closes": "a later OK run closes its finding issue (loose ends A2, CLEAN_CLOSES)",
@@ -37,6 +38,7 @@
    "name": "GOV.UK quick check",
    "prefix": "GOV.UK quick check",
    "workflow": "ukwr-govuk-quick.yml",
+   "script": "tools/ukwr-govuk-quick.py",
    "repo": "checks",
    "crons": [
     "8,23,38,53 * * * *"
@@ -70,6 +72,7 @@
    "name": "Page watch",
    "prefix": "Page watch",
    "workflow": "ukwr-page-watch.yml",
+   "script": "tools/ukwr-page-watch.py",
    "repo": "checks",
    "crons": [
     "47 0,4,8,12,16,20 * * *"
@@ -103,6 +106,7 @@
    "name": "Guidance quote check",
    "prefix": "Quote check",
    "workflow": "ukwr-quote-check.yml",
+   "script": "tools/ukwr-guidance-quote-check.py",
    "repo": "checks",
    "crons": [
     "41 2 * * *"
@@ -138,6 +142,7 @@
    "name": "Coming up watch",
    "prefix": "Coming up",
    "workflow": "ukwr-coming-up.yml",
+   "script": "tools/ukwr-coming-up.py",
    "repo": "checks",
    "crons": [
     "37 6 * * 1"
@@ -156,7 +161,7 @@
    "baseline": false,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": false,
    "rerun_after_build": false,
    "clean_closes": false,
@@ -169,6 +174,7 @@
    "name": "Site up",
    "prefix": "Site up",
    "workflow": "ukwr-site-up.yml",
+   "script": "tools/ukwr-site-health.py",
    "repo": "checks",
    "crons": [
     "11 * */1 * *"
@@ -187,7 +193,7 @@
    "baseline": false,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": false,
    "rerun_after_build": false,
    "clean_closes": true,
@@ -200,6 +206,7 @@
    "name": "Site links and PDFs",
    "prefix": "Site links",
    "workflow": "ukwr-site-links.yml",
+   "script": "tools/ukwr-site-health.py",
    "repo": "checks",
    "crons": [
     "5 4 */1 * *"
@@ -218,7 +225,7 @@
    "baseline": false,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": false,
    "rerun_after_build": true,
    "clean_closes": true,
@@ -231,6 +238,7 @@
    "name": "Site SEO and certificate",
    "prefix": "Site SEO",
    "workflow": "ukwr-site-seo.yml",
+   "script": "tools/ukwr-site-health.py",
    "repo": "checks",
    "crons": [
     "25 4 * */1 0"
@@ -249,7 +257,7 @@
    "baseline": false,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": false,
    "rerun_after_build": true,
    "clean_closes": true,
@@ -262,6 +270,7 @@
    "name": "Law box check",
    "prefix": "Law box check",
    "workflow": "ukwr-law-box-check.yml",
+   "script": "tools/ukwr-law-box-check.py",
    "repo": "checks",
    "crons": [
     "17 1 */1 * *"
@@ -282,7 +291,7 @@
    "baseline": true,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": true,
    "rerun_after_build": false,
    "clean_closes": false,
@@ -295,6 +304,7 @@
    "name": "Site pages",
    "prefix": "Site pages",
    "workflow": "ukwr-site-pages.yml",
+   "script": "tools/ukwr-site-pages.py",
    "repo": "checks",
    "crons": [
     "45 4 */1 * *"
@@ -315,7 +325,7 @@
    "baseline": true,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": true,
    "rerun_after_build": true,
    "clean_closes": false,
@@ -328,6 +338,7 @@
    "name": "Whole passage check",
    "prefix": "Whole passage check",
    "workflow": "ukwr-library.yml",
+   "script": "tools/ukwr-whole-passage.py",
    "repo": "checks",
    "crons": [
     "41 6 * * 3"
@@ -361,6 +372,7 @@
    "name": "Dates check",
    "prefix": "Dates check",
    "workflow": "ukwr-dated-lines.yml",
+   "script": "tools/ukwr-dated-lines.py",
    "repo": "checks",
    "crons": [
     "7 6 * * *"
@@ -381,7 +393,7 @@
    "baseline": false,
    "carry": false,
    "waiting_list": false,
-   "self_report": false,
+   "self_report": true,
    "keeps_state": false,
    "rerun_after_build": false,
    "clean_closes": false,
@@ -394,6 +406,7 @@
    "name": "Inbox look",
    "prefix": "Inbox look",
    "workflow": "ukwr-inbox-look.yml",
+   "script": "tools/ukwr-inbox-look.py",
    "repo": "checks",
    "crons": [
     "20 13 * * *"
@@ -427,6 +440,7 @@
    "name": "30 Nov law changes applied?",
    "prefix": "30 Nov law changes",
    "workflow": "ukwr-law-applied.yml",
+   "script": "tools/ukwr-law-applied.py",
    "repo": "checks",
    "crons": [
     "5 9 * * 1"
@@ -461,6 +475,7 @@
    "name": "Law box part-quote count",
    "prefix": "Part-quote count",
    "workflow": "ukwr-part-quote-count.yml",
+   "script": "tools/ukwr-part-quote-count.py",
    "repo": "checks",
    "crons": [
     "35 9 * * 1"
@@ -492,6 +507,7 @@
    "name": "Download watch",
    "prefix": "Download watch",
    "workflow": "ukwr-download-watch.yml",
+   "script": "tools/ukwr-download-watch.py",
    "repo": "checks",
    "crons": [
     "40 6 * * *"
@@ -525,6 +541,7 @@
    "name": "Free second check (shadow)",
    "prefix": "Free second check",
    "workflow": "ukwr-second-check.yml",
+   "script": "tools/ukwr-second-check.py",
    "repo": "checks",
    "crons": [
     "17 2 * * *"
@@ -556,6 +573,7 @@
    "name": "Browser quote check (SSSC and blocked sites)",
    "prefix": "Browser quote check",
    "workflow": null,
+   "script": null,
    "repo": null,
    "crons": [],
    "guard_mode": null,

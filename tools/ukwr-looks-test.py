@@ -103,6 +103,7 @@ try:
     shutil.copy(os.path.join(HERE, 'ukwr-download-watch.py'), dt)
     shutil.copy(os.path.join(HERE, 'ukwr_polite.py'), dt)   # 9 Dec 2026: the robots.txt helper it imports
     shutil.copy(os.path.join(HERE, 'ukwr_wake.py'), dt)   # 10 Dec 2026: the one wake helper (single source plan step 2)
+    shutil.copy(os.path.join(HERE, 'ukwr_notice.py'), dt)   # 10 Dec 2026: the notice helper it writes its issue words with (single source plan step 4)
     dp = os.path.join(tmp, 'dwpages'); os.makedirs(dp)
     def put(name, data): open(os.path.join(dp, name), 'wb').write(data if isinstance(data, bytes) else data.encode())
     put('templates', '<a href="/files/2026-07/Letter-template.docx">Word</a> <a href="/files/Form_2.docx">Word</a>')

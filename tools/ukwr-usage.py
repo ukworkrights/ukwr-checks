@@ -39,20 +39,10 @@ def token():
     except Exception: return ''
 
 def api(method, path, data=None):
-    """GitHub REST call. Returns (status, json or None). Tests replace this function."""
-    rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (REPO, path), method=method,
-        data=json.dumps(data).encode() if data is not None else None,
-        headers={'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json',
-                 'User-Agent': 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'})
-    try:
-        with urllib.request.urlopen(rq, timeout=30) as r:
-            body = r.read()
-            return r.status, (json.loads(body) if body else None)
-    except urllib.error.HTTPError as e:
-        try: return e.code, json.loads(e.read() or b'null')
-        except Exception: return e.code, None
-    except Exception:
-        return 0, None
+    """GitHub REST call. Returns (status, json or None). Tests replace this function.
+    10 Dec 2026 (single source plan step 4): through the one GitHub helper, tools/ukwr_gh.py."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh
+    return ukwr_gh.call(method, path, data, repo=REPO, token=token())
 
 def now(): return datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
 def iso(d): return d.isoformat().replace('+00:00', 'Z')

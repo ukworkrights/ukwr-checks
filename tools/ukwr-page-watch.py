@@ -259,5 +259,21 @@ for u in urls:
     changed.append({'url':u,'updated':v['updated'],'updated_before':o.get('updated',''),'added':added[:40],'added_count':len(added),'removed_count':removed,'boxes_no_longer_on_page':lost,'guides':sorted({b[0] for b in src[u]})})
 rep={'baseline':not old,'pages':len(urls)-len(helpsrc),'read':sum(1 for u,v in now.items() if v['status']=='200' and u not in helpsrc),'changed':changed,'gone':gone,'unread':[x for x in unread if x['url'] not in helpsrc],'new_pages':[u for u in new_pages if u not in helpsrc],
      'help_pages':len(helpsrc),'help_read':sum(1 for u in helpsrc if now[u]['status']=='200'),'help_changed':help_changed,'help_gone':help_gone}   # 5 Dec 2026: help pages reported apart
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
+# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
+# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written (after carried findings and the waiting list are sorted).
+import ukwr_notice
+
+
+def notice_for(job, rep):
+    return ukwr_notice.make('{changed} official pages changed, {gone} gone',
+        ['{read} pages read of {pages}.',
+         '{changed} changed ({with_lost_boxes} where one of our boxes is no longer on the page), {gone} gone, {unread} could not be read.',
+         'This only opens when one of our quoted boxes is no longer on its page, or a page has gone.'],
+        mark={'all': ['changed?boxes_no_longer_on_page', 'gone']},
+        summary={'from': 'changed?boxes_no_longer_on_page', 'pick': {'page': 'url', 'boxes_gone': 'boxes_no_longer_on_page:3', 'new_lines': 'added:5'}, 'limit': 10})
+
+
+ukwr_notice.attach(rep, 'page-watch', notice_for)
 json.dump(rep,open(O+'/report.json','w'),ensure_ascii=False,indent=1)
 print('pages',len(urls),'read',rep['read'],'baseline' if not old else 'compared','changed',len(changed),'with lost boxes',sum(1 for c in changed if c['boxes_no_longer_on_page']),'gone',len(gone),'unread',len(unread),'new',len(new_pages))

@@ -92,7 +92,10 @@ try:
     row = {'job': 'page-watch', 'ran_at': '2026-12-10T04:47:00+00:00', 'result': 'findings', 'why': 'test', 'run_url': 'local',
            'report': 'page-watch/reports/2026-12-10.json', 'counts': {'changed': 1, 'gone': 0, 'with_lost_boxes': 1, 'read': 1, 'pages': 1}}
     json.dump(row, open(os.path.join(st, 'status', 'page-watch.json'), 'w'))
-    json.dump({'changed': [{'url': 'https://www.gov.uk/x', 'boxes_no_longer_on_page': 1}]}, open(os.path.join(st, 'page-watch', 'report-latest.json'), 'w'))
+    pw = {'changed': [{'url': 'https://www.gov.uk/x', 'boxes_no_longer_on_page': 1}]}
+    import ukwr_notice   # 10 Dec 2026 (single source plan step 4): the notice the page watch writes in its report
+    pw['notice'] = ukwr_notice.load(os.path.join(HERE, 'ukwr-page-watch.py'))['notice_for']('page-watch', pw)
+    json.dump(pw, open(os.path.join(st, 'page-watch', 'report-latest.json'), 'w'))
     env = dict(os.environ, GITHUB_TOKEN='', GITHUB_REPOSITORY='ukworkrights/none-for-test', ROUTINE_FIRE_URL=URL, ROUTINE_FIRE_TOKEN='tok')
     r = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr-notify.py'), 'page-watch', os.path.join(st, 'status', 'page-watch.json')],
                        capture_output=True, text=True, env=env, timeout=120)

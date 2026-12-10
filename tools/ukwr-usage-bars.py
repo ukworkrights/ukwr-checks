@@ -241,16 +241,11 @@ def build(status_dir, cfg, now=None):
     return out, gh
 
 def save(path, content, msg):
-    import urllib.request, urllib.error
     tok = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN', '')
     repo = os.environ.get('GITHUB_REPOSITORY', 'ukworkrights/ukwr-checks')
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_gh   # 10 Dec 2026 (single source plan step 4): the one GitHub helper
     def call(method, p, data=None):
-        rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, p), method=method,
-            data=json.dumps(data).encode() if data is not None else None,
-            headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'User-Agent': 'UKWorkRightsChecker/1.0'})
-        try:
-            with urllib.request.urlopen(rq, timeout=30) as r: return r.status, json.loads(r.read() or b'null')
-        except urllib.error.HTTPError as e: return e.code, None
+        return ukwr_gh.call(method, p, data, repo=repo, token=tok)
     for _ in range(4):
         st, j = call('GET', '/contents/%s?ref=status' % path)
         data = {'message': msg, 'branch': 'status', 'content': base64.b64encode(content.encode()).decode()}

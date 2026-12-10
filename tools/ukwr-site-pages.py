@@ -192,5 +192,28 @@ rep = {'at': now.isoformat(), 'pages': len(pages), 'guides': sum(1 for u in page
        'help_dead_once': len(dead_now), 'internal_links': len(internal), 'redirects': redirects,
        'open': len(keep), 'new_count': len(new), 'new': new[:300], 'found': found[:1500], 'baseline': not state,
        'reviewed_count': len(reviewed), 'reviewed': reviewed[:300]}
+# 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
+# ukwr-status-write.py, same rules) and its notice block (the issue's words, moved here from ukwr-notify.py, same words)
+# go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
+import ukwr_notice
+
+
+def verdict_for(job, rep, now):
+    result, why = 'ok', ''
+    counts = {'pages': rep['pages'], 'guides': rep['guides'], 'open': rep['open'], 'changed': rep['new_count'], 'kinds': rep['kinds'],
+              'nation_mix_sections': rep['nation_mix_sections'], 'help_links': rep['help_links'], 'help_unread': rep['help_unread'], 'baseline': rep['baseline']}
+    if rep['pages'] < 100: result = 'check looks broken'; why = 'fewer than 100 pages read'
+    elif rep['baseline']: result = 'baseline'
+    elif rep['new_count']: result = 'findings'
+    return result, why, counts
+
+
+def notice_for(job, rep):
+    return ukwr_notice.make('{changed} new faults on our own pages',
+        ['{pages} pages read. New: {changed}. Open in all: {open}. By kind: {kinds:json}.'],
+        mark={'first': ['new']})
+
+
+ukwr_notice.attach(rep, 'site-pages', notice_for, verdict_for)
 json.dump(rep, open(O + '/report.json', 'w'), ensure_ascii=False, indent=1)
 print('site pages: pages', len(pages), 'new', len(new), 'open', len(keep), 'reviewed', len(reviewed), kinds, 'nation mix sections', nation_mix, 'help links', len(help_links), 'not read', unread, 'dead once', len(dead_now))

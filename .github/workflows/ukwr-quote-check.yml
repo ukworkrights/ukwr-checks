@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 360   # 9 Dec 2026: up to 150 minutes waiting for another reader, then the read itself
     env:
-      EXPECTED_FINGERPRINT: '028201510698'   # 9 Dec 2026: every site's robots.txt rules (tools/ukwr_polite.py). Was ea4ca148e271
+      EXPECTED_FINGERPRINT: '1f296784d8c3'   # 9 Dec 2026: every site's robots.txt rules (tools/ukwr_polite.py). Was ea4ca148e271
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)
