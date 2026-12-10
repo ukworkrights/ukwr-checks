@@ -1,0 +1,214 @@
+{
+ "_note": "Pinned 10 Dec 2026 from the code before single source step 5 (watch the watcher backup wake, loose ends v2). Never edit by hand.",
+ "chase": {
+  "a \"not read for 14 days\" comment holds no mark to chase": {
+   "record": null,
+   "wakes": []
+  },
+  "a Baseline run comment holds no mark to chase": {
+   "record": null,
+   "wakes": []
+  },
+  "a fresh build marker: nobody woken": {
+   "record": null,
+   "wakes": []
+  },
+  "a stale build marker: goes on and wakes": {
+   "record": {
+    "page-watch:a7a7a7a7a7": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/212. Report: status branch page-watch/report-latest.json. Findings mark: a7a7a7a7a7"
+    }
+   ]
+  },
+  "an issue that is not a check finding is left alone": {
+   "record": null,
+   "wakes": []
+  },
+  "dates check, 9 hours: task A woken": {
+   "record": {
+    "dated-lines:9e1e9e1e9e": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): Dates check finding still not looked at after 9 hours. Job: dated-lines. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/216. Report: status branch dated-lines/report-latest.json. Findings mark: 9e1e9e1e9e"
+    }
+   ]
+  },
+  "law box check still on its baseline: nobody woken": {
+   "record": null,
+   "wakes": []
+  },
+  "law box check, 8 hours: task C woken": {
+   "record": {
+    "law-box-check:c1c1c1c1c1": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "C",
+     "text": "Backup wake (watch the watcher): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/207. Report: status branch law-box-check/report-latest.json. Findings mark: c1c1c1c1c1"
+    }
+   ]
+  },
+  "no secrets at all: nothing to do": {
+   "record": null,
+   "wakes": []
+  },
+  "older mark looked, newer findings comment 7 hours old not looked: woken for the newer mark": {
+   "record": {
+    "govuk-quick:b2b2b2b2b2": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): GOV.UK quick check finding still not looked at after 7 hours. Job: govuk-quick. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/206. Report: status branch govuk-quick/report-latest.json. Findings mark: b2b2b2b2b2"
+    }
+   ]
+  },
+  "only task C secrets set: page watch left, law box check woken": {
+   "record": {
+    "law-box-check:c4c4c4c4c4": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "C",
+     "text": "Backup wake (watch the watcher): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/220. Report: status branch law-box-check/report-latest.json. Findings mark: c4c4c4c4c4"
+    }
+   ]
+  },
+  "page watch, 5 hours: too soon": {
+   "record": null,
+   "wakes": []
+  },
+  "page watch, 7 hours, Claude looked (prose): nobody woken": {
+   "record": null,
+   "wakes": []
+  },
+  "page watch, 7 hours, nobody looked: task A woken": {
+   "record": {
+    "page-watch:a1a1a1a1a1": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/201. Report: status branch page-watch/report-latest.json. Findings mark: a1a1a1a1a1"
+    }
+   ]
+  },
+  "site pages, 50 hours, nobody looked: task C woken": {
+   "record": {
+    "site-pages:f3f3f3f3f3": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "C",
+     "text": "Backup wake (watch the watcher): Site pages finding still not looked at after 50 hours. Job: site-pages. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/215. Report: status branch site-pages/report-latest.json. Findings mark: f3f3f3f3f3"
+    }
+   ]
+  },
+  "the old record keeps 14 days; a page watch and a law box check woken together": {
+   "record": {
+    "law-box-check:1111111111": "2026-12-01",
+    "law-box-check:cd34cd34cd": "2026-12-10",
+    "page-watch:ab12ab12ab": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/224. Report: status branch page-watch/report-latest.json. Findings mark: ab12ab12ab"
+    },
+    {
+     "task": "C",
+     "text": "Backup wake (watch the watcher): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/225. Report: status branch law-box-check/report-latest.json. Findings mark: cd34cd34cd"
+    }
+   ]
+  },
+  "two page watch issues open: only the newest listed one is chased": {
+   "record": {
+    "page-watch:aaaaaaaaa1": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/223. Report: status branch page-watch/report-latest.json. Findings mark: aaaaaaaaa1"
+    }
+   ]
+  },
+  "whole passage check baseline (counts): nobody woken": {
+   "record": null,
+   "wakes": []
+  },
+  "woken today already for this mark: not again": {
+   "record": null,
+   "wakes": []
+  },
+  "woken yesterday for this mark: woken again today": {
+   "record": {
+    "page-watch:a5a5a5a5a5": "2026-12-10"
+   },
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 31 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/205. Report: status branch page-watch/report-latest.json. Findings mark: a5a5a5a5a5"
+    }
+   ]
+  }
+ },
+ "loose_ends": {
+  "Site links OK again after the finding: closed by the clean run": [
+   {
+    "clean_run": "2026-12-10T10:47:00+00:00",
+    "do": "close",
+    "issue": 311,
+    "job": "site-links"
+   }
+  ],
+  "no comment after 48 hours: on the Loose ends list as nobody looked": [
+   {
+    "do": "open",
+    "keys": [
+     "issue:309"
+    ],
+    "title": "Loose ends: 1 thing needs a look"
+   }
+  ],
+  "no comment after 6 hours: not closed, not on the list yet": [],
+  "prose wording file, 72 hours: on the list as waiting for a decision": [
+   {
+    "do": "open",
+    "keys": [
+     "issue:310"
+    ],
+    "title": "Loose ends: 1 thing needs a look"
+   }
+  ],
+  "prose: \"already waiting in v944\" is not read as a fix": [],
+  "prose: CHECK FIRST PR #305 (v940, ...), v946 live: closed": [
+   {
+    "build": "v940",
+    "do": "close",
+    "issue": 303,
+    "job": "govuk-quick",
+    "live": "v946"
+   }
+  ],
+  "prose: a pass (nothing built) is never closed by the sweep": [],
+  "prose: a question to the owner is never closed": [],
+  "prose: fix built into v942, v941 live: left open": [],
+  "prose: fix built into v942, v942 live: closed": [
+   {
+    "build": "v942",
+    "do": "close",
+    "issue": 301,
+    "job": "site-pages",
+    "live": "v942"
+   }
+  ],
+  "prose: newer findings not looked at: left open": []
+ },
+ "now": "2026-12-10T12:53:00+00:00"
+}
