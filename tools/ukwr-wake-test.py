@@ -81,7 +81,10 @@ try:
           'repository_dispatch' in wf and 'types: [ukwr-wake]' in wf and 'ukwr_wake.py --dispatch' in wf)
     check('workflow: the event payload reaches the script through env only (no ${{ }} in run:)', runs and not any('${{' in r for r in runs), runs)
     check('workflow: task, text and sender come from client_payload', all(('WAKE_%s: ${{ github.event.client_payload.%s }}' % (k.upper(), k)) in wf for k in ('task', 'text', 'from')))
-    check('workflow: only read access to the repo', 'contents: read' in wf and 'write' not in wf)
+    # review 10 Dec 2026: read access to the code, plus issues write only for the "could not wake" issue
+    check('workflow: read access to the code, issues write only', 'contents: read' in wf and [l.strip() for l in wf.splitlines() if 'write' in l and not l.strip().startswith('#')] == ['issues: write'])
+    check('workflow: no concurrency group (a group would cancel a pending wake)', 'concurrency:' not in wf)
+    check('workflow: a failed wake opens a "Wake failed:" issue (not "Watcher:", which would hide the stopped-checks issue)', 'if: failure()' in wf and 'Wake failed: could not wake Claude task' in wf)
 
     # 3. notify wakes task A through the helper with the same text
     os.remove(cap)
