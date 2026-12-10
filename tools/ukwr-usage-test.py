@@ -67,6 +67,26 @@ ok(U.main(['x', 'log', '--who', 'UKWR inbox', '--kind', 'task', '--minutes', '3'
 U.api = lambda *a, **k: (500, None)
 ok(U.main(['x', 'log', '--who', 'UKWR inbox', '--kind', 'task', '--minutes', '2']) == 1, 'GitHub down: exit 1, no loop')
 
+# --- log-run and rules (10 Dec 2026, single source plan step 6) ---
+store.clear(); U.api = fake
+ok(U.main(['x', 'log-run', '--who', 'UKWR inbox (API)', '--started', '2026-12-10T07:00:00Z']) == 0, 'log-run: minutes line from START')
+r1 = json.loads(store['usage/usage.jsonl'][0].splitlines()[-1])
+ok(r1['kind'] == 'task' and r1['measured'] is False and r1['started'] == '2026-12-10T07:00:00Z' and 'minutes' in r1, 'log-run row is a task row with minutes')
+ok(U.main(['x', 'log-run', '--who', 'UKWR inbox (API)', '--started', '2026-12-10T07:00:00Z', '--json', json.dumps(J), '--build', 'v948']) == 0, 'log-run: measured line')
+r2 = json.loads(store['usage/usage.jsonl'][0].splitlines()[-1])
+ok(r2['measured'] is True and r2['started'] == r1['started'] and r2['build'] == 'v948', 'measured line has the same START (the bars keep it in place of PART 1)')
+ok(U.main(['x', 'log-run', '--who', 'UKWR inbox (API)', '--minutes', '2']) == 1, 'log-run without START refused')
+ok(U.main(['x', 'log-run', '--who', 'chat', '--kind', 'chat', '--started', '2026-12-10T07:00:00Z']) == 1, 'log-run is for tasks only')
+import io, contextlib
+buf = io.StringIO()
+with contextlib.redirect_stdout(buf): rc = U.main(['x', 'rules', '--who', 'UKWR build from GitHub finding (API)'])
+txt = buf.getvalue()
+ok(rc == 0 and txt.count('--who "UKWR build from GitHub finding (API)"') == 2, 'rules: both commands carry the task name')
+ok('BEFORE the message' in txt and 'after the message' in txt and 'do not draw the chart' in txt and 'never retried' in txt, 'rules: order, explain-usage warning, no retry')
+ok('log-run' in txt and '{who}' not in txt and '\u2014' not in txt, 'rules: uses log-run, filled in, no long dashes')
+with contextlib.redirect_stdout(io.StringIO()):
+    ok(U.main(['x', 'rules']) == 1 and U.main(['x', 'rules', '--who', 'a "b"']) == 1, 'rules: no name or a quote in it refused')
+
 # --- bars ---
 cfg = json.load(open(os.path.join(HERE, 'ukwr-costs-config.json')))
 d = tempfile.mkdtemp()

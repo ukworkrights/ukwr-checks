@@ -20,7 +20,7 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/212. Report: status branch page-watch/report-latest.json. Findings mark: a7a7a7a7a7"
+     "text": "Backup wake (loose ends sweep): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/212. Report: status branch page-watch/report-latest.json. Findings mark: a7a7a7a7a7"
     }
    ]
   },
@@ -35,7 +35,7 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): Dates check finding still not looked at after 9 hours. Job: dated-lines. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/216. Report: status branch dated-lines/report-latest.json. Findings mark: 9e1e9e1e9e"
+     "text": "Backup wake (loose ends sweep): Dates check finding still not looked at after 9 hours. Job: dated-lines. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/216. Report: status branch dated-lines/report-latest.json. Findings mark: 9e1e9e1e9e"
     }
    ]
   },
@@ -50,7 +50,7 @@
    "wakes": [
     {
      "task": "C",
-     "text": "Backup wake (watch the watcher): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/207. Report: status branch law-box-check/report-latest.json. Findings mark: c1c1c1c1c1"
+     "text": "Backup wake (loose ends sweep): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/207. Report: status branch law-box-check/report-latest.json. Findings mark: c1c1c1c1c1"
     }
    ]
   },
@@ -65,7 +65,7 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): GOV.UK quick check finding still not looked at after 7 hours. Job: govuk-quick. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/206. Report: status branch govuk-quick/report-latest.json. Findings mark: b2b2b2b2b2"
+     "text": "Backup wake (loose ends sweep): GOV.UK quick check finding still not looked at after 7 hours. Job: govuk-quick. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/206. Report: status branch govuk-quick/report-latest.json. Findings mark: b2b2b2b2b2"
     }
    ]
   },
@@ -76,7 +76,7 @@
    "wakes": [
     {
      "task": "C",
-     "text": "Backup wake (watch the watcher): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/220. Report: status branch law-box-check/report-latest.json. Findings mark: c4c4c4c4c4"
+     "text": "Backup wake (loose ends sweep): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/220. Report: status branch law-box-check/report-latest.json. Findings mark: c4c4c4c4c4"
     }
    ]
   },
@@ -95,7 +95,7 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/201. Report: status branch page-watch/report-latest.json. Findings mark: a1a1a1a1a1"
+     "text": "Backup wake (loose ends sweep): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/201. Report: status branch page-watch/report-latest.json. Findings mark: a1a1a1a1a1"
     }
    ]
   },
@@ -106,7 +106,7 @@
    "wakes": [
     {
      "task": "C",
-     "text": "Backup wake (watch the watcher): Site pages finding still not looked at after 50 hours. Job: site-pages. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/215. Report: status branch site-pages/report-latest.json. Findings mark: f3f3f3f3f3"
+     "text": "Backup wake (loose ends sweep): Site pages finding still not looked at after 50 hours. Job: site-pages. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/215. Report: status branch site-pages/report-latest.json. Findings mark: f3f3f3f3f3"
     }
    ]
   },
@@ -119,11 +119,11 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/224. Report: status branch page-watch/report-latest.json. Findings mark: ab12ab12ab"
+     "text": "Backup wake (loose ends sweep): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/224. Report: status branch page-watch/report-latest.json. Findings mark: ab12ab12ab"
     },
     {
      "task": "C",
-     "text": "Backup wake (watch the watcher): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/225. Report: status branch law-box-check/report-latest.json. Findings mark: cd34cd34cd"
+     "text": "Backup wake (loose ends sweep): Law box check finding still not looked at after 8 hours. Job: law-box-check. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/225. Report: status branch law-box-check/report-latest.json. Findings mark: cd34cd34cd"
     }
    ]
   },
@@ -134,7 +134,7 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/223. Report: status branch page-watch/report-latest.json. Findings mark: aaaaaaaaa1"
+     "text": "Backup wake (loose ends sweep): Page watch finding still not looked at after 7 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/223. Report: status branch page-watch/report-latest.json. Findings mark: aaaaaaaaa1"
     }
    ]
   },
@@ -153,7 +153,7 @@
    "wakes": [
     {
      "task": "A",
-     "text": "Backup wake (watch the watcher): Page watch finding still not looked at after 31 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/205. Report: status branch page-watch/report-latest.json. Findings mark: a5a5a5a5a5"
+     "text": "Backup wake (loose ends sweep): Page watch finding still not looked at after 31 hours. Job: page-watch. Alert issue: https://github.com/ukworkrights/ukwr-checks/issues/205. Report: status branch page-watch/report-latest.json. Findings mark: a5a5a5a5a5"
     }
    ]
   }

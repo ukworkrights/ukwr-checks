@@ -174,8 +174,18 @@ def nxt(o):
     st, prs = api('GET', '/pulls?state=open&per_page=100', repo=SITE)
     if st != 200: print('could not list open pull requests (%s)' % st); return 1
     for p in prs or []:
-        mm = re.search(r'\bv(\d{3,4})\b', p.get('title') or '')
-        if mm and not re.search(r'\bHELD\b|do not merge', p.get('title') or '', re.I): nums.append(int(mm.group(1)))
+        title = p.get('title') or ''
+        if re.search(r'\bHELD\b|do not merge', title, re.I): continue
+        # 10 Dec 2026: EVERY number in the title, not only the first. The stack PR #310 is titled "v944 + v946 + v947: ...",
+        # and reading only v944 made next say v946, a number already taken (found in the single source step 6 chat).
+        nums += [int(x) for x in re.findall(r'\bv(\d{3,4})\b', title)]
+        # and the build the branch itself carries (its ukwr-build.json), in case the title was not renamed
+        sha = (p.get('head') or {}).get('sha')
+        if sha:
+            st2, j2 = api('GET', '/contents/ukwr-build.json?ref=' + sha, repo=SITE)
+            try:
+                if st2 == 200 and j2: nums.append(int(re.sub(r'\D', '', json.loads(base64.b64decode(j2['content']))['build'])))
+            except Exception: pass
     try: m, _ = read()
     except RuntimeError: m = None
     if m and not stale(m): nums.append(int(re.sub(r'\D', '', m.get('build', 'v0')) or 0))

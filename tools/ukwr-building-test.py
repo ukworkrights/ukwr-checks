@@ -47,6 +47,17 @@ r, o = run('check'); t('check fresh 2', r == 2)
 r, o = run('next'); t('next counts the marker', o.strip() == 'v811')
 f.prs = [{'title': 'v812: something'}, {'title': 'HELD: do not merge - v743: parking'}]
 r, o = run('next'); t('next counts open PRs, not held', o.strip() == 'v813')
+f.prs = [{'title': 'v944 + v946 + v947: waiting changes (15)'}]
+r, o = run('next'); t('next reads every number in a title (stack PR #310, 10 Dec 2026)', o.strip() == 'v948')
+f.prs = [{'title': 'waiting changes (2)', 'head': {'sha': 'abc'}}]; keep = f.site_build
+real = f.__call__
+def headed(method, path, data=None, repo=b.REPO):
+    if repo == b.SITE and path.startswith('/contents/ukwr-build.json?ref=abc'):
+        return 200, {'content': base64.b64encode(json.dumps({'build': 'v950'}).encode()).decode()}
+    return real(method, path, data, repo)
+b.api = headed
+r, o = run('next'); t('next reads the build an open branch carries', o.strip() == 'v951')
+b.api = f
 f.prs = []
 r, o = run('done', '--build', 'v999'); t('done other build leaves it', r == 0 and f.file is not None)
 r, o = run('done', '--build', 'v810'); t('done 0 and off', r == 0 and f.file is None)

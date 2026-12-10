@@ -201,7 +201,7 @@ def chase(issues, now, prefix, seen, building=None, baseline_row=None, wake=None
         key = job + ':' + mark
         log('backup: %s #%d mark %s, %.1f hours old, looked %s, woken today %s' % (job, iss['number'], mark, hours, looked, seen.get(key) == today))
         if looked or hours < CHASE_HOURS or seen.get(key) == today: continue
-        text = ('Backup wake (watch the watcher): %s finding still not looked at after %.0f hours. Job: %s. Alert issue: https://github.com/%s/issues/%d. '
+        text = ('Backup wake (loose ends sweep): %s finding still not looked at after %.0f hours. Job: %s. Alert issue: https://github.com/%s/issues/%d. '
                 'Report: status branch %s/report-latest.json. Findings mark: %s' % (pre, hours, job, repo, iss['number'], job, mark))
         w = wake(task, text) if wake else {'ok': True, 'why': 'planned', 'session': ''}   # one try only: no idempotency key
         log('backup: Claude woken %s' % w.get('session', '')) if w['ok'] else log('backup: could not wake Claude %s' % w.get('why'))
