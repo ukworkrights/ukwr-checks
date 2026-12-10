@@ -10,6 +10,9 @@ one failed quietly.
     ukwr_wake.ready('C')               # True when the task's secrets are set
 
     python3 tools/ukwr_wake.py TASK TEXT   (prints one line; exit 0 woken, 2 not set up, 1 could not wake)
+    python3 tools/ukwr_wake.py --dispatch  (the ukwr-wake workflow: task, text and sender from the environment
+                                            WAKE_TASK, WAKE_TEXT, WAKE_FROM; only DISPATCH_TASKS; exit 0 woken, 1 refused
+                                            or could not wake, 2 not set up)
 
 Tasks: A = "UKWR build from GitHub finding (API)", C = "UKWR site and law findings (API)", inbox = "UKWR inbox (API)",
 records = "UKWR records (API)". Each reads its own pair of secrets from the environment (TASKS below).
@@ -31,6 +34,30 @@ TASKS = {
     'inbox': ('ROUTINE_INBOX_URL', 'ROUTINE_INBOX_TOKEN', 'UKWR inbox (API)'),
     'records': ('ROUTINE_R_URL', 'ROUTINE_R_TOKEN', 'UKWR records (API)'),
 }
+
+
+# 10 Dec 2026 (single source plan step 2, follow-up): the tasks another repo may wake through the ukwr-wake event
+# (.github/workflows/ukwr-wake.yml, sent by the site's after-publish action). Only the two findings tasks.
+DISPATCH_TASKS = ('A', 'C')
+DISPATCH_TEXT_MAX = 6000
+
+
+def from_dispatch(env=None):
+    """The ukwr-wake workflow's one step. Reads WAKE_TASK, WAKE_TEXT and WAKE_FROM (set from the event's client_payload
+    through the workflow's env, never written into the script), checks them and wakes the task once.
+    Returns (exit code, one line to print)."""
+    env = os.environ if env is None else env
+    task = (env.get('WAKE_TASK') or '').strip(); text = (env.get('WAKE_TEXT') or '').strip()
+    sender = ''.join(ch for ch in (env.get('WAKE_FROM') or '').strip()[:40] if ch.isalnum() or ch in '-_ .')
+    if task not in TASKS or task not in DISPATCH_TASKS:
+        return 1, 'wake: refused, task %r is not one this event may wake (%s)' % (task[:20], ', '.join(DISPATCH_TASKS))
+    if not text:
+        return 1, 'wake: refused, no text'
+    if len(text) > DISPATCH_TEXT_MAX: text = text[:DISPATCH_TEXT_MAX]
+    if not ready(task):
+        return 2, wake(task, text)['why']
+    r = wake(task, text)
+    return (0 if r['ok'] else 1), 'wake: %s (asked by %s)' % (r['why'], sender or 'unknown')
 
 
 def secrets(task):
@@ -73,6 +100,9 @@ def wake(task, text):
 
 
 if __name__ == '__main__':
+    if sys.argv[1:] == ['--dispatch']:
+        code, line = from_dispatch()
+        print(line); sys.exit(code)
     if len(sys.argv) != 3 or sys.argv[1] not in TASKS:
         print(__doc__); sys.exit(1)
     res = wake(sys.argv[1], sys.argv[2])
