@@ -77,9 +77,10 @@ jobs:
                   headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
               with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
           import sys; sys.path.insert(0, 'tools'); import ukwr_wake   # 10 Dec 2026: single source plan step 2
-          PREFIX = {}
-          if ukwr_wake.ready('A'): PREFIX.update({'page-watch': ('Page watch', 'A'), 'govuk-quick': ('GOV.UK quick check', 'A'), 'quote-check': ('Quote check', 'A'), 'whole-passage': ('Whole passage check', 'A'), 'dated-lines': ('Dates check', 'A')})
-          if ukwr_wake.ready('C'): PREFIX.update({'law-box-check': ('Law box check', 'C'), 'site-pages': ('Site pages', 'C')})
+          # 10 Dec 2026 (single source plan step 3a): which findings get a backup wake, their title and their task come from the
+          # one list of checks (tools/ukwr-checks-registry.json, "wakes" with "woken_by": "notify"), the same list notify wakes from.
+          import ukwr_registry
+          PREFIX = ukwr_registry.backup_wake(ready=ukwr_wake.ready)
           if not PREFIX:
               print('backup: no ROUTINE secrets, nothing to do'); raise SystemExit(0)
           def ts(x): return datetime.datetime.fromisoformat(x.replace('Z', '+00:00'))
@@ -102,7 +103,7 @@ jobs:
           for job, (pre, task) in PREFIX.items():
               iss = next((i for i in issues if (i.get('title') or '').startswith(pre)), None)
               if not iss: continue
-              if job in ('law-box-check', 'site-pages'):
+              if ukwr_registry.has_baseline(job):   # registry "baseline" (10 Dec 2026: the whole passage check too, as notify already treated it)
                   try:
                       with urllib.request.urlopen('https://raw.githubusercontent.com/%s/status/status/%s.json' % (repo, job), timeout=30) as r: last = json.load(r)
                       if last.get('result') == 'baseline' or (last.get('counts') or {}).get('baseline'):

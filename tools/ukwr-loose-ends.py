@@ -40,17 +40,20 @@ import sys, os, re, json, base64, hashlib, datetime, urllib.request, urllib.erro
 VERSION = 'loose-ends v2 (9 Dec 2026)'
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 UTC = datetime.timezone.utc
-# the title each check's finding issue starts with (tools/ukwr-notify.py PREFIX)
-PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up',
-          'site-links': 'Site links', 'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages',
-          'whole-passage': 'Whole passage check', 'dated-lines': 'Dates check', 'law-applied': '30 Nov law changes',
-          'download-watch': 'Download watch'}
-# B: checks that read OUR OWN pages in full on every run, so a fresh run after a fix shows the true state. The checks of
-# official pages are left out on purpose: the quote check has its own re-check (ukwr-quote-recheck.py); the GOV.UK quick
-# check and the page watch only look at what changed since their last run and drop a carried finding once its issue is
-# closed (ukwr-status-write.py); the law box check, whole passage check and dates check would only read official sites again.
-RERUN = {'site-pages': 'ukwr-site-pages.yml', 'site-links': 'ukwr-site-links.yml', 'site-seo': 'ukwr-site-seo.yml'}
-CLEAN_CLOSES = ('site-up', 'site-links', 'site-seo')     # A2: a later OK run proves the finding is gone
+# 10 Dec 2026 (single source plan step 3a): the names, the re-run list and the clean-closes list come from the one list of
+# checks, tools/ukwr-checks-registry.json (read through tools/ukwr_registry.py):
+#   PREFIX       = the title each check's finding issue starts with (registry "prefix", for checks with "issue": true)
+#   RERUN        = B: checks that read OUR OWN pages in full on every run, so a fresh run after a fix shows the true state
+#                  (registry "rerun_after_build"). The checks of official pages are left out on purpose: the quote check has
+#                  its own re-check (ukwr-quote-recheck.py); the GOV.UK quick check and the page watch only look at what
+#                  changed since their last run and drop a carried finding once its issue is closed (ukwr-status-write.py);
+#                  the law box check, whole passage check and dates check would only read official sites again.
+#   CLEAN_CLOSES = A2: a later OK run proves the finding is gone (registry "clean_closes")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ukwr_registry
+PREFIX = ukwr_registry.prefixes('issue')
+RERUN = {j: ukwr_registry.check(j)['workflow'] for j in ukwr_registry.ids('rerun_after_build')}
+CLEAN_CLOSES = tuple(ukwr_registry.ids('clean_closes'))
 OWN = 'Loose ends'
 STALE_ISSUE_HOURS = 48
 OLD_FAULT_DAYS = 5

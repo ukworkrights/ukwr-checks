@@ -15,6 +15,11 @@ DUE_DAYS     days until the job is due again (7 for weekly; +1 day grace is adde
 Exit code: 0 = ran (with or without findings), 1 = the check failed or looks broken (so GitHub marks the run red).
 """
 import sys, os, re, json, gzip, shutil, datetime, glob
+# 10 Dec 2026 (single source plan step 3a): which checks are carried, use the waiting list, write their own result or keep
+# state.json comes from the one list of checks, tools/ukwr-checks-registry.json (flags "carry", "waiting_list", "self_report",
+# "keeps_state"), not from lists typed here. The per-check branches below stay until single source plan step 4.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ukwr_registry
 
 job, out, st, rc, run_url, due_days, fpr = sys.argv[1:8]
 rc = int(rc); due_days = float(due_days)   # days; may be a fraction for hourly jobs
@@ -33,7 +38,7 @@ rep = json.load(open(rep_path, encoding='utf-8')) if os.path.exists(rep_path) el
 # unfixed finding is CARRIED: it stays in this run's report (marked "carried") until the check's alert issue is closed
 # (dealt with, or closed by the merged preview) or it is 3 days old. The findings mark in ukwr-notify.py stays the same for
 # carried findings, so nobody is woken twice for the same change.
-CARRY = {'govuk-quick': 'GOV.UK quick check', 'page-watch': 'Page watch'}
+CARRY = ukwr_registry.carry()      # {id: issue title prefix}: the GOV.UK quick check and the page watch
 def _items(j, r):
     if j == 'govuk-quick':
         b = r.get('box_check') or {}
@@ -88,7 +93,7 @@ if job in CARRY and rep is not None and rc == 0 and not rep.get('baseline'):
 # the preview without merging) are moved to rep['turned_down'] the same way. EXCEPT: when the GOV.UK quick check or the page
 # watch sees the page change AGAIN after the change was built (a fresh, not carried, finding), it stays a finding, so the
 # waiting preview gets the newest words. Entries older than 30 days are dropped.
-WAIT_JOBS = ('govuk-quick', 'quote-check', 'page-watch')
+WAIT_JOBS = tuple(ukwr_registry.ids('waiting_list'))      # the GOV.UK quick check, the page watch and the quote check
 waiting_n = 0; turned_n = 0; waiting_builds = []
 if job in WAIT_JOBS and rep is not None and rc == 0 and not rep.get('baseline'):
     wp = os.path.join(st, 'waiting', 'waiting.json')
@@ -264,7 +269,7 @@ elif job == 'whole-passage':
     if counts['headings'] < 5000: result = 'check looks broken'; why = 'fewer than 5,000 guide headings checked'
     elif baseline: result = 'baseline'
     elif new: result = 'findings'
-elif job in ('inbox-look', 'law-applied', 'part-quote-count', 'download-watch', 'second-check'):   # second-check: 5 Dec 2026, free model shadow, a count only
+elif job in ukwr_registry.ids('self_report'):   # registry "self_report": inbox look, 30 Nov law changes, part-quote count, download watch, free second check (5 Dec 2026, shadow, a count only)
     # 5 Dec 2026 (owner's yes, phone-first plan parts 5 and 7): these looks decide their own result (they know whether a Claude
     # task was woken, whether a law change has been applied, or that a count is only a count) and write result, why and counts
     # into report.json. "failed" and "check looks broken" turn the run red like any other check.
@@ -372,7 +377,7 @@ if job == 'download-watch' and rep is not None and os.path.isdir(os.path.join(ou
     for f in os.listdir(os.path.join(out, 'files')):
         if re.match(r'^[a-z0-9-]+\.(docx|txt)$', f): shutil.copy(os.path.join(out, 'files', f), os.path.join(st, job, 'files', f))
 sf = os.path.join(out, 'state.json')       # 29 Nov 2026: the two new checks carry on from where they stopped
-if job in ('law-box-check', 'site-pages', 'second-check') and rep is not None and os.path.exists(sf) and result not in ('failed', 'check looks broken'):
+if job in ukwr_registry.ids('keeps_state') and rep is not None and os.path.exists(sf) and result not in ('failed', 'check looks broken'):
     shutil.copy(sf, os.path.join(st, job, 'state.json'))
 # keeps Netlify from building this branch if branch deploys are ever switched on
 open(os.path.join(st, 'netlify.toml'), 'w').write('# status branch: data only, never a site\n[build]\n  ignore = "exit 0"\n')

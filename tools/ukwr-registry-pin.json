@@ -1,0 +1,378 @@
+{
+ "loose_ends": {
+  "CLEAN_CLOSES": [
+   "site-up",
+   "site-links",
+   "site-seo"
+  ],
+  "PREFIX": {
+   "dated-lines": "Dates check",
+   "download-watch": "Download watch",
+   "govuk-quick": "GOV.UK quick check",
+   "law-applied": "30 Nov law changes",
+   "law-box-check": "Law box check",
+   "page-watch": "Page watch",
+   "quote-check": "Quote check",
+   "site-links": "Site links",
+   "site-pages": "Site pages",
+   "site-seo": "Site SEO",
+   "site-up": "Site up",
+   "whole-passage": "Whole passage check"
+  },
+  "RERUN": {
+   "site-links": "ukwr-site-links.yml",
+   "site-pages": "ukwr-site-pages.yml",
+   "site-seo": "ukwr-site-seo.yml"
+  }
+ },
+ "notify": {
+  "coming-up": {
+   "posts": [],
+   "stderr": "",
+   "stdout": [
+    "notify: nothing to send (heads-up)"
+   ],
+   "wakes": []
+  },
+  "dated-lines": {
+   "posts": [
+    {
+     "data": {
+      "body": "These quote boxes have a date that is today (or one a missed run did not reach). Each official page should be read today to see whether its words have changed.\n\n- 2026-12-10: guide-h.html, \"Pay\" (https://www.gov.uk/h). from 10 December 2026\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/dated-lines/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to check these official pages today (the build from finding task). If the words changed it sends you a preview to merge or a wording file; if nothing changed it closes this as a pass. If you hear nothing within an hour, say \"check the dates\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 8bd92e92af",
+      "title": "Dates check 2026-12-10: 1 dated line in our quote boxes reached today"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: Claude woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Dates check found something: Dates check 2026-12-10: 1 dated line in our quote boxes reached today. Job: dated-lines. Run: local. Report: status branch dated-lines/report-latest.json (also dated-lines/reports/2026-12-10.json). Findings mark: 8bd92e92af"
+    }
+   ]
+  },
+  "download-watch": {
+   "posts": [
+    {
+     "data": {
+      "body": "An official template that is only given as a Word download is not the same as when we last read it.\n\n- Acas letter: changed. Official page: https://www.acas.org.uk/x. New document: download-watch/files/x.docx (its words: x.txt). Quoted on: letter-x.html.\n\n  Taken out: old line\n\n  Added: new line\n\nWoken by the check itself: task A woken (test)\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/download-watch/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: if a page on the site quotes the file, the build from finding task has been woken to update it from the new document as a preview for you to merge. If no page quotes it yet, nothing is built: the new document is saved for when one does. If you hear nothing within an hour, say \"look at the download watch\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 63542a0a63",
+      "title": "Download watch 2026-12-10: 1 official download changed"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1"
+   ],
+   "wakes": []
+  },
+  "govuk-quick": {
+   "posts": [
+    {
+     "data": {
+      "body": "GOV.UK changed 1 of our source pages since 2026-12-10T10:00:00Z. Their boxes were checked word for word: 4 checked, 1 no longer match, 0 pages gone.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/govuk-quick/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. If you hear nothing within an hour, say \"build the page watch findings\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 6f71bd5755",
+      "title": "GOV.UK quick check 2026-12-10 04:47: 1 of our boxes no longer match, 0 pages gone"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: Claude woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "A",
+     "text": "GOV.UK quick check found something: GOV.UK quick check 2026-12-10 04:47: 1 of our boxes no longer match, 0 pages gone. Job: govuk-quick. Run: local. Report: status branch govuk-quick/report-latest.json (also govuk-quick/reports/2026-12-10.json). Findings mark: 6f71bd5755"
+    }
+   ]
+  },
+  "inbox-look": {
+   "posts": [],
+   "stderr": "",
+   "stdout": [
+    "notify: inbox-look raises no issue (2 new emails: inbox task woken)"
+   ],
+   "wakes": []
+  },
+  "law-applied": {
+   "posts": [
+    {
+     "data": {
+      "body": "legislation.gov.uk (or nidirect, item 4) has moved on one of the four changes watched since 30 Nov 2026.\n\n- Item 1: applied. Guide: guide-i.html. https://www.legislation.gov.uk/i Plan (owner, 30 Nov 2026): re-quote\n\nWoken by the check itself: task A woken (test)\n\n3 of 4 not yet applied, 0 done.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/law-applied/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: for a law change applied on legislation.gov.uk, the build from finding task has been woken to re-quote the old box from today's text and take the amending box off, as one preview for you to merge; for the nidirect item the site and law findings task has been woken to send you a wording file. If you hear nothing within an hour, say \"look at the 30 Nov law changes\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 8ba876680d",
+      "title": "30 Nov law changes 2026-12-10: 1 to deal with"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1"
+   ],
+   "wakes": []
+  },
+  "law-box-check": {
+   "posts": [
+    {
+     "data": {
+      "body": "12000 law boxes on 3000 links. Read tonight: 300. New: 1. Open in all: 4. By kind tonight: {\"not_in_force\": 1}.\n\nEvery one of these is a question for the owner (a wording file), never an automatic change.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/law-box-check/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. If you hear nothing within an hour, say \"look at the law box check\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 0a6d9596d9",
+      "title": "Law box check 2026-12-10: 1 new things to look at"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: site and law task woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "C",
+     "text": "Law box check found something new: Law box check 2026-12-10: 1 new things to look at. Job: law-box-check. Run: local. Report: status branch law-box-check/report-latest.json (also law-box-check/reports/2026-12-10.json). Findings mark: 0a6d9596d9"
+    }
+   ]
+  },
+  "law-box-check baseline": {
+   "posts": [
+    {
+     "data": {
+      "body": "0 law boxes on 0 links. Read tonight: 0. New: 1. Open in all: 0. By kind tonight: {}.\n\nEvery one of these is a question for the owner (a wording file), never an automatic change.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/law-box-check/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: this is a baseline run, so no Claude task is woken.\n\nClose this issue once it is dealt with.\n\nBaseline run: no Claude task is woken for these.\n\nFindings mark: ba7e2dcedc",
+      "title": "Law box check 2026-12-10: 1 new things to look at"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: site and law task not woken (no secrets, baseline run or no findings)"
+   ],
+   "wakes": []
+  },
+  "ok run": {
+   "posts": [],
+   "stderr": "",
+   "stdout": [
+    "notify: nothing to send (ok)"
+   ],
+   "wakes": []
+  },
+  "page-watch": {
+   "posts": [
+    {
+     "data": {
+      "body": "4000 pages read of 4100.\n\n2 changed (1 where one of our boxes is no longer on the page), 1 gone, 3 could not be read.\n\nThis only opens when one of our quoted boxes is no longer on its page, or a page has gone.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/page-watch/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. If you hear nothing within an hour, say \"build the page watch findings\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 734f704c78",
+      "title": "Page watch 2026-12-10: 2 official pages changed, 1 gone"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: Claude woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Page watch found something: Page watch 2026-12-10: 2 official pages changed, 1 gone. Job: page-watch. Run: local. Report: status branch page-watch/report-latest.json (also page-watch/reports/2026-12-10.json). Findings mark: 734f704c78"
+    }
+   ]
+  },
+  "part-quote-count": {
+   "posts": [],
+   "stderr": "",
+   "stdout": [
+    "notify: part-quote-count raises no issue (a count)"
+   ],
+   "wakes": []
+  },
+  "quote-check": {
+   "posts": [
+    {
+     "data": {
+      "body": "36000 boxes checked, 35997 matched.\n\n3 boxes on 2 pages no longer match, 0 source pages gone, 0 pages could not be read (0 boxes).\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/quote-check/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. If you hear nothing within an hour, say \"build the quote check findings\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: ac17d04b52",
+      "title": "Quote check 2026-12-10: 3 boxes no longer match, 0 sources gone"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: Claude woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Quote check found something: Quote check 2026-12-10: 3 boxes no longer match, 0 sources gone. Job: quote-check. Run: local. Report: status branch quote-check/report-latest.json (also quote-check/reports/2026-12-10.json). Findings mark: ac17d04b52"
+    }
+   ]
+  },
+  "quote-check heads-up": {
+   "posts": [
+    {
+     "data": {
+      "body": "9 boxes on www.sssc.uk.com have not been checked since 2026-11-25\n\nNothing changed on the site. These boxes are simply not being checked until the site lets the checker read it.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/quote-check/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. If you hear nothing within an hour, say \"build the quote check findings\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 4d2ebffdc5",
+      "title": "Quote check 2026-12-10: some official sites have not been read for 14 days"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken"
+   ],
+   "wakes": []
+  },
+  "quote-check not on linked page": {
+   "posts": [
+    {
+     "data": {
+      "body": "2 boxes newly found whose words are in GOV.UK data or a child page, not on the linked page as a visitor sees it. A link may need moving to the right part (a chat job, never automatic).\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/quote-check/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. If you hear nothing within an hour, say \"build the quote check findings\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: a27f526653",
+      "title": "Quote check 2026-12-10: 2 boxes whose words are not on the page they link"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken"
+   ],
+   "wakes": []
+  },
+  "quote-check re-check all clear": {
+   "posts": [],
+   "stderr": "",
+   "stdout": [],
+   "wakes": []
+  },
+  "second-check": {
+   "posts": [],
+   "stderr": "",
+   "stdout": [
+    "notify: second-check raises no issue (shadow)"
+   ],
+   "wakes": []
+  },
+  "site-links": {
+   "posts": [
+    {
+     "data": {
+      "body": "900 sitemap pages, 9000 internal links and 400 PDFs checked. 1 pages and 1 links do not answer (0 PDFs).\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/site-links/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: no Claude task is woken for this check. It runs again at its next time (and after every new build), and this issue closes by itself once the check finds nothing wrong. To have it fixed now, say \"look at the site check\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: d7281c085d",
+      "title": "Site links 2026-12-10: 2 broken links or pages"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1"
+   ],
+   "wakes": []
+  },
+  "site-pages": {
+   "posts": [
+    {
+     "data": {
+      "body": "900 pages read. New: 1. Open in all: 2. By kind: {\"dead_end\": 1}.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/site-pages/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, or sends you a wording file. If you hear nothing within an hour, say \"look at the site check\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 9fe88722ba",
+      "title": "Site pages 2026-12-10: 1 new faults on our own pages"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: site and law task woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "C",
+     "text": "Site pages found something new: Site pages 2026-12-10: 1 new faults on our own pages. Job: site-pages. Run: local. Report: status branch site-pages/report-latest.json (also site-pages/reports/2026-12-10.json). Findings mark: 9fe88722ba"
+    }
+   ]
+  },
+  "site-seo": {
+   "posts": [
+    {
+     "data": {
+      "body": "900 pages checked for title, description, canonical, noindex and one h1. Certificate days left: 60.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/site-seo/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: no Claude task is woken for this check. It runs again at its next time (and after every new build), and this issue closes by itself once the check finds nothing wrong. To have it fixed now, say \"look at the site check\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: a7a0d53980",
+      "title": "Site SEO 2026-12-10: 2 pages with problems"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1"
+   ],
+   "wakes": []
+  },
+  "site-up": {
+   "posts": [
+    {
+     "data": {
+      "body": "down twice in a row: /\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/site-up/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: no Claude task is woken for this check. It runs again at its next time (and after every new build), and this issue closes by itself once the check finds nothing wrong. To have it fixed now, say \"look at the site check\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 0f316f5539",
+      "title": "Site up 2026-12-10 04:47: the site did not answer twice in a row"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1"
+   ],
+   "wakes": []
+  },
+  "whole-passage": {
+   "posts": [
+    {
+     "data": {
+      "body": "1 new this week. In all: 3 lists with items left out, 2 paragraphs only partly quoted (long lists, the kept exception, not counted: 1). 5000 of 5100 guide headings complete.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/whole-passage/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. If you hear nothing within an hour, say \"build the whole passage findings\" in a UKWR chat.\n\nClose this issue once it is dealt with.\n\nFindings mark: 2d42f4a270",
+      "title": "Whole passage check 2026-12-10: 1 boxes leave out official words"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: Claude woken test://session"
+   ],
+   "wakes": [
+    {
+     "task": "A",
+     "text": "Whole passage check found something: Whole passage check 2026-12-10: 1 boxes leave out official words. Job: whole-passage. Run: local. Report: status branch whole-passage/report-latest.json (also whole-passage/reports/2026-12-10.json). Findings mark: 2d42f4a270"
+    }
+   ]
+  },
+  "whole-passage baseline": {
+   "posts": [
+    {
+     "data": {
+      "body": "0 new this week. In all: 0 lists with items left out, 0 paragraphs only partly quoted (long lists, the kept exception, not counted: 0). 0 of 0 guide headings complete.\n\nReport: https://github.com/ukworkrights/ukwr-checks/blob/status/whole-passage/reports/2026-12-10.json\n\nRun: local\n\nWhat happens next: this is a baseline run, so no Claude task is woken.\n\nClose this issue once it is dealt with.\n\nBaseline run: no Claude task is woken for these.\n\nFindings mark: 35fb0e0a09",
+      "title": "Whole passage check 2026-12-10: 0 boxes leave out official words"
+     },
+     "path": "issues"
+    }
+   ],
+   "stderr": "",
+   "stdout": [
+    "notify: issue opened https://github.com/test/issues/1",
+    "notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken"
+   ],
+   "wakes": []
+  }
+ }
+}

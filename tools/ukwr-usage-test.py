@@ -149,5 +149,17 @@ un = [(x['who'], x['expectedAt']) for x in out['unlogged']]
 ok(un == [(C, '2026-12-01T02:00:00Z'), (A, '2026-12-02T18:00:00Z')], 'runs that did not log: C and A, never the weekly update on a day it is not due (%s)' % un)
 ok('dailyUpdate' not in cfg, 'the weekly update timetable lives only in tools/ukwr-claude-tasks.json')
 
+# 10 Dec 2026 (single source plan step 3a): the wakes come from tools/ukwr-checks-registry.json, which adds the three the old
+# "wakes" list left out. The 30 Nov law changes can wake A or C: a line from either counts.
+g2 = g + [{'job': 'dated-lines', 'ran_at': '2026-12-02T06:07:00+00:00', 'result': 'findings'},     # A logged? no (A's line is 00:05): flagged
+          {'job': 'law-applied', 'ran_at': '2026-12-01T23:55:00+00:00', 'result': 'findings'},     # A logged at 00:05 the next day: fine
+          {'job': 'download-watch', 'ran_at': '2026-12-02T20:00:00+00:00', 'result': 'findings'}]  # A never logged: flagged
+open(os.path.join(d, 'status', 'runs.jsonl'), 'w').write('\n'.join(json.dumps(x) for x in g2) + '\n')
+out, _ = B.build(d, cfg, now)
+un = [(x['who'], x['expectedAt']) for x in out['unlogged']]
+ok(un == [(C, '2026-12-01T02:00:00Z'), (A, '2026-12-02T06:07:00Z'), (A, '2026-12-02T18:00:00Z'), (A, '2026-12-02T20:00:00Z')],
+   'the dates check and the download watch are tied to task A; the 30 Nov law changes count a line from A or C (%s)' % un)
+ok('wakes' not in cfg, 'the costs config no longer keeps its own list of wakes (the registry does)')
+
 print('ukwr-usage test: %d passed, %d failed' % (P, F))
 sys.exit(1 if F else 0)

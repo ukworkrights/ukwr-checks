@@ -6,6 +6,11 @@ Usage: ukwr-notify.py JOB STATUS_ROW_JSON
 Opens an issue only for result "findings". Failed or broken runs go red, and GitHub emails about those itself.
 Needs GITHUB_TOKEN and GITHUB_REPOSITORY. Never fails the run (exit 0 always)."""
 import sys, os, json, hashlib, re, urllib.request
+# 10 Dec 2026 (single source plan step 3a): the title prefix, who is woken and the "What happens next" words come from the one
+# list of checks, tools/ukwr-checks-registry.json (read through tools/ukwr_registry.py). This file keeps only how each check's
+# report is read and turned into a title and lines (single source plan step 4 moves that into the checks).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ukwr_registry
 
 job, row_path = sys.argv[1], sys.argv[2]
 try:
@@ -37,7 +42,7 @@ if row.get('result') not in ('findings', 'heads-up') or (row.get('result') == 'h
     print('notify: nothing to send (%s)' % row.get('result')); sys.exit(0)
 # 5 Dec 2026 (phone-first plan parts 5 and 7b): the inbox look wakes its own Claude task and the part-quote count is a count;
 # neither opens an issue (the Checks tab shows their row and its "why").
-if job in ('inbox-look', 'part-quote-count', 'second-check'):   # second-check: shadow only, nobody is told
+if ukwr_registry.check(job) and not ukwr_registry.check(job)['issue']:   # registry "issue": false (inbox look, part-quote count, free second check: shadow only, nobody is told)
     print('notify: %s raises no issue (%s)' % (job, row.get('why', '')[:100])); sys.exit(0)
 c = row.get('counts', {})
 repo = os.environ['GITHUB_REPOSITORY']
@@ -138,32 +143,16 @@ body = '\n\n'.join(lines + [
     'Report: ' + report, 'Run: ' + row.get('run_url', ''),
     # 2 Dec 2026 (owner: "when the first message came to me ... it's being looked into ... be in the first message? So I know it's
     # being worked on"): new findings wake a Claude task straight away (below), so the first message says so; the chat phrase is the backup.
-    ('What happens next: for a law change applied on legislation.gov.uk, the build from finding task has been woken to re-quote the old box '
-     'from today\'s text and take the amending box off, as one preview for you to merge; for the nidirect item the site and law findings task '
-     'has been woken to send you a wording file. If you hear nothing within an hour, say "look at the 30 Nov law changes" in a UKWR chat.' if job == 'law-applied' else
-     'What happens next: if a page on the site quotes the file, the build from finding task has been woken to update it from the new document '
-     'as a preview for you to merge. If no page quotes it yet, nothing is built: the new document is saved for when one does. '
-     'If you hear nothing within an hour, say "look at the download watch" in a UKWR chat.' if job == 'download-watch' else
-     # 9 Dec 2026 (the owner's yes): only Site pages wakes the site and law task (below). Site up, Site links and Site SEO wake nobody,
-     # and the loose ends sweep closes their issue once the check is OK again, so the first message says exactly that.
-     'What happens next: no Claude task is woken for this check. It runs again at its next time (and after every new build), and this '
-     'issue closes by itself once the check finds nothing wrong. To have it fixed now, say "look at the site check" in a UKWR chat.' if job in ('site-up', 'site-links', 'site-seo') else
-     'What happens next: Claude has been asked to look at this now (the site and law findings task). It fixes what it can as a preview for you to merge, '
-     'or sends you a wording file. If you hear nothing within an hour, say "look at the site check" in a UKWR chat.' if job.startswith('site-') else
-     'What happens next: Claude has been asked to look at this now (the site and law findings task). Any decision comes to you as a wording file. '
-     'If you hear nothing within an hour, say "look at the law box check" in a UKWR chat.' if job == 'law-box-check' else
-     'What happens next: Claude has been asked to check these official pages today (the build from finding task). If the words changed it sends you '
-     'a preview to merge or a wording file; if nothing changed it closes this as a pass. If you hear nothing within an hour, say "check the dates" in a UKWR chat.' if job == 'dated-lines' else
-     'What happens next: Claude has been asked to look at this now (the build from finding task). It checks each change, builds a preview, '
-     'gets the independent check and sends you the preview to merge, or a wording file. Nothing is live until you merge. '
-     'If you hear nothing within an hour, say "build the %s findings" in a UKWR chat.' % ('page watch' if job == 'govuk-quick' else job.replace('-', ' '))),
+    # 9 Dec 2026 (the owner's yes): only Site pages wakes the site and law task. Site up, Site links and Site SEO wake nobody, and the
+    # loose ends sweep closes their issue once the check is OK again, so the first message says exactly that.
+    # 10 Dec 2026 (single source plan step 3a): the words are the registry's "next" for the check ("next_heads_up" for the quote
+    # check's 14-day heads-up, which wakes nobody), the same list the Checks tab reads.
+    ukwr_registry.next_words(job, heads_up=(row.get('result') == 'heads-up')),
     'Close this issue once it is dealt with.'])
 # 29 Nov 2026 (audit fix 5): one open issue per check, but a NEW finding is never hidden behind an old open issue.
 # Each finding list gets a mark. Same mark as the open issue: nothing sent, nobody woken. Different: added to the open issue
 # as a comment (GitHub tells the owner) and the wake step below runs.
-PREFIX = {'page-watch': 'Page watch', 'govuk-quick': 'GOV.UK quick check', 'quote-check': 'Quote check', 'site-up': 'Site up', 'site-links': 'Site links',
-          'site-seo': 'Site SEO', 'law-box-check': 'Law box check', 'site-pages': 'Site pages', 'whole-passage': 'Whole passage check', 'dated-lines': 'Dates check',
-          'law-applied': '30 Nov law changes', 'download-watch': 'Download watch', 'inbox-look': 'Inbox look', 'part-quote-count': 'Part-quote count'}.get(job, job)
+PREFIX = ukwr_registry.prefix(job)      # 10 Dec 2026: the registry's "prefix" (the job id for a job it does not know)
 try: r
 except NameError: r = {}
 try:
@@ -186,9 +175,9 @@ else:
 sig = hashlib.sha1(json.dumps(sig_src, ensure_ascii=False).encode()).hexdigest()[:10]
 # 30 Nov 2026 (owner's yes, review leftover 2): a law box check or site pages run that wakes nobody (baseline) says so, so the
 # backup wake in watch the watcher leaves it alone.
-if job in ('law-box-check', 'site-pages', 'whole-passage') and c.get('baseline'):
-    body = re.sub(r'What happens next: [^\n]*', 'What happens next: this is a baseline run, so no Claude task is woken.', body)
-    body += '\n\nBaseline run: no Claude task is woken for these.'
+if ukwr_registry.has_baseline(job) and c.get('baseline'):      # registry "baseline": law box check, site pages, whole passage
+    body = re.sub(r'What happens next: [^\n]*', lambda _m: ukwr_registry.notify_word('baseline_next'), body)
+    body += '\n\n' + ukwr_registry.notify_word('baseline_line')
 body += '\n\nFindings mark: ' + sig
 def gh(path, data=None):
     rq = urllib.request.Request('https://api.github.com/repos/%s%s' % (repo, path), method='POST' if data is not None else 'GET',
@@ -242,12 +231,14 @@ except Exception as e:
 # wakes Claude once. One try only: the endpoint has no idempotency key, so a retry could start two sessions.
 # 10 Dec 2026 (single source plan step 2): every wake goes through tools/ukwr_wake.py (one copy of the address check,
 # the headers, the API version and the one-try rule).
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_wake
-if ukwr_wake.ready('A') and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
+# 10 Dec 2026 (single source plan step 3a): which checks wake task A or C here is the registry's "wakes" with "woken_by": "notify".
+import ukwr_wake
+WAKES_A = ukwr_registry.wakers('A', 'notify'); WAKES_C = ukwr_registry.wakers('C', 'notify')
+if ukwr_wake.ready('A') and job in WAKES_A and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
     w = ukwr_wake.wake('A', '%s found something: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
         PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig))
     print('notify: Claude woken', w['session']) if w['ok'] else print('notify: could not wake Claude', w['why'])
-elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines'):
+elif job in WAKES_A:
     print('notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken')
 
 # 30 Nov 2026 (owner's yes): the law box check and the site pages check wake their own Claude Code task "UKWR site and law
@@ -255,7 +246,7 @@ elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated
 # wording file issue; it never builds a law box change. Same rules: new findings only, one try.
 # 5 Dec 2026 (phone-first plan part 7a): the 30 Nov law changes check wakes Claude itself (task A for an applied law change,
 # task C for the nidirect item), from tools/ukwr-law-applied.py, for NEW states only. This script only opens its issue.
-if job in ('law-box-check', 'site-pages'):
+if job in WAKES_C:
     if ukwr_wake.ready('C') and row.get('result') == 'findings' and not c.get('baseline'):
         w = ukwr_wake.wake('C', '%s found something new: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
             PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig))
