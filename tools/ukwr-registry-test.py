@@ -244,6 +244,13 @@ def main():
     check('registry: the Checks tab words (say) say the same about waking as the issue words',
           all(('No Claude task is woken' in c['say'] or 'no Claude task is woken' in c['say']) == (not c['wakes']) for c in reg['checks'] if c['issue'] and c['say'] and c['id'] not in ('law-applied', 'download-watch')),
           [(c['id'], c['say'][:60]) for c in reg['checks'] if c['issue']])
+    # 10 Dec 2026 (step 3 follow-up): the Checks tab words name no build numbers, and the 30 Nov law changes words cover both of
+    # what tools/ukwr-law-applied.py watches: legislation.gov.uk applying a change (task A) and the nidirect page (task C).
+    check('registry: no say or next words name a build number', not [c['id'] for c in reg['checks'] if re.search(r'\bv\d{3,4}\b', (c.get('say') or '') + (c.get('next') or ''))],
+          [c['id'] for c in reg['checks'] if re.search(r'\bv\d{3,4}\b', (c.get('say') or '') + (c.get('next') or ''))])
+    la = R.check('law-applied')
+    check('registry: the 30 Nov law changes say line covers legislation.gov.uk and the nidirect page, and its two tasks',
+          'legislation.gov.uk' in la['say'] and 'nidirect' in la['say'] and 'preview' in la['say'] and 'wording file' in la['say'] and set(la['wakes']) == {'A', 'C'}, la['say'])
     check('registry: re-run after a build only for checks with a workflow', all(c['workflow'] for c in reg['checks'] if c['rerun_after_build']))
 
     # 2. the registry and the workflow files agree (GitHub needs the timetable in the file; this keeps them equal)

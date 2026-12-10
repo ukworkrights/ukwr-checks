@@ -468,7 +468,7 @@
    "clean_closes": false,
    "next": "What happens next: for a law change applied on legislation.gov.uk, the build from finding task has been woken to re-quote the old box from today's text and take the amending box off, as one preview for you to merge; for the nidirect item the site and law findings task has been woken to send you a wording file. If you hear nothing within an hour, say \"look at the 30 Nov law changes\" in a UKWR chat.",
    "chat": "look at the 30 Nov law changes",
-   "say": "legislation.gov.uk has applied one of the 30 Nov 2026 law changes. Claude has been asked to re-quote the box from today's text as a preview for your Merge (v881). If nothing comes within an hour, say \"look at the 30 Nov law changes\" in a UKWR chat."
+   "say": "legislation.gov.uk has applied one of the 30 Nov 2026 law changes, or the nidirect page we quote no longer says the words we watch. For a law change, Claude has been asked to re-quote the box from today's text as a preview for your Merge. For the nidirect page, Claude has been asked to send you a wording file to decide. If nothing comes within an hour, say \"look at the 30 Nov law changes\" in a UKWR chat."
   },
   {
    "id": "part-quote-count",

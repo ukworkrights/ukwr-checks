@@ -55,6 +55,34 @@ try:
             if 'claude_code/routines' in s or re.search(r"anthropic-version['\"]?\s*:\s*['\"]2026", s): hits.append(d + '/' + fn)
     check('no other file talks to the Claude task address or sets its API version (ukwr_ai.py uses the separate messages API)', hits == [], hits)
 
+    # 2b. the ukwr-wake workflow (10 Dec 2026, follow-up): the site's after-publish asks this repo to wake task A
+    if os.path.exists(cap): os.remove(cap)
+    os.environ['ROUTINE_FIRE_URL'] = URL; os.environ['ROUTINE_FIRE_TOKEN'] = 'tok'
+    code, line = W.from_dispatch({'WAKE_TASK': 'A', 'WAKE_TEXT': 'UKWR after publish: new law', 'WAKE_FROM': 'after-publish'})
+    sent = [json.loads(l) for l in open(cap, encoding='utf-8')] if os.path.exists(cap) else []
+    check('dispatch: task A woken once with the text, says who asked', code == 0 and len(sent) == 1 and sent[0]['task'] == 'A'
+          and sent[0]['body'] == {'text': 'UKWR after publish: new law'} and 'after-publish' in line, (code, line, sent))
+    for bad in ({'WAKE_TASK': 'inbox', 'WAKE_TEXT': 'x'}, {'WAKE_TASK': 'Z', 'WAKE_TEXT': 'x'}, {'WAKE_TASK': '', 'WAKE_TEXT': 'x'},
+                {'WAKE_TASK': 'A', 'WAKE_TEXT': '   '}, {'WAKE_TASK': 'A; rm -rf /', 'WAKE_TEXT': 'x'}):
+        code, line = W.from_dispatch(bad)
+        check('dispatch: refused %r' % bad['WAKE_TASK'], code == 1 and 'refused' in line and len(open(cap).readlines()) == 1, (code, line))
+    code, line = W.from_dispatch({'WAKE_TASK': 'A', 'WAKE_TEXT': 'y' * 9000})
+    sent = [json.loads(l) for l in open(cap, encoding='utf-8')]
+    check('dispatch: a long text is cut to %d characters' % W.DISPATCH_TEXT_MAX, code == 0 and len(sent[-1]['body']['text']) == W.DISPATCH_TEXT_MAX)
+    os.environ.pop('ROUTINE_FIRE_URL'); os.environ.pop('ROUTINE_FIRE_TOKEN')
+    code, line = W.from_dispatch({'WAKE_TASK': 'A', 'WAKE_TEXT': 'x'})
+    check('dispatch: no secrets, exit 2, nothing sent', code == 2 and len(open(cap).readlines()) == 2, (code, line))
+    env = dict(os.environ, WAKE_TASK='C', WAKE_TEXT='cli dispatch', WAKE_FROM='test')
+    rc = subprocess.run([sys.executable, os.path.join(HERE, 'ukwr_wake.py'), '--dispatch'], capture_output=True, text=True, env=env)
+    check('dispatch: the command line the workflow runs wakes task C', rc.returncode == 0 and 'task C woken' in rc.stdout, rc.stdout + rc.stderr)
+    wf = open(os.path.join(ROOT, '.github', 'workflows', 'ukwr-wake.yml'), encoding='utf-8').read()
+    runs = re.findall(r'^\s*run:(.*(?:\n\s{10,}.*)*)', wf, re.M)
+    check('workflow: listens for repository_dispatch ukwr-wake and runs ukwr_wake (what the site looks for)',
+          'repository_dispatch' in wf and 'types: [ukwr-wake]' in wf and 'ukwr_wake.py --dispatch' in wf)
+    check('workflow: the event payload reaches the script through env only (no ${{ }} in run:)', runs and not any('${{' in r for r in runs), runs)
+    check('workflow: task, text and sender come from client_payload', all(('WAKE_%s: ${{ github.event.client_payload.%s }}' % (k.upper(), k)) in wf for k in ('task', 'text', 'from')))
+    check('workflow: only read access to the repo', 'contents: read' in wf and 'write' not in wf)
+
     # 3. notify wakes task A through the helper with the same text
     os.remove(cap)
     st = os.path.join(tmp, 'st'); os.makedirs(os.path.join(st, 'status')); os.makedirs(os.path.join(st, 'page-watch'))
