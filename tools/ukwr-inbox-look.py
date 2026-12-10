@@ -132,8 +132,8 @@ if new_total == 0:
     rep['result'] = 'ok'; rep['why'] = ''
     finish()
 rep['result'] = 'findings'
-url = os.environ.get('ROUTINE_INBOX_URL', '').strip(); tok = os.environ.get('ROUTINE_INBOX_TOKEN', '').strip()
-if not (tok and url.startswith('https://api.anthropic.com/v1/claude_code/routines/')):
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_wake   # 10 Dec 2026: single source plan step 2
+if not ukwr_wake.ready('inbox'):
     rep['why'] = '%d new since the last look, but the inbox task is not set up yet (secrets ROUTINE_INBOX_URL and ROUTINE_INBOX_TOKEN): nothing woken' % new_total
     finish()
 if DRY:
@@ -141,14 +141,11 @@ if DRY:
     finish()
 text = ('Inbox look found %d new (%d emails%s) since %s. Job: inbox-look. Run: %s. Read the mailbox and the owner inbox as your instructions say.'
         % (new_total, new_mail, (', %d owner inbox items' % counts['new_site_items']) if counts['new_site_items'] else '', last_at or 'the first look', run_url))
-rq = urllib.request.Request(url, method='POST', data=json.dumps({'text': text}).encode(),
-                            headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-try:
-    with urllib.request.urlopen(rq, timeout=30) as r:
-        session = json.load(r).get('claude_code_session_url', '')
+w = ukwr_wake.wake('inbox', text)
+if w['ok']:
     counts['woke_at'] = now.isoformat()
     rep['why'] = '%d new since the last look: inbox task woken' % new_total
-    print('inbox-look: Claude woken', session)
-except Exception as e:
-    rep['why'] = '%d new since the last look, but the inbox task could not be woken: %s' % (new_total, str(e)[:100])
+    print('inbox-look: Claude woken', w['session'])
+else:
+    rep['why'] = '%d new since the last look, but %s' % (new_total, w['why'])
 finish()

@@ -32,6 +32,10 @@ jobs:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
     steps:
+      # 10 Dec 2026 (single source plan step 2): the backup wake below uses tools/ukwr_wake.py, so the repo is checked out first.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
       - name: Is Site up still running?
         run: |
           python3 - <<'PY'
@@ -72,13 +76,10 @@ jobs:
                   data=json.dumps(data).encode() if data is not None else None,
                   headers={'Authorization': 'Bearer ' + tok, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json'})
               with urllib.request.urlopen(rq, timeout=30) as r: return json.load(r)
-          def secret(u, t):
-              u = os.environ.get(u, '').strip(); t = os.environ.get(t, '').strip()
-              return (u, t) if t and u.startswith('https://api.anthropic.com/v1/claude_code/routines/') else None
-          TASK_A = secret('ROUTINE_FIRE_URL', 'ROUTINE_FIRE_TOKEN'); TASK_C = secret('ROUTINE_C_URL', 'ROUTINE_C_TOKEN')
+          import sys; sys.path.insert(0, 'tools'); import ukwr_wake   # 10 Dec 2026: single source plan step 2
           PREFIX = {}
-          if TASK_A: PREFIX.update({'page-watch': ('Page watch', TASK_A), 'govuk-quick': ('GOV.UK quick check', TASK_A), 'quote-check': ('Quote check', TASK_A), 'whole-passage': ('Whole passage check', TASK_A), 'dated-lines': ('Dates check', TASK_A)})
-          if TASK_C: PREFIX.update({'law-box-check': ('Law box check', TASK_C), 'site-pages': ('Site pages', TASK_C)})
+          if ukwr_wake.ready('A'): PREFIX.update({'page-watch': ('Page watch', 'A'), 'govuk-quick': ('GOV.UK quick check', 'A'), 'quote-check': ('Quote check', 'A'), 'whole-passage': ('Whole passage check', 'A'), 'dated-lines': ('Dates check', 'A')})
+          if ukwr_wake.ready('C'): PREFIX.update({'law-box-check': ('Law box check', 'C'), 'site-pages': ('Site pages', 'C')})
           if not PREFIX:
               print('backup: no ROUTINE secrets, nothing to do'); raise SystemExit(0)
           def ts(x): return datetime.datetime.fromisoformat(x.replace('Z', '+00:00'))
@@ -98,7 +99,7 @@ jobs:
           seen = {k: v for k, v in seen.items() if v >= (now - datetime.timedelta(days=14)).strftime('%Y-%m-%d')}
           issues = [i for i in gh('/issues?state=open&per_page=50') if not i.get('pull_request')]
           woke = []
-          for job, (pre, (fire_url, fire_tok)) in PREFIX.items():
+          for job, (pre, task) in PREFIX.items():
               iss = next((i for i in issues if (i.get('title') or '').startswith(pre)), None)
               if not iss: continue
               if job in ('law-box-check', 'site-pages'):
@@ -119,12 +120,8 @@ jobs:
               if looked or hours < 6 or seen.get(key) == today: continue
               text = ('Backup wake (watch the watcher): %s finding still not looked at after %.0f hours. Job: %s. Alert issue: https://github.com/%s/issues/%d. '
                       'Report: status branch %s/report-latest.json. Findings mark: %s' % (pre, hours, job, repo, iss['number'], job, mark))
-              rq = urllib.request.Request(fire_url, method='POST', data=json.dumps({'text': text}).encode(),
-                  headers={'Authorization': 'Bearer ' + fire_tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-              try:   # one try only: the endpoint has no idempotency key
-                  with urllib.request.urlopen(rq, timeout=30) as r: print('backup: Claude woken', json.load(r).get('claude_code_session_url', ''))
-              except Exception as e:
-                  print('backup: could not wake Claude', str(e)[:120])
+              w = ukwr_wake.wake(task, text)   # one try only: the endpoint has no idempotency key
+              print('backup: Claude woken', w['session']) if w['ok'] else print('backup: could not wake Claude', w['why'])
               seen[key] = today; woke.append(key)
           if woke:
               data = {'message': 'backup wake ' + today, 'branch': 'status', 'content': base64.b64encode(json.dumps(seen, indent=1, sort_keys=True).encode()).decode()}

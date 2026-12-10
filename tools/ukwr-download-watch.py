@@ -160,21 +160,15 @@ rep['woken'] = []
 a_items = [x for x in new_findings if x.get('pages')]
 repo = os.environ.get('GITHUB_REPOSITORY', 'ukworkrights/ukwr-checks')
 run_url = '%s/%s/actions/runs/%s' % (os.environ.get('GITHUB_SERVER_URL', 'https://github.com'), repo, os.environ.get('GITHUB_RUN_ID', ''))
-u = os.environ.get('ROUTINE_FIRE_URL', '').strip(); k = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
+import ukwr_wake   # 10 Dec 2026: single source plan step 2 (tools/ is already on the path for ukwr_polite)
 if DRY:
     rep['woken'] = ['dry run: %d for task A, nobody woken' % len(a_items)]
-elif a_items and k and u.startswith('https://api.anthropic.com/v1/claude_code/routines/'):
-    import urllib.request
+elif a_items and ukwr_wake.ready('A'):
     text = ('Download watch: %d official download%s quoted on the site changed. Job: download-watch. Run: %s. Report: status branch '
             'download-watch/report-latest.json. The new documents are on the status branch (download-watch/files/). Follow the DOWNLOAD WATCH '
             'section of your instructions: ' % (len(a_items), 's' if len(a_items) > 1 else '', run_url)
             + ' '.join('[%s] %s. Pages: %s. New document: %s' % (x['id'], x['detail'], ', '.join(x['pages']), x.get('new_document', '')) for x in a_items))
-    rq = urllib.request.Request(u, method='POST', data=json.dumps({'text': text}).encode(),
-                                headers={'Authorization': 'Bearer ' + k, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-    try:
-        with urllib.request.urlopen(rq, timeout=30) as r: rep['woken'].append('task A woken: ' + json.load(r).get('claude_code_session_url', ''))
-    except Exception as e:
-        rep['woken'].append('task A could not be woken: ' + str(e)[:100])
+    rep['woken'].append(ukwr_wake.wake('A', text)['why'])
 elif a_items:
     rep['woken'].append('no ROUTINE_FIRE secrets: task A not woken')
 json.dump(rep, open(os.path.join(OUT, 'report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

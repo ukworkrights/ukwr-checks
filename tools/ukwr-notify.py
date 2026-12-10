@@ -240,40 +240,25 @@ except Exception as e:
 # Code task "UKWR build from GitHub finding (API)" with one, and put its link and token in the repo secrets ROUTINE_FIRE_URL and
 # ROUTINE_FIRE_TOKEN himself. Only NEW findings get here (same findings mark as the open issue stops above), so one change
 # wakes Claude once. One try only: the endpoint has no idempotency key, so a retry could start two sessions.
-tok = os.environ.get('ROUTINE_FIRE_TOKEN', '').strip()
-fire_url = os.environ.get('ROUTINE_FIRE_URL', '').strip()
-if not fire_url.startswith('https://api.anthropic.com/v1/claude_code/routines/'):
-    tok = ''
-if tok and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
-    wake = urllib.request.Request(fire_url, method='POST',
-        data=json.dumps({'text': '%s found something: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
-            PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig)}).encode(),
-        headers={'Authorization': 'Bearer ' + tok, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-    try:
-        with urllib.request.urlopen(wake, timeout=30) as r:
-            print('notify: Claude woken', json.load(r).get('claude_code_session_url', ''))
-    except Exception as e:
-        print('notify: could not wake Claude', str(e)[:120])
+# 10 Dec 2026 (single source plan step 2): every wake goes through tools/ukwr_wake.py (one copy of the address check,
+# the headers, the API version and the one-try rule).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_wake
+if ukwr_wake.ready('A') and job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines') and row.get('result') == 'findings' and (c.get('changed') or c.get('gone') or c.get('with_lost_boxes')):
+    w = ukwr_wake.wake('A', '%s found something: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
+        PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig))
+    print('notify: Claude woken', w['session']) if w['ok'] else print('notify: could not wake Claude', w['why'])
 elif job in ('page-watch', 'govuk-quick', 'quote-check', 'whole-passage', 'dated-lines'):
     print('notify: no ROUTINE_FIRE_URL / ROUTINE_FIRE_TOKEN secrets (or no new findings), Claude not woken')
 
 # 30 Nov 2026 (owner's yes): the law box check and the site pages check wake their own Claude Code task "UKWR site and law
 # findings (API)" (secrets ROUTINE_C_URL, ROUTINE_C_TOKEN). It fixes dead links as a preview and puts every decision in one
 # wording file issue; it never builds a law box change. Same rules: new findings only, one try.
-tok_c = os.environ.get('ROUTINE_C_TOKEN', '').strip()
-url_c = os.environ.get('ROUTINE_C_URL', '').strip()
 # 5 Dec 2026 (phone-first plan part 7a): the 30 Nov law changes check wakes Claude itself (task A for an applied law change,
 # task C for the nidirect item), from tools/ukwr-law-applied.py, for NEW states only. This script only opens its issue.
 if job in ('law-box-check', 'site-pages'):
-    if tok_c and url_c.startswith('https://api.anthropic.com/v1/claude_code/routines/') and row.get('result') == 'findings' and not c.get('baseline'):
-        wake_c = urllib.request.Request(url_c, method='POST',
-            data=json.dumps({'text': '%s found something new: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
-                PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig)}).encode(),
-            headers={'Authorization': 'Bearer ' + tok_c, 'anthropic-version': '2026-10-21', 'Content-Type': 'application/json'})
-        try:
-            with urllib.request.urlopen(wake_c, timeout=30) as r:
-                print('notify: site and law task woken', json.load(r).get('claude_code_session_url', ''))
-        except Exception as e:
-            print('notify: could not wake the site and law task', str(e)[:120])
+    if ukwr_wake.ready('C') and row.get('result') == 'findings' and not c.get('baseline'):
+        w = ukwr_wake.wake('C', '%s found something new: %s. Job: %s. Run: %s. Report: status branch %s/report-latest.json (also %s). Findings mark: %s' % (
+            PREFIX, title, job, row.get('run_url', ''), job, row.get('report', ''), sig))
+        print('notify: site and law task woken', w['session']) if w['ok'] else print('notify: could not wake the site and law task', w['why'])
     else:
         print('notify: site and law task not woken (no secrets, baseline run or no findings)')
