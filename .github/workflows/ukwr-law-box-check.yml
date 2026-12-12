@@ -37,7 +37,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: 'ff81b607b0b4'   # 10 Dec 2026: reads the Publication Log first (laws updated yesterday go first). Was 35cc55cb11cc
+      EXPECTED_FINGERPRINT: 'e307c80c2e63'   # 12 Dec 2026: reads tools/ukwr-law-box-ok.json (owner's card ukworkrights-site#329). Was ff81b607b0b4
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UKWR_PAUSE: '6'   # 9 Dec 2026: legislation.gov.uk robots.txt asks for Crawl-delay: 5 (the script default of 2 was too fast)
     steps:
