@@ -1,0 +1,32 @@
+{
+ "job": "second-check",
+ "ran_at": "2026-12-12T02:46:05+00:00",
+ "ran_at_london": "2026-12-12 02:46",
+ "result": "ok",
+ "why": "Shadow run, nobody is told: the free model read 0 answer lines today and flagged 0; 969 of 969 read so far, 340 flagged in all, 0 left.",
+ "counts": {
+  "lines": 969,
+  "pages_with_lines": 107,
+  "read_so_far": 969,
+  "read_today": 0,
+  "flagged_today": 0,
+  "flagged_open": 340,
+  "passed": 629,
+  "answer_unreadable": 0,
+  "left": 0,
+  "pages_unread": 0,
+  "by_kind": {
+   "condition missing": 234,
+   "added": 69,
+   "certainty": 11,
+   "number": 5,
+   "other": 21
+  },
+  "waited_secs": 0,
+  "free_model": "openai/gpt-oss-120b"
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48921109319",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-13T08:46:05+00:00",
+ "report": "second-check/reports/2026-12-12.json"
+}

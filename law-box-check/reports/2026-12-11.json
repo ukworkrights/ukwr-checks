@@ -1,0 +1,1874 @@
+{
+ "at": "2026-12-11T21:15:21+00:00",
+ "boxes": 18494,
+ "links": 7809,
+ "checked_tonight": 122,
+ "requests": 129,
+ "left_this_round": 6269,
+ "stopped": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/nisi/1997/2779/schedule/2/paragraph/2: stopped for tonight",
+ "kinds": {
+  "made_link": 28,
+  "not_in_law": 15,
+  "part_quote": 17,
+  "outstanding": 71
+ },
+ "read_first_for_dates": 0,
+ "law_updates": {
+  "days": [],
+  "feed_done": "2026-12-10",
+  "feed_pages": 0,
+  "laws_updated_quoted": [],
+  "links_read_first": 0,
+  "left_for_tomorrow": 0,
+  "note": ""
+ },
+ "open": 5509,
+ "baseline": false,
+ "new": [
+  {
+   "key": "outstanding|guide-neighbour-disputes-northern-ireland.html|https://www.legislation.gov.uk/nisi/1997/1180/article/7A|httpwwwlegislationgovukidnia201618art7a2",
+   "kind": "outstanding",
+   "guide": "guide-neighbour-disputes-northern-ireland.html",
+   "heading": "Can I get a court order to stop harassment?",
+   "url": "https://www.legislation.gov.uk/nisi/1997/1180/article/7A",
+   "name": "The Protection from Harassment (Northern Ireland) Order 1997, article 7A",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/18",
+    "provision": "art. 7A(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  }
+ ],
+ "new_count": 1,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-northern-ireland.html",
+   "heading": "What are the gas safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made",
+   "name": "Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026, regulation 2(4)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "Council and housing association homes: what is Awaab's Law?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "What about gas, electrics and alarms?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-employee-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/33|whereanemployeebeginsemploymentwithanemp",
+   "kind": "not_in_law",
+   "guide": "guide-employee-rights-northern-ireland.html",
+   "heading": "What is a written statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/33",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 33",
+   "detail": {
+    "ours": "\"Where an employee begins employment with an employer, the employer shall give to the employee a written statement of particulars of employment.\" and \"shall be given not later than two months after the beginning of the employment.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-employer-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/33|whereanemployeebeginsemploymentwithanemp",
+   "kind": "not_in_law",
+   "guide": "guide-employer-obligations-northern-ireland.html",
+   "heading": "What is the written statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/33",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 33",
+   "detail": {
+    "ours": "\"Where an employee begins employment with an employer, the employer shall give to the employee a written statement of particulars of employment.\" and \"shall be given not later than two months after the beginning of the employment\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-care-workers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/55|unit2subjecttoparagraph4anindustrialtrib",
+   "kind": "part_quote",
+   "guide": "guide-care-workers-northern-ireland.html",
+   "heading": "What are the industrial tribunal time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 55(2)",
+   "detail": {
+    "ours": "(a) in the case of a complaint relating to a deduction by the employer, the date of payment of the wages from which the deduction was made",
+    "missing_letters": 95,
+    "unit_letters": 354,
+    "missing_starts": "orbinthecaseofacomplaintrelatingtoapaymentreceivedbytheemplo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-employment-tribunal-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/55|unit2subjecttoparagraph4anindustrialtrib",
+   "kind": "part_quote",
+   "guide": "guide-employment-tribunal-northern-ireland.html",
+   "heading": "How long do I have to claim?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 55(2)",
+   "detail": {
+    "ours": "(a) in the case of a complaint relating to a deduction by the employer, the date of payment of the wages from which the deduction was made",
+    "missing_letters": 95,
+    "unit_letters": 354,
+    "missing_starts": "orbinthecaseofacomplaintrelatingtoapaymentreceivedbytheemplo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-minimum-wage.html|https://www.legislation.gov.uk/nisi/1996/1919/article/55|unit2subjecttoparagraph4anindustrialtrib",
+   "kind": "part_quote",
+   "guide": "guide-minimum-wage.html",
+   "heading": "What are the tribunal time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 55(2)",
+   "detail": {
+    "ours": "(a) in the case of a complaint relating to a deduction by the employer, the date of payment of the wages from which the deduction was made",
+    "missing_letters": 95,
+    "unit_letters": 354,
+    "missing_starts": "orbinthecaseofacomplaintrelatingtoapaymentreceivedbytheemplo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-worker-status-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/55|subjecttoparagraph4anindustrialtribunals",
+   "kind": "not_in_law",
+   "guide": "guide-worker-status-northern-ireland.html",
+   "heading": "What are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 55",
+   "detail": {
+    "ours": "Subject to paragraph (4), an industrial tribunal shall not consider a complaint under this Article unless it is presented before the end of the period of three months beginning with - in the case of a complaint relating to a deduction by the employer, the date of payment of the wages from which the ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-zero-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/55|subjecttoparagraph4anindustrialtribunals",
+   "kind": "not_in_law",
+   "guide": "guide-zero-hours-northern-ireland.html",
+   "heading": "What are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/55",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 55",
+   "detail": {
+    "ours": "Subject to paragraph (4), an industrial tribunal shall not consider a complaint under this Article unless it is presented before the end of the period of three months beginning with - in the case of a complaint relating to a deduction by the employer, the date of payment of the wages from which the ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-zero-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/59A|unit2inthisarticlenoncontractualzerohour",
+   "kind": "part_quote",
+   "guide": "guide-zero-hours-northern-ireland.html",
+   "heading": "What is a zero hours contract?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/59A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 59A",
+   "detail": {
+    "ours": "and in this Article “employer”, in relation to a non-contractual zero hours arrangement, is to be read accordingly; “zero hours contract” means a contract of em",
+    "missing_letters": 241,
+    "unit_letters": 683,
+    "missing_starts": "anemployerandanindividualagreetermsonwhichtheindividualwilld"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-zero-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/59A|aanemployerandanindividualagreetermsonwh",
+   "kind": "not_in_law",
+   "guide": "guide-zero-hours-northern-ireland.html",
+   "heading": "What is a zero hours contract?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/59A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 59A",
+   "detail": {
+    "ours": "(a) an employer and an individual agree terms on which the individual will do any work where the employer makes it available to the individual and the individual agrees to do it, but",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-zero-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/59A|btheemployerisnotrequiredtomakeanyworkav",
+   "kind": "not_in_law",
+   "guide": "guide-zero-hours-northern-ireland.html",
+   "heading": "What is a zero hours contract?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/59A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 59A",
+   "detail": {
+    "ours": "(b) the employer is not required to make any work available to the individual, nor the individual required to accept it;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-zero-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/59A|atheundertakingtodoorperformworkisanunde",
+   "kind": "not_in_law",
+   "guide": "guide-zero-hours-northern-ireland.html",
+   "heading": "What is a zero hours contract?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/59A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 59A",
+   "detail": {
+    "ours": "(a) the undertaking to do or perform work is an undertaking to do so conditionally on the employer making work available to the worker; and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-zero-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/59A|bthereisnocertaintythatanysuchworkwillbe",
+   "kind": "not_in_law",
+   "guide": "guide-zero-hours-northern-ireland.html",
+   "heading": "What is a zero hours contract?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/59A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 59A",
+   "detail": {
+    "ours": "(b) there is no certainty that any such work will be made available to the worker.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-lay-offs-short-time-working-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/61|unit4anemployeeisnotentitledtoaguarantee",
+   "kind": "part_quote",
+   "guide": "guide-lay-offs-short-time-working-northern-ireland.html",
+   "heading": "Who qualifies for guarantee pay?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/61",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 61",
+   "detail": {
+    "ours": "(b) the employee has unreasonably refused that offer.",
+    "missing_letters": 68,
+    "unit_letters": 277,
+    "missing_starts": "4anemployeeisnotentitledtoaguaranteepaymentinrespectofaworkl"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-settlement-agreements-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/67J|anyprovisioninanagreementtowhichthisarti",
+   "kind": "not_in_law",
+   "guide": "guide-settlement-agreements-northern-ireland.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/67J",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 67J",
+   "detail": {
+    "ours": "\"Any provision in an agreement to which this Article applies is void in so far as it purports to preclude the worker from making a protected disclosure.\" and \"This Article applies to any agreement between a worker and his employer (whether a worker's contract or not), including an agreement to refra",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-police-officers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/67KA|unit2apersonwhoholdsotherwisethanunderac",
+   "kind": "part_quote",
+   "guide": "guide-police-officers-northern-ireland.html",
+   "heading": "What is my status as a constable?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/67KA",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 67KA(2)",
+   "detail": {
+    "ours": "A person who holds, otherwise than under a contract of employment, the office of constable shall be treated as an employee employed by the relevant officer unde",
+    "missing_letters": 80,
+    "unit_letters": 235,
+    "missing_starts": "andanyreferencetoaworkerbeingemployedandtohisemployershallbe"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-jury-service-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/67M|anemployeehastherightnottobesubjectedtoa",
+   "kind": "not_in_law",
+   "guide": "guide-jury-service-northern-ireland.html",
+   "heading": "What if I am treated badly because of jury service?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/67M",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 67M(1)",
+   "detail": {
+    "ours": "\"An employee has the right not to be subjected to any detriment by any act, or any deliberate failure to act, by his employer on the ground that the employee\" and \"has been absent from work because he attended at any place in pursuance of being so summoned.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-health-safety.html|https://www.legislation.gov.uk/nisi/1996/1919/article/68|unit1aaworkerhastherightnottobesubjected",
+   "kind": "part_quote",
+   "guide": "guide-health-safety.html",
+   "heading": "Can I refuse to work if it is dangerous?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/68",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 68(1A)",
+   "detail": {
+    "ours": "(a) in circumstances of danger which the worker reasonably believed to be serious and imminent and which the worker could not reasonably have been expected to a",
+    "missing_letters": 168,
+    "unit_letters": 564,
+    "missing_starts": "bincircumstancesofdangerwhichtheworkerreasonablybelievedtobe"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-professional-drivers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/68|anemployeehastherightnottobesubjectedtoa",
+   "kind": "not_in_law",
+   "guide": "guide-professional-drivers-northern-ireland.html",
+   "heading": "Can I refuse to drive a dangerous vehicle?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/68",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 68",
+   "detail": {
+    "ours": "\"An employee has the right not to be subjected to any detriment by any act, or any deliberate failure to act, by his employer done on the ground that - \" and \"in circumstances of danger which the employee reasonably believed to be serious and imminent and which he could not reasonably have been expe",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-adoption-leave-pay-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-adoption-leave-pay-northern-ireland.html",
+   "heading": "How do I sort out a problem or make a claim to a tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-adoption-leave-pay-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-adoption-leave-pay-northern-ireland.html",
+   "heading": "How do I sort out a problem or make a claim to a tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-care-workers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-care-workers-northern-ireland.html",
+   "heading": "What are the industrial tribunal time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 71(3)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-care-workers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-care-workers-northern-ireland.html",
+   "heading": "What are the industrial tribunal time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 71(3)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-jury-service-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-jury-service-northern-ireland.html",
+   "heading": "What are the deadlines?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Article 71(3)(a)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-jury-service-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-jury-service-northern-ireland.html",
+   "heading": "What are the deadlines?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Article 71(3)(a)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-paternity-leave-pay-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-paternity-leave-pay-northern-ireland.html",
+   "heading": "Can I be treated unfairly or dismissed because of paternity leave?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-paternity-leave-pay-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-paternity-leave-pay-northern-ireland.html",
+   "heading": "Can I be treated unfairly or dismissed because of paternity leave?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-police-officers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-police-officers-northern-ireland.html",
+   "heading": "What are the time limits for a tribunal claim?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-police-officers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-police-officers-northern-ireland.html",
+   "heading": "What are the time limits for a tribunal claim?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-refusing-unsafe-work-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-refusing-unsafe-work-northern-ireland.html",
+   "heading": "How do I make a tribunal claim, and what are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-refusing-unsafe-work-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-refusing-unsafe-work-northern-ireland.html",
+   "heading": "How do I make a tribunal claim, and what are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-refusing-unsafe-work-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|anemployeemaypresentacomplainttoanindust",
+   "kind": "not_in_law",
+   "guide": "guide-refusing-unsafe-work-northern-ireland.html",
+   "heading": "How do I make a tribunal claim, and what are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "ours": "\"An employee may present a complaint to an industrial tribunal that he has been subjected to a detriment in contravention of Article 67M, 68(1), 69, 70 ,70A, 70C(1) or 70E.\" and \"A worker may present a complaint to an industrial tribunal that the worker has been subjected to a detriment in contraven",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-shared-parental-leave-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-shared-parental-leave-northern-ireland.html",
+   "heading": "How do I make a claim to an industrial tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-shared-parental-leave-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-shared-parental-leave-northern-ireland.html",
+   "heading": "How do I make a claim to an industrial tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-time-off-dependants-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-time-off-dependants-northern-ireland.html",
+   "heading": "How long do I have to make a tribunal claim?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-time-off-dependants-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-time-off-dependants-northern-ireland.html",
+   "heading": "How long do I have to make a tribunal claim?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-whistleblowing-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-whistleblowing-northern-ireland.html",
+   "heading": "What is the time limit?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-whistleblowing-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-whistleblowing-northern-ireland.html",
+   "heading": "What is the time limit?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-whistleblowing-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|aworkermaypresentacomplainttoanindustria",
+   "kind": "not_in_law",
+   "guide": "guide-whistleblowing-northern-ireland.html",
+   "heading": "I've been treated badly since I reported it. What can I do?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 71",
+   "detail": {
+    "ours": "\"A worker may present a complaint to an industrial tribunal that he has been subjected to a detriment in contravention of Article 70B.\" and \"On a complaint under paragraph (1), (1YA), (1ZA), (1A) or (1B) it is for the employer to show the ground on which any act, or deliberate failure to act, was do",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-working-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidnia201113art71",
+   "kind": "outstanding",
+   "guide": "guide-working-hours-northern-ireland.html",
+   "heading": "How do I complain and what are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 71",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-working-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/71|httpwwwlegislationgovukidukpga20207art71",
+   "kind": "outstanding",
+   "guide": "guide-working-hours-northern-ireland.html",
+   "heading": "How do I complain and what are the time limits?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/71",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 71",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 71(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-refusing-unsafe-work-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/72|httpwwwlegislationgovukidukpga20207art72",
+   "kind": "outstanding",
+   "guide": "guide-refusing-unsafe-work-northern-ireland.html",
+   "heading": "What can a tribunal award for a detriment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/72",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 72",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 72(8)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-time-off-dependants-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/72|httpwwwlegislationgovukidukpga20207art72",
+   "kind": "outstanding",
+   "guide": "guide-time-off-dependants-northern-ireland.html",
+   "heading": "What can an industrial tribunal award?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/72",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 72",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 72(8)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-whistleblowing-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/72|httpwwwlegislationgovukidukpga20207art72",
+   "kind": "outstanding",
+   "guide": "guide-whistleblowing-northern-ireland.html",
+   "heading": "I've been treated badly since I reported it. What can I do?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/72",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 72",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2020/7",
+    "provision": "art. 72(8)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-whistleblowing-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/72|unit5zawhereathecomplaintismadeunderarti",
+   "kind": "part_quote",
+   "guide": "guide-whistleblowing-northern-ireland.html",
+   "heading": "I've been treated badly since I reported it. What can I do?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/72",
+   "name": "Employment Rights (Northern Ireland) Order 1996, article 72",
+   "detail": {
+    "ours": "(c) that contract is not a contract of employment,",
+    "missing_letters": 162,
+    "unit_letters": 324,
+    "missing_starts": "anycompensationmustnotexceedthecompensationthatwouldbepayabl"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-fire-and-rehire-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/8|unit3subjecttoparagraph4anyweeknotwithin",
+   "kind": "part_quote",
+   "guide": "guide-fire-and-rehire-northern-ireland.html",
+   "heading": "How is continuous employment counted?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/8",
+   "name": "Employment Rights (Northern Ireland) Order 1996, Article 8",
+   "detail": {
+    "ours": "Sub‐para. (d) rep. by 1999 NI 9 counts in computing the employee's period of employment.",
+    "missing_letters": 85,
+    "unit_letters": 376,
+    "missing_starts": "3subjecttoparagraph4anyweeknotwithinparagraph1duringthewhole"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/85A|unit3subjecttoparagraphs4and5forthepurpo",
+   "kind": "part_quote",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "What if someone else close to me has died?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/85A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 85A(3)",
+   "detail": {
+    "ours": "(d) a person who lives in the same household as the employee, otherwise than by reason of being his employee, tenant, lodger or boarder.",
+    "missing_letters": 52,
+    "unit_letters": 232,
+    "missing_starts": "3subjecttoparagraphs4and5forthepurposesofthisarticledependan"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-bereavement-leave-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/85A|unit2paragraph1doesnotapplyunlesstheempl",
+   "kind": "part_quote",
+   "guide": "guide-bereavement-leave-northern-ireland.html",
+   "heading": "What if someone else close to me has died?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/85A",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, Article 85A(2)",
+   "detail": {
+    "ours": "(a) tells his employer the reason for his absence as soon as reasonably practicable",
+    "missing_letters": 128,
+    "unit_letters": 236,
+    "missing_starts": "andbexceptwhereparagraphacannotbecompliedwithuntilaftertheem"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-adoption-leave-pay-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/85ZJ|httpwwwlegislationgovukidnia202218art85z",
+   "kind": "outstanding",
+   "guide": "guide-adoption-leave-pay-northern-ireland.html",
+   "heading": "Can I take time off for adoption appointments?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/85ZJ",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 85ZJ",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 85ZJ(13)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-adoption-leave-pay-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/article/85ZS|httpwwwlegislationgovukidnia202218art85z",
+   "kind": "outstanding",
+   "guide": "guide-adoption-leave-pay-northern-ireland.html",
+   "heading": "What are the rules if a child is placed with me as a foster parent first?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/article/85ZS",
+   "name": "The Employment Rights (Northern Ireland) Order 1996, article 85ZS",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 85ZS(6)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-prison-officers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1919/contents|partvaprotecteddisclosuresandpartxiunfai",
+   "kind": "not_in_law",
+   "guide": "guide-prison-officers-northern-ireland.html",
+   "heading": "What is Crown employment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1919/contents",
+   "name": "Employment Rights (Northern Ireland) Order 1996, contents",
+   "detail": {
+    "ours": "\"PART VA PROTECTED DISCLOSURES\" and \"PART XI UNFAIR DISMISSAL\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-settlement-agreements-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/1921/article/20|httpwwwlegislationgovukidnia201113art201",
+   "kind": "outstanding",
+   "guide": "guide-settlement-agreements-northern-ireland.html",
+   "heading": "Can what I say to the LRA during conciliation be used as evidence?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/1921/article/20",
+   "name": "Industrial Tribunals (Northern Ireland) Order 1996, article 20",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2011/13",
+    "provision": "art. 20(1)(c)(via)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/15|httpwwwlegislationgovukidnia20168art151",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/15",
+   "name": "Education (Northern Ireland) Order 1996, Article 15",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 15(1)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/15|httpwwwlegislationgovukidnia20168art151d",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/15",
+   "name": "Education (Northern Ireland) Order 1996, Article 15",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 15(1)(d)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/15|httpwwwlegislationgovukidnia20168art154",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/15",
+   "name": "Education (Northern Ireland) Order 1996, Article 15",
+   "detail": {
+    "change": "words omitted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 15(4)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/15|httpwwwlegislationgovukidnia20168art154a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/15",
+   "name": "Education (Northern Ireland) Order 1996, Article 15",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 15(4)(a)(b) and preceding word",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/15|httpwwwlegislationgovukidnia20168art156",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/15",
+   "name": "Education (Northern Ireland) Order 1996, Article 15",
+   "detail": {
+    "change": "words omitted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 15(6)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/15|httpwwwlegislationgovukidnia20168art156a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/15",
+   "name": "Education (Northern Ireland) Order 1996, Article 15",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 15(6)(a)(b) and preceding word",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/16|httpwwwlegislationgovukidnia20168art161",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What are the proposed statement and the final statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/16",
+   "name": "Education (Northern Ireland) Order 1996, Article 16",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 16(1)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/16|httpwwwlegislationgovukidnia20168art163b",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What are the proposed statement and the final statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/16",
+   "name": "Education (Northern Ireland) Order 1996, Article 16",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 16(3)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/17|httpwwwlegislationgovukidnia20168art171a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA decides not to make a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/17",
+   "name": "Education (Northern Ireland) Order 1996, Article 17",
+   "detail": {
+    "change": "substituted for words",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 17(1)(a)(b) and preceding word",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/17|httpwwwlegislationgovukidnia20168art172",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA decides not to make a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/17",
+   "name": "Education (Northern Ireland) Order 1996, Article 17",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 17(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/17|httpwwwlegislationgovukidnia20168art172b",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA decides not to make a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/17",
+   "name": "Education (Northern Ireland) Order 1996, Article 17",
+   "detail": {
+    "change": "applied",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 17(2)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/17|httpwwwlegislationgovukidnia20168art172a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What if the EA decides not to make a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/17",
+   "name": "Education (Northern Ireland) Order 1996, Article 17",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 17(2A)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/18|httpwwwlegislationgovukidnia20168art181",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What can I appeal to SENDIST?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/18",
+   "name": "Education (Northern Ireland) Order 1996, Article 18",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 18(1)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/18|httpwwwlegislationgovukidnia20168art181c",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What can I appeal to SENDIST?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/18",
+   "name": "Education (Northern Ireland) Order 1996, Article 18",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 18(1)(c)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/18|httpwwwlegislationgovukidnia20168art182a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What can I appeal to SENDIST?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/18",
+   "name": "Education (Northern Ireland) Order 1996, Article 18",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 18(2)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/18|httpwwwlegislationgovukidnia20168art184a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What can I appeal to SENDIST?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/18",
+   "name": "Education (Northern Ireland) Order 1996, Article 18",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 18(4)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/18|httpwwwlegislationgovukidnia20168art184b",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What can I appeal to SENDIST?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/18",
+   "name": "Education (Northern Ireland) Order 1996, Article 18",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 18(4)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/19|httpwwwlegislationgovukidnia20168art191a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What about annual reviews, changes and stopping a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/19",
+   "name": "Education (Northern Ireland) Order 1996, Article 19(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 19(1A)-(1C)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/19|httpwwwlegislationgovukidnia20168art192b",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What about annual reviews, changes and stopping a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/19",
+   "name": "Education (Northern Ireland) Order 1996, Article 19(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 19(2)(ba)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20|httpwwwlegislationgovukidnia20168art201a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20",
+   "name": "Education (Northern Ireland) Order 1996, Article 20",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20(1)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20|httpwwwlegislationgovukidnia20168art203a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20",
+   "name": "Education (Northern Ireland) Order 1996, Article 20",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20(3A)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20|httpwwwlegislationgovukidnia20168art203b",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20",
+   "name": "Education (Northern Ireland) Order 1996, Article 20",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20(3)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20A|httpwwwlegislationgovukidnia20168art20a3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20A",
+   "name": "Education (Northern Ireland) Order 1996, Article 20A",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20A(3)(d)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20A|httpwwwlegislationgovukidnia20168art20a7",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20A",
+   "name": "Education (Northern Ireland) Order 1996, Article 20A",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20A(7)(a)(b) and preceding word",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20A|httpwwwlegislationgovukidnia20168art20a8",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20A",
+   "name": "Education (Northern Ireland) Order 1996, Article 20A",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20A(8)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/20A|httpwwwlegislationgovukidnia20168art20a9",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "How do I ask for a statutory assessment?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/20A",
+   "name": "Education (Northern Ireland) Order 1996, Article 20A",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 20A(9)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21A|unit1aboardshallarrangefortheparentofany",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21A",
+   "name": "Education (Northern Ireland) Order 1996, Article 21A",
+   "detail": {
+    "ours": "(1) A board shall arrange for the parent of any child",
+    "missing_letters": 95,
+    "unit_letters": 136,
+    "missing_starts": "withspecialeducationalneedstobeprovidedwithadviceandinformat"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21A|unit3theboardshalltakesuchstepsasitconsi",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21A",
+   "name": "Education (Northern Ireland) Order 1996, Article 21A",
+   "detail": {
+    "ours": "(d) such other persons as it considers appropriate.",
+    "missing_letters": 101,
+    "unit_letters": 267,
+    "missing_starts": "3theboardshalltakesuchstepsasitconsidersappropriateformaking"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21A|httpwwwlegislationgovukidnia20168art21a3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21A",
+   "name": "Education (Northern Ireland) Order 1996, Article 21A",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21A(3)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21A|httpwwwlegislationgovukidnia20168art21a4",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21A",
+   "name": "Education (Northern Ireland) Order 1996, Article 21A",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21A(4)-(7)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|unit1aboardshallmakearrangementswithavie",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "ours": "(1) A board shall make arrangements with a view to avoiding or resolving disagreements between boards or Boards of Governors of grant-aided schools (on the one ",
+    "missing_letters": 77,
+    "unit_letters": 231,
+    "missing_starts": "ontheotherabouttheexercisebyboardsorboardsofgovernorsoffunct"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|unit3inparagraph2relevantschoolmeansaagr",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "ours": "(b) an independent school which is named in the statement maintained for the child under Article 16.",
+    "missing_letters": 50,
+    "unit_letters": 131,
+    "missing_starts": "3inparagraph2relevantschoolmeansaagrantaidedschoolbanindepen"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|unit6theboardshalltakesuchstepsasitconsi",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "ours": "(d) such other persons as it considers appropriate.",
+    "missing_letters": 106,
+    "unit_letters": 272,
+    "missing_starts": "6theboardshalltakesuchstepsasitconsidersappropriateformaking"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|httpwwwlegislationgovukidnia20168art21b1",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21B(1)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|httpwwwlegislationgovukidnia20168art21b2",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21B(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|httpwwwlegislationgovukidnia20168art21b3",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "change": "substituted for art. 21B(4)",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21B(3A)-(4)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|httpwwwlegislationgovukidnia20168art21b6",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21B(6)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/21B|httpwwwlegislationgovukidnia20168art21b7",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "Can I sort out a disagreement without going to the tribunal?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/21B",
+   "name": "Education (Northern Ireland) Order 1996, Article 21B",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 21B(7)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/7|httpwwwlegislationgovukidnia20168art73a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What support does my child get at school without a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/7",
+   "name": "The Education (Northern Ireland) Order 1996, Article 7",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 7(3)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/8|httpwwwlegislationgovukidnia20168art81b",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What support does my child get at school without a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/8",
+   "name": "The Education (Northern Ireland) Order 1996, Article 8(1)",
+   "detail": {
+    "change": "word omitted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 8(1)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/8|httpwwwlegislationgovukidnia20168art81c",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What support does my child get at school without a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/8",
+   "name": "The Education (Northern Ireland) Order 1996, Article 8(1)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 8(1)(c)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/8|httpwwwlegislationgovukidnia20168art81df",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What support does my child get at school without a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/8",
+   "name": "The Education (Northern Ireland) Order 1996, Article 8(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 8(1)(d)-(f)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/8|httpwwwlegislationgovukidnia20168art81a1",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What support does my child get at school without a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/8",
+   "name": "The Education (Northern Ireland) Order 1996, Article 8(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 8(1A)-(1C)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/article/8|httpwwwlegislationgovukidnia20168art82a",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What support does my child get at school without a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/article/8",
+   "name": "The Education (Northern Ireland) Order 1996, Article 8(1)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "art. 8(2A)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/schedule/2|httpwwwlegislationgovukidnia20168sch2par",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What are the proposed statement and the final statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/schedule/2",
+   "name": "Education (Northern Ireland) Order 1996, Schedule 2, paragraph 5(3)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "Sch. 2 para. 13(6)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/schedule/2/paragraph/11|httpwwwlegislationgovukidnia20168sch2par",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What about annual reviews, changes and stopping a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/schedule/2/paragraph/11",
+   "name": "Education (Northern Ireland) Order 1996, Schedule 2, paragraph 11(1)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "Sch. 2 para. 11(5)(b)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/schedule/2/paragraph/13|aboardmayceasetomaintainastatementonlyif",
+   "kind": "not_in_law",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What about annual reviews, changes and stopping a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/schedule/2/paragraph/13",
+   "name": "Education (Northern Ireland) Order 1996, Schedule 2, paragraph 13(1) and (2)",
+   "detail": {
+    "ours": "\"A board may cease to maintain a statement only if it is no longer necessary to maintain it.\" and \"the parent of the child may appeal to the Tribunal against the decision.\"",
+    "as_made": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-send-appeals-northern-ireland.html|https://www.legislation.gov.uk/nisi/1996/274/schedule/2/paragraph/13|httpwwwlegislationgovukidnia20168sch2par",
+   "kind": "outstanding",
+   "guide": "guide-send-appeals-northern-ireland.html",
+   "heading": "What about annual reviews, changes and stopping a statement?",
+   "url": "https://www.legislation.gov.uk/nisi/1996/274/schedule/2/paragraph/13",
+   "name": "Education (Northern Ireland) Order 1996, Schedule 2, paragraph 13(1) and (2)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/8",
+    "provision": "Sch. 2 para. 13(6)(a)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-neighbour-disputes-northern-ireland.html|https://www.legislation.gov.uk/nisi/1997/1180/article/7|httpwwwlegislationgovukidnia201618art7he",
+   "kind": "outstanding",
+   "guide": "guide-neighbour-disputes-northern-ireland.html",
+   "heading": "Can I get a court order to stop harassment?",
+   "url": "https://www.legislation.gov.uk/nisi/1997/1180/article/7",
+   "name": "The Protection from Harassment (Northern Ireland) Order 1997, article 7",
+   "detail": {
+    "change": "word inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/18",
+    "provision": "art. 7 heading",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-neighbour-disputes-northern-ireland.html|https://www.legislation.gov.uk/nisi/1997/1180/article/7|httpwwwlegislationgovukidnia201618art779",
+   "kind": "outstanding",
+   "guide": "guide-neighbour-disputes-northern-ireland.html",
+   "heading": "Can I get a court order to stop harassment?",
+   "url": "https://www.legislation.gov.uk/nisi/1997/1180/article/7",
+   "name": "The Protection from Harassment (Northern Ireland) Order 1997, article 7",
+   "detail": {
+    "change": "substitued for art. 7(7)",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/18",
+    "provision": "art. 7(7)-(9)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-neighbour-disputes-northern-ireland.html|https://www.legislation.gov.uk/nisi/1997/1180/article/7A|httpwwwlegislationgovukidnia201618art7a2",
+   "kind": "outstanding",
+   "guide": "guide-neighbour-disputes-northern-ireland.html",
+   "heading": "Can I get a court order to stop harassment?",
+   "url": "https://www.legislation.gov.uk/nisi/1997/1180/article/7A",
+   "name": "The Protection from Harassment (Northern Ireland) Order 1997, article 7A",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/18",
+    "provision": "art. 7A(2)",
+    "reaches": "N.I."
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-working-hours-northern-ireland.html|https://www.legislation.gov.uk/nisi/1997/2779/article/2|unit21subjecttoarticle92theinterpretatio",
+   "kind": "part_quote",
+   "guide": "guide-working-hours-northern-ireland.html",
+   "heading": "What Sunday rights do shop and betting workers have?",
+   "url": "https://www.legislation.gov.uk/nisi/1997/2779/article/2",
+   "name": "The Shops (Sunday Trading &c.) (Northern Ireland) Order 1997, Article 2",
+   "detail": {
+    "ours": "(2) In this Order— “the commencement date” means the day on which this Order comes into operation;",
+    "missing_letters": 979,
+    "unit_letters": 1219,
+    "missing_starts": "thedepartmentmeansthedepartmentofhealthandsocialservicesinto"
+   },
+   "first_seen": "2026-12-11"
+  }
+ ],
+ "result": "findings",
+ "why": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/nisi/1997/2779/schedule/2/paragraph/2: stopped for tonight",
+ "counts": {
+  "boxes": 18494,
+  "links": 7809,
+  "checked_tonight": 122,
+  "requests": 129,
+  "left_this_round": 6269,
+  "open": 5509,
+  "changed": 1,
+  "kinds": {
+   "made_link": 28,
+   "not_in_law": 15,
+   "part_quote": 17,
+   "outstanding": 71
+  },
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new things to look at",
+  "lines": [
+   "{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.",
+   "Every one of these is a question for the owner (a wording file), never an automatic change."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}

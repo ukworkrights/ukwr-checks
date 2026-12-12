@@ -1,0 +1,20 @@
+{
+ "job": "inbox-look",
+ "ran_at": "2026-12-12T13:45:51+00:00",
+ "ran_at_london": "2026-12-12 13:45",
+ "result": "findings",
+ "why": "23 new since the last look: inbox task woken",
+ "counts": {
+  "last_look": "2026-12-11T13:45:44+00:00",
+  "newest_uid": 739,
+  "new_mail": 23,
+  "new_site_items": null,
+  "site_items_note": "no UKWR_SITE_READ_TOKEN: owner inbox items not counted (the task reads them itself)",
+  "new_total": 23,
+  "woke_at": "2026-12-12T13:45:48+00:00"
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48981472343",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-13T19:45:51+00:00",
+ "report": "inbox-look/reports/2026-12-12.json"
+}

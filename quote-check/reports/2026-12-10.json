@@ -1,0 +1,332 @@
+{
+ "boxes": 47600,
+ "urls": 4885,
+ "checked": 46990,
+ "ok": 46990,
+ "changed": [],
+ "gone": [],
+ "unread": [
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/2026-08/Apprenticeship%20Programmes%20-%20August%202026.pdf",
+   "why": "HTTP robots",
+   "boxes": 18
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-fee-schedule-1-april-2026.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-guide-healthcare-ni-18-may-2022.pdf",
+   "why": "HTTP robots",
+   "boxes": 27
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/publications/dhssps/hsc-eccu-1-2010.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2026-03/Circular%20HSC%20%28CHU%29%201%202026%20Charges%20for%20Residential%20Accommodation%202026%2027.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.spso.org.uk/how-to-complain-about-public-service",
+   "why": "HTTP 403",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.spso.org.uk/time-limit-for-making-complaints-to-spso",
+   "why": "HTTP 403",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.sssc.uk.com/registration/who-should-register-and-why/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/what-is-fitness-to-practise/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/raising-a-concern-with-us/",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/our-investigation-process/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/hearings/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/f1-notes-for-uidance.pdf",
+   "why": "HTTP robots",
+   "boxes": 22
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/2026-06/Factsheet%20-%20what%20to%20do%20when%20you%20have%20been%20made%20redundant%20in%20an%20insolvency%20situation.docx",
+   "why": "HTTP robots",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Calculate-redundancy-entitlement-table.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/payment-in-lieu-of-notice-explained.pdf",
+   "why": "HTTP robots",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.daera-ni.gov.uk/sites/default/files/2026-03/Agricultural%20Wages%20%28Amendment%29%20Order%202026.pdf",
+   "why": "HTTP robots",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2026-05/Foster%20care%20allowances%202026-27.pdf",
+   "why": "HTTP robots",
+   "boxes": 52
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-kinship-care-standards-amended-jan-2019.pdf",
+   "why": "HTTP robots",
+   "boxes": 26
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2025-12/HE1%2025%20379860%20%20HSC%20%28AfC%29%20%286%29%202025%20-%20Agenda%20for%20Change%20Pay%20Arrangements%202025-26.pdf",
+   "why": "HTTP robots",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2026-11/Letter%20to%20Employers%20-%20Uplift%20to%20National%20Living%20Wage%202026%2027_0.pdf",
+   "why": "HTTP robots",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/complaintsprinciples",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/the-model-complaints-handling-procedures",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/difficulties-and-delays-the-complaints-process",
+   "why": "HTTP 403",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.spso.org.uk/how-we-handle-complaints",
+   "why": "HTTP 403",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-05/industrial-injuries-disablement-benefit-claim-form-bi100pd-guidance-notes.pdf",
+   "why": "HTTP robots",
+   "boxes": 20
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-07/industrial-injuries-disablement-bi100a-guidance-notes.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-05/list-diseases-bi100pd.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1%28N%29.pdf",
+   "why": "HTTP robots",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.ros.gov.uk/services/order-deeds/how-to-search-and-order-copies-of-documents-in-our-registers/property-boundaries",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/sites/spso/files/csa/NHSPublicFacingGuideJan2021.pdf",
+   "why": "HTTP 403",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://inwo.spso.org.uk/national-whistleblowing-standards",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-1-early-resolution",
+   "why": "HTTP 403",
+   "boxes": 14
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-2-investigation",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://inwo.spso.org.uk/node/262",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://inwo.spso.org.uk/your-complaint-ready-inwo",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/2026-01/epa-notes-for-guidance.pdf",
+   "why": "HTTP robots",
+   "boxes": 39
+  },
+  {
+   "url": "https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/rules-on-drivers-hours-and-tachographs-goods-vehicles-nov20-v2.pdf",
+   "why": "HTTP robots",
+   "boxes": 25
+  },
+  {
+   "url": "https://www.communities-ni.gov.uk/sites/default/files/publications/dsd/repairs-whose-job-is-it.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://inwo.spso.org.uk/what-whistleblowing",
+   "why": "HTTP 403",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-10/Circular%202026%2020%20-%20Open%20Enrolment%20in%20Primary%20Schools%20.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-01/Advice%20for%20P6%20Parents%20-%20January%202026.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%20-201210-waiting-list-guidance-english.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-08/Circular%202026%2015%20-%20Attendance%20and%20absence%20recording%2026%2027.pdf",
+   "why": "HTTP robots",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-08/Frequently%20asked%20questions%20-%20Pupil%20attendance%20and%20absence%20recording%202026%2027%20academic%20year.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%202021-04%20-Suspensions%20and%20Expulsions%20Arrangements%20for%20pupils%20in%20grant-aided%20schools%20in%20Northern%20Ireland_0.pdf",
+   "why": "HTTP robots",
+   "boxes": 34
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Public-Interest-Disclosure-PID-guidance.pdf",
+   "why": "HTTP robots",
+   "boxes": 25
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/small-claims-guide-8th-september-2022.pdf",
+   "why": "HTTP robots",
+   "boxes": 63
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-01/Teachers%20Pay%20and%20Allowances%20from%201%20September%202025.pdf",
+   "why": "HTTP robots",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/de/1987-59-teachers-conditions-of-service.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Method%20of%20Calculation%20of%20Additional%20Days%20and%20Hours%20for%20Part-Time%20Teachers.pdf",
+   "why": "HTTP robots",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/del/code-practice-picketing.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-04/mandatory-reconsideration-guidance-notes-mr2ni.pdf",
+   "why": "HTTP robots",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.communities-ni.gov.uk/sites/default/files/publications/communities/appeals-service-information-booklet.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://inwo.spso.org.uk/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-non-contentious-probate-fee-schedule-1-april-2026.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  }
+ ],
+ "not_on_linked_page": [],
+ "only_in_child_page": [
+  {
+   "guide": "guide-consumer-rights.html",
+   "heading": "What are my rights when I pay a deposit?",
+   "url": "https://www.gov.uk/government/publications/unfair-contract-terms-cma37",
+   "ours": "Terms that allow traders to retain consumer prepayments when they cancel are more likely to be fair if:"
+  },
+  {
+   "guide": "guide-consumer-rights.html",
+   "heading": "What are my rights when I pay a deposit?",
+   "url": "https://www.gov.uk/government/publications/unfair-contract-terms-cma37",
+   "ours": "Generally, where a contract is frustrated, the consumer should be entitled to a swift, full refund of any prepayments and not required to make any further payments. This should include a refund of deposits or fees described as ‘non-refundable’."
+  }
+ ],
+ "recheck": {
+  "at": "2026-12-10T11:02:16+00:00",
+  "live_build": "v952",
+  "sources": 10,
+  "boxes": 77,
+  "ok": 77,
+  "changed": 0,
+  "gone": 0,
+  "unread": 0
+ },
+ "waiting": [],
+ "turned_down": []
+}

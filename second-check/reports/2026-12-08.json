@@ -1,0 +1,1918 @@
+{
+ "version": 1,
+ "at": "2026-12-08T02:45:39+00:00",
+ "result": "ok",
+ "why": "Shadow run, nobody is told: the free model read 150 answer lines today and flagged 45; 600 of 969 read so far, 210 flagged in all, 369 left.",
+ "counts": {
+  "lines": 969,
+  "pages_with_lines": 107,
+  "read_so_far": 600,
+  "read_today": 150,
+  "flagged_today": 45,
+  "flagged_open": 210,
+  "passed": 390,
+  "answer_unreadable": 0,
+  "left": 369,
+  "pages_unread": 0,
+  "by_kind": {
+   "condition missing": 139,
+   "other": 14,
+   "added": 49,
+   "certainty": 8
+  },
+  "waited_secs": 402,
+  "free_model": "openai/gpt-oss-120b"
+ },
+ "flags": [
+  {
+   "page": "letter-mw-underpayment.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "Omits condition that remuneration must be for any pay reference period at a rate less than the minimum wage.",
+   "line": "In the law, this right applies only if the worker believes on reasonable grounds that they are or may be being, or have or may have been, paid less than the national minimum wage.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mw-underpayment.html#q-3"
+  },
+  {
+   "page": "letter-mw-underpayment.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Omits that the notice is required to exercise the worker's rights",
+   "line": "The law calls the worker's notice asking for the records a \"production notice\".",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mw-underpayment.html#q-4"
+  },
+  {
+   "page": "letter-mw-underpayment.html",
+   "box": "q-5",
+   "kind": "condition missing",
+   "problem": "omits that the later time must be agreed between the worker and the employer",
+   "line": "The employer must produce the records before the end of 14 days after receiving the production notice, or at a later time agreed during that period.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mw-underpayment.html#q-5"
+  },
+  {
+   "page": "letter-mw-underpayment.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "omits ability to complain on behalf of someone else",
+   "line": "Workers can call the confidential Acas helpline, and can make a complaint to HMRC about their employer or employment agency.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mw-underpayment.html#q-6"
+  },
+  {
+   "page": "letter-mw-underpayment.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Omits the condition that the advice applies only to workers who think they are paid below the minimum wage",
+   "line": "GOV.UK says to talk to the employer first.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mw-underpayment.html#q-1"
+  },
+  {
+   "page": "letter-mw-underpayment.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "omits ability to complain on behalf of someone else",
+   "line": "You can call the confidential Acas helpline, or complain to HMRC about the employer or employment agency.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mw-underpayment.html#q-6"
+  },
+  {
+   "page": "letter-mat-notification.html",
+   "box": "q-8",
+   "kind": "other",
+   "problem": "adds \"later\" which is not in the official wording",
+   "line": "To change the start date later, Acas says the employee needs to give 28 days' notice before the new or the original start date, and an employer might agree to a change with less notice.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-mat-notification.html#q-8"
+  },
+  {
+   "page": "letter-grievance.html",
+   "box": "q-4",
+   "kind": "added",
+   "problem": "Adds “Code of Practice” not present in official wording",
+   "line": "The Acas Code of Practice says that if it is not possible to resolve a grievance informally, employees should raise the matter formally and without unreasonable delay, in writing, with a manager who is not the subject of the grievance, and should set out the nature of the grievance.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-grievance.html#q-4"
+  },
+  {
+   "page": "letter-grievance.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "Omits requirement to put grievance in writing",
+   "line": "Send it to whoever is most appropriate: Acas says this could be your line manager, HR manager or employer.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-grievance.html#q-7"
+  },
+  {
+   "page": "letter-grievance.html",
+   "box": "q-12",
+   "kind": "condition missing",
+   "problem": "Omits disciplinary and appeal procedures mentioned in official text",
+   "line": "Time limit: Going through a grievance procedure does not change your employment tribunal time limit: if it takes a long time, you still need to notify Acas before your time limit runs out. If the problem happened on or after 1 October 2026, Acas says you have 6 months minus 1 day for most claims; breach of contract claims in Scotland have a different time limit. If it happened before 1 October 202",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-grievance.html#q-12"
+  },
+  {
+   "page": "letter-grievance-appeal.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits “or disciplinary” from the procedure type",
+   "line": "GOV.UK says you can appeal the result of a grievance procedure, and your appeal must be in writing.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-grievance-appeal.html#q-3"
+  },
+  {
+   "page": "letter-grievance-appeal.html",
+   "box": "q-4",
+   "kind": "added",
+   "problem": "Adds 'Code of Practice' not present in official wording",
+   "line": "The Acas Code of Practice says that where an employee feels their grievance has not been satisfactorily resolved they should appeal, letting their employer know the grounds for their appeal without unreasonable delay and in writing.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-grievance-appeal.html#q-4"
+  },
+  {
+   "page": "letter-flexible-working.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "Omits 'terms and conditions of employment' and drops 'for flexible working' in previous request qualifier.",
+   "line": "The Acas Code of Practice says a request must be in writing and state that it is a statutory request for flexible working, and must include the date of the request, the change requested to hours, times or place of work, the date the employee would like the change to come into effect, and if and when the employee has made a previous request to the employer.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-flexible-working.html#q-6"
+  },
+  {
+   "page": "letter-flexible-working.html",
+   "box": "q-10",
+   "kind": "condition missing",
+   "problem": "Missing requirement that employer must confirm any extension in writing to the employee",
+   "line": "The Acas Code of Practice says all requests, including any appeals, must be decided and communicated within two months from when the employer first receives the request, unless the employer and employee agree to extend this period.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-flexible-working.html#q-10"
+  },
+  {
+   "page": "letter-dvla-medical.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Missing the condition that it applies only to first licence or renewal if you’re 70 or over",
+   "line": "In that case you will be asked for this information in your application form, and you do not need to contact DVLA separately.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-dvla-medical.html#q-4"
+  },
+  {
+   "page": "letter-dp-breach.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "omits “to protect your information” after steps",
+   "line": "You can complain to the organisation and ask what happened, what information was affected and what it plans to do.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-dp-breach.html#q-4"
+  },
+  {
+   "page": "letter-dp-breach.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "Missing condition that you can complain only if the organisation hasn't kept your information safe",
+   "line": "If you remain unhappy with the organisation's response, you can complain to the ICO.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-dp-breach.html#q-6"
+  },
+  {
+   "page": "letter-disc-harassment.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "omits 'but it did not work' after informal attempt",
+   "line": "If you have already tried to resolve things informally, or the situation is too serious for that, you can raise a grievance: a formal complaint to your employer.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-disc-harassment.html#q-1"
+  },
+  {
+   "page": "letter-appeal-dismissal.html",
+   "box": "q-5",
+   "kind": "other",
+   "problem": "Adds 'Acas Code of Practice' which is not in the official wording",
+   "line": "The Acas Code of Practice says employees should let employers know the grounds for their appeal in writing.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-appeal-dismissal.html#q-5"
+  },
+  {
+   "page": "letter-appeal-dismissal.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Omits meetings to be held and how the appeal meeting will be run",
+   "line": "Check your employer’s procedures for who to send your appeal to and the time limit for appealing.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-appeal-dismissal.html#q-4"
+  },
+  {
+   "page": "letter-appeal-dismissal.html",
+   "box": "q-14",
+   "kind": "condition missing",
+   "problem": "Omits grievance and adds employment tribunal, which official text does not mention.",
+   "line": "Time limit: Going through disciplinary or appeal procedures does not change your employment tribunal time limit: if they take a long time, you still need to notify Acas before your time limit runs out. If the problem happened on or after 1 October 2026, Acas says you have 6 months minus 1 day for most claims; breach of contract claims in Scotland have a different time limit. If it happened before ",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/letter-appeal-dismissal.html#q-14"
+  },
+  {
+   "page": "guide-unfair-dismissal.html",
+   "box": "q-185",
+   "kind": "condition missing",
+   "problem": "Leaves out many categories like employee representative, union rep, lawful action, pension trustee, part‑time/fixed‑term, pay hours, annual leave",
+   "line": "Even if you've acted reasonably, some reasons for dismissal are classed automatically unfair, including reasons to do with pregnancy, family leave, trade union membership, the National Minimum Wage and whistleblowing.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-unfair-dismissal.html#q-185"
+  },
+  {
+   "page": "guide-unfair-dismissal.html",
+   "box": "q-272",
+   "kind": "other",
+   "problem": "Adds “or”, implying only one remedy, which official wording does not state.",
+   "line": "If a tribunal finds an employee was unfairly dismissed, the employer might be ordered to reinstate them (give them their job back) or re-engage them (re-employ them in a different job).",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-unfair-dismissal.html#q-272"
+  },
+  {
+   "page": "guide-unfair-dismissal.html",
+   "box": "q-152",
+   "kind": "condition missing",
+   "problem": "omits “and wants to challenge it” condition",
+   "line": "If an employee thinks their dismissal was unfair, they can appeal through their employer's appeal process, and the employer should tell them how to appeal.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-unfair-dismissal.html#q-152"
+  },
+  {
+   "page": "guide-subject-access-requests.html",
+   "box": "q-15",
+   "kind": "condition missing",
+   "problem": "omits that request need not be directed to a specific person or contact point",
+   "line": "There are no formal requirements for a valid request: a SAR can be made verbally or in writing, including by social media, to any part of the organisation.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-subject-access-requests.html#q-15"
+  },
+  {
+   "page": "guide-subject-access-requests.html",
+   "box": "q-29",
+   "kind": "condition missing",
+   "problem": "omits exception allowing up to 2 more months in complex cases",
+   "line": "The organisation must give you a copy of the data they hold about you as soon as possible, and within 1 month at most.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-subject-access-requests.html#q-29"
+  },
+  {
+   "page": "guide-subject-access-requests.html",
+   "box": "q-191",
+   "kind": "other",
+   "problem": "uses “organisation” instead of “controller”, expanding beyond official wording",
+   "line": "Anyone has the right to complain to the ICO about an infringement of data protection law involving their personal information, for example if an organisation fails to comply with a SAR.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-subject-access-requests.html#q-191"
+  },
+  {
+   "page": "guide-subject-access-requests.html",
+   "box": "q-22",
+   "kind": "condition missing",
+   "problem": "omits guidance to write to company secretary if no DPO or unknown",
+   "line": "GOV.UK says to write to the organisation to ask for a copy of the information they hold about you, and if it is a public organisation, to write to their Data Protection Officer, whose details should be on the privacy notice.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-subject-access-requests.html#q-22"
+  },
+  {
+   "page": "guide-subject-access-requests.html",
+   "box": "q-186",
+   "kind": "other",
+   "problem": "Adds 'The ICO says that' which is not in the official wording",
+   "line": "The ICO says that if it has been over one month since you made your request and you have not heard from the organisation, you should send them a follow up email or letter.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-subject-access-requests.html#q-186"
+  },
+  {
+   "page": "guide-subject-access-requests.html",
+   "box": "q-199",
+   "kind": "condition missing",
+   "problem": "Omits that the court decides case‑by‑case whether to grant the order",
+   "line": "If an organisation fails to comply with a SAR, the person who made the request may apply for a court order requiring it to comply.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-subject-access-requests.html#q-199"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-25",
+   "kind": "condition missing",
+   "problem": "Omits the ‘depends on circumstances’ condition for significant change",
+   "line": "If your flight cannot be rearranged and your package holiday is cancelled or significantly changed, your package organiser must offer you a refund.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-25"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-27",
+   "kind": "condition missing",
+   "problem": "Leaves out the special‑requirements condition and required communication/response period.",
+   "line": "If the organiser has no choice but to significantly alter the main characteristics of the package, or raises the price by more than 8% as the contract allows, it must offer the option to end the contract without a termination fee.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-27"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-128",
+   "kind": "added",
+   "problem": "Adds 'In Northern Ireland' not present in official wording",
+   "line": "In Northern Ireland, an action founded on simple contract may not be brought after six years from the date on which the cause of action accrued.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-128"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-48",
+   "kind": "added",
+   "problem": "Adds condition \"if you are charged a termination fee\" not present in official wording",
+   "line": "If you are charged a termination fee, you can ask the organiser for a justification of the amount, and it must give one.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-48"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-125",
+   "kind": "condition missing",
+   "problem": "Omits the “if you are not satisfied with the response” condition",
+   "line": "If you cannot resolve a dispute with a travel agent or tour operator that is a member of ABTA, you can use ABTA's ADR scheme.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-125"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-126",
+   "kind": "condition missing",
+   "problem": "Missing the prerequisite condition \"If you are not satisfied with the response\"",
+   "line": "If the travel agent or tour operator is not a member of ABTA, contact Citizens Advice.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-126"
+  },
+  {
+   "page": "guide-package-holiday-refunds.html",
+   "box": "q-127",
+   "kind": "added",
+   "problem": "Adds \"In England and Wales\" which is not present in the official wording.",
+   "line": "Time limit: In England and Wales, an action founded on simple contract cannot be brought after six years from the date on which the cause of action accrued.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-package-holiday-refunds.html#q-127"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-20",
+   "kind": "condition missing",
+   "problem": "omits the condition ‘If you’ve been automatically enrolled’",
+   "line": "You can opt out by contacting your pension provider, and your employer must tell you how to do this.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-20"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-46",
+   "kind": "certainty",
+   "problem": "Adds 'You can', implying permission not present in official wording",
+   "line": "You can contact The Pensions Regulator if you have concerns about the way your employer is dealing with automatic enrolment.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-46"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-78",
+   "kind": "condition missing",
+   "problem": "Omits the 12‑month period limit on employer acceptance",
+   "line": "In Northern Ireland, to opt back in you need to write to your employer to request to be enrolled.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-78"
+  },
+  {
+   "page": "guide-data-protection.html",
+   "box": "q-146",
+   "kind": "condition missing",
+   "problem": "omits the requirement to tell you within 1 month why there is a delay",
+   "line": "The organisation must give you a copy of the data they hold about you as soon as possible, and within 1 month at most, but in certain circumstances, such as particularly complex or multiple requests, it can take a further 2 months.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-data-protection.html#q-146"
+  },
+  {
+   "page": "guide-data-protection.html",
+   "box": "q-47",
+   "kind": "condition missing",
+   "problem": "omits ability to ask for completion of incomplete data",
+   "line": "You can challenge the accuracy of personal data an organisation holds about you and ask for it to be corrected or deleted, known as the 'right to rectification'.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-data-protection.html#q-47"
+  },
+  {
+   "page": "guide-data-protection.html",
+   "box": "q-39",
+   "kind": "added",
+   "problem": "Adds \"You can\" which is not present in the official wording",
+   "line": "You can write to an organisation to ask for a copy of the information they hold about you.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-data-protection.html#q-39"
+  },
+  {
+   "page": "guide-data-protection.html",
+   "box": "q-202",
+   "kind": "condition missing",
+   "problem": "omits the condition that the organisation holding the data has not kept it secure",
+   "line": "If you think your data has been misused or not kept secure, GOV.UK says to contact the organisation and tell them, and if you're unhappy with their response, you can make a complaint to the Information Commission (ICO).",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-data-protection.html#q-202"
+  },
+  {
+   "page": "guide-data-protection.html",
+   "box": "q-200",
+   "kind": "condition missing",
+   "problem": "omits that any delay may affect what can be done",
+   "line": "Time limit: The Information Commission suggests you raise your complaint with it within three months of receiving the organisation's response, but it will still consider complaints submitted after this period.",
+   "first_flagged": "2026-12-08",
+   "link": "https://ukworkrights.co.uk/guide-data-protection.html#q-200"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Omits “new duty” and “all eligible workers” condition attached to employer access",
+   "line": "The NEST Corporation is the trustee of the NEST occupational pension scheme, which is run on a not-for-profit basis so that all employers have access to suitable, low-charge pension provision for automatic enrolment.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-1"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "omits the \"if you want to\" condition for leaving the scheme",
+   "line": "Your employer must write to you when you've been automatically enrolled, telling you the date they added you, who runs the scheme, how much they and you will pay in, and how to leave.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-8"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-17",
+   "kind": "condition missing",
+   "problem": "omits the “If you’ve been automatically enrolled” condition",
+   "line": "GOV.UK says if you opt out within a month of your employer adding you to the scheme, you'll get back any money you've already paid in.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-17"
+  },
+  {
+   "page": "guide-nest-pension.html",
+   "box": "q-30",
+   "kind": "condition missing",
+   "problem": "Missing the ‘If you’ve been automatically enrolled’ condition.",
+   "line": "You may not be able to get your payments refunded if you opt out later, and they'll usually stay in your pension until you retire.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-nest-pension.html#q-30"
+  },
+  {
+   "page": "guide-mental-health-at-work-gb.html",
+   "box": "q-78",
+   "kind": "condition missing",
+   "problem": "omits 'for someone at work or a job applicant' condition",
+   "line": "If an employer does not make reasonable adjustments, it could be a type of disability discrimination called 'failure to make reasonable adjustments'.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-mental-health-at-work-gb.html#q-78"
+  },
+  {
+   "page": "guide-mental-health-at-work-gb.html",
+   "box": "q-80",
+   "kind": "condition missing",
+   "problem": "omits 'or potential employer' from the complaint options",
+   "line": "If someone thinks they've been discriminated against, they could make an informal or formal complaint to their employer.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-mental-health-at-work-gb.html#q-80"
+  },
+  {
+   "page": "guide-leasehold-northern-ireland.html",
+   "box": "q-1",
+   "kind": "added",
+   "problem": "Adds 'In Northern Ireland' which is not present in the official wording",
+   "line": "In Northern Ireland, if you own your home you might pay yearly ground rent to the landowner, also known as the freeholder or rent owner, for the land your home is built on.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-leasehold-northern-ireland.html#q-1"
+  },
+  {
+   "page": "guide-leasehold-northern-ireland.html",
+   "box": "q-53",
+   "kind": "condition missing",
+   "problem": "Leaves out form, receipt, and certified lease requirements",
+   "line": "When applying to Land Registry, you will need to pay nine times the annual ground rent for your property and Land Registry's £50.00 fee.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-leasehold-northern-ireland.html#q-53"
+  },
+  {
+   "page": "guide-leasehold-northern-ireland.html",
+   "box": "q-31",
+   "kind": "condition missing",
+   "problem": "Missing condition that you must want to buy out the ground rent",
+   "line": "If there's no proof ground rent was paid or collected, you'll pay an extra six years' ground rent to buy it out.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-leasehold-northern-ireland.html#q-31"
+  },
+  {
+   "page": "guide-leasehold-northern-ireland.html",
+   "box": "q-45",
+   "kind": "condition missing",
+   "problem": "Omitted the instruction to check lease or fee farm grant terms.",
+   "line": "If the annual ground rent is less than £1 or a peppercorn rent, you need to use form GR1(N) instead.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-leasehold-northern-ireland.html#q-45"
+  },
+  {
+   "page": "guide-jury-service-scotland.html",
+   "box": "q-1",
+   "kind": "added",
+   "problem": "Adds 'In Scotland' which is not in the official wording",
+   "line": "In Scotland, you must be allowed time off by your employer if you are called up to serve on a jury.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-jury-service-scotland.html#q-1"
+  },
+  {
+   "page": "guide-jury-service-scotland.html",
+   "box": "q-76",
+   "kind": "condition missing",
+   "problem": "omits the 'if you feel your particular circumstances may merit excusal' condition",
+   "line": "For reasons other than those in lists A, B and C, the court can still consider an application for excusal.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-jury-service-scotland.html#q-76"
+  },
+  {
+   "page": "guide-jury-service-scotland.html",
+   "box": "q-173",
+   "kind": "added",
+   "problem": "Adds “employment tribunal” not in official wording",
+   "line": "Time limit: Acas says that if your problem happened on or after 1 October 2026, you have 6 months minus 1 day for most employment tribunal claims.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-jury-service-scotland.html#q-173"
+  },
+  {
+   "page": "guide-jury-service-northern-ireland.html",
+   "box": "q-1",
+   "kind": "added",
+   "problem": "Adds \"In Northern Ireland\" which is not stated in the official wording",
+   "line": "In Northern Ireland, if you are called for jury service, your employer must allow you time off from work, and if they don't, they could be in contempt of court.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-jury-service-northern-ireland.html#q-1"
+  },
+  {
+   "page": "guide-jury-service-northern-ireland.html",
+   "box": "q-11",
+   "kind": "condition missing",
+   "problem": "Does not specify which amount applies to less or more than four hours after 11 days",
+   "line": "The financial loss limits are £32.47 for less than four hours and £64.95 for more than four hours in the first 10 days, and £64.95 and £129.91 from 11 days onwards.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-jury-service-northern-ireland.html#q-11"
+  },
+  {
+   "page": "guide-jury-service-northern-ireland.html",
+   "box": "q-40",
+   "kind": "added",
+   "problem": "Adds 'To claim allowances' which is not in the official wording",
+   "line": "To claim allowances, you will need to download the Jury Expense Form, and if you can't access it online or would prefer a hard copy, you can ask the court you are attending for one.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-jury-service-northern-ireland.html#q-40"
+  },
+  {
+   "page": "guide-foster-carer-pay.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Adds 'In England' not in official; omits other criteria for extra payments.",
+   "line": "In England, all foster carers get a foster care allowance to help cover the cost of caring for a child, and might get additional payments depending on things such as the child's specific needs.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-foster-carer-pay.html#q-1"
+  },
+  {
+   "page": "guide-foster-carer-pay.html",
+   "box": "q-30",
+   "kind": "condition missing",
+   "problem": "omits condition that payment applies only to foster carers with their local council",
+   "line": "In Scotland, local councils pay foster carers at least the Scottish Recommended Allowance, from £177.68 per week (age 0 to 4) to £283.35 per week (age 16 and older), from 1 April 2026.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-foster-carer-pay.html#q-30"
+  },
+  {
+   "page": "guide-foster-carer-pay.html",
+   "box": "q-32",
+   "kind": "added",
+   "problem": "Adds \"In Scotland\" which is not stated in the official wording",
+   "line": "In Scotland, you also receive a fee for your knowledge and skills as a foster carer, paid separately and in addition to the fostering allowance, and your fostering service decides how much you get.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-foster-carer-pay.html#q-32"
+  },
+  {
+   "page": "guide-foster-carer-pay.html",
+   "box": "q-3",
+   "kind": "added",
+   "problem": "Adds 'In Northern Ireland' not present in the official wording",
+   "line": "In Northern Ireland, all foster/kinship carers get an allowance to cover the cost of caring for a child in their home, and some foster carers also receive a fee because they have certain knowledge and skills.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-foster-carer-pay.html#q-3"
+  },
+  {
+   "page": "guide-foster-carer-pay.html",
+   "box": "q-31",
+   "kind": "certainty",
+   "problem": "Adds 'In Scotland' not in official text and changes 'may' to certain 'will'.",
+   "line": "In Scotland, if you applied through an independent fostering service or charity, mygov.scot says to contact them to find out how much fostering allowance you will get.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-foster-carer-pay.html#q-31"
+  },
+  {
+   "page": "guide-flat-owners-scotland.html",
+   "box": "q-12",
+   "kind": "condition missing",
+   "problem": "Omits that cost splitting is between owners",
+   "line": "To find out what you are responsible for as a flat owner, check your title deeds, which should tell you your responsibilities for common areas, how to make decisions, and how to split and pay the costs.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-flat-owners-scotland.html#q-12"
+  },
+  {
+   "page": "guide-flat-owners-scotland.html",
+   "box": "q-13",
+   "kind": "condition missing",
+   "problem": "omits the condition about deeds not saying what you're responsible for",
+   "line": "If your title deeds do not say or are not clear, you can use the Tenement Management Scheme.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-flat-owners-scotland.html#q-13"
+  },
+  {
+   "page": "guide-flat-owners-scotland.html",
+   "box": "q-30",
+   "kind": "condition missing",
+   "problem": "omits that costs are split with larger flat paying more",
+   "line": "Under the scheme, all owners pay an equal share of maintenance and repairs, unless the work is on a part only some owners use, or the biggest flat is over one and a half times the floor area of the smallest.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-flat-owners-scotland.html#q-30"
+  },
+  {
+   "page": "guide-flat-owners-scotland.html",
+   "box": "q-106",
+   "kind": "condition missing",
+   "problem": "Omits that duties are specified by the 2011 Act",
+   "line": "If the First-tier Tribunal finds a factor has failed to comply with the Code or its duties, it can make a property factor enforcement order requiring the factor to take action and, where appropriate, make a payment to the homeowner.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-flat-owners-scotland.html#q-106"
+  },
+  {
+   "page": "guide-flat-owners-scotland.html",
+   "box": "q-97",
+   "kind": "condition missing",
+   "problem": "omits 'to your complaints' after responses",
+   "line": "Include copies of your complaints, any responses you got, and a copy of your statement of services if you have one.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-flat-owners-scotland.html#q-97"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-8",
+   "kind": "added",
+   "problem": "Adds 'In England' which is not in the official wording",
+   "line": "In England, it is a crime for a landlord to harass you or try to remove you without the correct process. You may have the right to be let back in, claim compensation or apply for a rent repayment order.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-8"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-9",
+   "kind": "added",
+   "problem": "Adds \"In England\" which is not stated in the official wording",
+   "line": "In England, local councils can prosecute landlords or give a fine of up to £40,000 if they harass or illegally evict someone.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-9"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-2",
+   "kind": "added",
+   "problem": "Adds \"In England\" which is not present in the official wording",
+   "line": "In England, if your landlord gave you a section 21 notice before 1 May 2026, it is too late for them to use it to apply to court for a possession order if they have not done so already.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-2"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-29",
+   "kind": "added",
+   "problem": "Adds 'In England' which is not stated in the official words",
+   "line": "In England, if you have an excluded tenancy or licence, for example you live with your landlord, your landlord does not have to go to court to evict you, but they must give your belongings back.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-29"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-39",
+   "kind": "added",
+   "problem": "Adds 'In Scotland' which is not present in the official wording",
+   "line": "In Scotland, you can get compensation of up to 36 months' rent for this.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-39"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-60",
+   "kind": "added",
+   "problem": "Adds \"In Northern Ireland\" which is not stated in the official words",
+   "line": "In Northern Ireland, the law protects people in rented accommodation against harassment and illegal eviction, it is a criminal offence for a landlord to harass their tenant, and a tenant could claim damages through court action.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-60"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-64",
+   "kind": "other",
+   "problem": "Adds 'In Northern Ireland' which is not in the official wording",
+   "line": "In Northern Ireland, if a landlord ends a tenancy but the tenant refuses to move out, the landlord can only recover possession through court proceedings.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-64"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-10",
+   "kind": "added",
+   "problem": "Adds \"In England\" which is not stated in the official wording",
+   "line": "In England, contact the police if physical violence or threats are involved, or if someone is trying to remove you or your belongings without a court order or court appointed bailiff.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-10"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-15",
+   "kind": "condition missing",
+   "problem": "Missing condition: property repossession; adds 'In England' not in official text.",
+   "line": "In England, talk to your local council if you think you are being harassed or threatened with illegal eviction, or you think you have been illegally evicted.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-15"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-46",
+   "kind": "added",
+   "problem": "Adds 'wrongful termination compensation' and omits required rule 110",
+   "line": "In Scotland, you can apply to the tribunal for wrongful termination compensation using form G, sending your tenancy agreement, the notice to leave and any evidence of being misled, and there is no cost to apply.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-46"
+  },
+  {
+   "page": "guide-eviction-rights.html",
+   "box": "q-41",
+   "kind": "condition missing",
+   "problem": "Omits the condition that advice applies only if you’re being harassed into leaving",
+   "line": "In Scotland, get advice on illegal eviction from Shelter Scotland.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-eviction-rights.html#q-41"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-1",
+   "kind": "added",
+   "problem": "Adds geographic scope (England, Scotland and Wales) not present in official wording",
+   "line": "In England, Scotland and Wales, the employer must provide the principal statement on the first day of employment and the wider written statement within 2 months of the start of employment.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-1"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-15",
+   "kind": "other",
+   "problem": "adds regional scope (England, Scotland, Wales) not mentioned in official words",
+   "line": "In England, Scotland and Wales, your employer is not allowed to make deductions from your pay unless a listed reason applies, such as it is required or allowed by law, you agree in writing, or your contract says they can.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-15"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-21",
+   "kind": "added",
+   "problem": "Adds 'In England, Scotland and Wales' which is not in the official wording",
+   "line": "In England, Scotland and Wales, if you are eligible you can get £123.25 a week Statutory Sick Pay or 80% of your normal weekly earnings, whichever is lower, for up to 28 weeks.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-21"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-45",
+   "kind": "added",
+   "problem": "Adds geographic limitation (England, Scotland, Wales) not present in official wording",
+   "line": "In England, Scotland and Wales, it is against the law to discriminate against anyone because of age, gender reassignment, marriage or civil partnership, pregnancy or maternity leave, disability, race, religion or belief, sex or sexual orientation.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-45"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-71",
+   "kind": "condition missing",
+   "problem": "Omits agency worker exception and 12‑month no‑application rule",
+   "line": "In Northern Ireland, to ask for flexible working you must be an employee and have worked for your employer for 26 weeks continuously before applying, among other conditions.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-71"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-118",
+   "kind": "added",
+   "problem": "Adds geographic limitation not present in official wording",
+   "line": "In England, Scotland and Wales, you must notify Acas if you want to make a claim to an employment tribunal.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-118"
+  },
+  {
+   "page": "guide-employer-obligations.html",
+   "box": "q-119",
+   "kind": "added",
+   "problem": "Adds “in England, Scotland and Wales”, which the official wording does not mention.",
+   "line": "Time limit: in England, Scotland and Wales, Acas says that if your problem happened on or after 1 October 2026, you have 6 months minus 1 day for most claims, and notifying Acas within that time limit pauses it until early conciliation ends.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-employer-obligations.html#q-119"
+  },
+  {
+   "page": "guide-dwp-complaints-gb.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "omits 'you feel you've been treated poorly' condition",
+   "line": "You can raise a concern or make a complaint if you are unhappy with the service provided by DWP, for example if mistakes have been made, there were unreasonable delays or you have not been kept informed.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-dwp-complaints-gb.html#q-1"
+  },
+  {
+   "page": "guide-dwp-complaints-gb.html",
+   "box": "q-45",
+   "kind": "other",
+   "problem": "Uses DWP instead of the official 'we' (GOV.UK), changing the entity referenced",
+   "line": "If you have experienced unfair treatment, DWP may consider making an apology, providing an explanation, taking corrective action or making a special payment if you suffered financially.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-dwp-complaints-gb.html#q-45"
+  },
+  {
+   "page": "guide-dwp-complaints-gb.html",
+   "box": "q-53",
+   "kind": "other",
+   "problem": "Attributes the guidance to DWP staff instead of GOV.UK, which the official words do not state",
+   "line": "DWP staff guidance says consolatory payments usually range between £50 and £500, although lower or higher payments may be appropriate having considered the individual circumstances of a case.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-dwp-complaints-gb.html#q-53"
+  },
+  {
+   "page": "guide-disability-illness.html",
+   "box": "q-45",
+   "kind": "added",
+   "problem": "adds \"instead of PIP\" which is not mentioned in the official wording",
+   "line": "If you live in Scotland, you need to apply for Adult Disability Payment (ADP) instead of PIP.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-disability-illness.html#q-45"
+  },
+  {
+   "page": "guide-disability-illness.html",
+   "box": "q-156",
+   "kind": "condition missing",
+   "problem": "Omits that it applies to all workers, including trainees, apprentices, contract workers and business partners.",
+   "line": "GOV.UK says employers must make reasonable adjustments to make sure workers with disabilities, or physical or mental health conditions, are not substantially disadvantaged when doing their jobs.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-disability-illness.html#q-156"
+  },
+  {
+   "page": "guide-disability-illness.html",
+   "box": "q-180",
+   "kind": "added",
+   "problem": "adds 'practical' support phrase not present in official wording",
+   "line": "To get practical support from Access to Work, you must need support to do your job or get to and from work because of a physical or mental health condition or disability, be 16 or over, be in paid work (or about to start or return to it in the next 12 weeks), and live and work in England, Scotland or Wales.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-disability-illness.html#q-180"
+  },
+  {
+   "page": "guide-disability-illness.html",
+   "box": "q-78",
+   "kind": "condition missing",
+   "problem": "omits the reference to child maintenance",
+   "line": "If you disagree with a decision about benefits, you can ask for it to be looked at again, called 'mandatory reconsideration', and it's free to ask.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-disability-illness.html#q-78"
+  },
+  {
+   "page": "guide-debt-insolvency.html",
+   "box": "q-1",
+   "kind": "certainty",
+   "problem": "Summary states Breathing Space gives you protection, implying certainty, whereas official says you can get protection (possibility).",
+   "line": "If you live in England or Wales, Breathing Space gives you temporary protection from your creditors for up to 60 days while you get debt advice and make a plan, but you will still need to make your debt repayments.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-debt-insolvency.html#q-1"
+  },
+  {
+   "page": "guide-debt-insolvency.html",
+   "box": "q-32",
+   "kind": "condition missing",
+   "problem": "Missing the “If you do not live in England or Wales” condition",
+   "line": "You cannot apply for a DRO if you live in Scotland or Northern Ireland.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-debt-insolvency.html#q-32"
+  },
+  {
+   "page": "guide-debt-insolvency.html",
+   "box": "q-97",
+   "kind": "added",
+   "problem": "Adds \"In England and Wales\" which is not stated in the official wording",
+   "line": "In England and Wales, the law says an action founded on simple contract shall not be brought after six years from the date on which the cause of action accrued.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-debt-insolvency.html#q-97"
+  },
+  {
+   "page": "guide-debt-insolvency.html",
+   "box": "q-71",
+   "kind": "added",
+   "problem": "Adds 'In England and Wales' which is not in the official wording",
+   "line": "In England and Wales, bailiffs must usually give you at least 14 days' notice of their first visit.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-debt-insolvency.html#q-71"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-3",
+   "kind": "added",
+   "problem": "Adds 'In England' which is not in the official wording.",
+   "line": "In England, your child may be eligible for SEN support in school, or an education, health and care (EHC) plan for children and young people aged up to 25 who have more complex needs.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-3"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-36",
+   "kind": "condition missing",
+   "problem": "Omits that comments can include a request for a specialist needs school or college.",
+   "line": "You have at least 15 days to comment on the draft EHC plan, and the local authority has 20 weeks from the date it receives the assessment request to give you the final plan.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-36"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-53",
+   "kind": "added",
+   "problem": "Adds 'disability' condition not in official wording",
+   "line": "For a disability discrimination claim to the tribunal, you cannot claim more than 6 months after the date of the conduct being complained about.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-53"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-22",
+   "kind": "condition missing",
+   "problem": "Missing condition that you must be unhappy after talking to the school",
+   "line": "To complain about a school's SEN support, you can make a formal complaint to the school: ask the school or check their website for how.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-22"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-72",
+   "kind": "condition missing",
+   "problem": "Omitted “you or” – only mentions child, missing part of the exception",
+   "line": "In most cases, you must consider mediation before you appeal to the SEND Tribunal, but not if your appeal is only about which school or other institution your child should attend.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-72"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-69",
+   "kind": "condition missing",
+   "problem": "Leaves out that the Parent Partnership Service is accessed through the IASS Network",
+   "line": "You can get free help and advice from IPSEA or your local Parent Partnership Service, and you can check if you can get legal aid.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-69"
+  },
+  {
+   "page": "guide-children-send.html",
+   "box": "q-68",
+   "kind": "added",
+   "problem": "Adds 'SEND' before 'Tribunal', which is not in the official wording",
+   "line": "Time limit: The SEND Tribunal must receive your appeal within 2 months of the date on the local authority's decision letter or a month from the date of the mediation certificate, whichever is later.",
+   "first_flagged": "2026-12-07",
+   "link": "https://ukworkrights.co.uk/guide-children-send.html#q-68"
+  },
+  {
+   "page": "guide-care-needs-assessment-england.html",
+   "box": "q-247",
+   "kind": "other",
+   "problem": "Exception reference altered from 'paragraph (2)' to 'the regulations set out'",
+   "line": "Time limit: The law says a complaint must be made no later than 12 months after the date the matter happened or, if later, the date it came to the complainant's notice, except as the regulations set out.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/guide-care-needs-assessment-england.html#q-247"
+  },
+  {
+   "page": "guide-armed-forces-compensation.html",
+   "box": "q-7",
+   "kind": "added",
+   "problem": "Uses \"AFCS\" instead of the official term \"The Scheme\"",
+   "line": "The AFCS covers all regular service personnel, the Royal Gibraltar Regiment and members of the reserves for all 3 services, whether you are still serving or have left.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/guide-armed-forces-compensation.html#q-7"
+  },
+  {
+   "page": "guide-armed-forces-compensation.html",
+   "box": "q-27",
+   "kind": "added",
+   "problem": "adds AFCS claim not mentioned in official text",
+   "line": "There are certain circumstances when an AFCS claim will be accepted outside the time limit, such as being prevented from claiming due to ill health or your illness occurring later.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/guide-armed-forces-compensation.html#q-27"
+  },
+  {
+   "page": "guide-armed-forces-compensation.html",
+   "box": "q-89",
+   "kind": "added",
+   "problem": "adds 'under the War Pension Scheme' not in official wording",
+   "line": "There are no time limits for claiming under the War Pension Scheme, but any award will only be paid from the date of your claim.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/guide-armed-forces-compensation.html#q-89"
+  },
+  {
+   "page": "guide-armed-forces-compensation.html",
+   "box": "q-159",
+   "kind": "certainty",
+   "problem": "Uses \"can\" instead of the required \"will need to\" indicating optional rather than mandatory action.",
+   "line": "If you do not agree with an AFCS decision, you can ask in writing for it to be reconsidered within 12 months of the date of your original decision notification.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/guide-armed-forces-compensation.html#q-159"
+  },
+  {
+   "page": "guide-armed-forces-compensation.html",
+   "box": "q-154",
+   "kind": "condition missing",
+   "problem": "omits that reconsideration must happen first if not already done",
+   "line": "For an AFCS decision, Defence Business Services must look at the decision again, called a reconsideration, before an appeal can proceed.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/guide-armed-forces-compensation.html#q-154"
+  },
+  {
+   "page": "eviction-england-who-can-make-me-leave.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Omits the condition that landlord cannot take back possession without a court order.",
+   "line": "If you do not agree to end the tenancy, your landlord must follow the correct process to take back possession.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-who-can-make-me-leave.html#q-1"
+  },
+  {
+   "page": "eviction-england-who-can-make-me-leave.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Missing the condition “If you do not leave the property” attached to the statement.",
+   "line": "Your landlord cannot remove you by force.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-who-can-make-me-leave.html#q-4"
+  },
+  {
+   "page": "eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Missing condition that tenant must have been served with a section 21 notice",
+   "line": "If your landlord gave you a section 21 notice before 1 May 2026, it is too late for them to use it to apply to court for a possession order if they have not done so already.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html#q-1"
+  },
+  {
+   "page": "eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html",
+   "box": "q-16",
+   "kind": "condition missing",
+   "problem": "omits “new” before section 8 notice, changing the requirement",
+   "line": "If they did not apply to the court by 31 July 2026, the notice will usually become invalid. Your landlord will need to serve you with a section 8 notice to evict you and apply for a possession order.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html#q-16"
+  },
+  {
+   "page": "eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html",
+   "box": "q-17",
+   "kind": "condition missing",
+   "problem": "omits rule that landlords usually cannot apply, even with pre‑1 May 2026 notice",
+   "line": "If your landlord made a valid application for an accelerated possession order in time, the court will issue it if it has not already done so. The deadline was either 31 July 2026 or the date the section 21 notice expired, whichever happened first.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html#q-17"
+  },
+  {
+   "page": "eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html",
+   "box": "q-10",
+   "kind": "condition missing",
+   "problem": "Leaves out the condition “If you were served with a section 21 notice”.",
+   "line": "Section 21 notices apply to assured shorthold tenancies only.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-was-given-a-section-21-notice-before-the-law-changed.html#q-10"
+  },
+  {
+   "page": "eviction-england-what-if-i-pay-no-rent.html",
+   "box": "q-3",
+   "kind": "added",
+   "problem": "adds that such tenancy cannot be an assured tenancy, which official words do not state",
+   "line": "The law says a tenancy under which for the time being no rent is payable cannot be an assured tenancy.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-pay-no-rent.html#q-3"
+  },
+  {
+   "page": "eviction-england-what-if-i-have-rent-arrears.html",
+   "box": "q-5",
+   "kind": "condition missing",
+   "problem": "omits that notice is required before applying for a possession order to evict you",
+   "line": "Your landlord can try to evict you if you have repeatedly delayed paying your rent. They must give you 4 weeks' notice before they can apply to the court.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-have-rent-arrears.html#q-5"
+  },
+  {
+   "page": "eviction-england-what-if-i-have-rent-arrears.html",
+   "box": "q-13",
+   "kind": "condition missing",
+   "problem": "Missing the condition “If you owe rent”.",
+   "line": "If you claim Universal Credit or Housing Benefit, your landlord may be able to get the rent paid straight to them instead of evicting you.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-have-rent-arrears.html#q-13"
+  },
+  {
+   "page": "eviction-england-what-if-i-have-rent-arrears.html",
+   "box": "q-9",
+   "kind": "condition missing",
+   "problem": "omits \"or agent\" after landlord",
+   "line": "GOV.UK says if you are worried about your rent, speak to your landlord early. They may agree to reduce the rent or set up a repayment plan.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-have-rent-arrears.html#q-9"
+  },
+  {
+   "page": "eviction-england-what-if-i-have-rent-arrears.html",
+   "box": "q-12",
+   "kind": "condition missing",
+   "problem": "omits condition about free specialist support when landlord ending tenancy",
+   "line": "You can ask a mediator to help you and your landlord resolve a dispute. You can look for one by asking your local council, searching online, asking a consumer advice service such as Citizens Advice, or speaking to a legal professional.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-have-rent-arrears.html#q-12"
+  },
+  {
+   "page": "eviction-england-what-if-i-break-the-tenancy-or-there-is-antisocial-behaviour.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits closure order condition and 48‑hour access limit",
+   "line": "If you or a person living with you or visiting you is convicted of criminal behaviour or breached an order to prevent antisocial behaviour, your landlord can evict you using Ground 7A.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-break-the-tenancy-or-there-is-antisocial-behaviour.html#q-3"
+  },
+  {
+   "page": "eviction-england-what-if-i-break-the-tenancy-or-there-is-antisocial-behaviour.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Omits the condition about serious offences near the property",
+   "line": "Your landlord can use Ground 14 if a person who lives with you or visits you commits antisocial behaviour. The behaviour does not need to have been in the property, it could have happened nearby.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-break-the-tenancy-or-there-is-antisocial-behaviour.html#q-4"
+  },
+  {
+   "page": "eviction-england-what-if-i-asked-for-repairs-and-then-got-a-notice.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Omits the condition that action applies only if repairs are not done and you must first contact them.",
+   "line": "The environmental health department at your local council must take action if they think the problems could harm you or cause a nuisance to others.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-asked-for-repairs-and-then-got-a-notice.html#q-1"
+  },
+  {
+   "page": "eviction-england-what-if-i-asked-for-repairs-and-then-got-a-notice.html",
+   "box": "q-2",
+   "kind": "condition missing",
+   "problem": "Omits example of tenancy deposit not protected and landlord discrimination.",
+   "line": "You can make a counterclaim, which is when you tell the court that the landlord has broken the law or not followed the rules. This can include if repairs were not made to the property.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-asked-for-repairs-and-then-got-a-notice.html#q-2"
+  },
+  {
+   "page": "eviction-england-what-if-i-asked-for-repairs-and-then-got-a-notice.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Omits the condition that contact is only if repairs are not done",
+   "line": "You can contact the environmental health department at your local council for help.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-asked-for-repairs-and-then-got-a-notice.html#q-1"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-locked-out-or-forced-out.html",
+   "box": "q-9",
+   "kind": "condition missing",
+   "problem": "Omits “any premises” requirement, changing scope of deprivation.",
+   "line": "The law says anyone who unlawfully deprives a residential occupier of their occupation of the premises, or any part of it, or attempts to do so, is guilty of an offence.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-locked-out-or-forced-out.html#q-9"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-locked-out-or-forced-out.html",
+   "box": "q-15",
+   "kind": "condition missing",
+   "problem": "omits ‘where this section applies’ condition",
+   "line": "The law says, subject to its other provisions, a landlord who unlawfully deprives a residential occupier of their home is liable to pay them damages for the loss of their right to live there.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-locked-out-or-forced-out.html#q-15"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-locked-out-or-forced-out.html",
+   "box": "q-16",
+   "kind": "condition missing",
+   "problem": "Missing definition of when proceedings are finally disposed of (appeals, abandonment) attached to reinstatement condition.",
+   "line": "The law says this liability does not arise if the former occupier is reinstated in the premises before the proceedings are finally disposed of, or a court orders their reinstatement at their request.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-locked-out-or-forced-out.html#q-16"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-locked-out-or-forced-out.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "Omits the second condition about removal without proper notice",
+   "line": "Contact the police if physical violence or threats are involved.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-locked-out-or-forced-out.html#q-3"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-locked-out-or-forced-out.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "Missing condition about property being repossessed",
+   "line": "Talk to your local council if you think you are being harassed or threatened with illegal eviction, or you think you have been illegally evicted. Local councils can take legal action if they think there is enough evidence.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-locked-out-or-forced-out.html#q-8"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits lack of legal right and forced separation from family conditions",
+   "line": "You may be legally homeless if you cannot get into your home, if it is not reasonable to stay in your home, or if you are living in very poor conditions such as overcrowding.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html#q-3"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "omits age limits for dependent children",
+   "line": "You may be in priority need if, for instance, you or someone you live with is pregnant, dependent children live with you, or you are 16 or 17.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html#q-6"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html",
+   "box": "q-13",
+   "kind": "certainty",
+   "problem": "omits \"apparent\" qualifier, making the condition more certain than official wording",
+   "line": "The law says if the council has reason to believe you may be homeless, eligible for assistance and have a priority need, they must secure that accommodation is available for you.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html#q-13"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "Omits the 'Priority need' condition attached to the entitlement statement",
+   "line": "You may also be entitled to Housing Benefit or Universal Credit to help with your housing costs.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html#q-7"
+  },
+  {
+   "page": "eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html",
+   "box": "q-1",
+   "kind": "certainty",
+   "problem": "Removed \"should\", making the advice sound more certain than the official wording",
+   "line": "If there is a risk you will become homeless, GOV.UK says contact your local council homelessness prevention team for advice and assistance before agreeing to leave the property.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-if-i-am-at-risk-of-becoming-homeless.html#q-1"
+  },
+  {
+   "page": "eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html",
+   "box": "q-14",
+   "kind": "added",
+   "problem": "Adds the word “defence” which is not in the official wording",
+   "line": "If you have difficulty completing the defence form, you can send the court a short statement explaining your circumstances and why the possession order should not be made.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html#q-14"
+  },
+  {
+   "page": "eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html",
+   "box": "q-33",
+   "kind": "condition missing",
+   "problem": "Omits requirement to show judge mistakes and obtain permission before appealing.",
+   "line": "To appeal, you have 21 days from the date the judge made the possession order to file a notice of appeal at court. You will have to pay a £175 court fee, unless you qualify for financial help.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html#q-33"
+  },
+  {
+   "page": "eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html",
+   "box": "q-41",
+   "kind": "condition missing",
+   "problem": "Missing requirement to tell the court you need a hearing at short notice",
+   "line": "To apply to suspend a warrant, you must fill out an application notice and post, email or deliver it to the county court dealing with your case. You will have to pay a court fee of £16, unless you qualify for help.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html#q-41"
+  },
+  {
+   "page": "eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html",
+   "box": "q-1",
+   "kind": "added",
+   "problem": "adds the word “defence” which is not in the official wording",
+   "line": "Time limit: You have 14 days to return the defence form.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-happens-when-the-notice-runs-out-and-court-papers-arrive.html#q-1"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-on-rent-increases.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits the requirement that the landlord gave notice using a rent review clause",
+   "line": "Under a rent review clause, if the increase was agreed before 1 May 2026 but takes effect after 1 May 2026, the increase will not apply.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-on-rent-increases.html#q-3"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-on-rent-increases.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "omits requirement that notice be given before 1 May 2026",
+   "line": "If your landlord used form 4, the notice period and rent increase stated in the form still apply, even if the increased rent starts after 1 May 2026.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-on-rent-increases.html#q-7"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-on-rent-increases.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "Missing requirement that notice be given before 1 May 2026",
+   "line": "If your landlord increased the rent using form 4 or a rent review clause, they cannot increase it again until at least a year after the last increase took effect.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-on-rent-increases.html#q-7"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-on-rent-increases.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "Missing the condition that it applies only if you do not agree with the increase",
+   "line": "The First-tier Tribunal may be able to help if you think the increase is higher than the 'open market rent'. This is the rent your landlord would expect if they relet the property on the open market.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-on-rent-increases.html#q-6"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-on-rent-increases.html",
+   "box": "q-4",
+   "kind": "added",
+   "problem": "adds 'to the tribunal' which official words do not mention",
+   "line": "You may have to pay a fee to apply to the tribunal, and the form will say how much. You can apply for help paying the fee if you are getting certain benefits or on a low income.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-on-rent-increases.html#q-4"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-for-private-tenancies.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Missing condition that tenancy must have started before 1 May 2026",
+   "line": "On 1 May 2026, all assured tenancies, including assured shorthold tenancies, automatically became rolling tenancies. Any end date in your tenancy agreement no longer applies.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-for-private-tenancies.html#q-1"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-for-private-tenancies.html",
+   "box": "q-14",
+   "kind": "condition missing",
+   "problem": "Missing condition that landlord must give notice first",
+   "line": "If you have an assured periodic tenancy, your landlord can only evict you if they give you a section 8 notice. They will need to give you the correct notice period and explain what reasons (known as grounds) they are using to evict you.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-for-private-tenancies.html#q-14"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-for-private-tenancies.html",
+   "box": "q-15",
+   "kind": "condition missing",
+   "problem": "Omits requirement that landlords must give at least the minimum notice for the ground used.",
+   "line": "The notice period depends on the ground used. It will usually be 4 months if you have not done anything wrong. It may be 2 months in some specialist cases, and it may be shorter if you are at fault.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-for-private-tenancies.html#q-15"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-for-private-tenancies.html",
+   "box": "q-20",
+   "kind": "condition missing",
+   "problem": "Leaves out notice exception allowing landlord to give notice before 12 months.",
+   "line": "In the first 12 months of the tenancy, your landlord cannot start the process to take back possession because they intend to sell, or because they or a close family member intend to move in.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-for-private-tenancies.html#q-20"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-for-private-tenancies.html",
+   "box": "q-18",
+   "kind": "condition missing",
+   "problem": "omits “if you do not leave the property” condition",
+   "line": "If you think the ground your landlord is using does not apply to you, you can tell the court when your landlord applies for a possession order.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-for-private-tenancies.html#q-18"
+  },
+  {
+   "page": "eviction-england-what-are-the-rules-for-private-tenancies.html",
+   "box": "q-22",
+   "kind": "added",
+   "problem": "adds 'to court' not in official wording",
+   "line": "Time limit: If your landlord gave you a section 8 notice on or after 1 May 2026, they will usually have up to 12 months to apply to court.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-are-the-rules-for-private-tenancies.html#q-22"
+  },
+  {
+   "page": "eviction-england-what-about-leaving-and-joint-tenants.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "Missing condition that a joint tenant must ask to give a shorter notice period",
+   "line": "If a joint tenant wants to leave, one tenant will usually be able to end the joint tenancy without the agreement of the other tenants. A shorter notice period needs all the other joint tenants to agree.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-about-leaving-and-joint-tenants.html#q-3"
+  },
+  {
+   "page": "eviction-england-what-about-leaving-and-joint-tenants.html",
+   "box": "q-6",
+   "kind": "certainty",
+   "problem": "Omits \"should\", making the advice sound more certain than the official recommendation",
+   "line": "Your landlord cannot tell you which method to use when giving notice. GOV.UK says keep a copy of what you have sent.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-about-leaving-and-joint-tenants.html#q-6"
+  },
+  {
+   "page": "eviction-england-what-about-council-and-housing-association-tenants.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "omits that offer must be to pay off rent arrears",
+   "line": "If you are facing eviction over unpaid rent, before court they must try to talk to you about the arrears early, give you detailed information, offer help with a housing benefit claim if you need it, and agree to delay court if you make a reasonable offer to pay.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-about-council-and-housing-association-tenants.html#q-6"
+  },
+  {
+   "page": "eviction-england-what-about-council-and-housing-association-tenants.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "Leaves out that a possession order gives the council permission to evict and that stopping eviction ends proceedings.",
+   "line": "The court can issue a possession order, decide evicting you is not justified, or issue a suspended or postponed possession order giving you a final chance to avoid eviction.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-about-council-and-housing-association-tenants.html#q-7"
+  },
+  {
+   "page": "eviction-england-what-about-council-and-housing-association-tenants.html",
+   "box": "q-1",
+   "kind": "added",
+   "problem": "Adds condition about introductory tenancy not present in official wording",
+   "line": "Time limit: If you have an introductory tenancy, you have 14 days from the date the notice is delivered to ask for a review.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-what-about-council-and-housing-association-tenants.html#q-1"
+  },
+  {
+   "page": "eviction-england-lodgers-what-if-i-live-with-my-landlord.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits that notice period depends on the agreement",
+   "line": "If you are an occupier with basic protection, your landlord must give you a written 'notice to quit' of at least 4 weeks. If you do not leave at the end of the notice period, your landlord can apply for a court order to evict you.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-lodgers-what-if-i-live-with-my-landlord.html#q-3"
+  },
+  {
+   "page": "eviction-england-lodgers-what-if-i-live-with-my-landlord.html",
+   "box": "q-14",
+   "kind": "other",
+   "problem": "Adds \"you can\" making contact optional, which the official wording does not state",
+   "line": "If you do not think you have been given enough warning to leave, you can contact your local council for advice. Your council can take action if your landlord has evicted you illegally.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-lodgers-what-if-i-live-with-my-landlord.html#q-14"
+  },
+  {
+   "page": "eviction-england-landlord-selling-moving-in-or-losing-the-home-to-the-lender.html",
+   "box": "q-2",
+   "kind": "added",
+   "problem": "Adds 'For selling' which is not in the official wording",
+   "line": "For selling, your landlord must give you 4 months' notice before they can apply to the court. They can give notice during the first 12 months of a tenancy, but it cannot expire before the 12 months have ended.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-landlord-selling-moving-in-or-losing-the-home-to-the-lender.html#q-2"
+  },
+  {
+   "page": "eviction-england-landlord-selling-moving-in-or-losing-the-home-to-the-lender.html",
+   "box": "q-3",
+   "kind": "other",
+   "problem": "Uses phrase \"selling ground\" which is not in the official wording",
+   "line": "If you had an assured tenancy that was not an assured shorthold tenancy before 1 May 2026, sometimes called an assured 'lifetime' tenancy, your landlord cannot use the selling ground.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-landlord-selling-moving-in-or-losing-the-home-to-the-lender.html#q-3"
+  },
+  {
+   "page": "eviction-england-landlord-selling-moving-in-or-losing-the-home-to-the-lender.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Omits that notice must be given to you and that the court application is for a possession order to evict you.",
+   "line": "A lender can use a ground to gain possession of the property to sell it if your landlord has missed their mortgage payments. 4 months' notice must be given before your landlord or the lender can apply to the court.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-landlord-selling-moving-in-or-losing-the-home-to-the-lender.html#q-4"
+  },
+  {
+   "page": "eviction-england-how-do-deposits-affect-eviction.html",
+   "box": "q-29",
+   "kind": "condition missing",
+   "problem": "Omits that you are not required to use the service, only that both must agree to use it",
+   "line": "Your TDP scheme offers a free dispute resolution service if you disagree with your landlord about how much deposit should be returned. Both you and the landlord have to agree to use it.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/eviction-england-how-do-deposits-affect-eviction.html#q-29"
+  },
+  {
+   "page": "blog-trade-union-rights.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Summary omits \"union\" in the second condition, changing the official wording",
+   "line": "Your employer is not allowed to dismiss you or choose you for redundancy because you are or want to be a union member, are not or do not want to be a member, took part or wanted to take part in union activities, or took part in protected industrial action and strikes.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-trade-union-rights.html#q-4"
+  },
+  {
+   "page": "blog-trade-union-rights.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "Omits the 20‑day negotiation period if employer offers to negotiate.",
+   "line": "The employer has 10 working days to respond to the union's request; if it fails to respond or rejects the request, the union can apply to the Central Arbitration Committee (CAC).",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-trade-union-rights.html#q-6"
+  },
+  {
+   "page": "blog-trade-union-rights.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "omits \"trade union\" before \"membership\" in the absence clause",
+   "line": "GOV.UK says you may be able to use a grievance procedure or go to an employment tribunal if you think your employer has treated you unfairly because of your trade union membership or absence of membership.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-trade-union-rights.html#q-8"
+  },
+  {
+   "page": "blog-trade-union-rights.html",
+   "box": "q-9",
+   "kind": "added",
+   "problem": "Adds ‘at a tribunal’, which the official wording does not mention",
+   "line": "Before starting 'relevant proceedings' at a tribunal, the law says you must give Acas prescribed information about the matter, in the prescribed manner.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-trade-union-rights.html#q-9"
+  },
+  {
+   "page": "blog-too-cold-to-work-temperature.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "omits the requirement to provide clean and fresh air",
+   "line": "Employers must stick to health and safety at work law, which includes keeping the temperature at a comfortable level.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-too-cold-to-work-temperature.html#q-4"
+  },
+  {
+   "page": "blog-rushed-redundancy-consultation.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "omits the 'fewer than 20 redundancies' condition",
+   "line": "Acas says there are no rules in legislation about how long individual consultation lasts.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-rushed-redundancy-consultation.html#q-1"
+  },
+  {
+   "page": "blog-rushed-redundancy-consultation.html",
+   "box": "q-2",
+   "kind": "certainty",
+   "problem": "Removed 'should', making the statement sound more definite than the official wording",
+   "line": "GOV.UK says that if your employer is making up to 19 redundancies, there are no rules about how they carry out the consultation; at 20 or more at the same time, the collective redundancy rules apply.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-rushed-redundancy-consultation.html#q-2"
+  },
+  {
+   "page": "blog-rushed-redundancy-consultation.html",
+   "box": "q-5",
+   "kind": "condition missing",
+   "problem": "Missing the condition “If there are fewer than 20 redundancies”.",
+   "line": "During individual consultation, Acas says your employer should hold a meeting with you in private at least once.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-rushed-redundancy-consultation.html#q-5"
+  },
+  {
+   "page": "blog-rushed-redundancy-consultation.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "omits 'If your employer fails to consult' condition",
+   "line": "Acas says your employer could be ordered to pay a 'protective award': from 6 April 2026 up to 180 days' pay for each affected employee; before 6 April 2026 the maximum was 90 days' pay.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-rushed-redundancy-consultation.html#q-8"
+  },
+  {
+   "page": "blog-rushed-redundancy-consultation.html",
+   "box": "q-9",
+   "kind": "condition missing",
+   "problem": "omits the 'if employer fails to consult' condition",
+   "line": "Acas says employees do not need 2 years' service to be entitled to a protective award.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-rushed-redundancy-consultation.html#q-9"
+  },
+  {
+   "page": "blog-redundancy-pay-overtime-bonuses.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits the condition about contractual bonuses or commission entitlement",
+   "line": "Acas says weekly pay should also include 'guaranteed overtime' agreed in your contract: overtime your employer must offer and you must work.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-redundancy-pay-overtime-bonuses.html#q-3"
+  },
+  {
+   "page": "blog-redundancy-pay-overtime-bonuses.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits guaranteed overtime requirement",
+   "line": "Acas says weekly pay should also include any contractual bonuses or commission you're entitled to.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-redundancy-pay-overtime-bonuses.html#q-3"
+  },
+  {
+   "page": "blog-redundancy-pay-overtime-bonuses.html",
+   "box": "q-10",
+   "kind": "condition missing",
+   "problem": "Missing the condition “If your employer does not pay you”",
+   "line": "If you still do not get paid, Acas says you can make a claim to an employment tribunal, and there are strict time limits.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-redundancy-pay-overtime-bonuses.html#q-10"
+  },
+  {
+   "page": "blog-reasonable-adjustments-anxiety-depression.html",
+   "box": "q-2",
+   "kind": "condition missing",
+   "problem": "omits the condition ‘under the Equality Act 2010’ attached to the disability statement",
+   "line": "A mental health problem can be a disability, and if an employee has a disability their employer must make reasonable adjustments.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-reasonable-adjustments-anxiety-depression.html#q-2"
+  },
+  {
+   "page": "blog-reasonable-adjustments-anxiety-depression.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits the job applicant request condition",
+   "line": "Employers must make reasonable adjustments when they know, or could reasonably be expected to know, someone is disabled, when a disabled staff member asks, when a disabled person is having difficulty with any part of their job, or when absence or sickness is linked to their disability.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-reasonable-adjustments-anxiety-depression.html#q-3"
+  },
+  {
+   "page": "blog-reasonable-adjustments-anxiety-depression.html",
+   "box": "q-6",
+   "kind": "added",
+   "problem": "adds 'mental health adjustments' which is not in the official wording",
+   "line": "Acas lists working hours and patterns among mental health adjustments, such as more frequent shorter breaks, paid time off for medical appointments, flexible hours, and part-time or job share arrangements.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-reasonable-adjustments-anxiety-depression.html#q-6"
+  },
+  {
+   "page": "blog-reasonable-adjustments-anxiety-depression.html",
+   "box": "q-9",
+   "kind": "condition missing",
+   "problem": "Omits \"for someone at work or a job applicant\" condition",
+   "line": "If an employer does not make reasonable adjustments, it could be a type of disability discrimination called failure to make reasonable adjustments.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-reasonable-adjustments-anxiety-depression.html#q-9"
+  },
+  {
+   "page": "blog-reasonable-adjustments-anxiety-depression.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "omits \"to the employee\" after letter or email",
+   "line": "An employer should confirm any agreed reasonable adjustments in writing, which could be a letter or email.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-reasonable-adjustments-anxiety-depression.html#q-8"
+  },
+  {
+   "page": "blog-reasonable-adjustments-anxiety-depression.html",
+   "box": "q-10",
+   "kind": "condition missing",
+   "problem": "Omits \"or potential employer\" and changes \"could\" to certain \"can\".",
+   "line": "If you think you have been discriminated against, you can make an informal or formal complaint to your employer.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-reasonable-adjustments-anxiety-depression.html#q-10"
+  },
+  {
+   "page": "blog-pip-four-point-rule.html",
+   "box": "q-4",
+   "kind": "condition missing",
+   "problem": "Omits that activities must be those listed in column 1 of the Part 2 Schedule 1 table.",
+   "line": "Your daily living score is worked out by adding together the points (if any) awarded for each activity in the daily living activities table.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-pip-four-point-rule.html#q-4"
+  },
+  {
+   "page": "blog-pip-four-point-rule.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "Omits the condition “if you need help with” attached to the list",
+   "line": "GOV.UK lists the daily living tasks as preparing food, eating and drinking, managing medicines or treatments, washing and bathing, using the toilet, dressing and undressing, reading, managing money, socialising and being around other people, and talking, listening and understanding.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-pip-four-point-rule.html#q-7"
+  },
+  {
+   "page": "blog-matb1-form.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Leaves out that doctors/midwives must give the certificate no more than 20 weeks before the due date.",
+   "line": "Within 21 days of your SMP start date (or as soon as possible if the baby is born early), give your employer either a letter from your doctor or midwife or your MATB1 certificate.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-matb1-form.html#q-1"
+  },
+  {
+   "page": "blog-matb1-form.html",
+   "box": "q-3",
+   "kind": "added",
+   "problem": "Adds \"For Maternity Allowance\" which is not in the official wording",
+   "line": "For Maternity Allowance you need to provide proof of your baby's due date, even if the baby has already been born, which could be a letter from your doctor or midwife on headed paper or your MATB1 certificate.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-matb1-form.html#q-3"
+  },
+  {
+   "page": "blog-matb1-form.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "omits that the explanation must state why you cannot get SMP",
+   "line": "If you are not eligible for SMP, your employer must give you form SMP1 explaining why within 7 days of making their decision, and you may be eligible for Maternity Allowance instead.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-matb1-form.html#q-6"
+  },
+  {
+   "page": "blog-matb1-form.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Missing exception for early birth timing",
+   "line": "Give your employer the MATB1 certificate or a letter from your doctor or midwife within 21 days of your SMP start date.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-matb1-form.html#q-1"
+  },
+  {
+   "page": "blog-matb1-form.html",
+   "box": "q-5",
+   "kind": "added",
+   "problem": "adds ‘with a Maternity Allowance claim’ which is not stated in the official wording",
+   "line": "If your employer refused SMP, you may also need to provide your SMP1 form with a Maternity Allowance claim.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-matb1-form.html#q-5"
+  },
+  {
+   "page": "blog-final-written-warning.html",
+   "box": "q-1",
+   "kind": "other",
+   "problem": "Adds “disciplinary hearing” not in official words",
+   "line": "A final warning is one of the decisions that can come out of a disciplinary hearing, alongside no action, a written warning, demotion or dismissal.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-final-written-warning.html#q-1"
+  },
+  {
+   "page": "blog-final-written-warning.html",
+   "box": "q-2",
+   "kind": "condition missing",
+   "problem": "Omits that support or training is provided by the employer.",
+   "line": "A first or final written warning should say what the misconduct or performance issue is, the changes needed with a timescale, what could happen if they are not made or there is further misconduct or no improvement, how long the warning will stay in place, and any support or training for a performance issue.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-final-written-warning.html#q-2"
+  },
+  {
+   "page": "blog-final-written-warning.html",
+   "box": "q-4",
+   "kind": "other",
+   "problem": "Uses \"a final written warning\" instead of \"their final written warning\", altering the reference",
+   "line": "If an employee does not meet the requirements of a final written warning in the timeframe set, it could lead to dismissal, and the employer should make this clear.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-final-written-warning.html#q-4"
+  },
+  {
+   "page": "blog-final-written-warning.html",
+   "box": "q-6",
+   "kind": "condition missing",
+   "problem": "Omits the grievance option; only mentions disciplinary procedure",
+   "line": "You can appeal the result of a disciplinary procedure, and your appeal must be in writing.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-final-written-warning.html#q-6"
+  },
+  {
+   "page": "blog-final-written-warning.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "omits 'ideally at an agreed time and place' condition for appeals",
+   "line": "The Acas Code says employees should let employers know the grounds for their appeal in writing, and appeals should be heard without unreasonable delay.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-final-written-warning.html#q-7"
+  },
+  {
+   "page": "blog-dismissed-while-sick-fit-note.html",
+   "box": "q-5",
+   "kind": "condition missing",
+   "problem": "Omits prohibition on redundancy and forced retirement/resignation.",
+   "line": "Under the Equality Act 2010, an employer must not dismiss or discipline someone just because they are disabled.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-dismissed-while-sick-fit-note.html#q-5"
+  },
+  {
+   "page": "blog-dismissed-while-sick-fit-note.html",
+   "box": "q-6",
+   "kind": "added",
+   "problem": "Adds condition 'Where a disability is involved' not present in official wording",
+   "line": "Where a disability is involved, the employer must carry out a full and fair capability or performance procedure before deciding if any further action is needed.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-dismissed-while-sick-fit-note.html#q-6"
+  },
+  {
+   "page": "blog-constructive-dismissal.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "Missing 'raising' before grievance condition",
+   "line": "Acas says examples could include regularly not being paid the agreed amount without a good reason, being bullied or discriminated against, a grievance the employer refuses to look into, and unreasonable changes to working patterns or place of work without agreement.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-constructive-dismissal.html#q-3"
+  },
+  {
+   "page": "blog-constructive-dismissal.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "omits “If you're in this situation” condition",
+   "line": "Acas says resigning is a big step to take, and a constructive dismissal claim can be difficult to win at an employment tribunal.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-constructive-dismissal.html#q-8"
+  },
+  {
+   "page": "blog-constructive-dismissal.html",
+   "box": "q-9",
+   "kind": "condition missing",
+   "problem": "Omits the conditional phrase “If you're in this situation”.",
+   "line": "You can raise a problem informally by talking to your employer.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-constructive-dismissal.html#q-9"
+  },
+  {
+   "page": "blog-constructive-dismissal.html",
+   "box": "q-11",
+   "kind": "condition missing",
+   "problem": "omits the prerequisite “If you're in this situation” condition",
+   "line": "Acas says to get legal advice first if you are going to resign.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-constructive-dismissal.html#q-11"
+  },
+  {
+   "page": "blog-constructive-dismissal.html",
+   "box": "q-12",
+   "kind": "condition missing",
+   "problem": "omits the condition “If you resign”",
+   "line": "In your resignation letter, Acas says to explain clearly your reasons for leaving.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-constructive-dismissal.html#q-12"
+  },
+  {
+   "page": "blog-cold-weather-payment-2026.html",
+   "box": "q-1",
+   "kind": "condition missing",
+   "problem": "Leaves out the requirement to be receiving certain benefits or Support for Mortgage Interest",
+   "line": "If you are eligible, Cold Weather Payments are paid automatically. You do not need to apply, but you may need to report a change in circumstances if you have a baby or if a child under 5 comes to live with you. The payments do not affect your other benefits.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-cold-weather-payment-2026.html#q-1"
+  },
+  {
+   "page": "blog-cold-weather-payment-2026.html",
+   "box": "q-2",
+   "kind": "condition missing",
+   "problem": "Omits the temperature condition required to qualify for the payment",
+   "line": "You get £25 for each 7-day period of very cold weather between 1 November 2026 and 31 March 2027.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-cold-weather-payment-2026.html#q-2"
+  },
+  {
+   "page": "blog-cold-weather-payment-2026.html",
+   "box": "q-8",
+   "kind": "condition missing",
+   "problem": "omits “bank or building society” detail about the account",
+   "line": "After each period of very cold weather in your area, GOV.UK says you should get a payment within 14 working days, into the same account as your benefit payments.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-cold-weather-payment-2026.html#q-8"
+  },
+  {
+   "page": "blog-cold-weather-payment-2026.html",
+   "box": "q-7",
+   "kind": "condition missing",
+   "problem": "omits the baby/child under‑5 condition that triggers reporting",
+   "line": "On Universal Credit, report it using your online account, or call the Universal Credit helpline if you do not have one. On income-related ESA, tell Jobcentre Plus.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-cold-weather-payment-2026.html#q-7"
+  },
+  {
+   "page": "blog-bullied-at-work-grievance.html",
+   "box": "q-3",
+   "kind": "condition missing",
+   "problem": "omits the “If there’s legal action” condition",
+   "line": "Bullying in itself cannot be a claim to an employment tribunal, but it could still lead to other legal issues: Acas says severe bullying might contribute towards constructive dismissal.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-bullied-at-work-grievance.html#q-3"
+  },
+  {
+   "page": "blog-bullied-at-work-grievance.html",
+   "box": "q-12",
+   "kind": "condition missing",
+   "problem": "Omits disciplinary and appeal procedures mentioned in official text",
+   "line": "Going through a grievance procedure does not change your time limit: if it takes a long time, you still need to notify Acas before your time limit runs out.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-bullied-at-work-grievance.html#q-12"
+  },
+  {
+   "page": "blog-bullied-at-work-grievance.html",
+   "box": "q-11",
+   "kind": "added",
+   "problem": "Adds \"employment tribunal\" before \"claims\", which is not in the official wording.",
+   "line": "Time limit: If the problem happened on or after 1 October 2026, Acas says you have 6 months minus 1 day for most employment tribunal claims. Breach of contract claims in Scotland have a different time limit.",
+   "first_flagged": "2026-12-06",
+   "link": "https://ukworkrights.co.uk/blog-bullied-at-work-grievance.html#q-11"
+  }
+ ]
+}

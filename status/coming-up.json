@@ -1,0 +1,23 @@
+{
+ "job": "coming-up",
+ "ran_at": "2026-12-07T07:03:39+00:00",
+ "ran_at_london": "2026-12-07 07:03",
+ "result": "heads-up",
+ "why": "",
+ "counts": {
+  "items": 87,
+  "new_7d": 18,
+  "added_today": 1,
+  "sources_failed": 0,
+  "sources_total": 14,
+  "ai_calls": 12,
+  "ai_input_tokens": 49882,
+  "ai_output_tokens": 744,
+  "ai_dropped": 11,
+  "ai_credit_low": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/47768366108",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-14T13:03:39+00:00",
+ "report": "coming-up/reports/2026-12-07.json"
+}

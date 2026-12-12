@@ -1,0 +1,22 @@
+{
+ "job": "site-pages",
+ "ran_at": "2026-12-12T05:31:42+00:00",
+ "ran_at_london": "2026-12-12 05:31",
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 458,
+  "guides": 351,
+  "open": 0,
+  "changed": 0,
+  "kinds": {},
+  "nation_mix_sections": 129,
+  "help_links": 558,
+  "help_unread": 76,
+  "baseline": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48935228445",
+ "script_fingerprint": "4ef3e3645991",
+ "due_again_by": "2026-12-13T11:31:42+00:00",
+ "report": "site-pages/reports/2026-12-12.json"
+}

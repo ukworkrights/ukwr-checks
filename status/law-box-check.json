@@ -1,0 +1,26 @@
+{
+ "job": "law-box-check",
+ "ran_at": "2026-12-12T06:47:40+00:00",
+ "ran_at_london": "2026-12-12 06:47",
+ "result": "findings",
+ "why": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/ssi/2013/62/regulation/23: stopped for tonight",
+ "counts": {
+  "boxes": 18494,
+  "links": 7809,
+  "checked_tonight": 810,
+  "requests": 848,
+  "left_this_round": 4969,
+  "open": 5861,
+  "changed": 1,
+  "kinds": {
+   "made_link": 28,
+   "part_quote": 108,
+   "not_in_law": 143
+  },
+  "baseline": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48933853817",
+ "script_fingerprint": "e307c80c2e63",
+ "due_again_by": "2026-12-13T12:47:40+00:00",
+ "report": "law-box-check/reports/2026-12-12.json"
+}

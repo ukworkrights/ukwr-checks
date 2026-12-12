@@ -1,0 +1,22 @@
+{
+ "job": "download-watch",
+ "ran_at": "2026-12-12T07:01:21+00:00",
+ "ran_at_london": "2026-12-12 07:01",
+ "result": "ok",
+ "why": "6 of 6 files have the same words",
+ "counts": {
+  "watched": 6,
+  "same": 6,
+  "changed": 0,
+  "words_changed": 0,
+  "moved": 0,
+  "link_gone": 0,
+  "unread": 0,
+  "new_this_run": 0,
+  "requests": 12
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48944629903",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-13T13:01:21+00:00",
+ "report": "download-watch/reports/2026-12-12.json"
+}

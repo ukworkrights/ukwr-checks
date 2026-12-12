@@ -1,0 +1,462 @@
+{
+ "baseline": false,
+ "pages": 4933,
+ "read": 4852,
+ "changed": [
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/how-to-apply",
+   "updated": "",
+   "updated_before": "",
+   "added": [
+    "Once you start, you’ll need to complete the form within 4 hours. It's not possible to save the form and come back to it later."
+   ],
+   "added_count": 1,
+   "removed_count": 0,
+   "boxes_no_longer_on_page": [],
+   "guides": [
+    "guide-benefits-scotland.html"
+   ]
+  }
+ ],
+ "gone": [],
+ "unread": [
+  {
+   "url": "https://gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://inwo.spso.org.uk/",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/national-whistleblowing-standards",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/node/262",
+   "status": "403",
+   "boxes": 3
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-1-early-resolution",
+   "status": "403",
+   "boxes": 14
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-2-investigation",
+   "status": "403",
+   "boxes": 7
+  },
+  {
+   "url": "https://inwo.spso.org.uk/what-whistleblowing",
+   "status": "403",
+   "boxes": 6
+  },
+  {
+   "url": "https://inwo.spso.org.uk/your-complaint-ready-inwo",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/25/",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/2/",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/3/",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/4/",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/5/",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/6/",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/10/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/11/",
+   "status": "202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/15/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/16/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/4/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/5/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/7/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/respect-national-approach-anti-bullying/pages/3/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/respect-national-approach-anti-bullying/pages/6/",
+   "status": "202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/right-repair/",
+   "status": "202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/2/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/3/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/4/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/5/",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals",
+   "status": "202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-social-housing-charter-november-2022/pages/2/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/10/",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/11/",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/13/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/14/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/5/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/11/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/5/",
+   "status": "202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/8/",
+   "status": "202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/9/",
+   "status": "202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/5/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/6/",
+   "status": "202",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/8/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/9/",
+   "status": "202",
+   "boxes": 34
+  },
+  {
+   "url": "https://www.gov.scot/publications/tenant-information-pack-revised-december-2016/pages/3",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/2/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/3/",
+   "status": "202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/4/",
+   "status": "202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/5/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/6/",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/7/",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/8/",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/government/organisations/hm-revenue-customs/contact/income-tax-enquiries-for-individuals-pensioners-and-employees",
+   "status": "error",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.uk/government/publications/care-act-statutory-guidance/care-and-support-statutory-guidance",
+   "status": "error",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual/bim52770",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/no/no/no/yes",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/no/no/yes",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/no/yes",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/yes/after-jul-2023/no",
+   "status": "empty",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.uk/inherits-someone-dies-without-will/y/england-and-wales/yes/after-jul-2023/yes",
+   "status": "empty",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/if-circumstances-change",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/who-can-get-trust-deed",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/whistleblowing",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/winter-heating-payment",
+   "status": "202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/winter-heating-payment/eligibility",
+   "status": "202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/witness/give-evidence",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/witness/help-support",
+   "status": "202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/young-carer-grant",
+   "status": "202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/young-carer-grant/who-should-apply",
+   "status": "202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/young-people-police",
+   "status": "202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.ros.gov.uk/services/order-deeds/how-to-search-and-order-copies-of-documents-in-our-registers/property-boundaries",
+   "status": "403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/complaintsprinciples",
+   "status": "403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/difficulties-and-delays-the-complaints-process",
+   "status": "403",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.spso.org.uk/how-to-complain-about-public-service",
+   "status": "403",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.spso.org.uk/how-we-handle-complaints",
+   "status": "403",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.spso.org.uk/sites/spso/files/csa/NHSPublicFacingGuideJan2021.pdf",
+   "status": "403",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.spso.org.uk/the-model-complaints-handling-procedures",
+   "status": "403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/time-limit-for-making-complaints-to-spso",
+   "status": "403",
+   "boxes": 8
+  }
+ ],
+ "new_pages": [],
+ "help_pages": 190,
+ "help_read": 154,
+ "help_changed": [
+  {
+   "url": "https://www.which.co.uk/consumer-rights",
+   "updated": "",
+   "added_count": 1,
+   "removed_count": 1,
+   "guides": [
+    "helplines.html"
+   ]
+  }
+ ],
+ "help_gone": [
+  {
+   "url": "https://fonts.googleapis.com",
+   "status": "404",
+   "guides": [
+    "helplines.html"
+   ]
+  },
+  {
+   "url": "https://fonts.gstatic.com",
+   "status": "404",
+   "guides": [
+    "helplines.html"
+   ]
+  }
+ ],
+ "carried": 0,
+ "waiting": [],
+ "turned_down": []
+}

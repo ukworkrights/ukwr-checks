@@ -1,0 +1,14 @@
+{
+ "job": "quote-check",
+ "ran_at": "2026-12-12T09:15:48+00:00",
+ "ran_at_london": "2026-12-12 09:15",
+ "result": "failed",
+ "why": "script exit code 1, report missing",
+ "counts": {},
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48924046458",
+ "script_fingerprint": "866a26bf9048",
+ "due_again_by": "2026-12-16T15:15:48+00:00",
+ "report": "",
+ "live_build": "v963",
+ "last_full_run_at": "2026-12-11T23:38:16+00:00"
+}

@@ -1,0 +1,72 @@
+{
+ "www.england.nhs.uk": {
+  "since": "2026-11-30",
+  "told": false,
+  "boxes": 5
+ },
+ "www.ros.gov.uk": {
+  "since": "2026-12-04",
+  "told": false,
+  "boxes": 3
+ },
+ "www.economy-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 72
+ },
+ "www.justice-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 131
+ },
+ "www.health-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 114
+ },
+ "www.sssc.uk.com": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 9
+ },
+ "www.daera-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 16
+ },
+ "www.nidirect.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 50
+ },
+ "www.finance-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 7
+ },
+ "www.infrastructure-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 25
+ },
+ "www.communities-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 11
+ },
+ "www.education-ni.gov.uk": {
+  "since": "2026-12-10",
+  "told": false,
+  "boxes": 73
+ },
+ "ico.org.uk": {
+  "since": "2026-12-11",
+  "told": false,
+  "boxes": 366
+ },
+ "scotcourts.gov.uk": {
+  "since": "2026-12-11",
+  "told": false,
+  "boxes": 3
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "up",
+ "at": "2026-12-09T23:30:53+00:00",
+ "liveBuild": "v943",
+ "pages": [
+  {
+   "url": "https://ukworkrights.co.uk/",
+   "status": "200",
+   "ms": 197,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guides.html",
+   "status": "200",
+   "ms": 244,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guide-adoption-leave-pay-gb.html",
+   "status": "200",
+   "ms": 379,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guide-limited-company-tax-accounts-closing.html",
+   "status": "200",
+   "ms": 379,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/ukwr-build.json",
+   "status": "200",
+   "ms": 215,
+   "ok": true
+  }
+ ],
+ "failed": [],
+ "failedBefore": 0,
+ "down": false,
+ "slowestMs": 379
+}

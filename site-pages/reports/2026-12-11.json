@@ -1,0 +1,215 @@
+{
+ "at": "2026-12-11T05:15:39+00:00",
+ "pages": 458,
+ "guides": 351,
+ "kinds": {},
+ "nation_mix_sections": 129,
+ "differ_blocks_marked": 22,
+ "help_links": 558,
+ "help_unread": 69,
+ "help_dead_once": 0,
+ "internal_links": 468,
+ "redirects": 0,
+ "open": 0,
+ "new_count": 0,
+ "new": [],
+ "found": [],
+ "baseline": false,
+ "reviewed_count": 24,
+ "reviewed": [
+  {
+   "key": "future_passed|guide-criminal-record-checks-scotland.html|willbeusedfrom1april2025",
+   "kind": "future_passed",
+   "page": "guide-criminal-record-checks-scotland.html",
+   "detail": "will be used from 1 April 2025",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-energy-bill-disputes-northern-ireland.html|willbemadefrom6october2026",
+   "kind": "future_passed",
+   "page": "guide-energy-bill-disputes-northern-ireland.html",
+   "detail": "will be made from 6 October 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-eviction-england.html|willbeincreasedfrom1february2026",
+   "kind": "future_passed",
+   "page": "guide-eviction-england.html",
+   "detail": "will be increased from 1 February 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-fair-work-standards-northern-ireland.html|willbeenforcementofficersofthefwafrom7thapril2026",
+   "kind": "future_passed",
+   "page": "guide-fair-work-standards-northern-ireland.html",
+   "detail": "will be enforcement officers of the FWA from 7th April 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-farm-workers-scotland.html|willbeintroducedwitheffectfrom1april2026",
+   "kind": "future_passed",
+   "page": "guide-farm-workers-scotland.html",
+   "detail": "will be introduced with effect from 1 April 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-health-social-care-staff-northern-ireland.html|willchangefrom50to55from6april2010",
+   "kind": "future_passed",
+   "page": "guide-health-social-care-staff-northern-ireland.html",
+   "detail": "will change from 50 to 55 from 6 April 2010",
+   "reviewed": "2026-12-05: owner kept it on card #205; read on today's official page, same words word for word"
+  },
+  {
+   "key": "future_passed|guide-landlord-obligations-england.html|willcomeintoforceon1october2022",
+   "kind": "future_passed",
+   "page": "guide-landlord-obligations-england.html",
+   "detail": "will come into force on 1 October 2022",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-landlord-obligations-england.html|willbeincreasedfrom1february2026",
+   "kind": "future_passed",
+   "page": "guide-landlord-obligations-england.html",
+   "detail": "will be increased from 1 February 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-nhs-staff-england-wales.html|willbeupdatedon1april2026",
+   "kind": "future_passed",
+   "page": "guide-nhs-staff-england-wales.html",
+   "detail": "will be updated on 1 April 2026",
+   "reviewed": "9 Dec 2026: read on today's NHS Employers pages (the pay award announcement and the 2026/27 pay scales article), same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-nhs-staff-england-wales.html|willmovetothesysteminannexes5and6by1april2011",
+   "kind": "future_passed",
+   "page": "guide-nhs-staff-england-wales.html",
+   "detail": "will move to the system in annexes 5 and 6 by 1 April 2011",
+   "reviewed": "2026-12-05: owner kept it on card #205; read on today's official page, same words word for word"
+  },
+  {
+   "key": "future_passed|guide-nhs-staff-england-wales.html|willchangefrom50to55from6april2010",
+   "kind": "future_passed",
+   "page": "guide-nhs-staff-england-wales.html",
+   "detail": "will change from 50 to 55 from 6 April 2010",
+   "reviewed": "2026-12-05: owner kept it on card #205; read on today's official page, same words word for word"
+  },
+  {
+   "key": "future_passed|guide-nhs-staff-england-wales.html|willapplyfrom1april2026",
+   "kind": "future_passed",
+   "page": "guide-nhs-staff-england-wales.html",
+   "detail": "will apply from 1 April 2026",
+   "reviewed": "9 Dec 2026: read on today's NHS Employers page (the Handbook, section 17.7), same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-nhs-staff-england-wales.html|willreceiveapayawardeffectivefrom1april2026",
+   "kind": "future_passed",
+   "page": "guide-nhs-staff-england-wales.html",
+   "detail": "will receive a pay award, effective from 1 April 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-police-pay-leave-pensions-scotland.html|willbeappliedtoyourpensionfrom7april2026",
+   "kind": "future_passed",
+   "page": "guide-police-pay-leave-pensions-scotland.html",
+   "detail": "will be applied to your pension from 7 April 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-professional-drivers-northern-ireland.html|willonlyexpectrecordsfrom1july2026",
+   "kind": "future_passed",
+   "page": "guide-professional-drivers-northern-ireland.html",
+   "detail": "will only expect records from 1 July 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-repairs-damp-mould-scotland.html|willcomeintoeffecton6october2026",
+   "kind": "future_passed",
+   "page": "guide-repairs-damp-mould-scotland.html",
+   "detail": "will come into effect on 6 October 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-repairs-damp-mould-wales.html|willcomeintoeffectfrom01april2026",
+   "kind": "future_passed",
+   "page": "guide-repairs-damp-mould-wales.html",
+   "detail": "will come into effect from 01 April 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-repairs-damp-mould-wales.html|willcomeintoforceon1april2026",
+   "kind": "future_passed",
+   "page": "guide-repairs-damp-mould-wales.html",
+   "detail": "will come into force on 1 April 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-school-admissions-england.html|willbedealtwithfrom1november2021",
+   "kind": "future_passed",
+   "page": "guide-school-admissions-england.html",
+   "detail": "will be dealt with from 1 November 2021",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-school-admissions-northern-ireland.html|willbepublishedontheeducationauthoritywebsitefrom9",
+   "kind": "future_passed",
+   "page": "guide-school-admissions-northern-ireland.html",
+   "detail": "will be published on the Education Authority website from 9 December 2026",
+   "reviewed": "10 Dec 2026: owner kept it on card #312; read on today's official page, same words word for word"
+  },
+  {
+   "key": "future_passed|guide-spent-convictions-england-wales.html|willstillbecomespenton5february2019",
+   "kind": "future_passed",
+   "page": "guide-spent-convictions-england-wales.html",
+   "detail": "will still become spent on 5 February 2019",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-teachers-northern-ireland.html|willbeincreasedby4from1september2025",
+   "kind": "future_passed",
+   "page": "guide-teachers-northern-ireland.html",
+   "detail": "will be increased by 4% from 1 September 2025",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-teachers-northern-ireland.html|willbeincreasedby4from1stseptember2025",
+   "kind": "future_passed",
+   "page": "guide-teachers-northern-ireland.html",
+   "detail": "will be increased by 4% from 1st September 2025",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  },
+  {
+   "key": "future_passed|guide-teachers-wales.html|willbefrom1september2026",
+   "kind": "future_passed",
+   "page": "guide-teachers-wales.html",
+   "detail": "will be from 1 September 2026",
+   "reviewed": "2 Dec 2026: read on today's official page, same words word for word; the official page still says it, so the quote stays (owner: fix all these, 1 Dec 23:28)"
+  }
+ ],
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 458,
+  "guides": 351,
+  "open": 0,
+  "changed": 0,
+  "kinds": {},
+  "nation_mix_sections": 129,
+  "help_links": 558,
+  "help_unread": 69,
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new faults on our own pages",
+  "lines": [
+   "{pages} pages read. New: {changed}. Open in all: {open}. By kind: {kinds:json}."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}

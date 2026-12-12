@@ -1,0 +1,16 @@
+{
+ "version": "inbox-look v1 (5 Dec 2026)",
+ "at": "2026-12-11T13:45:41+00:00",
+ "result": "findings",
+ "why": "15 new since the last look: inbox task woken",
+ "counts": {
+  "last_look": "2026-12-10T13:45:45+00:00",
+  "newest_uid": 716,
+  "new_mail": 15,
+  "new_site_items": null,
+  "site_items_note": "no UKWR_SITE_READ_TOKEN: owner inbox items not counted (the task reads them itself)",
+  "new_total": 15,
+  "woke_at": "2026-12-11T13:45:41+00:00"
+ },
+ "dry_run": false
+}

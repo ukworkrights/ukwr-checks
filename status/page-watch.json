@@ -1,0 +1,16 @@
+{
+ "job": "page-watch",
+ "ran_at": "2026-12-12T13:45:46+00:00",
+ "ran_at_london": "2026-12-12 13:45",
+ "result": "failed",
+ "why": "script exit code 1, report written",
+ "counts": {
+  "carried": 0,
+  "waiting": 0,
+  "turned_down": 0
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/48948640315",
+ "script_fingerprint": "0930591780dc",
+ "due_again_by": "2026-12-13T19:45:46+00:00",
+ "report": "page-watch/reports/2026-12-12.json"
+}

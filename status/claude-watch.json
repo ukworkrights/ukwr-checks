@@ -1,0 +1,10 @@
+{
+ "at": "2026-12-05T13:15:40+00:00",
+ "checked": 1,
+ "misses_now": 0,
+ "raised": {},
+ "skipped": [
+  "after-publish (no UKWR_SITE_READ_TOKEN)"
+ ],
+ "version": "claude-watch v1 (5 Dec 2026)"
+}

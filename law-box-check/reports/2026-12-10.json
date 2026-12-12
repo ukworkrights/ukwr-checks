@@ -1,0 +1,855 @@
+{
+ "at": "2026-12-10T01:45:48+00:00",
+ "boxes": 18494,
+ "links": 7809,
+ "checked_tonight": 14,
+ "requests": 17,
+ "left_this_round": 3011,
+ "stopped": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/ukpga/2004/34/section/258: stopped for tonight",
+ "kinds": {
+  "made_link": 28,
+  "part_quote": 10,
+  "extent": 6,
+  "not_in_law": 9
+ },
+ "read_first_for_dates": 0,
+ "open": 3118,
+ "baseline": true,
+ "new": [
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|cwherethehouseisinenglandadditionally",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(3)",
+   "detail": {
+    "ours": "(c) where the house is in England, additionally—",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|itoensurethateveryelectricalinstallation",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(3)",
+   "detail": {
+    "ours": "(i) to ensure that every electrical installation in the house is in proper working order and safe for continued use; and",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|iitosupplytheauthorityondemandwithadecla",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(3)",
+   "detail": {
+    "ours": "(ii) to supply the authority, on demand, with a declaration by him as to the safety of such installations;",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|zawherethehouseisinengland",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(4)",
+   "detail": {
+    "ours": "(za) where the house is in England—",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|itoensurethatasmokealarmisinstalledoneac",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(4)",
+   "detail": {
+    "ours": "(i) to ensure that a smoke alarm is installed on each storey of the house on which there is a room used wholly or partly as living accommodation, and",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|iitokeepeachsuchalarminproperworkingorde",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(4)",
+   "detail": {
+    "ours": "(ii) to keep each such alarm in proper working order;",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-housing-tenancy.html|https://www.legislation.gov.uk/ukpga/2004/34/section/215|subsections1to3donotapplyinrelationtoano",
+   "kind": "not_in_law",
+   "guide": "guide-housing-tenancy.html",
+   "heading": "What are the rules on deposits?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215",
+   "name": "Housing Act 2004, section 215",
+   "detail": {
+    "ours": "\"Subsections (1) to (3) do not apply in relation to an order for possession made on Ground 7A or 14 in Schedule 2 to the Housing Act 1988 (whether or not any other grounds for possession are met).\" and \"the tenancy deposit has been returned to the tenant in full or with such deductions as are agreed",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|bpersonalwashingfacilitiesor",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) personal washing facilities, or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|awhichformspartofabuilding",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(a) which forms part of a building;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|beitherthewholeoramaterialpartofwhichlie",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) either the whole or a material part of which lies above or below some other part of the building; and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|cinwhichallthreebasicamenitiesareavailab",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(c) in which all three basic amenities are available for the exclusive use of its occupants.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|bpersonalwashingfacilitiesor",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) personal washing facilities, or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|awhichformspartofabuilding",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(a) which forms part of a building;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|beitherthewholeoramaterialpartofwhichlie",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) either the whole or a material part of which lies above or below some other part of the building; and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|cinwhichallthreebasicamenitiesareavailab",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(c) in which all three basic amenities are available for the exclusive use of its occupants.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  }
+ ],
+ "new_count": 15,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-northern-ireland.html",
+   "heading": "What are the gas safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made",
+   "name": "Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026, regulation 2(4)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "Council and housing association homes: what is Awaab's Law?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "What about gas, electrics and alarms?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/14|unit41anybuildinginwalesawhichisoccupied",
+   "kind": "part_quote",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/14",
+   "name": "Housing Act 2004, Schedule 14 paragraph 4",
+   "detail": {
+    "ours": "(1) Any building in Wales — (a) which is occupied solely or principally by persons who occupy it for the purpose of undertaking a full-time course of further or",
+    "missing_letters": 907,
+    "unit_letters": 1376,
+    "missing_starts": "3subparagraph4appliesinconnectionwithanydecisionbythewelshmi"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|cwherethehouseisinenglandadditionally",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(3)",
+   "detail": {
+    "ours": "(c) where the house is in England, additionally—",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|itoensurethateveryelectricalinstallation",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(3)",
+   "detail": {
+    "ours": "(i) to ensure that every electrical installation in the house is in proper working order and safe for continued use; and",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|iitosupplytheauthorityondemandwithadecla",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(3)",
+   "detail": {
+    "ours": "(ii) to supply the authority, on demand, with a declaration by him as to the safety of such installations;",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|zawherethehouseisinengland",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(4)",
+   "detail": {
+    "ours": "(za) where the house is in England—",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|itoensurethatasmokealarmisinstalledoneac",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(4)",
+   "detail": {
+    "ours": "(i) to ensure that a smoke alarm is installed on each storey of the house on which there is a room used wholly or partly as living accommodation, and",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/schedule/4|iitokeepeachsuchalarminproperworkingorde",
+   "kind": "extent",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How is a licence granted, and what conditions must it have?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/schedule/4",
+   "name": "Housing Act 2004, Schedule 4 paragraph 1(4)",
+   "detail": {
+    "ours": "(ii) to keep each such alarm in proper working order;",
+    "law_extent": "E",
+    "guide_nation": "W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/213|unit6theinformationrequiredbysubsection5",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "How must the deposit be protected?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/213",
+   "name": "Housing Act 2004, section 213(6)(b)",
+   "detail": {
+    "ours": "within the period of 30 days beginning with the date on which the deposit is received by the landlord",
+    "missing_letters": 139,
+    "unit_letters": 222,
+    "missing_starts": "6theinformationrequiredbysubsection5mustbegiventothetenantan"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-eviction-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/214|unit1asubsection1alsoappliesinacasewhere",
+   "kind": "part_quote",
+   "guide": "guide-eviction-england.html",
+   "heading": "How do deposits affect eviction?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/214",
+   "name": "Housing Act 2004, section 214(1A)",
+   "detail": {
+    "ours": "Subsection (1) also applies in a case where the tenancy has ended",
+    "missing_letters": 89,
+    "unit_letters": 143,
+    "missing_starts": "andinsuchacasethereferenceinsubsection1tothetenantistoaperso"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/214|unit3thecourtmustasitthinksfiteitheraord",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "How must the deposit be protected?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/214",
+   "name": "Housing Act 2004, section 214(3)",
+   "detail": {
+    "ours": "(b) order that person to pay the deposit into the designated account held by the scheme administrator under an authorised custodial scheme",
+    "missing_letters": 64,
+    "unit_letters": 292,
+    "missing_starts": "withintheperiodof14daysbeginningwiththedateofthemakingoftheo"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-housing-tenancy.html|https://www.legislation.gov.uk/ukpga/2004/34/section/215|subsections1to3donotapplyinrelationtoano",
+   "kind": "not_in_law",
+   "guide": "guide-housing-tenancy.html",
+   "heading": "What are the rules on deposits?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215",
+   "name": "Housing Act 2004, section 215",
+   "detail": {
+    "ours": "\"Subsections (1) to (3) do not apply in relation to an order for possession made on Ground 7A or 14 in Schedule 2 to the Housing Act 1988 (whether or not any other grounds for possession are met).\" and \"the tenancy deposit has been returned to the tenant in full or with such deductions as are agreed",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-housing-tenancy.html|https://www.legislation.gov.uk/ukpga/2004/34/section/215|unit5subsections1to3donotapplywhereathet",
+   "kind": "part_quote",
+   "guide": "guide-housing-tenancy.html",
+   "heading": "What are the rules on deposits?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215",
+   "name": "Housing Act 2004, section 215",
+   "detail": {
+    "ours": "(b) an application to the county court has been made under section 214(1) and has been determined by that court, withdrawn or settled by agreement between the p",
+    "missing_letters": 141,
+    "unit_letters": 275,
+    "missing_starts": "5subsections1to3donotapplywhereathetenancydeposithasbeenretu"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/215|unit4subsections1to3donotapplyinrelation",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "How must the deposit be protected?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/215",
+   "name": "Housing Act 2004, section 215(4)",
+   "detail": {
+    "ours": "Subsections (1) to (3) do not apply in relation to an order for possession made on Ground 7A or 14 in Schedule 2 to the Housing Act 1988",
+    "missing_letters": 46,
+    "unit_letters": 152,
+    "missing_starts": "whetherornotanyothergroundsforpossessionaremet"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/232|unit1everylocalhousingauthoritymustestab",
+   "kind": "part_quote",
+   "guide": "guide-hmo-england.html",
+   "heading": "What is a rent repayment order?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/232",
+   "name": "Housing Act 2004, section 232(1)",
+   "detail": {
+    "ours": "(a) all licences granted by them under Part 2 or 3 which are in force",
+    "missing_letters": 152,
+    "unit_letters": 267,
+    "missing_starts": "balltemporaryexemptionnoticesservedbythemundersection62orsec"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/232|unit1everylocalhousingauthoritymustestab",
+   "kind": "part_quote",
+   "guide": "guide-hmo-wales.html",
+   "heading": "How long does a licence last, and what is the register?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/232",
+   "name": "Housing Act 2004, section 232(1)",
+   "detail": {
+    "ours": "(a) all licences granted by them under Part 2 or 3 which are in force",
+    "missing_letters": 152,
+    "unit_letters": 267,
+    "missing_starts": "balltemporaryexemptionnoticesservedbythemundersection62orsec"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|bpersonalwashingfacilitiesor",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) personal washing facilities, or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|unit8inthissectionbasicamenitiesmeansato",
+   "kind": "part_quote",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "“self-contained flat” means a separate set of premises (whether or not on the same floor)—",
+    "missing_letters": 179,
+    "unit_letters": 609,
+    "missing_starts": "whichformspartofabuildingeitherthewholeoramaterialpartofwhic"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|awhichformspartofabuilding",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(a) which forms part of a building;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|beitherthewholeoramaterialpartofwhichlie",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) either the whole or a material part of which lies above or below some other part of the building; and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-england.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|cinwhichallthreebasicamenitiesareavailab",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-england.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(c) in which all three basic amenities are available for the exclusive use of its occupants.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|bpersonalwashingfacilitiesor",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) personal washing facilities, or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|unit8inthissectionbasicamenitiesmeansato",
+   "kind": "part_quote",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "“self-contained flat” means a separate set of premises (whether or not on the same floor)—",
+    "missing_letters": 179,
+    "unit_letters": 609,
+    "missing_starts": "whichformspartofabuildingeitherthewholeoramaterialpartofwhic"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|awhichformspartofabuilding",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(a) which forms part of a building;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|beitherthewholeoramaterialpartofwhichlie",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(b) either the whole or a material part of which lies above or below some other part of the building; and",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-hmo-wales.html|https://www.legislation.gov.uk/ukpga/2004/34/section/254|cinwhichallthreebasicamenitiesareavailab",
+   "kind": "not_in_law",
+   "guide": "guide-hmo-wales.html",
+   "heading": "What counts as an HMO?",
+   "url": "https://www.legislation.gov.uk/ukpga/2004/34/section/254",
+   "name": "Housing Act 2004, section 254(8)",
+   "detail": {
+    "ours": "(c) in which all three basic amenities are available for the exclusive use of its occupants.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  }
+ ]
+}

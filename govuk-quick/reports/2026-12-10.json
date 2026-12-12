@@ -1,0 +1,34 @@
+{
+ "box_check": null,
+ "since": "2026-12-10T22:50:57+00:00",
+ "until": "2026-12-10T23:30:53+00:00",
+ "ourGovukPages": 2692,
+ "seen": 0,
+ "changed": [],
+ "notice": {
+  "v": 1,
+  "when": "minute",
+  "title": "{changed} of our boxes no longer match, {gone} pages gone",
+  "lines": [
+   "GOV.UK changed {our_pages_changed} of our source pages since {since|}. Their boxes were checked word for word: {boxes_checked} checked, {changed} no longer match, {gone} pages gone."
+  ],
+  "mark": {
+   "all": [
+    "box_check.changed",
+    "box_check.gone"
+   ]
+  },
+  "summary": {
+   "from": "box_check.changed",
+   "pick": {
+    "guide": "guide",
+    "ours": "ours",
+    "page_now": "now"
+   },
+   "limit": 10
+  }
+ },
+ "carried": 0,
+ "waiting": [],
+ "turned_down": []
+}

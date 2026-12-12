@@ -1,0 +1,119 @@
+{
+ "version": "download-watch v1 (5 Dec 2026)",
+ "at": "2026-12-10T07:00:57+00:00",
+ "items": [
+  {
+   "id": "acas-redundancy-appeal",
+   "name": "Acas redundancy appeal letter template",
+   "page": "https://www.acas.org.uk/redundancy-appeal-letter-template",
+   "file": "https://www.acas.org.uk/sites/default/files/2026-07/Redundancy-appeal-template-letter.docx",
+   "pages": [
+    "letter-redundancy-appeal.html"
+   ],
+   "state": "same",
+   "detail": "same words as when we read it on 2026-12-05",
+   "file_now": "https://www.acas.org.uk/sites/default/files/2026-07/Redundancy-appeal-template-letter.docx",
+   "words_sha256": "079808052c4bc2ac92f46d0b2f24f58c03e3c467c34d3a9860cae174bdbec366",
+   "size": 25938,
+   "lines": 14,
+   "new_document": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-redundancy-appeal.docx",
+   "new_words": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-redundancy-appeal.txt"
+  },
+  {
+   "id": "acas-spl-maternity",
+   "name": "Acas shared parental leave forms (maternity)",
+   "page": "https://www.acas.org.uk/shared-parental-leave-form-templates",
+   "file": "https://www.acas.org.uk/sites/default/files/inline-files/Shared-parental-leave-forms-for-maternity.docx",
+   "pages": [],
+   "state": "same",
+   "detail": "same words as when we read it on 2026-12-05",
+   "file_now": "https://www.acas.org.uk/sites/default/files/inline-files/Shared-parental-leave-forms-for-maternity.docx",
+   "words_sha256": "24650e6cf1c866f6b4d49a740099aabafb30fa929ba3e4eab99088c7a170744a",
+   "size": 42046,
+   "lines": 203,
+   "new_document": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-maternity.docx",
+   "new_words": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-maternity.txt"
+  },
+  {
+   "id": "acas-spl-adoption",
+   "name": "Acas shared parental leave form (adoption)",
+   "page": "https://www.acas.org.uk/shared-parental-leave-form-templates",
+   "file": "https://www.acas.org.uk/sites/default/files/inline-files/Shared-parental-leave-form-for-adoption_2.docx",
+   "pages": [],
+   "state": "same",
+   "detail": "same words as when we read it on 2026-12-05",
+   "file_now": "https://www.acas.org.uk/sites/default/files/inline-files/Shared-parental-leave-form-for-adoption_2.docx",
+   "words_sha256": "a7523fc84d11664ad7b4b36ed36c2aa89f6279980d7efd7f56c20a9b29b00e01",
+   "size": 31976,
+   "lines": 200,
+   "new_document": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-adoption.docx",
+   "new_words": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-adoption.txt"
+  },
+  {
+   "id": "acas-spl-parental-order",
+   "name": "Acas shared parental leave forms (parental order)",
+   "page": "https://www.acas.org.uk/shared-parental-leave-form-templates",
+   "file": "https://www.acas.org.uk/sites/default/files/inline-files/Shared-parental-leave-forms-for-parental-order.docx",
+   "pages": [],
+   "state": "same",
+   "detail": "same words as when we read it on 2026-12-05",
+   "file_now": "https://www.acas.org.uk/sites/default/files/inline-files/Shared-parental-leave-forms-for-parental-order.docx",
+   "words_sha256": "8b6f30bce82ef0130039845a3fc66c96577ea75ba7406c16f0d0ccdb788c21a5",
+   "size": 31905,
+   "lines": 201,
+   "new_document": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-parental-order.docx",
+   "new_words": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-parental-order.txt"
+  },
+  {
+   "id": "acas-spl-book",
+   "name": "Acas notices to book shared parental leave",
+   "page": "https://www.acas.org.uk/shared-parental-leave-form-templates",
+   "file": "https://www.acas.org.uk/sites/default/files/inline-files/Notices%20to%20book%20SPL.docx",
+   "pages": [
+    "letter-spl-notification.html"
+   ],
+   "state": "same",
+   "detail": "same words as when we read it on 2026-12-05",
+   "file_now": "https://www.acas.org.uk/sites/default/files/inline-files/Notices%20to%20book%20SPL.docx",
+   "words_sha256": "ea31c69b8fa315152918736ffd28686fc90a7f2384e060f65f52677a5d7f7aaf",
+   "size": 24286,
+   "lines": 43,
+   "new_document": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-book.docx",
+   "new_words": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-book.txt"
+  },
+  {
+   "id": "acas-spl-cancel-vary",
+   "name": "Acas notice to cancel or change shared parental leave",
+   "page": "https://www.acas.org.uk/shared-parental-leave-form-templates",
+   "file": "https://www.acas.org.uk/sites/default/files/inline-files/Notice%20to%20cancel%20or%20vary%20leave.docx",
+   "pages": [
+    "letter-spl-notification.html"
+   ],
+   "state": "same",
+   "detail": "same words as when we read it on 2026-12-05",
+   "file_now": "https://www.acas.org.uk/sites/default/files/inline-files/Notice%20to%20cancel%20or%20vary%20leave.docx",
+   "words_sha256": "9a5ede4ac801370a8a52dc9d23ff6acf1ba5ecfac0cb371f956e031656c15aae",
+   "size": 21447,
+   "lines": 15,
+   "new_document": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-cancel-vary.docx",
+   "new_words": "https://raw.githubusercontent.com/ukworkrights/ukwr-checks/status/download-watch/files/acas-spl-cancel-vary.txt"
+  }
+ ],
+ "new": [],
+ "counts": {
+  "watched": 6,
+  "same": 6,
+  "changed": 0,
+  "words_changed": 0,
+  "moved": 0,
+  "link_gone": 0,
+  "unread": 0,
+  "new_this_run": 0,
+  "requests": 12
+ },
+ "stopped": "",
+ "dry_run": false,
+ "result": "ok",
+ "why": "6 of 6 files have the same words",
+ "woken": []
+}
