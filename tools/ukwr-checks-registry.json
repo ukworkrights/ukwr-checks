@@ -75,13 +75,13 @@
    "script": "tools/ukwr-page-watch.py",
    "repo": "checks",
    "crons": [
-    "47 0,4,8,12,16,20 * * *"
+    "47 0,8,16 * * *"
    ],
    "guard_mode": "status",
    "guard_hours": 13,
    "due_days": 1,
    "max": 180,
-   "when": "every 4 hours",
+   "when": "every 8 hours",
    "grace": null,
    "quiet": false,
    "pc": false,
@@ -109,13 +109,13 @@
    "script": "tools/ukwr-guidance-quote-check.py",
    "repo": "checks",
    "crons": [
-    "41 2 * * *"
+    "41 6 * * *"
    ],
    "guard_mode": "status",
    "guard_hours": 13,
    "due_days": 4,
    "max": 150,
-   "when": "every day 02:41 UTC",
+   "when": "every day 06:41 UTC",
    "grace": null,
    "quiet": false,
    "pc": false,

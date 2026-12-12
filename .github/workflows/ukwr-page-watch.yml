@@ -5,7 +5,7 @@ name: UKWR page watch
 
 on:
   schedule:
-    - cron: '47 0,4,8,12,16,20 * * *'   # every 4 hours (9 Dec 2026; every 2 hours for a few hours that day, but the page watch, quote check and library must never read the same sites at the same time; was every day 05:47 UTC)
+    - cron: '47 0,8,16 * * *'   # every 8 hours (12 Dec 2026, owner's pick: a run takes 5 to 6 hours since the robots.txt waits of 9 Dec, so every 4 hours never stopped and the quote check was cut off on 11 and 12 Dec; was every 4 hours, 9 Dec 2026; every 2 hours for a few hours that day, but the page watch, quote check and library must never read the same sites at the same time; was every day 05:47 UTC)
   workflow_dispatch: {}
 
 permissions:
