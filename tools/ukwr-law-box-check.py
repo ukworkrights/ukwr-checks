@@ -290,12 +290,19 @@ for u in todo:
                                            'reaches': '+'.join(sorted(reach))}, e.get('AffectingURI', '') + e.get('AffectedProvisions', ''))
 
 found = list({f_['key']: f_ for f_ in found}.values())   # one finding per key (two boxes with the same words and link count once)
+# 12 Dec 2026 (owner's card ukworkrights-site#329): tools/ukwr-law-box-ok.json lists findings read by hand on legislation.gov.uk
+# that need no change. They are left out of "open" and "new" and listed under "reviewed". The key holds the flagged words or
+# change, so if the box words or the change move, the finding comes back as new.
+try: OK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ukwr-law-box-ok.json'), encoding='utf-8')).get('reviewed', {})
+except Exception: OK = {}
+reviewed = [dict(f_, reviewed=OK[f_['key']]) for f_ in found if f_['key'] in OK]
+found = [f_ for f_ in found if f_['key'] not in OK]
 # 5. what is new
 seen = state.get('open', {})                                # key -> the day it was first seen
 done = set(checked); keep = {}
 for k, day in seen.items():                                 # a finding on a link not read tonight stays open as it was
     kind, g, u = k.split('|')[:3]
-    if kind in ('name_link', 'made_link') or u in done: continue
+    if kind in ('name_link', 'made_link') or u in done or k in OK: continue
     keep[k] = day
 rounds = int(state.get('rounds', 0))                        # whole trips through the list so far
 pq_from = int(state.get('pq_from', rounds))                 # 3 Dec 2026: the trip during which part_quote and long boxes started
@@ -318,7 +325,7 @@ rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
        'kinds': kinds, 'read_first_for_dates': len(soon),
        'law_updates': {'days': feed_days, 'feed_done': feed_done, 'feed_pages': feed_pages, 'laws_updated_quoted': sorted(updated),
-                       'links_read_first': len([u for u in upd if u in done]), 'left_for_tomorrow': len(upd_left), 'note': feed_note}, 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500]}
+                       'links_read_first': len([u for u in upd if u in done]), 'left_for_tomorrow': len(upd_left), 'note': feed_note}, 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500], 'reviewed_count': len(reviewed), 'reviewed': reviewed[:300]}
 # 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
 # ukwr-status-write.py, same rules) and its notice block (the issue's words, moved here from ukwr-notify.py, same words)
 # go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
