@@ -5,7 +5,7 @@ name: UKWR guidance quote check
 
 on:
   schedule:
-    - cron: '41 2 * * *'   # every day 02:41 UTC, between two page watch runs (9 Dec 2026; was Mondays and Thursdays 09:41)
+    - cron: '41 6 * * *'   # every day 06:41 UTC, in the gap after the 00:47 page watch (12 Dec 2026, owner's pick; was 02:41 UTC from 9 Dec 2026; was Mondays and Thursdays 09:41)
   workflow_dispatch:
     inputs:
       recheck:
