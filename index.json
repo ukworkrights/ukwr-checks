@@ -1,0 +1,508 @@
+{
+ "by": "home-reader v3 (10 Dec 2026, self-updating through tools/ukwr-home-launcher.py)",
+ "ran_at": "2026-12-12T02:31:11+00:00",
+ "tried": 117,
+ "read": 29,
+ "pages": {
+  "https://mygov.scot/jury-service": {
+   "file": "pages/95b407c7b5b4b977b061030794d1671ceb3df7d1.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 17229,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "297bd8b359179671d35e27b86902594ac8020453dae425e5c511afec39a49dde"
+  },
+  "https://www.disclosure.gov.scot/news/2026/04/five-year-pvg-scheme": {
+   "file": "pages/72c181398b699ce4fbf3076fc9a344337804af72.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 26171,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f154d3c626463ecf1c9d4c5a382e750951fd83752df8b1b81dd5e203964e95f9"
+  },
+  "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/expenses-annex-19/expenses-annex-19/govscot%3Adocument/Expenses%2B-%2Bannex%2B19.pdf": {
+   "file": "pages/b98d0c4aed3303518fb250683895d10488a08e5c.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 118905,
+   "type": "application/pdf;charset=UTF-8",
+   "sha256": "f72ab1619dccf2ad4cab3d34553d306c22657f082ec3510c1cd57cbded2d64be"
+  },
+  "https://www.mygov.scot/adult-disability-payment/applicants": {
+   "file": "pages/21a9f459338c40528da559198a1c97c075711d0c.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 24995,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "afcce4bf2b4d69eb0b80849155ccfdbcd0e56c3a5687d72acbbbb0f74e4336fe"
+  },
+  "https://mygov.scot/scottish-child-payment/who-should-apply": {
+   "file": "pages/9ee7f4b39c234aab56669b69faab3a0d8ccfb64b.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 25541,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f0737097cab26e0949d57088996395cd64e4eaa8b64bb6282d976ebbbc3f44fa"
+  },
+  "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/fixing-of-pay-day-and-calculation-of-monthly-weekly-and-daily-pay-annex-11/fixing-of-pay-day-and-calculation-of-monthly-weekly-and-daily-pay-annex-11/govscot%3Adocument/Fixing%2Bof%2Bpay%2Bday%2Band%2Bcalculation%2Bof%2Bmonthly%2Bweekly%2Band%2Bdaily%2Bpay%2B-%2Bannex%2B11.pdf": {
+   "file": "pages/b2978a82481b01b02cb2775166eed704b2b69a7e.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 114381,
+   "type": "application/pdf;charset=UTF-8",
+   "sha256": "e8f49f57e6eecd7ba6fe4b7cca0f1fb0d77b6a1d3a66b3e62b4b59a4e6ea9630"
+  },
+  "https://www.mygov.scot/adult-disability-payment/applied": {
+   "file": "pages/2beb995bba1d27fc3f479504c36e35e97bf1397a.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 24375,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3a6993f3a7ffd80dc6b417ec22faf11605445fcbd2522c3e564525fbbdca760c"
+  },
+  "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/flexible-working-and-variable-shift-arrangements-annex-21/flexible-working-and-variable-shift-arrangements-annex-21/govscot%3Adocument/Flexible%2Bworking%2Band%2Bvariable%2Bshift%2Barrangements%2B-%2Bannex%2B21.pdf": {
+   "file": "pages/a92d6be0837d68adc5303561375d81a17706b1ce.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 159675,
+   "type": "application/pdf;charset=UTF-8",
+   "sha256": "5d9b8ad1709efd6118d91504d5a4db427265886468ebb1021788cfce6b98bdeb"
+  },
+  "https://www.mygov.scot/adult-disability-payment/decision": {
+   "file": "pages/918636a57b5d86337ab884fda31a975615a6db21.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 24936,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3937f59d32fd543cac14053d62fa6dc1b0e12594d1eacd037f5b96331e695382"
+  },
+  "https://www.gov.scot/policies/schools/teachers/": {
+   "file": "pages/176103cdb0c53628dd7f10df28f7f2ff87d177a3.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 43222,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e13ab635c33599c5977036cd53d45d9112c8d14ccb5342b7f107ca6bb7e803ff"
+  },
+  "https://www.mygov.scot/boundary-disputes": {
+   "file": "pages/14bcdb771bc6eaf58dd3a28a31ebff4459e4c72d.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 53289,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "16412a653e94373f0ead4282ca20677bf50344e122342023f6cbe53362e98efc"
+  },
+  "https://www.gov.scot/policies/social-care/adult-support-and-protection/": {
+   "file": "pages/f71939b91b46ae460c31a9c1fea951d73a91ac4c.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 40571,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5cac5608acb67e73c16f7220af6f3c4c0ffe20bbf3f934c210dc35949bf46d9a"
+  },
+  "https://www.mygov.scot/cancel-bankruptcy": {
+   "file": "pages/8868719a9356672680de0790919ea63aff491d75.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 22613,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "215eb9edf3fc22ed0edfe259c94f86981e67ae47a77a0f6ba91e581d4a1d26bb"
+  },
+  "https://www.gov.scot/policies/social-care/social-care-support/": {
+   "file": "pages/14818b21e461cd2b45f5fc24623ac83b6877bae7.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 44191,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "1387fd6b0afe613265fe86590a32934eba232472f4b8ce15156b697774c96141"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage": {
+   "file": "pages/da9732c62989e93c511ad7b3f59626457aad2742.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 20954,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "bf95b5a900aa9ad512d9f473f26812b4609ee1300b61b8882489a9ddd7611b4f"
+  },
+  "https://www.gov.scot/policies/water/water-charges-and-exemptions/": {
+   "file": "pages/937f1b36042cf7bbc521c231df4aff6d44661bd3.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 33503,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "71f69bfc88c0a6e62b9ec132015b2166a76c7b9520b8db01a7f5835565078597"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/check-if-you-have-mortgage-insurance": {
+   "file": "pages/a17e6994d66527878b1b45482dc814fcf08d39c9.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 21023,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "743b74d42226508bc91baff0d0d2c7c606416724e3287ce4bb3f194348a6516a"
+  },
+  "https://www.gov.scot/publications/about-rent-service-scotland/": {
+   "file": "pages/8e2122ca5b73d3b255184a710baaac1253a35b82.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 46743,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "dcbcd273acc535f1b5949bcee27e147ad047d5eda99bc06efcffc4f88a4c08b7"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/get-legal-advice": {
+   "file": "pages/0841dce5ea4c024b5696c52430a3eaa149d9ddc8.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 20454,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b5ed60efc17bb4d3c6244ecf0e611aa3b557e040a116566dcecdeff1bdf87e14"
+  },
+  "https://www.gov.scot/publications/adult-social-care-workers-minimum-pay/": {
+   "file": "pages/5a543ea31c9362d4c783a0df320cc22099b8cfec.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 40075,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7874198c95bf66cb14231c8543d2dd78309442338ef8cdf98b85e3a39a0bc527"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/government-help": {
+   "file": "pages/de2e1f895794932ce7bb68d5c0e5c12a2c8c5dc5.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 22011,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e1cc0aef782c6c23915f38bef558ef81a5ed05a1b7b9849f93ef64341259f482"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/buildings-for-let/": {
+   "file": "pages/f02654fcd1ab9e9c22951b6161a99d74ef37e0ba.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 39362,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "48695f30c1d126fb1b14a60ffad9a5af764a7c448089819d75b7f9a110e53979"
+  },
+  "https://www.mygov.scot/foster-care/in-foster-care": {
+   "file": "pages/11e7ea6bd024a2bb29cd3ea4e6c17b07cc4366de.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 22855,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "dbf6bb2bd6e0bc6be814af15ffcd96cce9729af17cfeff9c8c8651ac00d55b3b"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/": {
+   "file": "pages/0e934be66e0c255b011c3869ccd4c4b9861cfaea.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 41908,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "04f6a60cea761435cc22dbcba6754a12783ea54d55a134e1be57bba64b13611d"
+  },
+  "https://www.mygov.scot/free-debt-advice": {
+   "file": "pages/dd7dfe36006e076a73ddd030e7abca1b6f43c9b9.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 36921,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "66beb54d284a033c6233cb619b5688b7406b8a7316481b95b7efca023438fc76"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/exceptions/": {
+   "file": "pages/48d25bfad15446a3a43fd913244ac424dc95e2db.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 36753,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4969fc42c2b75e4a03042ca83f72212315de093ee1bfc616d94cdcc7117a1d9c"
+  },
+  "https://www.mygov.scot/free-eye-tests": {
+   "file": "pages/3af5deeedd07449b46ea2635a32d160d6b65ae6d.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 15376,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "880867bbe5ff823e1b48c38df0002fd6b357a991b2b14f5750759113ae40ca0c"
+  },
+  "https://www.mygov.scot/young-carer-grant/who-should-apply": {
+   "file": "pages/9b0db8947c0175da8354a1690ef908946f94b588.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 22417,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a84183a5253ed65e4e153f33a0222527d47d35decb2f1eb2272056c5001dfcfa"
+  },
+  "https://www.mygov.scot/young-people-police": {
+   "file": "pages/38e6afd413354bb4309ce3a9efc98800cfa5269e.bin",
+   "code": "200",
+   "at": "2026-12-12T02:31:11+00:00",
+   "bytes": 26504,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "424b85b6eb1a5978c312c8b9c9a944ef5fc4b69b2128521ba503efe5c35e86c5"
+  }
+ },
+ "not_read": {
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/": {
+   "code": "robots"
+  },
+  "https://scotcourts.gov.uk/taking-action/simple-procedure/responding-to-a-claim": {
+   "code": "robots"
+  },
+  "https://www.communities-ni.gov.uk/sites/default/files/publications/communities/appeals-service-information-booklet.pdf": {
+   "code": "robots"
+  },
+  "https://www.daera-ni.gov.uk/sites/default/files/2026-03/Agricultural%20Wages%20%28Amendment%29%20Order%202026.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/2026-06/Factsheet%20-%20what%20to%20do%20when%20you%20have%20been%20made%20redundant%20in%20an%20insolvency%20situation.docx": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-01/Advice%20for%20P6%20Parents%20-%20January%202026.pdf": {
+   "code": "robots"
+  },
+  "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/": {
+   "code": "challenge",
+   "bytes": 65513
+  },
+  "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1%28N%29.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2025-12/HE1%2025%20379860%20%20HSC%20%28AfC%29%20%286%29%202025%20-%20Agenda%20for%20Change%20Pay%20Arrangements%202025-26.pdf": {
+   "code": "robots"
+  },
+  "https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/rules-on-drivers-hours-and-tachographs-goods-vehicles-nov20-v2.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/2026-01/epa-notes-for-guidance.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-04/mandatory-reconsideration-guidance-notes-mr2ni.pdf": {
+   "code": "robots"
+  },
+  "https://www.ros.gov.uk/services/order-deeds/how-to-search-and-order-copies-of-documents-in-our-registers/property-boundaries": {
+   "code": "403",
+   "bytes": 5869
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/": {
+   "code": "robots"
+  },
+  "https://www.communities-ni.gov.uk/sites/default/files/publications/dsd/repairs-whose-job-is-it.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/2026-08/Apprenticeship%20Programmes%20-%20August%202026.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-01/Teachers%20Pay%20and%20Allowances%20from%201%20September%202025.pdf": {
+   "code": "robots"
+  },
+  "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2026-03/Circular%20HSC%20%28CHU%29%201%202026%20Charges%20for%20Residential%20Accommodation%202026%2027.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-fee-schedule-1-april-2026.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-05/industrial-injuries-disablement-benefit-claim-form-bi100pd-guidance-notes.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/are-there-any-special-cases/": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/del/code-practice-picketing.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-08/Circular%202026%2015%20-%20Attendance%20and%20absence%20recording%2026%2027.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2026-05/Foster%20care%20allowances%202026-27.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-non-contentious-probate-fee-schedule-1-april-2026.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-05/list-diseases-bi100pd.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-the-right-of-access-be-enforced/": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Calculate-redundancy-entitlement-table.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-08/Frequently%20asked%20questions%20-%20Pupil%20attendance%20and%20absence%20recording%202026%2027%20academic%20year.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2026-11/Letter%20to%20Employers%20-%20Uplift%20to%20National%20Living%20Wage%202026%2027_0.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/f1-notes-for-uidance.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-07/industrial-injuries-disablement-bi100a-guidance-notes.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-we-force-a-person-to-make-a-sar/": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Public-Interest-Disclosure-PID-guidance.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-10/Circular%202026%2020%20-%20Open%20Enrolment%20in%20Primary%20Schools%20.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/publications/dhssps/hsc-eccu-1-2010.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/small-claims-guide-8th-september-2022.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/payment-in-lieu-of-notice-explained.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/de/1987-59-teachers-conditions-of-service.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-guide-healthcare-ni-18-may-2022.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/health-information/": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%20-201210-waiting-list-guidance-english.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-kinship-care-standards-amended-jan-2019.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%202021-04%20-Suspensions%20and%20Expulsions%20Arrangements%20for%20pupils%20in%20grant-aided%20schools%20in%20Northern%20Ireland_0.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-find-and-retrieve-the-relevant-information/": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/education/Method%20of%20Calculation%20of%20Additional%20Days%20and%20Hours%20for%20Part-Time%20Teachers.pdf": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-recognise-a-subject-access-request-sar/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/social-work-information/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-is-the-right-of-access/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/credit/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/data-protection-and-journalism/taking-your-case-to-court-and-claiming-compensation/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/does-an-organisation-need-my-consent/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/getting-a-response-to-your-subject-access-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/what-to-do-if-you-dont-get-a-response-or-youre-unhappy-with-it/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/what-to-expect-after-making-a-subject-access-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/why-organisations-might-partially-or-fully-refuse-a-subject-access-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/home-cctv-systems/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/how-to-make-a-data-protection-complaint/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/can-i-take-legal-action-against-the-organisation/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-is-a-personal-data-breach-and-how-will-i-know-if-i-ve-been-affected-by-one/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-i-ve-been-affected-by-a-personal-data-breach/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/nuisance-calls/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/official-information/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/official-information/preparing-and-submitting-your-information-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/official-information/what-to-do-if-you-are-dissatisfied-with-the-response/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/official-information/what-to-expect-after-making-an-information-request/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/schools/pupils-info/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/texts/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/the-right-to-object-to-the-use-of-your-information/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/what-is-personal-information/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/what-rights-do-i-have-over-my-personal-information/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-be-informed-if-your-personal-data-is-being-used/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-data-portability/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-get-your-data-corrected/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-limit-what-an-organisation-does-with-your-information/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/make-a-complaint/data-protection-complaints/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/make-a-complaint/data-protection-complaints/check-if-you-can-complain/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/foi-and-eir-complaints/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/what-to-expect-from-the-ico-when-making-an-foi-or-eir-complaint/": {
+   "code": "robots"
+  },
+  "https://ico.org.uk/make-a-complaint/nuisance-calls-and-messages/spam-texts-and-nuisance-calls/": {
+   "code": "robots"
+  }
+ }
+}
