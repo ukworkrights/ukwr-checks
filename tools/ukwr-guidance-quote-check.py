@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""UKWR guidance quote check v5 (7 Dec 2026: footnote marks and "Show this section" labels never count); v4 (1 Dec 2026: footnote numbers and footnotes at page breaks never count; v3 29 Nov: honest checker name, where the words were found). Usage: ukwr-guidance-quote-check.py PAGES_DIR|live OUT_DIR [max_urls]
+"""UKWR guidance quote check v6 (14 Dec 2026: the link label "(external link opens in a new window / tab)" never counts); v5 (7 Dec 2026: footnote marks and "Show this section" labels never count); v4 (1 Dec 2026: footnote numbers and footnotes at page breaks never count; v3 29 Nov: honest checker name, where the words were found). Usage: ukwr-guidance-quote-check.py PAGES_DIR|live OUT_DIR [max_urls]
 Reads guide-*.html in PAGES_DIR ("live" = download the guides named in the live sitemap first). Checks every quote box
 whose source is NOT covered by the law watch against today's official page: every piece of the box (list items, lines,
 parts either side of "..." or of our own " and " joins) must be on the page, word for word, with spacing, case and
@@ -31,7 +31,10 @@ if P=='live':
 # v5 (7 Dec 2026, owner's yes): page furniture never counts, on the page or in a box: GOV.UK footnote marks ("[footnote 1]",
 # which sat inside the first 15 letters of the right to work checklist box) and accordion button labels ("Show this section",
 # which mygov.scot puts inside step headings, bankruptcy and DAS pages). The footnote's own words still count.
-FURNITURE=re.compile(r'\[footnote \d{1,3}\]|\b(?:show|hide) (?:this|all) sections?\b',re.I)
+# v6 (14 Dec 2026, owner's yes "fix it all"): the link label "(external link opens in a new window / tab)" that hseni.gov.uk
+# and other Northern Ireland sites now print inside link text never counts either (quote check 12 and 13 Dec 2026, ukwr-checks
+# #132 and #134: one HSENI box flagged two days running with every word still on the page).
+FURNITURE=re.compile(r'\[footnote \d{1,3}\]|\b(?:show|hide) (?:this|all) sections?\b|\(\s*external link opens in a new window\s*/\s*tab\s*\)',re.I)
 def norm(s):
     s=html.unescape(s); s=unicodedata.normalize('NFKC',s)
     s=FURNITURE.sub(' ',s)
