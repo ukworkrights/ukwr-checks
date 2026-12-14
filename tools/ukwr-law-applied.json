@@ -1,6 +1,6 @@
 {
  "written": "2026-12-05",
- "why": "Four laws changed on 30 Nov 2026 before legislation.gov.uk applied the changes to its text (owner's choice C, 30 Nov 2026: the old box stays as legislation.gov.uk shows it, with a second box quoting the amending provision word for word). When legislation.gov.uk applies a change, the plan is: re-quote the old box from the updated text and take the amending box off, as one change. This table says what the Monday check watches. It is read by tools/ukwr-law-applied.py. When an item is applied, task A is woken with that item's plan (owner's plan, 30 Nov 2026, the one the weekly Claude reminder followed); when nidirect changes its words, task C is woken (an ASK item). Only a NEW state wakes anyone; the finding issue carries the plan.",
+ "why": "Four laws changed on 30 Nov 2026 before legislation.gov.uk applied the changes to its text (owner's choice C, 30 Nov 2026: the old box stays as legislation.gov.uk shows it, with a second box quoting the amending provision word for word). When legislation.gov.uk applies a change, the plan is: re-quote the old box from the updated text and take the amending box off, as one change. This table says what the Monday check watches. It is read by tools/ukwr-law-applied.py. When an item is applied, task A is woken with that item's plan (owner's plan, 30 Nov 2026, the one the weekly Claude reminder followed); when nidirect changes its words, task C is woken (an ASK item). Only a NEW state wakes anyone; the finding issue carries the plan. 14 Dec 2026 (owner's decision): the table also holds later in-force amending laws quoted from the amending law itself (first: SR 2026/190 on the NI criminal record checks guide). SR 2026/191 (same day, NI spent convictions guide) is not here: the 1979 Order it amends is on legislation.gov.uk only as made, so there is no revised text to apply it to.",
  "items": [
   {
    "id": "awaab-law-reg3",
@@ -46,6 +46,21 @@
     "for a period of two years from the date of that check"
    ],
    "plan": "Re-quote the regulation 36(3)(c) box on guide-landlord-obligations-northern-ireland from today's legislation.gov.uk text word for word and take the amending box (SR 2026/178 regulation 2(4)) off in the same change; rebuild the guide's PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)"
+  },
+  {
+   "id": "criminal-records-ni-reg9",
+   "name": "Police Act 1997 (Criminal Records) (Disclosure) Regulations (Northern Ireland) 2008, regulation 9",
+   "law": "https://www.legislation.gov.uk/uksi/2008/542/regulation/9",
+   "amending": "nisr/2026/190",
+   "amending_name": "SR 2026/190",
+   "guides": [
+    "guide-criminal-record-checks-northern-ireland.html"
+   ],
+   "new_words": [
+    "registered health care professional"
+   ],
+   "plan": "Owner's decision, 14 Dec 2026 (an in-force amending law that legislation.gov.uk has not yet applied is quoted from the amending law itself; once applied, the box is replaced by the amended provision as legislation.gov.uk shows it, as an AUTO change): on guide-criminal-record-checks-northern-ireland, \"What is an enhanced check?\", replace the amending box (SR 2026/190 regulation 2(2) to (4), added in v972) with a law box quoting regulation 9(1)(t) of the 2008 Regulations, with the opening words of regulation 9(1), from today's legislation.gov.uk text word for word, linked to regulation 9; update the guide's Sources list, rebuild the guide's PDFs and search indexes, update tools/ukwr-v972-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
    "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)"
   },
   {
