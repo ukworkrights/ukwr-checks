@@ -22,7 +22,7 @@ looked   comments on finding issue N (ukworkrights/ukwr-checks):
 close    comments with a plain sentence and the line "ukwr-finding: closed reason=R build=vNNN pr=URL", then closes the
          issue (state_reason completed). REASON is one of REASONS. An issue already closed is left as it is.
 chase    the 6-hour backup wake (a findings mark nobody has looked at for 6 hours wakes task A or C again, at most once per
-         mark per day) and the 48-hour list (findings with nothing new for 48 hours), run now and printed. The loose ends
+         mark per day) and the 24-hour list (findings with nothing new for 24 hours), run now and printed. The loose ends
          sweep (tools/ukwr-loose-ends.py) runs the same functions every 15 minutes, the backup wake at most once every 6 hours.
 
 Exit: 0 done (or nothing to do), 1 refused or GitHub said no, 2 bad arguments.
@@ -66,7 +66,7 @@ REASONS = {   # close --reason: the plain sentence
 CHASE_HOURS = 6           # a mark nobody looked at for this long is chased (watch the watcher's rule, 30 Nov 2026)
 CHASE_EVERY_HOURS = 6     # the sweep runs the backup wake at most this often (watch the watcher ran every 6 hours)
 MARKER_FRESH_HOURS = 3    # a build marker younger than this means a build is running: nobody is woken
-STALE_ISSUE_HOURS = 48    # the loose ends list: nothing new on a finding for this long
+STALE_ISSUE_HOURS = 24    # the loose ends list: nothing new on a finding for this long (48 until 15 Dec 2026; owner's goal: a day out of date, 2 at most)
 
 
 def when(x):
@@ -212,7 +212,7 @@ def chase(issues, now, prefix, seen, building=None, baseline_row=None, wake=None
 
 
 def stale(issues, prefix_titles, now, skip=()):
-    """The 48-hour rule (loose ends C): [{key, text}] for finding issues with nothing new for STALE_ISSUE_HOURS."""
+    """The 24-hour rule (loose ends C): [{key, text}] for finding issues with nothing new for STALE_ISSUE_HOURS."""
     need = []
     for job, pre in prefix_titles.items():
         for iss in [i for i in issues if (i.get('title') or '').startswith(pre) and i['number'] not in skip]:
@@ -222,7 +222,7 @@ def stale(issues, prefix_titles, now, skip=()):
             if hours < STALE_ISSUE_HOURS: continue
             lookedall = bool(marks) and all(m in said for m in marks)
             need.append({'key': 'issue:%d' % iss['number'],
-                         'text': '%s (#%d) has had nothing new for %d days. %s' % (iss.get('title', '')[:110], iss['number'], int(hours // 24),
+                         'text': '%s (#%d) has had nothing new for %s. %s' % (iss.get('title', '')[:110], iss['number'], 'a day' if hours < 48 else '%d days' % int(hours // 24),
                                  'Claude looked at it; it is waiting for a decision or a publish.' if lookedall else 'Nobody has looked at it.')})
     return need
 
@@ -304,7 +304,7 @@ def cmd_chase(a):
             return r
         wakes, seen, held = chase(issues, now, prefix, load('backup-wake.json') or {}, load('building.json'), row, None if a.dry_run else ukwr_wake.wake)
         if wakes and not a.dry_run: save_seen(gh, seen, now)
-    for x in stale(issues, ukwr_registry.prefixes('issue'), now): print('48 hours: ' + x['text'])
+    for x in stale(issues, ukwr_registry.prefixes('issue'), now): print('24 hours: ' + x['text'])
     return 0
 
 

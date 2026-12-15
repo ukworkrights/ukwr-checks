@@ -148,5 +148,8 @@ try:
     check('download watch: nothing readable is check looks broken and exit 1', rc == 1 and rep['result'] == 'check looks broken')
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
+# 15 Dec 2026: the law box check's knock-on scan has its own offline test; it runs here so the smoke test covers it
+krc, klog = run([sys.executable, os.path.join(HERE, 'ukwr-knock-on-test.py')])
+check('knock-on scan test', krc == 0, klog[-600:])
 print('%d checks, %d failed' % (len(fails) + 0 if False else 0, len(fails)) if False else ('looks test: %s' % ('all passed' if not fails else '%d failed: %s' % (len(fails), '; '.join(fails)))))
 sys.exit(1 if fails else 0)

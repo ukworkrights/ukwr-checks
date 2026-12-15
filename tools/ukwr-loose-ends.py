@@ -21,7 +21,7 @@ What it does, every 15 minutes at the end of the GOV.UK quick check (a few secon
   B. RE-RUN THE CHECK. A check of our own pages (Site pages, Site links and PDFs, Site SEO) whose last result is "findings"
      and which last ran before the live build was first seen is started again, once per live build, and never while a run
      of it is queued, running or under an hour old. Its row turns OK, or shows what is really still wrong.
-  C. ONE ITEM FOR WHAT ONLY A PERSON CAN SORT. A finding issue with nothing new for 48 hours, a fault on our own pages open
+  C. ONE ITEM FOR WHAT ONLY A PERSON CAN SORT. A finding issue with nothing new for 24 hours, a fault on our own pages open
      for 5 days and not marked reviewed, a change built but not published for 3 days: all in ONE issue, "Loose ends: N
      things need a look" (a Needs you row on the Checks tab; the watcher buzzes once). It is edited in place when the list
      changes, commented on only when something NEW joins the list, and closed by this script when the list is empty.
@@ -70,7 +70,7 @@ CLEAN_CLOSES = tuple(ukwr_registry.ids('clean_closes'))
 OWN = 'Loose ends'
 OLD_FAULT_DAYS = 5
 WAITING_DAYS = 3
-# 10 Dec 2026 (single source plan step 5): reading Claude's comments, closing, the 6-hour chase and the 48-hour rule come from
+# 10 Dec 2026 (single source plan step 5): reading Claude's comments, closing, the 6-hour chase and the 24-hour rule come from
 # the one copy, tools/ukwr-finding.py.
 import importlib.util
 _spec = importlib.util.spec_from_file_location('ukwr_finding', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ukwr-finding.py'))
@@ -276,7 +276,7 @@ def main():
             print('loose ends: could not start %s (%s)' % (job, str(e)[:60]))
 
     # C. one item for what only a person can sort
-    need = F.stale(issues, PREFIX, now, skip=closed_now)      # the 48-hour rule (tools/ukwr-finding.py)
+    need = F.stale(issues, PREFIX, now, skip=closed_now)      # the 24-hour rule (tools/ukwr-finding.py)
     rep = load(os.path.join(st, 'site-pages', 'report-latest.json'), {}) or {}
     newkeys = {x.get('key') for x in rep.get('new') or []}
     for x in rep.get('found') or []:
