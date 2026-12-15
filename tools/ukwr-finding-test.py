@@ -3,7 +3,7 @@
 
 Part 1 pinned TODAY's behaviour on real-shaped samples before anything moved (tools/ukwr-finding-pin.json):
   - the 6-hour backup wake as watch the watcher ran it (which finding wakes which task, with what text, and the record);
-  - the loose ends sweep's closes and its 48-hour list, with Claude's prose comments ("Claude looked at findings mark ...").
+  - the loose ends sweep's closes and its 24-hour list (48 until 15 Dec 2026), with Claude's prose comments ("Claude looked at findings mark ...").
 Part 2 (after the move) runs the same samples through the new code and must give the same decisions, then adds the cases for
 the new fixed line ("ukwr-finding: looked mark=... build=... pr=...") that tasks A and C will write from step 6.
 Usage: ukwr-finding-test.py     (exit 0 = all passed). Run by the smoke test."""
@@ -81,6 +81,7 @@ LOOSE = [
     {'name': 'prose: fix built into v942, v941 live: left open', 'live': 'v941', 'issues': [iss(302, SP, '2026-12-09T18:39:00Z', 'bc7682cae0', [prose('bc7682cae0', V942, '2026-12-09T18:56:00Z')])]},
     {'name': 'prose: CHECK FIRST PR #305 (v940, ...), v946 live: closed', 'live': 'v946', 'issues': [iss(303, GQ, '2026-12-09T16:01:00Z', '02a91c1708', [prose('02a91c1708', 'CHECK FIRST PR #305 (v940, immigration): box re-quoted; independent check AGREE.', '2026-12-09T16:30:00Z')])]},
     {'name': 'prose: a pass (nothing built) is never closed by the sweep', 'live': 'v946', 'issues': [iss(304, DL, '2026-12-10T03:48:00Z', 'bc48c6eec1', [prose('bc48c6eec1', 'date reached, official page unchanged. Nothing to build.', '2026-12-10T04:00:00Z')])]},
+    # 15 Dec 2026 (owner's yes): the list starts at 24 hours, was 48, so this one (over a day old) is on it now; still never closed
     {'name': 'prose: a question to the owner is never closed', 'live': 'v946', 'issues': [iss(305, PW, '2026-12-09T07:28:00Z', '9d6b361bf2', [prose('9d6b361bf2', 'question card sent to the owner (ukworkrights/ukworkrights-site#302); the page changed again since v938 was built.', '2026-12-09T08:00:00Z')])]},
     {'name': 'prose: "already waiting in v944" is not read as a fix', 'live': 'v946', 'issues': [iss(306, PW, '2026-12-10T05:47:00Z', 'a2a2a2a2a2', [prose('a2a2a2a2a2', 'already waiting in v944 (PR #310).', '2026-12-10T06:10:00Z')])]},
     {'name': 'prose: newer findings not looked at: left open', 'live': 'v946', 'issues': [iss(307, SP, '2026-12-09T18:39:00Z', 'bc7682cae0', [prose('bc7682cae0', V942, '2026-12-09T18:56:00Z'), newf('1111111111', '2026-12-10T05:00:00Z', 'Site pages')])]},

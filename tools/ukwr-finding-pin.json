@@ -197,7 +197,15 @@
    }
   ],
   "prose: a pass (nothing built) is never closed by the sweep": [],
-  "prose: a question to the owner is never closed": [],
+  "prose: a question to the owner is never closed": [
+   {
+    "do": "open",
+    "keys": [
+     "issue:305"
+    ],
+    "title": "Loose ends: 1 thing needs a look"
+   }
+  ],
   "prose: fix built into v942, v941 live: left open": [],
   "prose: fix built into v942, v942 live: closed": [
    {

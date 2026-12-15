@@ -29,10 +29,20 @@ published that day (legislation feed) and the changes recorded against each law 
 the guides whose Act or SI is in those feeds is read first tonight, after the dates check's links, so a change to a quoted
 law is looked at the night after it is published, not up to 26 nights later. The feed pages count inside the same nightly
 limit (max_requests), so legislation.gov.uk gets no more requests than before; at most UKWR_FEED_MAX pages (100) a night.
-Links it could not reach tonight are kept in state.json (upd_left) and read first the next night."""
+Links it could not reach tonight are kept in state.json (upd_left) and read first the next night.
+15 Dec 2026 (owner's yes, "put extra scans in places for any other hidden knock-on change locations"):
+  knock_on     a law in force today rewords a provision a guide quotes, legislation.gov.uk shows no sign of it yet (not applied,
+               not on its list of changes to come) and the guide does not name that law. Found by reading each newly published
+               instrument's own text (tools/ukwr_knock_on.py), back to 1 May 2026 the first time, at most KNOCK_MAX laws a run.
+  not_in_law   no longer counts a box that joins whole passages with our own '" and "', nor list letters that
+               legislation.gov.uk draws on the page but leaves out of its data file. Most of the first trip's list was these two.
+  outstanding  now says when the change starts ("starts") and whether the guide already names the amending law ("named").
+Every not_in_law and outstanding finding keeps its detail in state.json ("detail"), so the list can be sorted without reading
+the law again; findings from before this change are read first, once, money and time limits before the rest."""
 import re, sys, os, glob, html, json, subprocess, time, unicodedata, datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 import xml.etree.ElementTree as ET
+import ukwr_knock_on as knock   # 15 Dec 2026: knock-on changes in a new law's own schedules
 
 P, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
 MAXR = int(sys.argv[4]) if len(sys.argv) > 4 else 300
@@ -172,6 +182,66 @@ url_set = set(urls)
 upd = [u for u in state.get('upd_left', []) if u in url_set and u not in set(soon)]
 upd += [u for u in urls if item_of(u) in updated and u not in set(soon) and u not in set(upd)]
 todo = soon + upd + [u for u in todo if u not in set(soon) and u not in set(upd)]
+# 15 Dec 2026: knock-on changes. Read each new instrument's own text once; keep the ones that change a provision we quote.
+KNOCK_MAX = int(os.environ.get('UKWR_KNOCK_MAX', '250')); KNOCK_FROM = '2026-05-01'
+kn = state.get('knock') or {'queue': [], 'read': [], 'lists': {}, 'day': '', 'hits': []}
+kn_read = 0; kn_note = ''
+def knock_list(url):
+    global kn_note
+    page = 1; got = []
+    while True:
+        code, x = get(url + ('&page=%d' % page if page > 1 else ''))
+        if code != '200' or '<feed' not in x[:1500]: kn_note = 'the list of new laws answered %s' % code; return None
+        rows, more = knock.feed_entries(x); got += rows
+        if not more or (rows and rows[-1][2] and rows[-1][2] < KNOCK_FROM) or page >= 20: return got
+        page += 1
+if sys.argv[1] == 'live' and KNOCK_MAX > 0:
+    known = {item_of(u) for u in urls} - {''}; names = {}
+    for b in boxes:
+        t_ = knock.title_in(b['name'])
+        if t_ and item_of(b['url']): names.setdefault(knock.tname(t_), item_of(b['url']))
+    inq = set(kn['queue']) | set(kn['read'])
+    def queue(rows):
+        for i_, t_, d_ in rows:
+            if d_ >= KNOCK_FROM and i_ not in inq and knock.wanted(i_, t_): kn['queue'].append(i_); inq.add(i_)
+    yday = (now.date() - datetime.timedelta(days=1)).isoformat()
+    for typ in knock.TYPES:                                  # the first time: every instrument published since KNOCK_FROM
+        if kn['lists'].get(typ): continue
+        rows = knock_list('https://www.legislation.gov.uk/%s/%d/data.feed?results-count=100' % (typ, now.year))
+        if rows is None: break
+        queue(rows); kn['lists'][typ] = now.date().isoformat()
+    if all(kn['lists'].get(t) for t in knock.TYPES):
+        day = kn['day'] or min(kn['lists'].values())         # then each day's new laws, once the day is over
+        d_ = datetime.date.fromisoformat(day) - datetime.timedelta(days=0 if kn['day'] else 1)
+        while d_.isoformat() < yday and not kn_note:
+            d_ += datetime.timedelta(days=1)
+            rows = knock_list('https://www.legislation.gov.uk/new/%s/data.feed?results-count=100' % d_.isoformat())
+            if rows is None: break
+            queue(rows); kn['day'] = d_.isoformat()
+    while kn['queue'] and kn_read < KNOCK_MAX and not kn_note:
+        i_ = kn['queue'][0]; code, x = get('https://www.legislation.gov.uk/%s/made/data.xml' % i_); kn_read += 1
+        if code in ('404', '410') or (code == '200' and '<Legislation' not in x[:3000]): kn['queue'].pop(0); kn['read'].append(i_); continue   # only a PDF, or gone
+        if code != '200': kn_note = 'stopped at %s: legislation.gov.uk answered %s' % (i_, code); break
+        kn['queue'].pop(0); kn['read'].append(i_)
+        try: ch = knock.changes(x, names, known)
+        except Exception as ex: kn.setdefault('unread', []).append(i_); continue
+        st_ = knock.starts(x); ti = re.search(r'<dc:title>([^<]*)</dc:title>', x)
+        for c_ in ch:
+            for u in urls:
+                if knock.touches(c_, u): kn['hits'].append({'url': u, 'by': i_, 'title': html.unescape(ti.group(1)) if ti else '', 'starts': st_, 'at': c_['at'], 'words': c_['words']})
+    if kn_note and not stopped and re.search(r'(202|403|429|503)$', kn_note): stopped = 'legislation.gov.uk asked us to slow down while reading new laws (%s): stopped for tonight' % kn_note
+today_ = now.date().isoformat(); due = {}
+for h_ in kn['hits']:                                        # looked at on each start date it has; with no date, once, now
+    looked = h_.get('looked', '')
+    if h_['url'] in url_set and (any(looked < d_ <= today_ for d_ in h_['starts']) if h_['starts'] else not looked): due.setdefault(h_['url'], []).append(h_)
+MONEY = re.compile(r'£|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|twelve|[0-9]+)[ -](?:clear |working |calendar )?(?:days?|weeks?|months?|years?|hours?)\b|per cent|%')
+resort = {}
+for k in state.get('open', {}):                              # once: findings from before 15 Dec 2026 that have no detail yet
+    if k.split('|')[0] in ('not_in_law', 'outstanding') and k not in state.get('detail', {}) and k.split('|')[2] in url_set: resort[k.split('|')[2]] = 1
+mt = {u_ for u_ in resort for b in boxes if b['url'] == u_ and MONEY.search(' '.join(b['rp']))} if len(resort) < 3000 else set()
+resort = sorted(resort, key=lambda u_: (u_ not in mt, u_))
+first = list(due) + [u for u in resort if u not in due]
+todo = soon + [u for u in first if u not in set(soon)] + [u for u in upd if u not in set(first)] + [u for u in todo if u not in set(soon) and u not in set(first) and u not in set(upd)]
 def body_text(x):
     x = re.sub(r'(?s)<ukm:Metadata\b.*?</ukm:Metadata>', ' ', x)
     x = re.sub(r'(?s)<Commentaries\b.*?</Commentaries>', ' ', x)
@@ -185,7 +255,9 @@ def label(u):   # "reg. 3", "s. 12", "art. 84", "sch. 12" + "para. 7": how legis
     return out
 def hits(affected, labs):
     a = affected.lower()
-    return bool(labs) and all(re.search(r'(^|[^a-z0-9])' + re.escape(l) + r'($|[^a-z0-9])', a) for l in labs)
+    # 15 Dec 2026: rules of court sit in a schedule; our link says paragraph/6, legislation.gov.uk's list says "Sch. rule 6"
+    def one(l): return re.search(r'(^|[^a-z0-9])' + re.escape(l) + r'($|[^a-z0-9])', a)
+    return bool(labs) and all(one(l) or (l.startswith('para. ') and one(l.replace('para. ', 'rule '))) for l in labs)
 def where(root, piece):
     """The smallest part of the law that holds the piece, with the Status and RestrictExtent that apply to it."""
     memo = {}
@@ -230,6 +302,41 @@ def uncovered(U, pieces):
             i = j
         else: i += 1
     return best
+# 15 Dec 2026: is the piece in the law, whatever joins or list letters differ?
+JOIN = re.compile(r'["”]\s*[,;]?\s*(?:and|or|then)?\s*["“]')
+LAB = re.compile(r'\(([0-9]{1,3}[A-Za-z]{0,2}|[a-z]{1,2}|[ivxl]{1,6}|[A-Z]{1,2})\)')
+def unlabel(t):
+    """List letters off ("(a) in relation to"), references kept ("regulation 23(1)", "paragraph (4)")."""
+    def one(m):
+        before = t[max(0, m.start() - 24):m.start()]
+        return m.group(0) if re.search(r'(?i)([0-9a-z)]|\b(sub-?paragraphs?|sub-?sections?|paragraphs?|heads?) |\) (and|or|to) )$', before) else ' '
+    return LAB.sub(one, t)
+def loose(root):
+    out = []
+    def go(e):
+        t = e.tag.rsplit('}', 1)[-1] if isinstance(e.tag, str) else ''
+        if t != 'Pnumber':
+            if e.text: out.append(e.text)
+            for c in e:
+                go(c)
+                if c.tail: out.append(c.tail)
+        if t in ('Text', 'Title', 'Pnumber', 'Number'): out.append(' ')
+    go(root); return norm(unlabel(' '.join(''.join(out).split())))
+def in_law(shown, T, TL):
+    shown = re.sub(r'^\s*(?:and|or|that|the \w+)\s*(?=["“])', '', shown)                              # our own word before the quote
+    parts = [x.strip(' "“”') for x in JOIN.split(shown)]
+    for x in parts:
+        n_ = norm(x)
+        if len(n_) < 12 or n_ in T or norm(unlabel(x)) in TL: continue
+        y = re.sub(r'^\(?[0-9]{1,4}[A-Z]{0,3}\)?[.\s]+(?:[—-]\s*)?', '', x)                      # "94 Right to ...": the number sits after the heading in the data
+        if y != x and len(norm(y)) >= 12 and (norm(y) in T or norm(unlabel(y)) in TL): continue
+        z = re.sub(r'^[a-z]{1,3}\s+(?=[A-Z])', '', x)                                                   # "b In calculating": a bare list letter
+        if z != x and norm(unlabel(z)) in TL: continue
+        return False
+    return True
+guide_laws = {}                                             # the laws each guide names in its source lines
+for b in boxes: guide_laws.setdefault(b['guide'], set()).add(item_of(b['url']))
+details = dict(state.get('detail', {}))
 by_url = {}
 for b in boxes: by_url.setdefault(b['url'], []).append(b)
 for u in todo:
@@ -249,13 +356,18 @@ for u in todo:
     fails = 0; checked.append(u)
     try: root = ET.fromstring(body_text(x).encode('utf-8'))
     except Exception: continue
-    T = norm(''.join(root.itertext()))
+    T = norm(''.join(root.itertext())); TL = loose(root)
     made_text = None
-    eff = [dict(re.findall(r'([A-Za-z]+)="([^"]*)"', t)) for t in re.findall(r'<ukm:UnappliedEffect\b([^>]*)>', x)]
+    eff = []
+    for t, inner in re.findall(r'(?s)<ukm:UnappliedEffect\b([^>]*?)(?:/>|>(.*?)</ukm:UnappliedEffect>)', x):
+        e = dict(re.findall(r'([A-Za-z]+)="([^"]*)"', t)); dates = re.findall(r'<ukm:InForce\b([^>]*)>', inner)
+        e['_starts'] = sorted(set(re.findall(r'\bDate="(\d{4}-\d\d-\d\d)"', ' '.join(dates)))); e['_prospective'] = 'Prospective="true"' in ' '.join(dates)
+        eff.append(e)
     labs = label(u)
     for b in by_url[u]:
         need = nations(b['guide'])
         for piece, shown in zip(b['frs'], b['rp']):
+            if piece not in T and in_law(shown, T, TL): continue
             if piece not in T:
                 as_made = False
                 if not re.search(r'/(made|enacted)$', u):
@@ -287,7 +399,14 @@ for u in todo:
                 reach = set((e.get('AffectingEffectsExtent') or e.get('AffectedExtent') or '').replace(' ', '').split('+')) - {''}
                 if not need or not reach or need & reach:
                     add('outstanding', b, {'change': e.get('Type', ''), 'by': e.get('AffectingURI', ''), 'provision': e.get('AffectedProvisions', ''),
-                                           'reaches': '+'.join(sorted(reach))}, e.get('AffectingURI', '') + e.get('AffectedProvisions', ''))
+                                           'reaches': '+'.join(sorted(reach)), 'starts': e['_starts'], 'prospective': e['_prospective'],
+                                           'named': item_of(e.get('AffectingURI', '')) in guide_laws[b['guide']]}, e.get('AffectingURI', '') + e.get('AffectedProvisions', ''))
+
+    for a_ in [h_ for h_ in kn['hits'] if h_['url'] == u and (not h_['starts'] or h_['starts'][0] <= today_)]:   # 15 Dec 2026: knock-on changes to this provision that have started
+        if knock.shown(x, a_['by']): continue               # applied, or on the list of changes to come: the checks above see it
+        for b in by_url[u]:
+            if a_['by'] in guide_laws[b['guide']]: continue # the guide already quotes the new law
+            add('knock_on', b, {'by': a_['by'], 'title': a_['title'], 'starts': a_['starts'], 'at': a_['at'], 'words': a_['words'][:300]}, a_['by'])
 
 found = list({f_['key']: f_ for f_ in found}.values())   # one finding per key (two boxes with the same words and link count once)
 # 12 Dec 2026 (owner's card ukworkrights-site#329): tools/ukwr-law-box-ok.json lists findings read by hand on legislation.gov.uk
@@ -300,6 +419,12 @@ found = [f_ for f_ in found if f_['key'] not in OK]
 # 5. what is new
 seen = state.get('open', {})                                # key -> the day it was first seen
 done = set(checked); keep = {}
+done_ = set(checked)
+details = {k: v for k, v in details.items() if k.split('|')[2] not in done_}
+for f_ in found:
+    if f_['kind'] in ('not_in_law', 'outstanding', 'knock_on'): details[f_['key']] = dict(f_['detail'], heading=f_['heading'], name=f_['name'])
+for h_ in kn['hits']:                                       # looked at: the finding itself carries it from here
+    if h_['url'] in done_ and h_ in due.get(h_['url'], []): h_['looked'] = today_
 for k, day in seen.items():                                 # a finding on a link not read tonight stays open as it was
     kind, g, u = k.split('|')[:3]
     if kind in ('name_link', 'made_link') or u in done or k in OK: continue
@@ -313,11 +438,12 @@ for f_ in found:
     if f_['key'] not in seen and not (pq_quiet and f_.pop('quiet', False)): new.append(f_)
     f_.pop('quiet', None)
 baseline = rounds == 0                                      # tonight is part of the first trip (even if it finishes it)
-reg = [u for u in checked if u not in set(soon) and u not in set(upd)]   # the round carries on from the last link read in its own order
+reg = [u for u in checked if u not in set(soon) and u not in set(upd) and u not in set(first)]   # the round carries on from the last link read in its own order
 if stopped or requests >= MAXR: nxt = reg[-1] if reg else after     # carry on from here tomorrow
 else: nxt = ''; rounds += 1                                 # reached the end of the list: start again tomorrow
 upd_left = [u for u in upd if u not in done]               # 10 Dec 2026: updated laws not reached tonight go first tomorrow
-state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds, 'pq_from': pq_from, 'feed_done': feed_done, 'upd_left': upd_left}
+state = {'after': nxt, 'open': keep, 'at': now.isoformat(), 'rounds': rounds, 'pq_from': pq_from, 'feed_done': feed_done, 'upd_left': upd_left,
+         'detail': {k: v for k, v in details.items() if k in keep}, 'knock': kn}
 json.dump(state, open(O + '/state.json', 'w'), ensure_ascii=False)
 kinds = {}
 for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
@@ -325,7 +451,9 @@ rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
        'kinds': kinds, 'read_first_for_dates': len(soon),
        'law_updates': {'days': feed_days, 'feed_done': feed_done, 'feed_pages': feed_pages, 'laws_updated_quoted': sorted(updated),
-                       'links_read_first': len([u for u in upd if u in done]), 'left_for_tomorrow': len(upd_left), 'note': feed_note}, 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500], 'reviewed_count': len(reviewed), 'reviewed': reviewed[:300]}
+                       'links_read_first': len([u for u in upd if u in done]), 'left_for_tomorrow': len(upd_left), 'note': feed_note},
+       'knock_on': {'laws_read': kn_read, 'laws_waiting': len(kn['queue']), 'laws_read_in_all': len(kn['read']), 'matches': len(kn['hits']), 'day': kn['day'], 'note': kn_note},
+       'resorting': len([u for u in resort if u not in done]), 'open': len(keep), 'baseline': baseline, 'new': new[:300], 'new_count': len(new), 'found_tonight': found[:1500], 'reviewed_count': len(reviewed), 'reviewed': reviewed[:300]}
 # 10 Dec 2026 (single source plan step 4): the check says what it found. Its result, why and counts (moved here from
 # ukwr-status-write.py, same rules) and its notice block (the issue's words, moved here from ukwr-notify.py, same words)
 # go into report.json; the reporters only pass them on (tools/ukwr_notice.py).
