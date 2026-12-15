@@ -84,7 +84,7 @@ jobs:
           ARGS="live /tmp/pw/out"; [ -f /tmp/pw/prev.json.gz ] && ARGS="$ARGS /tmp/pw/prev.json.gz"
           python3 tools/ukwr-page-watch.py $ARGS > /tmp/pw/run.log 2>&1
           RC=$?
-          if [ $RC -ne 0 ] || ! tail -n 1 /tmp/pw/run.log | grep -q '^pages'; then
+          if [ $RC -ne 0 ] || ! grep -q '^pages [0-9]' /tmp/pw/run.log; then
             echo "first try failed, once more"; python3 tools/ukwr-page-watch.py $ARGS >> /tmp/pw/run.log 2>&1; RC=$?
           fi
           tail -n 3 /tmp/pw/run.log

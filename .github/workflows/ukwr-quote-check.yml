@@ -91,10 +91,10 @@ jobs:
           python3 tools/ukwr-quote-recheck.py prepare /tmp/qc/st /tmp/qc/urls.txt; RC=$?
           if [ $RC -ne 0 ]; then echo "save=no" >> "$GITHUB_OUTPUT"; echo "nothing to re-check" > /tmp/qc/run.log; exit 0; fi
           ONLY_URLS=/tmp/qc/urls.txt python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/part > /tmp/qc/run.log 2>&1; RC=$?
-          if [ $RC -ne 0 ] || ! tail -n 1 /tmp/qc/run.log | grep -q '^boxes'; then
+          if [ $RC -ne 0 ] || ! grep -q '^boxes [0-9]' /tmp/qc/run.log; then
             ONLY_URLS=/tmp/qc/urls.txt python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/part >> /tmp/qc/run.log 2>&1; RC=$?
           fi
-          if [ $RC -eq 0 ] && tail -n 1 /tmp/qc/run.log | grep -q '^boxes' && python3 tools/ukwr-quote-recheck.py merge /tmp/qc/st /tmp/qc/part /tmp/qc/out "$UKWR_LIVE_BUILD" >> /tmp/qc/run.log 2>&1; then
+          if [ $RC -eq 0 ] && grep -q '^boxes [0-9]' /tmp/qc/run.log && python3 tools/ukwr-quote-recheck.py merge /tmp/qc/st /tmp/qc/part /tmp/qc/out "$UKWR_LIVE_BUILD" >> /tmp/qc/run.log 2>&1; then
             echo "save=yes" >> "$GITHUB_OUTPUT"
           else
             echo "save=no" >> "$GITHUB_OUTPUT"; echo "re-check did not finish: nothing saved" >> /tmp/qc/run.log
@@ -115,7 +115,7 @@ jobs:
           mkdir -p /tmp/qc
           python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/out > /tmp/qc/run.log 2>&1
           RC=$?
-          if [ $RC -ne 0 ] || ! tail -n 1 /tmp/qc/run.log | grep -q '^boxes'; then
+          if [ $RC -ne 0 ] || ! grep -q '^boxes [0-9]' /tmp/qc/run.log; then
             echo "first try failed, once more (fetched pages are kept)"
             python3 tools/ukwr-guidance-quote-check.py live /tmp/qc/out >> /tmp/qc/run.log 2>&1; RC=$?
           fi
