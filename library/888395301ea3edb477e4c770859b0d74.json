@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/check-tenant-right-to-rent-documents/how-to-check",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Checking your tenant's right to rent",
@@ -164,11 +164,6 @@ null,
 "p",
 null,
 "You can view a tenant’s right to rent in England with a share code if your tenant:"
-],
-[
-"li",
-5,
-"has a biometric residence card or permit"
 ],
 [
 "li",
@@ -351,5 +346,5 @@ null,
 "You must follow the landlord’s code of practice on illegal immigrants and private rented accommodation ."
 ]
 ],
-"sha": "87aeed7d44d3"
+"sha": "4f8d54310c80"
 }

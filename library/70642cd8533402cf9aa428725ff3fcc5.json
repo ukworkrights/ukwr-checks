@@ -1,6 +1,6 @@
 {
 "url": "https://www.hse.gov.uk/simple-health-safety/firstaid/assess-business-need.htm",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "First aid in work: Assess your first aid needs - HSE",
@@ -83,12 +83,32 @@ null,
 [
 "li",
 2,
+"if your first aiders require additional training not covered within an emergency first aid at work (EFAW) course or first aid at work (FAW) course"
+],
+[
+"li",
+2,
+"additional first aid equipment with appropriate training to support the first aider when managing an emergency"
+],
+[
+"li",
+2,
 "support for someone who might be experiencing a mental health issue"
+],
+[
+"h",
+null,
+"What employers need to do: mental ill health and first aid"
 ],
 [
 "p",
 null,
-"You don't have to write down your findings, but if you do, it will allow you to record how you've decided on your first aid arrangements."
+"You do not have to write down your findings, but if you do, it will allow you to record how you've decided on your first aid arrangements."
+],
+[
+"p",
+null,
+"You can find further guidance to assess the types of hazards in the workplace, causes of accidents, injury examples and the impact on first aid provision in publication First aid at work: Guidance on regulations ."
 ],
 [
 "p",
@@ -96,5 +116,5 @@ null,
 "View a printable version of the whole guide"
 ]
 ],
-"sha": "a5f44a6b85f8"
+"sha": "92cb9bcb1c53"
 }

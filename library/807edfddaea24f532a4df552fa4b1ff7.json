@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/find-hmrc-contacts/income-tax-enquiries",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk hmrc_contact",
 "title": "Income Tax: enquiries",
@@ -9,6 +9,11 @@
 "p",
 null,
 "Respect helps us help you"
+],
+[
+"p",
+null,
+"Due to industrial action on 17 December 2026, it may take longer than usual for HMRC to answer by phone or webchat. Online services are unaffected."
 ],
 [
 "p",
@@ -296,6 +301,41 @@ null,
 "Opening times: Monday to Friday, 8am to 6pm. Closed bank holidays ."
 ],
 [
+"h",
+null,
+"Opening times over Christmas and New Year"
+],
+[
+"p",
+null,
+"Phone line opening times over Christmas and New Year are:"
+],
+[
+"li",
+10,
+"Thursday 24 December: 8am to 4pm"
+],
+[
+"li",
+10,
+"Friday 25 December to Monday 28 December: closed"
+],
+[
+"li",
+10,
+"Tuesday 29 December and Wednesday 30 December: 8am to 6pm"
+],
+[
+"li",
+10,
+"Thursday 31 December: 8am to 4pm"
+],
+[
+"li",
+10,
+"Friday 1 January: closed"
+],
+[
 "p",
 null,
 "Find out about call charges"
@@ -317,12 +357,12 @@ null,
 ],
 [
 "li",
-10,
+11,
 "make a complaint about HMRC"
 ],
 [
 "li",
-10,
+11,
 "report tax fraud"
 ],
 [
@@ -352,12 +392,12 @@ null,
 ],
 [
 "li",
-11,
+12,
 "Check how to claim a tax refund"
 ],
 [
 "li",
-11,
+12,
 "Tax overpayments and underpayments"
 ],
 [
@@ -367,19 +407,19 @@ null,
 ],
 [
 "li",
-12,
+13,
 "Non-UK residents Income Tax and Capital Gains Tax: enquiries"
 ],
 [
 "li",
-12,
+13,
 "Self-employment and Income Tax: enquiries"
 ],
 [
 "li",
-12,
+13,
 "Treth Incwm, Hunanasesiad a mwy (for Welsh speaking customers)"
 ]
 ],
-"sha": "83f8abd48e09"
+"sha": "a7c8f030f005"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/contact-jobcentre-plus",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Contact Jobcentre Plus",
@@ -49,6 +49,11 @@ null,
 "p",
 null,
 "You can write to your nearest office by using their address from the local office search. Their address will also be on any letters you’ve been sent."
+],
+[
+"p",
+null,
+"Check Christmas and New Year opening times ."
 ],
 [
 "h",
@@ -101,5 +106,5 @@ null,
 "Advertise a job or find recruitment services from Jobcentre Plus ."
 ]
 ],
-"sha": "3176e3cf13d6"
+"sha": "6468f2d8ff61"
 }

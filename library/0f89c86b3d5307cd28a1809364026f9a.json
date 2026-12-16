@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/government/organisations/hm-revenue-customs/contact/income-tax-enquiries-for-individuals-pensioners-and-employees",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk redirect",
 "title": "Income Tax: enquiries - GOV.UK",
@@ -43,12 +43,17 @@ null,
 [
 "p",
 null,
-"19 December 2025 — See all updates"
+"11 December 2026 — See all updates"
 ],
 [
 "p",
 null,
 "Respect helps us help you"
+],
+[
+"p",
+null,
+"Due to industrial action on 17 December 2026, it may take longer than usual for HMRC to answer by phone or webchat. Online services are unaffected."
 ],
 [
 "p",
@@ -336,6 +341,41 @@ null,
 "Opening times: Monday to Friday, 8am to 6pm. Closed bank holidays ."
 ],
 [
+"h",
+null,
+"Opening times over Christmas and New Year"
+],
+[
+"p",
+null,
+"Phone line opening times over Christmas and New Year are:"
+],
+[
+"li",
+10,
+"Thursday 24 December: 8am to 4pm"
+],
+[
+"li",
+10,
+"Friday 25 December to Monday 28 December: closed"
+],
+[
+"li",
+10,
+"Tuesday 29 December and Wednesday 30 December: 8am to 6pm"
+],
+[
+"li",
+10,
+"Thursday 31 December: 8am to 4pm"
+],
+[
+"li",
+10,
+"Friday 1 January: closed"
+],
+[
 "p",
 null,
 "Find out about call charges"
@@ -357,12 +397,12 @@ null,
 ],
 [
 "li",
-10,
+11,
 "make a complaint about HMRC"
 ],
 [
 "li",
-10,
+11,
 "report tax fraud"
 ],
 [
@@ -392,12 +432,12 @@ null,
 ],
 [
 "li",
-11,
+12,
 "Check how to claim a tax refund"
 ],
 [
 "li",
-11,
+12,
 "Tax overpayments and underpayments"
 ],
 [
@@ -407,17 +447,17 @@ null,
 ],
 [
 "li",
-12,
+13,
 "Non-UK residents Income Tax and Capital Gains Tax: enquiries"
 ],
 [
 "li",
-12,
+13,
 "Self-employment and Income Tax: enquiries"
 ],
 [
 "li",
-12,
+13,
 "Treth Incwm, Hunanasesiad a mwy (for Welsh speaking customers)"
 ],
 [
@@ -432,19 +472,24 @@ null,
 ],
 [
 "li",
-13,
+14,
+"11 December 2026 Phone line opening times over Christmas and New Year have been added."
+],
+[
+"li",
+14,
 "19 December 2025 Phone line opening times over Christmas and New Year have been added."
 ],
 [
 "li",
-13,
+14,
 "1 July 2025 Information added to confirm you can check if the tax on your payslip is correct if you think your tax code is wrong."
 ],
 [
 "li",
-13,
+14,
 "14 May 2025 First published."
 ]
 ],
-"sha": "67cb13ca4c44"
+"sha": "ee26c68326e2"
 }

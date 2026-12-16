@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/dismiss-staff/fair-dismissals",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Dismissing staff",
@@ -13,12 +13,17 @@ null,
 [
 "p",
 null,
-"You must have a valid reason for dismissing an employee. Valid reasons include:"
+"You must have a valid fair reason for dismissing an employee. The potentially fair reasons for dismissal are:"
 ],
 [
 "li",
 1,
-"their capability or conduct"
+"their capability or qualifications"
+],
+[
+"li",
+1,
+"their conduct"
 ],
 [
 "li",
@@ -28,12 +33,27 @@ null,
 [
 "li",
 1,
-"something that prevents them from legally being able to do their job, for example a driver losing their driving licence"
+"a statutory restriction – something that prevents them from legally being able to do their job, for example a driver no longer having a driving licence"
 ],
 [
 "p",
 null,
-"There could be other fair reasons too - these are sometimes called ‘other substantial reasons’."
+"There could be other fair reasons too – usually called ‘some other substantial reason’."
+],
+[
+"p",
+null,
+"A substantial reason could, for example, be where a working relationship has broken down so seriously that it cannot be repaired and is affecting your business. This could be a breakdown in the relationship between colleagues, or between you and the employee."
+],
+[
+"h",
+null,
+"Ending a fixed-term contract"
+],
+[
+"p",
+null,
+"Ending a fixed-term contract may also be a substantial reason for dismissal. It is more likely to be fair to end a fixed-term contract when it expires if you have been clear from the outset that the contract was intended to end at that point."
 ],
 [
 "p",
@@ -48,67 +68,37 @@ null,
 [
 "p",
 null,
-"The dismissal is fair if you made it clear at the start of their placement that the job was only temporary."
+"The dismissal is likely to be fair if you made it clear at the start of their placement that the job was only temporary."
 ],
 [
 "h",
 null,
-"Acting reasonably"
+"Redundancy"
 ],
 [
 "p",
 null,
-"Even if you have a fair reason, the dismissal is only fair if you also act reasonably during the dismissal and disciplinary process."
+"Redundancy is when you no longer require a role because:"
+],
+[
+"li",
+2,
+"you’re fully or partially closing the business (business closure)"
+],
+[
+"li",
+2,
+"you no longer need anyone to do an employee’s job (reduced requirement for employees)"
+],
+[
+"li",
+2,
+"you’re closing the location of work for that role (workplace closure)"
 ],
 [
 "p",
 null,
-"There’s no legal definition of ‘reasonableness’, but if you’re taken to an employment or industrial tribunal they would consider whether you:"
-],
-[
-"li",
-2,
-"genuinely believed that the reason was fair"
-],
-[
-"li",
-2,
-"carried out proper investigations where appropriate"
-],
-[
-"li",
-2,
-"followed the relevant procedures"
-],
-[
-"li",
-2,
-"told the employee why they were being considered for dismissal and listened to their views (in Northern Ireland, the employer must do this in writing)"
-],
-[
-"li",
-2,
-"allowed the employee to be accompanied at disciplinary or dismissal hearings"
-],
-[
-"li",
-2,
-"gave the employee the chance to appeal"
-],
-[
-"p",
-null,
-"Reasonableness might also depend on whether the employee could be expected to understand the consequences of their behaviour."
-],
-[
-"h",
-null,
-"Dismissal and disciplinary procedures"
-],
-[
-"p",
-null,
-"You must set out your dismissal and disciplinary rules and procedures in writing - if you do not, a tribunal can order you to pay an employee compensation."
+"You can find out more about making employees redundant ."
 ],
 [
 "h",
@@ -118,18 +108,118 @@ null,
 [
 "p",
 null,
-"This is when you dismiss someone instantly without notice or pay in lieu of notice, usually because of gross misconduct (for example theft, fraud, violence)."
+"This is when you dismiss someone instantly without notice or pay in lieu of notice. This is usually only legal in cases of gross misconduct. Examples of gross misconduct include:"
+],
+[
+"li",
+3,
+"violence and threatening behaviour"
+],
+[
+"li",
+3,
+"theft and fraud"
+],
+[
+"li",
+3,
+"serious health and safety breaches"
+],
+[
+"li",
+3,
+"drug and alcohol misconduct"
+],
+[
+"li",
+3,
+"discrimination, harassment and bullying"
 ],
 [
 "p",
 null,
-"Tribunals may rule a summary dismissal as ‘procedurally unfair’ - you can only suspend someone without pay if their contract says you can do this. If it does not, you should suspend the employee on full pay and investigate the circumstances."
+"If you feel summary dismissal is your only reasonable choice, you must still follow a fair procedure and investigate the circumstances as you would do for any other disciplinary matter."
+],
+[
+"h",
+null,
+"Acting reasonably"
 ],
 [
 "p",
 null,
-"If you feel summary dismissal’s your only choice, you must still follow a fair procedure as you would do for any other disciplinary matter."
+"Even if you have a fair reason, the dismissal is only fair if you also act reasonably during the dismissal and disciplinary processes."
+],
+[
+"p",
+null,
+"There’s no legal definition of ‘reasonableness’, but if you’re taken to an employment or industrial tribunal they are likely to consider whether you:"
+],
+[
+"li",
+4,
+"genuinely believed that the reason was fair"
+],
+[
+"li",
+4,
+"carried out proper investigations where appropriate"
+],
+[
+"li",
+4,
+"followed the relevant procedures"
+],
+[
+"li",
+4,
+"told the employee why they were being considered for dismissal and listened to their views (and in Northern Ireland, you must do this in writing)"
+],
+[
+"li",
+4,
+"allowed the employee to be accompanied at disciplinary or dismissal hearings"
+],
+[
+"li",
+4,
+"gave the employee the chance to appeal"
+],
+[
+"p",
+null,
+"It might also depend on whether the employee could be reasonably expected to understand the consequences of their behaviour."
+],
+[
+"h",
+null,
+"Dismissal and disciplinary procedures"
+],
+[
+"p",
+null,
+"You must have written dismissal and disciplinary rules and procedures to deal with employee performance and conduct and tell your staff about them."
+],
+[
+"p",
+null,
+"Your rules should say what is acceptable and unacceptable behaviour in the workplace and what action you will take if the rules are broken."
+],
+[
+"p",
+null,
+"The rules should follow the Acas Code of Practice on disciplinary and grievance procedures ."
+],
+[
+"p",
+null,
+"If you do not, a tribunal can order you to pay an employee additional compensation."
+],
+[
+"p",
+null,
+"You can only suspend someone without pay if their contract says you can do this. If it does not, you should suspend the employee on full pay and investigate the circumstances."
 ]
 ],
-"sha": "4ae099246d49"
+"sha": "d5b32af938ed"
 }

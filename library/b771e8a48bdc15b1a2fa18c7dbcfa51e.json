@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/contact-jobcentre-plus/new-benefit-claims",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Contact Jobcentre Plus",
@@ -19,6 +19,11 @@ null,
 "p",
 null,
 "If you cannot apply online or you need help applying, call Jobcentre Plus to claim New Style JSA ."
+],
+[
+"p",
+null,
+"Check Christmas and New Year opening times ."
 ],
 [
 "p",
@@ -66,5 +71,5 @@ null,
 "Use a benefits calculator to find out what benefits you could get."
 ]
 ],
-"sha": "356fb84d78b7"
+"sha": "c332f0f02a23"
 }

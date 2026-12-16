@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/trade-union-access",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Trade union access - Rights of trade unions to access at work - Acas",
@@ -18,7 +18,7 @@
 [
 "li",
 1,
-"Receiving an access request"
+"Handling an access request"
 ],
 [
 "li",
@@ -26,84 +26,19 @@
 "Negotiating access"
 ],
 [
-"p",
-null,
-"Trade unions and employers should work together to agree how trade unions can access workers. Many already have voluntary agreements about access."
-],
-[
-"p",
-null,
-"Even if there is not a voluntary agreement, trade unions still have the right to access workers."
-],
-[
-"p",
-null,
-"Access could mean meeting workers at their workplace, communicating with them digitally, or both."
-],
-[
-"h",
-null,
-"The Code of Practice on the right of trade unions to access workplaces"
-],
-[
-"p",
-null,
-"The Department for Business, Innovation, Science and Trade published a new Code of Practice on the right of trade unions to access workplaces (PDF, 522KB) on 30 October 2026. It introduces a new statutory process for requesting and negotiating access agreements."
-],
-[
-"p",
-null,
-"Trade unions have the right to access workers. That means in most cases negotiation should be about working out how to accommodate the access request. The Code also says what happens if the parties cannot agree."
-],
-[
-"h",
-null,
-"The statutory process for requesting access"
-],
-[
-"p",
-null,
-"The trade union must include specific information in their request."
-],
-[
-"p",
-null,
-"The employer must"
-],
-[
 "li",
-2,
-"respond to the request within 15 working days"
-],
-[
-"li",
-2,
-"provide reasons for their decision if they reject all or part of the request"
-],
-[
-"li",
-2,
-"provide relevant information to the trade union throughout the process"
+1,
+"Access agreements"
 ],
 [
 "p",
 null,
-"If an agreement is reached, the trade union and employer should tell the Central Arbitration Committee (CAC). If they cannot agree, either party can apply to the Central Arbitration Committee."
-],
-[
-"h",
-null,
-"How to use this advice"
+"Trade unions have the right to meet and speak to workers. To do this they need access to workers."
 ],
 [
 "p",
 null,
 "This advice is for employers, trade unions and trade union representatives."
-],
-[
-"p",
-null,
-"Employers, trade unions and representatives must follow the law when requesting and negotiating a statutory access agreement. The Code of Practice on the right of trade unions to access workplaces (PDF, 522KB) sets out how this should be done. The Central Arbitration Committee will take this into account in any relevant claims."
 ],
 [
 "h",
@@ -117,12 +52,12 @@ null,
 ],
 [
 "li",
-3,
+2,
 "talk to workers"
 ],
 [
 "li",
-3,
+2,
 "organise workers"
 ],
 [
@@ -131,19 +66,79 @@ null,
 "This could mean meeting workers at work, communicating with them digitally, or both. Digital access must not be used to replace or avoid physical access."
 ],
 [
+"h",
+null,
+"Who can request access"
+],
+[
+"p",
+null,
+"A trade union can make an access request whether they are recognised or non-recognised. A non-recognised trade union would not be granted access if there is already a recognised one."
+],
+[
+"p",
+null,
+"A trade union is recognised when an employer agrees to negotiate with it on pay and conditions."
+],
+[
 "p",
 null,
 "More than one trade union can request access to the same workers. Workers can be trade union members, or non-members."
 ],
 [
+"h",
+null,
+"The Code of Practice on the right of trade unions to access workplaces"
+],
+[
 "p",
 null,
-"A trade union can be recognised or non-recognised. An employer might already have a recognised trade union. In this case, the Central Arbitration Committee would not grant an access request from a non-recognised trade union."
+"On 30 October 2026, the government introduced a new Code of Practice on the right of trade unions to access workplaces (PDF, 522KB) ."
+],
+[
+"p",
+null,
+"The Code sets out the process for:"
+],
+[
+"li",
+3,
+"trade unions to request access to workers"
+],
+[
+"li",
+3,
+"employers to respond to the request"
+],
+[
+"li",
+3,
+"negotiating an access agreement"
+],
+[
+"li",
+3,
+"what happens if there is no agreement, or a party breaches an agreement"
+],
+[
+"p",
+null,
+"An access agreement is a formal agreement that is registered with the Central Arbitration Committee (CAC). It sets out the terms of any access between a trade union and an employer. Either party can be fined if they breach the agreement."
+],
+[
+"p",
+null,
+"Employers, trade unions and representatives must follow the law when requesting and negotiating an access agreement. The Central Arbitration Committee will take this into account in any relevant claims."
+],
+[
+"p",
+null,
+"Find out more about the Central Arbitration Committee on GOV.UK"
 ],
 [
 "h",
 null,
-"Accommodating physical access"
+"Allowing physical access"
 ],
 [
 "p",
@@ -183,17 +178,22 @@ null,
 [
 "p",
 null,
-"Sometimes workers carry out their work at locations controlled by another organisation. The employer should try to arrange access with the organisation responsible for those locations."
-],
-[
-"h",
-null,
-"Accommodating digital access"
+"Sometimes workers carry out their work at locations controlled by another organisation. For example, workers providing outsourced services to a client."
 ],
 [
 "p",
 null,
-"Digital access can be provided through communication channels the employer already uses, such as:"
+"In this case, the employer should try to arrange access with the organisation responsible for those locations."
+],
+[
+"h",
+null,
+"Allowing digital access"
+],
+[
+"p",
+null,
+"The employer can provide digital access through communication channels they already use. For example:"
 ],
 [
 "li",
@@ -218,7 +218,7 @@ null,
 [
 "p",
 null,
-"The parties can agree to use other suitable channels. However, digital access must not be used as a way to replace or avoid physical access."
+"The employer and trade union can agree to use other suitable channels. However, employers must not use digital access as a way to replace or avoid physical access."
 ],
 [
 "p",
@@ -258,7 +258,7 @@ null,
 [
 "li",
 6,
-"monitor engagement with trade union communications"
+"monitor how employees engage with trade unions"
 ],
 [
 "li",
@@ -278,12 +278,12 @@ null,
 [
 "li",
 7,
-"facilitate collective bargaining"
+"facilitate collective bargaining – negotiating on behalf of workers on pay and conditions"
 ],
 [
 "li",
 7,
-"support and represent workers with grievances or problems at work"
+"support and represent workers with problems at work"
 ],
 [
 "li",
@@ -323,98 +323,38 @@ null,
 [
 "p",
 null,
-"Access cannot be used specifically to organise industrial action."
-],
-[
-"p",
-null,
-"Existing trade union agreements might already allow for some regular access to workers. But recognised trade unions can still request further access using the new statutory process."
-],
-[
-"p",
-null,
-"Trade unions do not have to be recognised to request access to workers. Non-recognised trade unions can also apply to the Central Arbitration Committee when negotiations fail. The aim is to give all workers a fair opportunity to hear from and engage with trade unions."
+"Trade unions cannot use access to organise industrial action."
 ],
 [
 "h",
 null,
-"What a good access agreement might include"
+"The statutory process for requesting access"
 ],
 [
 "p",
 null,
-"An effective access agreement should include:"
+"There is a statutory process for requesting access. Statutory means it's set by law."
+],
+[
+"p",
+null,
+"Find out more about requesting access"
 ],
 [
 "li",
 8,
-"who is covered by the agreement, including the workplaces and workers involved"
-],
-[
-"li",
-8,
-"how access will take place"
-],
-[
-"li",
-8,
-"where access will happen, including locations and communication channels"
-],
-[
-"li",
-8,
-"the frequency of access visits, notice periods and arrangements for different working patterns (such as shifts, homeworking, mobile work, and leave)"
-],
-[
-"li",
-8,
-"what facilities and support will be available, such as meeting rooms, equipment, digital platforms, noticeboards, and administrative help"
-],
-[
-"li",
-8,
-"how privacy, data protection, and confidentiality will be managed, including any monitoring, recording, or use of personal data"
-],
-[
-"li",
-8,
-"health, safety, security, and site requirements, including identification, induction, safeguarding, personal protective equipment (PPE), and local rules where relevant"
-],
-[
-"li",
-8,
-"how access will be managed where another organisation controls the premises"
-],
-[
-"li",
-8,
-"key contacts and day-to-day management arrangements, including deputies and processes for handling changes or cancellations"
-],
-[
-"li",
-8,
-"how issues will be resolved, including raising concerns and dealing with alleged breaches of the agreement"
-],
-[
-"li",
-8,
-"how the agreement will be reviewed and maintained, including record-keeping, reporting requirements, changes, renewal, and end date"
-],
-[
-"li",
-9,
 "Share on LinkedIn"
 ],
 [
 "li",
-9,
+8,
 "Share on X (formerly Twitter)"
 ],
 [
 "li",
-9,
+8,
 "Share on Facebook"
 ]
 ],
-"sha": "e7d1279e08c2"
+"sha": "2fb76671ac68"
 }

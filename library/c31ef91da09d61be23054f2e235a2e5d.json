@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/exchange-nongb-driving-licence",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk simple_smart_answer",
 "title": "Exchange a non-GB driving licence",
@@ -3118,97 +3118,182 @@ null,
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"You have 5 years to exchange your driving licence after you become resident."
 ],
 [
 "p",
 null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+55,
+"apply for a GB provisional licence"
+],
+[
+"li",
+55,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"If your current licence lets you drive manual vehicles, you can exchange it for a GB licence that lets you drive manual vehicles."
+],
+[
+"p",
+null,
+"If you took your driving test in an automatic vehicle, you can only drive automatic vehicles."
 ],
 [
 "h",
 null,
-"Exchange your licence"
-],
-[
-"li",
-55,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-55,
-"Send the form, £43 fee and any documents you need (including your driving licence and proof of passing your test in a manual vehicle if needed) to the address on the form."
-],
-[
-"li",
-55,
-"Your licence will usually arrive in 3 to 4 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
 ],
 [
 "p",
 null,
-"You can only drive manual vehicles if you can prove you passed a manual vehicle test - otherwise, you must drive an automatic."
+"The fee to exchange your licence is £43. You do not have to retake your test."
 ],
 [
-"li",
-56,
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-56,
-"Send the form, £43 fee and any documents you need (including your driving licence) to the address on the form."
+"p",
+null,
+"Send the forms and any documents you need (including your driving licence) to the address on the form."
 ],
 [
-"li",
-56,
+"p",
+null,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving a car. You can exchange it up to 5 years after becoming resident, if it has not expired. You cannot exchange your motorcycle entitlement."
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+56,
+"apply for a GB provisional licence"
+],
+[
+"li",
+56,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"You’ll need to show proof of passing your driving test in a manual vehicle to be able to drive manual vehicles in Great Britain."
 ],
 [
 "h",
 null,
-"Exchange your licence"
+"If you want to drive using your current licence"
 ],
 [
-"li",
-57,
+"p",
+null,
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-57,
-"Send the form, £43 fee and any documents you need (including your driving licence) to the address on the form."
+"p",
+null,
+"Send the following documents to the address on the form:"
 ],
 [
 "li",
 57,
+"your D1 application form"
+],
+[
+"li",
+57,
+"your driving licence"
+],
+[
+"li",
+57,
+"proof of passing your test in a manual vehicle (if needed)"
+],
+[
+"p",
+null,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+58,
+"apply for a GB provisional licence"
+],
+[
+"li",
+58,
+"pass the theory and practical driving tests"
 ],
 [
 "h",
 null,
-"If you want to ride a motorcycle"
+"If you want to ride motorcycles"
 ],
 [
 "p",
 null,
-"You’ll be given provisional motorcycle entitlement if you exchange your full valid licence within 5 years of becoming resident. You’ll then need to take a theory test and practical test ."
+"You can exchange your licence to provisionally ride motorcycles."
 ],
 [
 "p",
 null,
-"If you do not exchange your licence within 5 years of becoming resident, you’ll need to get a provisional driving licence in order to take the tests."
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
 ],
 [
 "p",
@@ -3216,69 +3301,159 @@ null,
 "Find out about riding a motorcycle in the UK."
 ],
 [
-"p",
+"h",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
-],
-[
-"p",
-null,
-"You need to provide an official translation of your licence - contact your embassy ."
-],
-[
-"li",
-58,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-58,
-"Send the form, £43 fee and any documents you need (including your driving licence) to the address on the form."
-],
-[
-"li",
-58,
-"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired. You cannot exchange your motorcycle entitlement."
-],
-[
-"li",
-59,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-59,
-"Send the form, £43 fee and any documents you need (including your driving licence) to the address on the form."
-],
-[
-"li",
-59,
-"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
-],
-[
-"p",
-null,
-"You need to provide an official translation of your licence - contact your embassy ."
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
 ],
 [
 "h",
 null,
-"If you want to ride a motorcycle"
+"How to exchange your licence"
 ],
 [
 "p",
 null,
-"You’ll be given provisional motorcycle entitlement if you exchange your full valid licence within 5 years of becoming resident. You’ll then need to take a theory test and practical test ."
+"The fee to exchange your licence is £43. You do not have to retake your test."
 ],
 [
 "p",
 null,
-"If you do not exchange your licence within 5 years of becoming resident, you’ll need to get a provisional driving licence in order to take the tests."
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the forms and any documents you need (including your driving licence) to the address on the form."
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+59,
+"apply for a GB provisional licence"
+],
+[
+"li",
+59,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"You’ll need to provide an official translation of your licence - contact your embassy ."
+],
+[
+"h",
+null,
+"If you want to drive using your current licence"
+],
+[
+"p",
+null,
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the following documents to the address on the form:"
+],
+[
+"li",
+60,
+"your D1 application form"
+],
+[
+"li",
+60,
+"your driving licence"
+],
+[
+"li",
+60,
+"an official translation of your driving licence"
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+61,
+"apply for a GB provisional licence"
+],
+[
+"li",
+61,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"You’ll need to provide an official translation of your licence - contact your embassy ."
+],
+[
+"h",
+null,
+"If you want to ride motorcycles"
+],
+[
+"p",
+null,
+"You can exchange your licence to provisionally ride motorcycles."
+],
+[
+"p",
+null,
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
 ],
 [
 "p",
@@ -3286,38 +3461,133 @@ null,
 "Find out about riding a motorcycle in the UK."
 ],
 [
-"p",
+"h",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"You can no longer drive in the UK with an old South African book of life-style licence or letter of entitlement to one, and you cannot exchange these for a UK licence. You must have a new credit-card style licence or a letter of entitlement to one."
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
 ],
 [
 "h",
 null,
-"Swap a credit-card style licence for a Great Britain issued licence"
+"How to exchange your licence"
 ],
 [
-"li",
-60,
-"Email the Road Traffic Management Corporation ( RTMC ) at DLconfirmations@rtmc.co.za to request a ‘Confirmation of South African Driving Licence’ letter."
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
 ],
 [
-"li",
-60,
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-60,
-"Send the form, the £43 fee and any documents you need (including your driving licence and the letter from the RTMC ) to the address on the form."
+"p",
+null,
+"Send the following documents to the address on the form:"
 ],
 [
 "li",
-60,
+62,
+"your D1 application form"
+],
+[
+"li",
+62,
+"your driving licence"
+],
+[
+"li",
+62,
+"an official translation of your driving licence"
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+63,
+"apply for a GB provisional licence"
+],
+[
+"li",
+63,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"You can no longer drive in Great Britain with an old South African book of life-style licence or letter of entitlement to one, and you cannot exchange these for a GB licence. You must have a new credit card-style licence or a letter of entitlement to one."
+],
+[
+"p",
+null,
+"You’ll need a ‘Confirmation of South African Driving Licence’ letter from the Road Traffic Management Corporation ( RTMC ). Email them at DLconfirmations@rtmc.co.za ."
+],
+[
+"h",
+null,
+"If you want to drive using your current licence"
+],
+[
+"p",
+null,
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the following documents to the address on the form:"
+],
+[
+"li",
+64,
+"your D1 application form"
+],
+[
+"li",
+64,
+"your driving licence"
+],
+[
+"li",
+64,
+"your ‘Confirmation of South African Driving Licence’ letter"
+],
+[
+"p",
+null,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
@@ -3332,12 +3602,12 @@ null,
 ],
 [
 "li",
-61,
+65,
 "apply for a GB provisional licence"
 ],
 [
 "li",
-61,
+65,
 "pass the theory and practical driving tests"
 ],
 [
@@ -3397,17 +3667,17 @@ null,
 ],
 [
 "li",
-62,
+66,
 "apply for a GB provisional licence"
 ],
 [
 "li",
-62,
+66,
 "pass the theory and practical driving tests"
 ],
 [
 "li",
-62,
+66,
 "qualify as a heavy goods vehicle ( HGV ) or bus driver"
 ],
 [
@@ -3432,17 +3702,17 @@ null,
 ],
 [
 "li",
-63,
+67,
 "apply for a GB provisional licence"
 ],
 [
 "li",
-63,
+67,
 "pass the theory and practical driving tests"
 ],
 [
 "li",
-63,
+67,
 "qualify as a heavy goods vehicle ( HGV ) or bus driver"
 ],
 [
@@ -3472,17 +3742,17 @@ null,
 ],
 [
 "li",
-64,
+68,
 "apply for a GB provisional licence"
 ],
 [
 "li",
-64,
+68,
 "pass the theory and practical driving tests"
 ],
 [
 "li",
-64,
+68,
 "qualify as a heavy goods vehicle ( HGV ) or bus driver"
 ],
 [
@@ -3502,107 +3772,107 @@ null,
 ],
 [
 "li",
-65,
+69,
 "Andorra"
 ],
 [
 "li",
-65,
+69,
 "Australia – you’ll need to show proof of passing your driving test in a manual vehicle to be able to drive manual vehicles in Great Britain"
 ],
 [
 "li",
-65,
+69,
 "Barbados"
 ],
 [
 "li",
-65,
+69,
 "British Virgin Islands"
 ],
 [
 "li",
-65,
+69,
 "Canada – you’ll need to show proof of passing your driving test in a manual vehicle to be able to drive manual vehicles in Great Britain"
 ],
 [
 "li",
-65,
+69,
 "Cayman Islands – you’ll need to provide a letter of entitlement"
 ],
 [
 "li",
-65,
+69,
 "Falkland Islands"
 ],
 [
 "li",
-65,
+69,
 "Faroe Islands"
 ],
 [
 "li",
-65,
+69,
 "Hong Kong"
 ],
 [
 "li",
-65,
+69,
 "Japan – you’ll need to provide an official translation"
 ],
 [
 "li",
-65,
+69,
 "Monaco"
 ],
 [
 "li",
-65,
+69,
 "New Zealand – you’ll need to show proof of passing your driving test in a manual vehicle to be able to drive manual vehicles in Great Britain"
 ],
 [
 "li",
-65,
+69,
 "Republic of Korea – you’ll need provide an official translation"
 ],
 [
 "li",
-65,
+69,
 "Republic of Moldova"
 ],
 [
 "li",
-65,
+69,
 "Republic of North Macedonia"
 ],
 [
 "li",
-65,
+69,
 "Singapore"
 ],
 [
 "li",
-65,
+69,
 "South Africa"
 ],
 [
 "li",
-65,
+69,
 "Taiwan – you’ll need to provide an official translation"
 ],
 [
 "li",
-65,
+69,
 "Ukraine"
 ],
 [
 "li",
-65,
+69,
 "United Arab Emirates - you’ll need to provide a Licence Data Verification Letter (LDVL)"
 ],
 [
 "li",
-65,
+69,
 "Zimbabwe"
 ],
 [
@@ -3612,17 +3882,17 @@ null,
 ],
 [
 "li",
-66,
+70,
 "apply for a GB provisional licence"
 ],
 [
 "li",
-66,
+70,
 "pass the theory and practical driving tests"
 ],
 [
 "li",
-66,
+70,
 "qualify as a heavy goods vehicle ( HGV ) or bus driver"
 ],
 [
@@ -3642,17 +3912,17 @@ null,
 ],
 [
 "li",
-67,
+71,
 "apply for a GB provisional licence"
 ],
 [
 "li",
-67,
+71,
 "pass the theory and practical driving tests"
 ],
 [
 "li",
-67,
+71,
 "qualify as a heavy goods vehicle ( HGV ) or bus driver"
 ],
 [
@@ -3677,12 +3947,12 @@ null,
 ],
 [
 "li",
-68,
+72,
 "a D1 pack if you can only exchange your licence to drive small vehicles such as cars or motorcycles"
 ],
 [
 "li",
-68,
+72,
 "a D2 pack if you can exchange your licence to drive a lorry, bus or minibus"
 ],
 [
@@ -3708,82 +3978,142 @@ null,
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"You have 5 years to exchange your driving licence after you become resident."
 ],
 [
 "p",
 null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
-],
-[
-"p",
-null,
-"To get a UK licence to drive a manual vehicle, you may need to show proof of passing your driving test in a manual vehicle. You’ll need to do this if your driving licence was issued from one of the following territories:"
+"If you do not exchange it within 5 years, you’ll need to:"
 ],
 [
 "li",
-69,
+73,
+"apply for a GB provisional licence"
+],
+[
+"li",
+73,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"If you took your driving test in an automatic vehicle, you can only drive automatic vehicles."
+],
+[
+"p",
+null,
+"If your current licence lets you drive manual vehicles, you can usually exchange it for a GB licence that lets you drive manual vehicles."
+],
+[
+"p",
+null,
+"You’ll need to show proof of passing your driving test in a manual vehicle if your driving licence was issued from one of the following territories:"
+],
+[
+"li",
+74,
 "Australian Capital Territory"
 ],
 [
 "li",
-69,
+74,
 "New South Wales"
 ],
 [
 "li",
-69,
+74,
 "Northern Territory"
 ],
 [
 "li",
-69,
+74,
 "South Australia"
 ],
 [
 "li",
-69,
+74,
 "Tasmania"
 ],
 [
 "li",
-69,
+74,
 "Victoria"
 ],
 [
 "p",
 null,
-"If your driving test was taken in an automatic vehicle, you can only drive an automatic vehicle."
+"If your driving licence was issued from Queensland or Western Australia, you do not need to show proof of passing your test in a manual vehicle."
 ],
 [
 "h",
 null,
-"Exchange your licence"
+"If you want to drive using your current licence"
 ],
 [
-"li",
-70,
+"p",
+null,
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-70,
-"Send the form, £43 fee and any documents you need (including your driving licence and proof of passing your test in a manual vehicle if needed) to the address on the form."
+"p",
+null,
+"Send the following documents to the address on the form:"
 ],
 [
 "li",
-70,
+75,
+"your D1 application form"
+],
+[
+"li",
+75,
+"your driving licence"
+],
+[
+"li",
+75,
+"proof of passing your test in manual vehicle (if needed)"
+],
+[
+"p",
+null,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"You have 5 years to exchange your driving licence after you become resident."
 ],
 [
-"h",
+"p",
 null,
-"What you can exchange your licence for"
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+76,
+"apply for a GB provisional licence"
+],
+[
+"li",
+76,
+"pass the theory and practical driving tests"
 ],
 [
 "h",
@@ -3793,7 +4123,7 @@ null,
 [
 "p",
 null,
-"You can only exchange your driving licence for a UK licence that allows you to drive automatic vehicles."
+"You can only exchange your driving licence to drive automatic vehicles."
 ],
 [
 "h",
@@ -3803,87 +4133,122 @@ null,
 [
 "p",
 null,
-"If your current licence allows you to drive manual vehicles, you can exchange it for a UK licence that allows you to drive manual vehicles."
+"If your current licence lets you drive manual vehicles, you can exchange it to drive manual vehicles."
 ],
 [
 "h",
 null,
-"If you have a motorcycle licence"
+"If you want to ride motorcycles"
 ],
 [
 "p",
 null,
-"You cannot exchange your motorcycle licence for a UK equivalent. You must apply for a provisional licence and take a theory and practical test in the UK."
+"You can exchange your licence to provisionally ride motorcycles."
+],
+[
+"p",
+null,
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
+],
+[
+"p",
+null,
+"Find out about riding a motorcycle in the UK."
 ],
 [
 "h",
 null,
-"Exchange your licence"
+"If you want to drive using your current licence"
 ],
 [
-"li",
-71,
+"p",
+null,
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-71,
-"Send the form, £43 fee and your driving licence to the address on the form."
+"p",
+null,
+"Send the forms and any documents you need (including your driving licence) to the address on the form."
 ],
 [
-"li",
-71,
+"p",
+null,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired. You cannot exchange your motorcycle entitlement."
+"You have 5 years to exchange your driving licence after you become resident."
 ],
 [
 "p",
 null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+77,
+"apply for a GB provisional licence"
+],
+[
+"li",
+77,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"If your current licence lets you drive manual vehicles, you can usually exchange it for a GB licence that lets you drive manual vehicles."
+],
+[
+"p",
+null,
+"If you took your driving test in an automatic vehicle, you can only drive automatic vehicles."
+],
+[
+"p",
+null,
+"You’ll need to provide an official translation of your licence from a Taipei Representative Office in the UK. You can contact the London office or contact the Edinburgh office ."
 ],
 [
 "h",
 null,
-"Exchange your licence"
-],
-[
-"li",
-72,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-72,
-"Get an official translation of your licence from a Taipei Representative Office in the UK. You can contact the London office or contact the Edinburgh office"
-],
-[
-"li",
-72,
-"Send the form, £43 fee and any documents you need (including your driving licence, the official translation, and proof of passing your test in a manual vehicle if needed) to the address on the form."
-],
-[
-"li",
-72,
-"Your licence will usually arrive in 3 to 4 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
-],
-[
-"h",
-null,
-"If you want to ride a motorcycle"
+"If you want to ride motorcycles"
 ],
 [
 "p",
 null,
-"You’ll be given provisional motorcycle entitlement if you exchange your full valid licence within 5 years of becoming resident. You’ll then need to take a theory test and practical test ."
+"You can exchange your licence to provisionally ride motorcycles."
 ],
 [
 "p",
 null,
-"If you do not exchange your licence within 5 years of becoming resident, you’ll need to get a provisional driving licence in order to take the tests."
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
 ],
 [
 "p",
@@ -3891,49 +4256,104 @@ null,
 "Find out about riding a motorcycle in the UK."
 ],
 [
-"p",
+"h",
 null,
-"After 12 months, you must exchange your licence to keep driving a car. You can exchange it up to 5 years after becoming resident, if it has not expired. You cannot exchange your motorcycle licence."
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
 ],
 [
 "h",
 null,
-"Exchange a licence"
+"How to exchange your licence"
 ],
 [
-"li",
-73,
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-73,
-"Send the form, £43 fee and any documents you need (including your driving licence and proof of passing your test in a manual vehicle if needed) to the address on the form."
+"p",
+null,
+"Send the following documents to the address on the form:"
 ],
 [
 "li",
-73,
-"Your licence will usually arrive in 3 to 4 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+78,
+"your D1 application form"
+],
+[
+"li",
+78,
+"your driving licence"
+],
+[
+"li",
+78,
+"an official translation of your driving licence"
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+79,
+"apply for a GB provisional licence"
+],
+[
+"li",
+79,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"If your current licence lets you drive manual vehicles, you can exchange it for a GB licence that lets you drive manual vehicles."
+],
+[
+"p",
+null,
+"If you took your driving test in an automatic vehicle, you can only drive automatic vehicles."
 ],
 [
 "h",
 null,
-"If you want to ride a motorcycle"
+"If you want to ride motorcycles"
 ],
 [
 "p",
 null,
-"You’ll be given provisional motorcycle entitlement if you exchange your full valid licence within 5 years of becoming resident. You’ll then need to take a theory test and practical test ."
+"You can exchange your licence to provisionally ride motorcycles."
 ],
 [
 "p",
 null,
-"If you do not exchange your licence within 5 years of becoming resident, you’ll need to get a provisional driving licence in order to take the tests."
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
 ],
 [
 "p",
@@ -3941,29 +4361,59 @@ null,
 "Find out about riding a motorcycle in the UK."
 ],
 [
-"p",
+"h",
 null,
-"You may be able to use it for 4 years and 6 months depending on when you successfully applied for entry clearance or permission to stay in the United Kingdom ."
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"After this time, you must exchange your licence to keep driving in Great Britain."
-],
-[
-"p",
-null,
-"There are different rules in Northern Ireland ."
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
 ],
 [
 "h",
 null,
-"Exchanging your licence"
+"How to exchange your licence"
 ],
 [
 "p",
 null,
-"You can exchange your licence for a UK licence up to 5 years after becoming resident, if it has not expired."
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the forms and any documents you need (including your driving licence) to the address on the form."
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+80,
+"apply for a GB provisional licence"
+],
+[
+"li",
+80,
+"pass the theory and practical driving tests"
 ],
 [
 "h",
@@ -3973,7 +4423,7 @@ null,
 [
 "p",
 null,
-"You can only exchange your driving licence for a UK licence that allows you to drive automatic vehicles."
+"You can only exchange your driving licence to drive automatic vehicles."
 ],
 [
 "h",
@@ -3983,57 +4433,117 @@ null,
 [
 "p",
 null,
-"If your current licence allows you to drive manual vehicles, you can exchange it for a UK licence that allows you to drive manual vehicles."
+"If your current licence lets you drive manual vehicles, you can exchange it to drive manual vehicles."
 ],
 [
 "h",
 null,
-"If you have a motorcycle licence"
+"If you want to ride motorcycles"
 ],
 [
 "p",
 null,
-"You cannot exchange your motorcycle licence for a UK equivalent. You must apply for a provisional licence and take a theory and practical test in the UK."
+"You can exchange your licence to provisionally ride motorcycles."
+],
+[
+"p",
+null,
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
+],
+[
+"p",
+null,
+"Find out about riding a motorcycle in the UK."
 ],
 [
 "h",
 null,
-"Exchange your licence"
+"If you want to drive using your current licence"
 ],
 [
-"li",
-74,
+"p",
+null,
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for at least 3 years after becoming resident."
+],
+[
+"p",
+null,
+"You may be able to use your current licence for 4 years and 6 months depending on when you successfully applied for entry clearance or permission to stay in the United Kingdom ."
+],
+[
+"p",
+null,
+"After this time, you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
 "Get a D1 application form from a Post Office that offers DVLA services ."
 ],
 [
-"li",
-74,
-"Send the form, £43 fee and your driving licence to the address on the form."
+"p",
+null,
+"Send the forms and any documents you need (including your driving licence) to the address on the form."
 ],
 [
-"li",
-74,
+"p",
+null,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"You have 5 years to exchange your driving licence after you become resident."
 ],
 [
 "p",
 null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+81,
+"apply for a GB provisional licence"
+],
+[
+"li",
+81,
+"pass the theory and practical driving tests"
 ],
 [
 "p",
 null,
-"You must have a letter confirming your driving licence details from the Cayman Islands government. This will prove whether or not you can drive a manual vehicle."
+"If your current licence lets you drive manual vehicles, you can usually exchange it for a GB licence that lets you drive manual vehicles."
 ],
 [
 "p",
 null,
-"Request a ‘letter of entitlement’ from the Cayman Islands Department of Vehicle and Driver’s Licensing (DVDL)."
+"If you took your driving test in an automatic vehicle, you can only drive automatic vehicles."
+],
+[
+"p",
+null,
+"You’ll need a letter confirming your driving licence details from the Cayman Islands government. This will prove whether or not you can drive a manual vehicle."
+],
+[
+"p",
+null,
+"Request a ‘letter of entitlement’ from the Cayman Islands Department of Vehicle and Driver’s Licensing ( DVDL )."
 ],
 [
 "p",
@@ -4043,147 +4553,322 @@ null,
 [
 "p",
 null,
-"If you passed your test outside the Cayman Islands, you’ll also need a letter from that country confirming what type of vehicle you can drive."
+"If you passed your test outside the Cayman Islands, you’ll need a letter from the country where you passed confirming what types of vehicles you can drive."
 ],
 [
 "h",
 null,
-"Exchange your licence"
-],
-[
-"li",
-75,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-75,
-"Send the form, £43 fee and any documents you need (including your driving licence and proof of passing your test) to the address on the form."
-],
-[
-"li",
-75,
-"Your licence will usually arrive in 3 to 4 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
-],
-[
-"p",
-null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
-],
-[
-"p",
-null,
-"You must have a ‘letter of entitlement’ from the country where you passed your test confirming that you can drive."
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
 ],
 [
 "h",
 null,
-"Exchange your licence"
-],
-[
-"li",
-76,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-76,
-"Send the form, £43 fee and any documents you need (including your driving licence and proof of passing your test) to the address on the form."
-],
-[
-"li",
-76,
-"Your licence will usually arrive in 3 to 4 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+"How to exchange your licence"
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving. You can exchange it up to 5 years after becoming resident, if it has not expired."
+"The fee to exchange your licence is £43. You do not have to retake your test."
 ],
 [
 "p",
 null,
-"If your licence allows you to drive manual vehicles, you can usually exchange it for a UK licence that allows you to drive manual vehicles."
-],
-[
-"h",
-null,
-"Exchange your licence"
-],
-[
-"li",
-77,
-"Request a Licence Data Verification Letter (LDVL) from the UAE Ministry of Interior . You’ll need to sign in with your UAE pass, select ‘To whom it may concern certificates’ and then select ‘Licence Data Verification Letter’."
-],
-[
-"li",
-77,
 "Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-77,
-"Send the LDVL, the form, the £43 fee and any documents you need (including your driving licence and proof of passing your test in a manual vehicle if needed) to the address on the form."
-],
-[
-"li",
-77,
-"Your licence will usually arrive in 3 to 4 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
 "p",
 null,
-"After 12 months you must exchange your licence to keep driving a car. You can exchange it up to 5 years after becoming resident, if it has not expired. You cannot exchange your motorcycle entitlement."
+"Send the following documents to the address on the form:"
 ],
 [
-"h",
+"li",
+82,
+"your D1 application form"
+],
+[
+"li",
+82,
+"your driving licence"
+],
+[
+"li",
+82,
+"a letter confirming your driving licence details"
+],
+[
+"p",
 null,
-"Exchange your licence"
-],
-[
-"li",
-78,
-"Request a Letter of Entitlement (LoE) from the Republic of Moldova Public Services Agency."
-],
-[
-"li",
-78,
-"Get a D1 application form from a Post Office that offers DVLA services ."
-],
-[
-"li",
-78,
-"Send the form, £43 fee and any documents you need (including your driving licence and your Driving Licence Verification Document) to the address on the form."
-],
-[
-"li",
-78,
 "Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+83,
+"apply for a GB provisional licence"
+],
+[
+"li",
+83,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"If your current licence lets you drive manual vehicles, you can usually exchange it for a GB licence that lets you drive manual vehicles."
+],
+[
+"p",
+null,
+"If you took your driving test in an automatic vehicle, you can only drive automatic vehicles."
+],
+[
+"p",
+null,
+"You’ll need a ‘letter of entitlement’ from the country where you passed your test confirming that you can drive."
+],
+[
 "h",
 null,
-"If you want to ride a motorcycle"
+"If you want to drive using your current licence"
 ],
 [
 "p",
 null,
-"You’ll be given provisional motorcycle entitlement if you exchange your full valid licence within 5 years of becoming resident. You’ll then need to take a theory test and practical test ."
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
 ],
 [
 "p",
 null,
-"If you do not exchange your licence within 5 years of becoming resident, you’ll need to get a provisional driving licence in order to take the tests."
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the following documents to the address on the form:"
+],
+[
+"li",
+84,
+"your D1 application form"
+],
+[
+"li",
+84,
+"your driving licence"
+],
+[
+"li",
+84,
+"a ‘letter of entitlement’"
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"If your current licence lets you drive manual vehicles, you can usually exchange it for a GB licence that lets you drive manual vehicles."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+85,
+"apply for a GB provisional licence"
+],
+[
+"li",
+85,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"You’ll need a Licence Data Verification Letter (LDVL) from the United Arab Emirates ( UAE ) Ministry of Interior . You’ll need to sign in with your UAE pass, select ‘To whom it may concern certificates’ and then select ‘Licence Data Verification Letter’."
+],
+[
+"h",
+null,
+"If you want to drive using your current licence"
+],
+[
+"p",
+null,
+"You can drive in Great Britain using your current licence for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the following documents to the address on the form:"
+],
+[
+"li",
+86,
+"your D1 application form"
+],
+[
+"li",
+86,
+"your driving licence"
+],
+[
+"li",
+86,
+"a Licence Data Verification Letter (LDVL)"
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
+],
+[
+"p",
+null,
+"You have 5 years to exchange your driving licence after you become resident."
+],
+[
+"p",
+null,
+"If you do not exchange it within 5 years, you’ll need to:"
+],
+[
+"li",
+87,
+"apply for a GB provisional licence"
+],
+[
+"li",
+87,
+"pass the theory and practical driving tests"
+],
+[
+"p",
+null,
+"You’ll need a Letter of Entitlement (LoE) from the Republic of Moldova Public Services Agency."
+],
+[
+"h",
+null,
+"If you want to ride motorcycles"
+],
+[
+"p",
+null,
+"You can exchange your licence to provisionally ride motorcycles."
+],
+[
+"p",
+null,
+"You’ll then need to complete basic training and pass the theory and practical tests."
+],
+[
+"p",
+null,
+"If you do not exchange your licence, you’ll need to apply for a GB provisional licence instead."
 ],
 [
 "p",
 null,
 "Find out about riding a motorcycle in the UK."
+],
+[
+"h",
+null,
+"If you want to drive using your current licence"
+],
+[
+"p",
+null,
+"You can drive cars, motorcycles and any other vehicle listed on your current licence in Great Britain for 12 months after becoming resident. After 12 months you must exchange your licence to keep driving."
+],
+[
+"h",
+null,
+"How to exchange your licence"
+],
+[
+"p",
+null,
+"The fee to exchange your licence is £43. You do not have to retake your test."
+],
+[
+"p",
+null,
+"Get a D1 application form from a Post Office that offers DVLA services ."
+],
+[
+"p",
+null,
+"Send the following documents to the address on the form:"
+],
+[
+"li",
+88,
+"your D1 application form"
+],
+[
+"li",
+88,
+"your driving licence"
+],
+[
+"li",
+88,
+"your Letter of Entitlement (LoE)"
+],
+[
+"p",
+null,
+"Your licence will usually arrive within 3 weeks. It might take longer if you’ve told DVLA about a medical condition and your details need to be checked."
 ],
 [
 "p",
@@ -4196,5 +4881,5 @@ null,
 "You’ll then need to qualify as a heavy goods vehicle (HGV) or bus driver ."
 ]
 ],
-"sha": "169cdf5e4fbb"
+"sha": "d7b47f3dce32"
 }

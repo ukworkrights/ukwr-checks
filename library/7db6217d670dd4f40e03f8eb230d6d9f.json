@@ -1,6 +1,6 @@
 {
 "url": "https://www.nidirect.gov.uk/articles/rating-empty-homes",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Rating of empty homes | nidirect",
@@ -218,7 +218,7 @@ null,
 [
 "p",
 null,
-"A vacant property may be eligible for an exclusion from Rating of Empty Homes if it falls within one of the specified exclusion categories above."
+"A vacant property may be eligible for an exclusion from Rating of Empty Homes if it falls within one of the exclusion categories."
 ],
 [
 "p",
@@ -411,5 +411,5 @@ null,
 "Help paying your rates"
 ]
 ],
-"sha": "2b45dd1d80c3"
+"sha": "6ffd88396b8d"
 }

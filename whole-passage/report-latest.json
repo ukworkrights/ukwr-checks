@@ -1,7 +1,7 @@
 {
- "headings": 13286,
- "complete": 13107,
- "unread": 251,
+ "headings": 12733,
+ "complete": 12563,
+ "unread": 818,
  "list": [
   {
    "key": "8ec73c571185",
@@ -553,6 +553,18 @@
    ]
   },
   {
+   "key": "cf5e35c239ad",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "Must my landlord give me an EPC?",
+   "url": "https://www.gov.uk/renting-out-a-property/landlord-responsibilities",
+   "quoted": 5,
+   "of": 6,
+   "long_list": false,
+   "left_out": [
+    "register yourself and your rental property online if your rental property is in England – you could be fined up to £7,000 if you do not do this"
+   ]
+  },
+  {
    "key": "43328e1df921",
    "guide": "guide-family-rights-northern-ireland.html",
    "heading": "How do divorce and ending a civil partnership work?",
@@ -586,30 +598,6 @@
    "long_list": false,
    "left_out": [
     "Knowledge base"
-   ]
-  },
-  {
-   "key": "45a0dfe055ec",
-   "guide": "guide-farm-workers-scotland.html",
-   "heading": "What are the rules for apprentices?",
-   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/4/",
-   "quoted": 1,
-   "of": 2,
-   "long_list": false,
-   "left_out": [
-    "From 1 April 2026 employees who have agreed, as part of the terms of their contract of employment, to study an SCQF Level 4 and/or SCQF Level 5 or equivalent in Agriculture/Horticulture, shall be paid £8.00 per hour for 18 months. This rate applies to apprentices under 19 years of age and those of 19 years or over in the first year of their apprenticeship."
-   ]
-  },
-  {
-   "key": "30564545d180",
-   "guide": "guide-farm-workers-scotland.html",
-   "heading": "What sick pay can I get?",
-   "url": "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/6/",
-   "quoted": 5,
-   "of": 6,
-   "long_list": false,
-   "left_out": [
-    "To qualify for ASP , the following steps must be taken: (a) a statement signed by the worker explaining the reason for their absence; (b) a medical certificate relating to the period of absence; or (c) a certificate of admission to hospital;"
    ]
   },
   {
@@ -710,6 +698,19 @@
    "left_out": [
     "Identify hazards",
     "Record your findings"
+   ]
+  },
+  {
+   "key": "be989c8d5032",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What first aid must my employer provide?",
+   "url": "https://www.hse.gov.uk/simple-health-safety/firstaid/assess-business-need.htm",
+   "quoted": 5,
+   "of": 7,
+   "long_list": false,
+   "left_out": [
+    "if your first aiders require additional training not covered within an emergency first aid at work (EFAW) course or first aid at work (FAW) course",
+    "additional first aid equipment with appropriate training to support the first aider when managing an emergency"
    ]
   },
   {
@@ -874,6 +875,18 @@
    ]
   },
   {
+   "key": "8698cbd97358",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What are the rules on the energy performance certificate (EPC)?",
+   "url": "https://www.gov.uk/renting-out-a-property/landlord-responsibilities",
+   "quoted": 5,
+   "of": 6,
+   "long_list": false,
+   "left_out": [
+    "register yourself and your rental property online if your rental property is in England – you could be fined up to £7,000 if you do not do this"
+   ]
+  },
+  {
    "key": "986c6266262c",
    "guide": "guide-landlord-obligations-northern-ireland.html",
    "heading": "What fitness and energy certificates do I need before I let?",
@@ -994,66 +1007,6 @@
    ]
   },
   {
-   "key": "9f2e51748a1a",
-   "guide": "guide-neighbour-disputes-scotland.html",
-   "heading": "What about Japanese knotweed?",
-   "url": "https://www.gov.scot/publications/non-native-species-code-practice/pages/9/",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "to carry out, or cause or permit to be carried out, an excluded operation (operations specifically prohibited in the terms of the relevant Order) without reasonable excuse; or"
-   ]
-  },
-  {
-   "key": "7b444bf890dd",
-   "guide": "guide-nhs-complaints-scotland.html",
-   "heading": "What is Stage 2: investigation?",
-   "url": "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/2/",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "I can talk first to a member of NHS staff involved in my care to see if my concern or complaint can be sorted out immediately. I can also speak to the feedback and complaints officer at my local health board or primary care service provider, or the person in charge at the NHS organisation involved. The NHS aims to deal with complaints quickly and close to where the service was provided. This is known as a local resolution and it's the first stage of the NHS complaints procedure."
-   ]
-  },
-  {
-   "key": "47c2f2ac3a32",
-   "guide": "guide-nhs-complaints-scotland.html",
-   "heading": "What is my right to complain?",
-   "url": "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/2/",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "I can talk first to a member of NHS staff involved in my care to see if my concern or complaint can be sorted out immediately. I can also speak to the feedback and complaints officer at my local health board or primary care service provider, or the person in charge at the NHS organisation involved. The NHS aims to deal with complaints quickly and close to where the service was provided. This is known as a local resolution and it's the first stage of the NHS complaints procedure."
-   ]
-  },
-  {
-   "key": "bd07f2f95cbe",
-   "guide": "guide-nhs-complaints-scotland.html",
-   "heading": "Where do I complain?",
-   "url": "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/2/",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "I can talk first to a member of NHS staff involved in my care to see if my concern or complaint can be sorted out immediately. I can also speak to the feedback and complaints officer at my local health board or primary care service provider, or the person in charge at the NHS organisation involved. The NHS aims to deal with complaints quickly and close to where the service was provided. This is known as a local resolution and it's the first stage of the NHS complaints procedure."
-   ]
-  },
-  {
-   "key": "9dd6423df7f4",
-   "guide": "guide-nhs-complaints-scotland.html",
-   "heading": "Which complaints does the procedure not deal with?",
-   "url": "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/2/",
-   "quoted": 7,
-   "of": 8,
-   "long_list": false,
-   "left_out": [
-    "I can talk first to a member of NHS staff involved in my care to see if my concern or complaint can be sorted out immediately. I can also speak to the feedback and complaints officer at my local health board or primary care service provider, or the person in charge at the NHS organisation involved. The NHS aims to deal with complaints quickly and close to where the service was provided. This is known as a local resolution and it's the first stage of the NHS complaints procedure."
-   ]
-  },
-  {
    "key": "fd64dce74395",
    "guide": "guide-pensions.html",
    "heading": "What are the rules in Northern Ireland?",
@@ -1116,30 +1069,6 @@
    ]
   },
   {
-   "key": "4b15ee78e310",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "Can a pregnant officer take time off for antenatal care?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/leave-for-the-purpose-of-ante-natal-care-annex-15/leave-for-the-purpose-of-ante-natal-care-annex-15/govscot%3Adocument/Leave%2Bfor%2Bthe%2Bpurpose%2Bof%2Bante-natal%2Bcare%2B-%2Bannex%2B15.pdf",
-   "quoted": 1,
-   "of": 2,
-   "long_list": false,
-   "left_out": [
-    "Subject to paragraph (3), the chief constable is not required by virtue of this determination to permit a constable to take special leave from duty to keep an appointment unless, if the chief constable requests her to do so, she produces for his or her inspection- a) b) a certificate from a registered medical practitioner, registered midwife or registered health visitor stating that she is pregnant, and an appointment card or other document showing that the appointment has been made."
-   ]
-  },
-  {
-   "key": "63cdd190d234",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "How is monthly, weekly and daily pay worked out?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/fixing-of-pay-day-and-calculation-of-monthly-weekly-and-daily-pay-annex-11/fixing-of-pay-day-and-calculation-of-monthly-weekly-and-daily-pay-annex-11/govscot%3Adocument/Fixing%2Bof%2Bpay%2Bday%2Band%2Bcalculation%2Bof%2Bmonthly%2Bweekly%2Band%2Bdaily%2Bpay%2B-%2Bannex%2B11.pdf",
-   "quoted": 2,
-   "of": 3,
-   "long_list": false,
-   "left_out": [
-    "PAY DAY"
-   ]
-  },
-  {
    "key": "1e1f3ce32aed",
    "guide": "guide-police-pay-leave-pensions-scotland.html",
    "heading": "What are the rules on rest days and public holidays?",
@@ -1149,18 +1078,6 @@
    "long_list": false,
    "left_out": [
     "Inspectors and Chief Inspectors"
-   ]
-  },
-  {
-   "key": "b6730cb22813",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "What are the rules on rest days and public holidays?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/public-holidays-and-rest-days-annex-8/public-holidays-and-rest-days-annex-8/govscot%3Adocument/Public%2Bholidays%2Band%2Brest%2Bdays%2B-%2Bannex%2B8.pdf",
-   "quoted": 3,
-   "of": 4,
-   "long_list": false,
-   "left_out": [
-    "ROSTERED REST DAYS AND PUBLIC HOLIDAYS"
    ]
   },
   {
@@ -1195,31 +1112,6 @@
    ]
   },
   {
-   "key": "4657fd173560",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "What expenses can police officers claim?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/expenses-annex-19/expenses-annex-19/govscot%3Adocument/Expenses%2B-%2Bannex%2B19.pdf",
-   "quoted": 5,
-   "of": 7,
-   "long_list": false,
-   "left_out": [
-    "REIMBURSEMENT OF MEDICAL CHARGES",
-    "REMOVAL EXPENSES"
-   ]
-  },
-  {
-   "key": "9d679d6d48b2",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "What expenses can police officers claim?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/expenses-annex-19/expenses-annex-19/govscot%3Adocument/Expenses%2B-%2Bannex%2B19.pdf",
-   "quoted": 10,
-   "of": 11,
-   "long_list": false,
-   "left_out": [
-    "FOOD AND ACCOMMODATION EXPENSES"
-   ]
-  },
-  {
    "key": "6c3a0d1368a7",
    "guide": "guide-police-pay-leave-pensions-scotland.html",
    "heading": "What must a duty roster provide, and how is night work treated?",
@@ -1241,18 +1133,6 @@
    "long_list": false,
    "left_out": [
     "OFFICERS WORKING AT NIGHT"
-   ]
-  },
-  {
-   "key": "435c771251f7",
-   "guide": "guide-police-pay-leave-pensions-scotland.html",
-   "heading": "What travel expenses can police officers claim?",
-   "url": "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/expenses-annex-19/expenses-annex-19/govscot%3Adocument/Expenses%2B-%2Bannex%2B19.pdf",
-   "quoted": 10,
-   "of": 11,
-   "long_list": false,
-   "left_out": [
-    "FOOD AND ACCOMMODATION EXPENSES"
    ]
   },
   {
@@ -1398,18 +1278,6 @@
    "long_list": false,
    "left_out": [
     "prioritise children on the basis of their own or their parents’ past or current hobbies or activities (schools which have been designated as having a religious character 22 may take account of religious activities, as laid out by the body or person representing the religion or religious denomination 23 );"
-   ]
-  },
-  {
-   "key": "285dfbab02bd",
-   "guide": "guide-school-admissions-scotland.html",
-   "heading": "What information must the council give me?",
-   "url": "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/2/",
-   "quoted": 5,
-   "of": 6,
-   "long_list": false,
-   "left_out": [
-    "Further information of all schools in Scotland, including council and independent schools can be found on the Scottish Schools Online website. It provides contact details, links to school websites where available, and statistical and other information for every school. Scottish Schools Online website: www.scottishschoolsonline.gov.uk"
    ]
   },
   {
@@ -1591,16 +1459,15 @@
    ]
   },
   {
-   "key": "8e3fedf18c50",
+   "key": "9a80e6f259c9",
    "guide": "guide-settlement-evisas.html",
-   "heading": "How do I prove my immigration status with a share code?",
-   "url": "https://www.gov.uk/evisa/view-evisa-get-share-code-prove-immigration-status",
-   "quoted": 3,
-   "of": 5,
+   "heading": "How do I get an eVisa if I have an old settlement document?",
+   "url": "https://www.gov.uk/evisa/get-evisa-settlement-uk",
+   "quoted": 2,
+   "of": 3,
    "long_list": false,
    "left_out": [
-    "biometric residence card ( BRC ) number - this can be valid or expired",
-    "expired biometric residence permit ( BRP ) number"
+    "the physical document that proves that you have settlement, unless it is lost or stolen"
    ]
   },
   {
@@ -1674,14 +1541,15 @@
    ]
   },
   {
-   "key": "39334200463f",
+   "key": "53959c0048c7",
    "guide": "guide-teachers-northern-ireland.html",
    "heading": "What about pensions?",
    "url": "https://www.education-ni.gov.uk/topics/pension-scheme",
    "quoted": 1,
-   "of": 36,
+   "of": 37,
    "long_list": true,
    "left_out": [
+    "Webinar - MoneyHelper – Northern Ireland Teachers’ Pension Scheme Explained – Tuesday 26th or Thursday 28th January 2027 4.00pm-5.00pm",
     "MoneyHelper Webinar - Why are Pensions Important? Thursday 05 November 2026, 4.00pm-5.00pm",
     "Change to the Normal Minimum Pension Age",
     "MoneyHelper – Invite to test the new Pensions Dashboard",
@@ -2020,6 +1888,13 @@
    "whole": "1.1 By entering into a DPA a person, whose property is taken into account in their financial assessment, can defer or delay paying some or all of the costs payable for their care home placement (including any additional cost due under the Accommodation Regulations) (“care costs”) until a later date so as to not be required to sell their property immediately upon entering a care home. Deferring payment of these costs can help a person to delay the need to sell their home at a time that can be challenging (or even a crisis point) for them and their family as they make the transition into residential care."
   },
   {
+   "key": "8c23e2cd55de",
+   "guide": "guide-disciplinary-grievance-gb.html",
+   "heading": "What if my employer has concerns about my performance?",
+   "url": "https://www.gov.uk/dismissal/fair-dismissal-reasons",
+   "whole": "You can be dismissed if you have a persistent or long-term illness that makes you unable to do your job properly. Before taking any action, your employer should usually:"
+  },
+  {
    "key": "a62d9542ff06",
    "guide": "guide-domestic-abuse.html",
    "heading": "Where to get help",
@@ -2034,6 +1909,13 @@
    "whole": "From 1 January 2027, this will change to 6 months of continuous employment. Find out about dismissal law changes ."
   },
   {
+   "key": "6958c8f05499",
+   "guide": "guide-employee-rights-gb.html",
+   "heading": "How much notice do I get?",
+   "url": "https://www.gov.uk/dismissal/notice-periods-payments",
+   "whole": "When your employer dismisses you, they must usually tell you in advance that your employment is ending. The time between being told and your employment ending is called the ‘notice period’. Your employer must give you at least the notice stated in your contract or the statutory minimum notice period, whichever is longer, unless your employer has a fair reason to dismiss you immediately, for example for gross misconduct. Your employer does not generally have to tell you in writing that you are being dismissed, unless your employment contract says so. This is separate from asking for a written statement explaining why you have been dismissed , although your employer may include both in the same document."
+  },
+  {
    "key": "bec76443caf5",
    "guide": "guide-employee-rights-gb.html",
    "heading": "What is unfair dismissal?",
@@ -2046,6 +1928,13 @@
    "heading": "What if no insolvency practitioner is appointed?",
    "url": "https://www.economy-ni.gov.uk/articles/frequently-asked-questions-faqs-applicants",
    "whole": "Contact information for the LRA - LRA will provide you with an Early Conciliation Reference Number. If conciliation is unsuccessful, you must lodge a claim to an industrial tribunal to obtain a judgement against your former employer."
+  },
+  {
+   "key": "c258a6d80ec2",
+   "guide": "guide-employer-obligations-gb.html",
+   "heading": "What are the rules on notice and written reasons?",
+   "url": "https://www.gov.uk/dismissal/notice-periods-payments",
+   "whole": "When your employer dismisses you, they must usually tell you in advance that your employment is ending. The time between being told and your employment ending is called the ‘notice period’. Your employer must give you at least the notice stated in your contract or the statutory minimum notice period, whichever is longer, unless your employer has a fair reason to dismiss you immediately, for example for gross misconduct. Your employer does not generally have to tell you in writing that you are being dismissed, unless your employment contract says so. This is separate from asking for a written statement explaining why you have been dismissed , although your employer may include both in the same document."
   },
   {
    "key": "bf3b805ff7e5",
@@ -2118,13 +2007,6 @@
    "whole": "If they have the legal status of employee , they could claim for 'automatically unfair dismissal'. This is a type of unfair dismissal ."
   },
   {
-   "key": "928f9ba5e37f",
-   "guide": "guide-foster-carers-scotland.html",
-   "heading": "What is the Scottish Recommended Allowance for kinship carers?",
-   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/3",
-   "whole": "62. The allowance is to ensure that children in those situations are able to have the same experiences and opportunities as other children. It provides financial support for clothing, pocket money, school trips, household expenses and other costs. Scottish Recommended Allowance: information for carers and professionals - gov.scot (www.gov.scot)"
-  },
-  {
    "key": "2e5ba99ecafc",
    "guide": "guide-foster-carers-wales.html",
    "heading": "What decisions can I make for my foster child?",
@@ -2158,6 +2040,13 @@
    "heading": "What happens at the medical assessment?",
    "url": "https://www.gov.uk/government/publications/industrial-injuries-disablement-benefits-technical-guidance/industrial-injuries-disablement-benefits-technical-guidance",
    "whole": "Your medical examination will be carried out by one or possibly two experienced medical practitioners. These doctors are specially trained in industrial injuries disablement matters."
+  },
+  {
+   "key": "f591f3bf8035",
+   "guide": "guide-ir35.html",
+   "heading": "What penalties can HMRC charge for a wrong return?",
+   "url": "https://www.gov.uk/government/publications/compliance-checks-penalties-for-inaccuracies-in-returns-or-documents-ccfs7a/compliance-checks-for-penalties-of-inaccuracies-in-returns-or-documents-ccfs7a-factsheet",
+   "whole": "If there’s something that you don’t agree with, please tell us. If we make a decision you can appeal against, we’ll write to you about the decision and tell you what to do if you disagree. For more information about appeals, go to GOV.UK and search ‘disagree with a tax decision or penalty’."
   },
   {
    "key": "956cbc03ce8d",
@@ -2216,18 +2105,11 @@
    "whole": "Carbon Monoxide and fuel combustion products Volatile Organic Compounds Domestic hygiene, Pests and Refuse"
   },
   {
-   "key": "5a1cf2edd1cb",
-   "guide": "guide-right-to-work-checks.html",
-   "heading": "Can people who have come from Ukraine work?",
-   "url": "https://www.gov.uk/prove-right-to-work/using-immigration-documents",
-   "whole": "You can get a share code to prove your right to work if you have a UK Visas and Immigration (UKVI) account ."
-  },
-  {
-   "key": "08e60db276e5",
-   "guide": "guide-right-to-work-checks.html",
-   "heading": "How do I get a share code to prove my right to work?",
-   "url": "https://www.gov.uk/prove-right-to-work/get-a-share-code-online",
-   "whole": "You can use this service to get a share code if you have a UK Visas and Immigration ( UKVI ) account."
+   "key": "83ab95ddde96",
+   "guide": "guide-resigning-notice-gb.html",
+   "heading": "How much notice must my employer give me?",
+   "url": "https://www.gov.uk/dismissal/notice-periods-payments",
+   "whole": "When your employer dismisses you, they must usually tell you in advance that your employment is ending. The time between being told and your employment ending is called the ‘notice period’. Your employer must give you at least the notice stated in your contract or the statutory minimum notice period, whichever is longer, unless your employer has a fair reason to dismiss you immediately, for example for gross misconduct. Your employer does not generally have to tell you in writing that you are being dismissed, unless your employment contract says so. This is separate from asking for a written statement explaining why you have been dismissed , although your employer may include both in the same document."
   },
   {
    "key": "1df18ff50134",
@@ -2356,13 +2238,6 @@
    "whole": "Complaint to the Welsh Ministers 4.13.2 The Welsh Ministers can consider complaints about a discipline committee’s operation of the exclusion procedure but has no power to overturn the exclusion or to consider complaints about the decision of an independent appeal panel."
   },
   {
-   "key": "2130f3233269",
-   "guide": "guide-settlement-evisas.html",
-   "heading": "What happens to biometric residence permits?",
-   "url": "https://www.gov.uk/biometric-residence-permits",
-   "whole": "All BRPs have now expired and have been replaced by eVisas. An eVisa is a digital record of your identity and immigration status. If you still have permission to stay in the UK, you can access your eVisa."
-  },
-  {
    "key": "bb329de4b184",
    "guide": "guide-speeding-penalty-points-scotland.html",
    "heading": "How many penalty points do I get for speeding?",
@@ -2440,5 +2315,18 @@
    "whole": "5.4 Do not delay your application. You must apply as soon as reasonably practical. This should normally be within two years of the date of the incident. The Criminal Injuries Compensation Authority can only extend the time limits where there are exceptional circumstances.29 Different rules apply if you were aged under 18 years of age at the time of the incident. To be eligible for compensation, you will need to meet the wider eligibility criteria set out within the Scheme."
   }
  ],
- "ok_skipped": 101
+ "ok_skipped": 101,
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} boxes leave out official words",
+  "lines": [
+   "{changed} new this week. In all: {lists} lists with items left out, {paragraphs} paragraphs only partly quoted (long lists, the kept exception, not counted: {long_lists}). {complete} of {headings} guide headings complete."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/register-your-rental-property-service-guidance-for-landlords",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Register your rental property service: guidance for landlords",
@@ -18,7 +18,7 @@ null,
 [
 "p",
 null,
-"Registration on a regional basis will begin from 15 December 2026."
+"Register yourself and your properties ."
 ],
 [
 "h",
@@ -143,17 +143,17 @@ null,
 [
 "li",
 3,
-"information about directors, trustees and other members of the governing body (where no Companies House number has been provided)"
-],
-[
-"li",
-3,
 "a contact for the organisation"
 ],
 [
 "li",
 3,
 "your Companies House number (if applicable)"
+],
+[
+"li",
+3,
+"information about directors, trustees and other members of the governing body (where no Companies House number has been provided)"
 ],
 [
 "li",
@@ -171,6 +171,11 @@ null,
 "Team members will be able to register and update properties."
 ],
 [
+"p",
+null,
+"Find out more about functionality for organisation landlords ."
+],
+[
 "h",
 null,
 "Partnerships"
@@ -184,6 +189,21 @@ null,
 "p",
 null,
 "Limited liability partnerships (LLPs) and Scottish partnerships must register as organisations and provide details of all partners."
+],
+[
+"h",
+null,
+"When you need more than one landlord account"
+],
+[
+"p",
+null,
+"You must register separately for each organisation you rent out properties through. If you also rent out properties as an individual, you’ll need to register yourself separately."
+],
+[
+"p",
+null,
+"For each account you will need a separate GOV.UK One Login."
 ],
 [
 "h",
@@ -468,7 +488,7 @@ null,
 [
 "li",
 5,
-"any licences, such as a house in multiple occupation (HMO) or other licences"
+"any licences, such as a house in multiple occupation ( HMO ) or other licences"
 ],
 [
 "p",
@@ -493,7 +513,7 @@ null,
 [
 "h",
 null,
-"Houses in multiple occupation (HMOs)"
+"Houses in multiple occupation ( HMOs )"
 ],
 [
 "p",
@@ -509,6 +529,11 @@ null,
 "p",
 null,
 "You must start the registration, and you are responsible for meeting the registration requirements. Once you have the property registration number and the property is occupied, you can ask a letting or property manager to provide tenancy and health and safety information."
+],
+[
+"p",
+null,
+"You cannot delegate payment for the property registration to a letting or managing agent."
 ],
 [
 "p",
@@ -544,6 +569,11 @@ null,
 "p",
 null,
 "As a landlord you remain legally responsible for registering an updating your properties on the service, unless the third party has become the legal landlord in your place."
+],
+[
+"p",
+null,
+"Find out more about who can act as a third party and when ."
 ],
 [
 "h",
@@ -584,6 +614,36 @@ null,
 "p",
 null,
 "The service fee is tax-deductible, you should review the relevant HMRC guidance when you submit your tax return."
+],
+[
+"h",
+null,
+"How to pay"
+],
+[
+"p",
+null,
+"Payments can be made using:"
+],
+[
+"li",
+8,
+"debit or credit card"
+],
+[
+"li",
+8,
+"Apply Pay"
+],
+[
+"li",
+8,
+"Google Pay"
+],
+[
+"p",
+null,
+"You must pay for each property separately."
 ],
 [
 "h",
@@ -647,22 +707,22 @@ null,
 ],
 [
 "li",
-8,
+9,
 "fee = fee per year, £65"
 ],
 [
 "li",
-8,
+9,
 "year_length = days between previous renewal date and next renewal date, 365 or 366, depending on whether it is a leap year"
 ],
 [
 "li",
-8,
+9,
 "remaining_days = days until the next renewal date"
 ],
 [
 "li",
-8,
+9,
 "free_days = days until charging starts, during the rollout period any days before 15 November 2027 will be deducted"
 ],
 [
@@ -692,17 +752,17 @@ null,
 ],
 [
 "li",
-9,
+10,
 "annual fee: £65"
 ],
 [
 "li",
-9,
+10,
 "year length: 365 days"
 ],
 [
 "li",
-9,
+10,
 "days between the 2 renewal dates: 365"
 ],
 [
@@ -732,22 +792,22 @@ null,
 ],
 [
 "li",
-10,
+11,
 "annual fee: £65"
 ],
 [
 "li",
-10,
+11,
 "year length: 366"
 ],
 [
 "li",
-10,
+11,
 "days between the 2 renewal dates: 366"
 ],
 [
 "li",
-10,
+11,
 "free days: 143"
 ],
 [
@@ -783,22 +843,47 @@ null,
 [
 "h",
 null,
-"Selling rental property to another landlord"
+"Selling your rental property"
+],
+[
+"h",
+null,
+"If the tenancy continues"
 ],
 [
 "p",
 null,
-"If you sell your property and it continues to be rented out under the same tenancy agreement, then the new landlord will need to create a new landlord entry if they do not already have one. The property entry will be transferred from you to the new landlord and the renewal date will be remain the same. Therefore, the new landlord will not need to pay a new registration fee or create a new property entry. They will only be required to pay once the property entry needs to be renewed."
+"If you sell your property and the same tenancy agreement continues, then the new landlord must register as a landlord."
 ],
 [
 "p",
 null,
-"You will not receive a refund if you transfer the property entry to the new landlord."
+"Your property’s registration will be transferred to the new landlord. The renewal date will stay the same."
 ],
 [
 "p",
 null,
-"If you sell your rental property to another landlord but the tenancy does not continue, then you should deactivate the property entry. The new landlord will be required to create a new property entry if they wish to rent the property out."
+"The new landlord will not need to register the property or pay the property registration fee until it is due for renewal."
+],
+[
+"p",
+null,
+"You will not receive a refund for transferring your property registration to another landlord."
+],
+[
+"h",
+null,
+"If the tenancy ends"
+],
+[
+"p",
+null,
+"If you sell your rental property but the tenancy does not continue, then you should deactivate your property’s registration."
+],
+[
+"p",
+null,
+"The new owner will be required to register the property again if they wish to rent the property out."
 ],
 [
 "h",
@@ -808,7 +893,7 @@ null,
 [
 "p",
 null,
-"You may be subject to penalties of up to £7,000 for failing to register yourself and your property on the service. You may be subject to penalties up to £40,000 for knowingly or recklessly providing false or misleading information to the service or have committed continuing or repeated breaches of certain requirements relating to the service."
+"You may be subject to penalties of up to £7,000 for failing to register yourself and your property on the service. You may be subject to penalties up to £40,000, or face prosecution, for knowingly or recklessly providing false or misleading information to the service or committing, continuing or repeated breaches of certain requirements relating to the service."
 ],
 [
 "p",
@@ -818,7 +903,12 @@ null,
 [
 "p",
 null,
-"From the 15 December 2026, tenants will be able to apply for Rent Repayment Orders (RROs) where a landlord has knowingly or recklessly provided false or misleading information to the service or has committed continuing or repeated breaches of certain requirements relating to the service. However, RROs will only become available to tenants once the registration period for the area their property is located within opens. More information can be found in Section 98 of the Renters’ Rights Act ."
+"From the 15 December 2026, tenants will be able to apply for Rent Repayment Orders (RROs) where a landlord has knowingly or recklessly provided false or misleading information to the service or has committed continuing or repeated breaches of certain requirements relating to the service."
+],
+[
+"p",
+null,
+"RROs will only become available to tenants once the registration period for the area their property is located within opens. More information can be found in Housing and Planning Act 2016."
 ],
 [
 "p",
@@ -838,7 +928,7 @@ null,
 [
 "h",
 null,
-"Continued improvement"
+"Continued improvement to the service"
 ],
 [
 "p",
@@ -873,27 +963,27 @@ null,
 [
 "p",
 null,
-"We may also share information with other agencies where we are required or permitted to do so by law. We will provide a privacy notice explaining how your data will be used and shared. We will update it before any changes to data use or sharing take effect."
+"We may also share information with other agencies where we are required or permitted to do so by law. We have published a privacy notice explaining how your data will be used and shared. We will update it before any changes to data use or sharing take effect."
 ],
 [
 "h",
 null,
-"Get support with your registration"
+"Get help with your registration"
 ],
 [
 "p",
 null,
-"When the service is live you will be able to contact us for:"
+"If you need help or have questions about your registration, you can contact us by phone or email."
 ],
 [
-"li",
-11,
-"support completing your registration"
+"p",
+null,
+"If you cannot use the online service, you can phone us and ask us to send you a paper application form by post."
 ],
 [
-"li",
-11,
-"a paper-based application"
+"p",
+null,
+"Phone: 030 3444 7000 Monday to Friday, 9am to 6pm (except public holidays) Email: registerrentalproperty@communities.gov.uk"
 ],
 [
 "h",
@@ -906,5 +996,5 @@ null,
 "The Ministry for Housing, Communities and Local Government will oversee and operate Register your rental property."
 ]
 ],
-"sha": "febe3854c91f"
+"sha": "2e83b328b772"
 }

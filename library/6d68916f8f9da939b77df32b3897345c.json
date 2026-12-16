@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/register-for-self-assessment",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk simple_smart_answer",
 "title": "Check how to register for Self Assessment",
@@ -203,7 +203,7 @@ null,
 [
 "p",
 null,
-"Your UTR will be in your personal tax account within 72 hours of registering. If you do not already have a personal tax account, you’ll get one as part of registering."
+"Your UTR will be in your personal tax account within 10 days of registering. If you do not already have a personal tax account, you’ll get one as part of registering."
 ],
 [
 "h",
@@ -348,7 +348,7 @@ null,
 [
 "p",
 null,
-"Your UTR will be in your personal tax account within 72 hours of registering. If you do not already have a personal tax account, you’ll get one as part of registering."
+"Your UTR will be in your personal tax account within 10 days of registering. If you do not already have a personal tax account, you’ll get one as part of registering."
 ],
 [
 "h",
@@ -646,5 +646,5 @@ null,
 "You’ll also need your Unique Taxpayer Reference (UTR) number ."
 ]
 ],
-"sha": "ed7446a04a44"
+"sha": "155c8b417613"
 }

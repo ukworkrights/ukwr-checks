@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/apply-for-a-refund-of-national-insurance-contributions",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Apply for a refund of National Insurance contributions",
@@ -8,12 +8,12 @@
 [
 "p",
 null,
-"Use this form to apply for a refund of National Insurance contributions if HMRC has sent you a letter."
+"Use this service to apply for a refund of National Insurance contributions if HMRC has sent you a letter."
 ],
 [
 "p",
 null,
-"Once you’ve applied, we’ll check your details to confirm you’re due a refund and write to you with the outcome."
+"Once you’ve applied, we’ll check your details to see if you’re due a refund and write to you with the outcome."
 ],
 [
 "h",
@@ -43,7 +43,7 @@ null,
 [
 "p",
 null,
-"If you’re a personal representative or an employer, you cannot use this service. If you’re a personal representative you must follow the instructions in your own letter."
+"If you’re a personal representative dealing with the affairs of someone else, you cannot use this service. You must follow the instructions in your own letter."
 ],
 [
 "h",
@@ -58,7 +58,7 @@ null,
 [
 "li",
 2,
-"your claim reference number (shown on your letter)"
+"your claim reference on your letter (different from your National Insurance number)"
 ],
 [
 "li",
@@ -68,17 +68,27 @@ null,
 [
 "li",
 2,
-"to check the values in your letter for Class 2 and Class 3 National Insurance contributions are correct"
+"details to check that the information we show you is correct, including:"
 ],
 [
 "li",
-2,
-"to check the information in your letter about National Insurance credits is correct"
+3,
+"your employer’s name and PAYE reference (also found on your payslip)"
+],
+[
+"li",
+3,
+"Class 2 and Class 3 National Insurance contributions, if shown"
+],
+[
+"li",
+3,
+"National Insurance credits, if shown"
 ],
 [
 "p",
 null,
-"If your letter does not mention Class 2 or Class 3 National Insurance contributions or National Insurance credits then the records held by HMRC show you did not pay or receive them."
+"If your letter does not mention Class 2 or Class 3 National Insurance contributions or National Insurance credits, this means our records show you did not pay or receive them."
 ],
 [
 "p",
@@ -93,12 +103,22 @@ null,
 [
 "h",
 null,
-"If you do not have a claim reference number on your letter"
+"If you do not have a claim reference"
 ],
 [
 "p",
 null,
-"If there’s no claim reference number on your letter, you cannot use this service. You’ll need to check how to claim your National Insurance refund ."
+"You cannot use this service without your claim reference."
+],
+[
+"p",
+null,
+"If your letter does not include a claim reference, you’ll need to check how to claim your National Insurance refund ."
+],
+[
+"p",
+null,
+"If you’ve lost your claim reference, contact the National Insurance helpline ."
 ],
 [
 "h",
@@ -138,8 +158,8 @@ null,
 [
 "p",
 null,
-"If you want to see how long it will take to hear back from us you can check when you can expect a reply from HMRC ."
+"To find out how long it can take to hear back from us, check when you can expect a reply from HMRC ."
 ]
 ],
-"sha": "b7d4ed6b6eed"
+"sha": "03b3b3ba6131"
 }

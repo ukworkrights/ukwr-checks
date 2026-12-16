@@ -1,6 +1,6 @@
 {
 "url": "https://www.hseni.gov.uk/complaints-about-unsafe-and-unhealthy-work-activities",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Complaints about unsafe and unhealthy work activities | Health and Safety Executive for Northern Ireland, controlling risk together",
@@ -11,17 +11,17 @@ null,
 "Complaints about unsafe and unhealthy work activities"
 ],
 [
-"h",
+"p",
 null,
 "HSENI doesn’t cover all health and safety matters"
 ],
 [
 "p",
 null,
-"Before getting in touch, you should check below that we are the right people to contact ."
+"Before getting in touch, you should check below that we are the right people to contact."
 ],
 [
-"h",
+"p",
 null,
 "Is HSENI the correct enforcing authority for you?"
 ],
@@ -31,7 +31,7 @@ null,
 "This page lists the type of workplaces HSENI is responsible for and those where Local Authorities/Councils have responsibility."
 ],
 [
-"h",
+"p",
 null,
 "HSENI’s responsibilities"
 ],
@@ -86,7 +86,7 @@ null,
 "central and local government premises"
 ],
 [
-"h",
+"p",
 null,
 "Local authorities/councils"
 ],
@@ -156,7 +156,7 @@ null,
 "sheltered accommodation and care homes"
 ],
 [
-"h",
+"p",
 null,
 "How to make a complaint to HSENI"
 ],
@@ -168,7 +168,7 @@ null,
 [
 "li",
 3,
-"Online: Report of a complaint about unsafe work activities - To ensure that your complaint is dealt with quickly by the right authority you should only use this form for businesses which HSENI enforces (see HSENI's responsiblities )"
+"Online: Report of a complaint about unsafe work activities(external link opens in a new window / tab) - To ensure that your complaint is dealt with quickly by the right authority you should only use this form for businesses which HSENI enforces (see HSENI's responsiblities )"
 ],
 [
 "li",
@@ -178,12 +178,57 @@ null,
 [
 "p",
 null,
-"Where possible please provide your contact details to allow us to obtain additional information if necessary. Please also provide as much detail as possible in the space provided about the company carrying out the work, the premises where the work is taking place and the specific nature of your complaint ."
+"You can also contact us by post at the following address:"
 ],
 [
 "p",
 null,
-"You can also contact us by post at the following address:"
+"HSENI 83 Ladas Drive Belfast BT6 9FR"
+],
+[
+"p",
+null,
+"You must provide your name and contact details so we can assess your concern, determine the level of risk and ask for more information if needed. You can ask us to keep your identity confidential. See the Confidentiality section for how we handle your request."
+],
+[
+"p",
+null,
+"Tell us:"
+],
+[
+"li",
+4,
+"who is responsible for the work;"
+],
+[
+"li",
+4,
+"the exact location (address, grid reference or what3words location)"
+],
+[
+"li",
+4,
+"what is unsafe or unhealthy;"
+],
+[
+"li",
+4,
+"when and how often it happens, and whether it is ongoing;"
+],
+[
+"li",
+4,
+"who may be harmed and how; and"
+],
+[
+"li",
+4,
+"any photographs, documents or other evidence."
+],
+[
+"li",
+4,
+"Clear, specific information helps us decide what action to take. We will contact you only if we need more information or have agreed to call you back."
 ],
 [
 "p",
@@ -193,77 +238,177 @@ null,
 [
 "p",
 null,
-"Please Note:"
-],
-[
-"li",
-4,
-"If you want to report a complaint for a workplace in Southern Ireland please visit Health and Safety Authority at: - Health and Safety Authority website"
-],
-[
-"li",
-4,
-"If you want to report a complaint in regards to a workplace in Great Britain, this should be reported to HSE at: - Health and Safety Executive (GB) website"
+"Clear, specific information helps us decide what action to take. We will contact you only if we need more information or have agreed to call you back."
 ],
 [
 "h",
 null,
+"Please note that the Health and Safety at Work (Northern Ireland) Order 1978 limits what HSENI can disclose about an investigation. We can normally provide details only to current employees or trade union representatives acting for employees."
+],
+[
+"p",
+null,
+"Please Note:"
+],
+[
+"li",
+5,
+"If you want to report a complaint for a workplace in Southern Ireland please visit Health and Safety Authority at: - Health and Safety Authority website(external link opens in a new window / tab)"
+],
+[
+"li",
+5,
+"If you want to report a complaint in regards to a workplace in Great Britain, this should be reported to HSE at: - Health and Safety Executive (GB) website(external link opens in a new window / tab)"
+],
+[
+"h",
+null,
+"Confidentiality"
+],
+[
+"p",
+null,
+"You may ask us to keep your identity confidential. We will not normally disclose it to the employer or dutyholder, unless required by law. Circumstances may however allow persons to infer who raised the concern."
+],
+[
+"p",
+null,
+"However, workers may also be protected by whistleblowing law if the legal requirements are met."
+],
+[
+"p",
+null,
 "Information about complaints"
 ],
 [
-"p",
+"h",
 null,
-"A complaint is a concern, originating from outside HSENI, in relation to a work activity for which HSENI is the enforcing authority, that is sufficiently specific to enable identification of the issue and who has responsibility for the work activity, for example employer or building contractor and/or location, and that either:"
-],
-[
-"li",
-5,
-"has caused or has potential to cause significant harm to individuals"
-],
-[
-"li",
-5,
-"denies basic employee welfare facilities"
-],
-[
-"li",
-5,
-"appears to constitute a significant breach of law for which HSENI is the enforcing authority"
+"Anonymous complaints"
 ],
 [
 "p",
 null,
-"HSENI will investigate every such complaint received unless:"
+"We do not normally progress anonymous complaints because we cannot clarify the facts or assess the risk."
+],
+[
+"h",
+null,
+"Exceptional circumstances"
+],
+[
+"p",
+null,
+"We do not normally accept anonymous complaints. Exceptions may apply to specific, credible and verifiable reports indicating serious or immediate danger."
+],
+[
+"p",
+null,
+"We consider these cases individually."
+],
+[
+"p",
+null,
+"Complaints received by Email"
+],
+[
+"p",
+null,
+"By their nature complaints received via email should, in most cases, have a means of replying to the message. There are however some instances where the email is anonymised and replying to it for additional information is impossible. In such cases the emailed complaint will be treated as anonymous and dealt with according to the approach noted above."
+],
+[
+"h",
+null,
+"Complaint received by post or other written means."
+],
+[
+"p",
+null,
+"Where no contact details are provided in a written communication to allow verification and additional information to be sought, the complaint will be treated as anonymous and dealt with according to the approach noted above."
+],
+[
+"h",
+null,
+"When we investigate complaints;"
+],
+[
+"p",
+null,
+"We use a risk-based approach. We only investigate when the complaint is within our remit, contains enough detail and indicates:"
 ],
 [
 "li",
 6,
-"it is outside the scope of the Health and Safety at Work (NI) Order 1978"
+"serious or immediate harm;"
 ],
 [
 "li",
 6,
-"the complainant wishes to remain anonymous and will not allow HSENI to disclose that a complaint has been received (* see below )"
+"a significant, repeated or widespread breach;"
+],
+[
+"p",
+null,
+"and"
 ],
 [
 "li",
-6,
-"it has been made by an employee and has not been taken up with his/her employer or trade union (** see below )"
+7,
+"where there is a realistic opportunity for action to prevent harm or improve compliance."
+],
+[
+"p",
+null,
+"We consider the seriousness and urgency of the risk, who may be affected, how often it occurs, the quality of the information and evidence, previous compliance, and whether another authority should act."
+],
+[
+"h",
+null,
+"When we may not investigate"
 ],
 [
 "li",
-6,
-"it is from a serial complainant and HSENI decides no further action is required"
+8,
+"another authority is responsible;"
 ],
 [
 "li",
-6,
-"there are no reasonably practicable precautions"
+8,
+"essential information is missing;"
 ],
 [
 "li",
-6,
-"it is impracticable to investigate"
+8,
+"the issue has already been dealt with;"
+],
+[
+"li",
+8,
+"An issue where there is no ongoing work activity"
+],
+[
+"li",
+8,
+"the matter is historic, with no continuing risk or practical way to investigate;"
+],
+[
+"li",
+8,
+"an employee has not first raised the issue with their employer, safety representative or union, unless that would be unsafe or inappropriate;"
+],
+[
+"li",
+8,
+"the likely risk or benefit does not justify investigation; or"
+],
+[
+"li",
+8,
+"higher-risk work must take priority."
+],
+[
+"li",
+8,
+"We may also decline abusive, vexatious or repeated complaints already considered without relevant new information."
 ],
 [
 "p",
@@ -272,12 +417,12 @@ null,
 ],
 [
 "li",
-7,
+9,
 "where there have been a number of previous complaints against an employer and a significant proportion of those complaints have been found to be spurious"
 ],
 [
 "li",
-7,
+9,
 "where there has been a significant delay between an alleged breach or incident and the time that it is reported to HSENI (in these circumstances HSENI may chose only to assess any ongoing risk)"
 ],
 [
@@ -287,11 +432,6 @@ null,
 ],
 [
 "p",
-null,
-"(*) Except where the complainant is an employee who may easily be identified and whose identification may endanger their future employment; a member of the public who is at risk or affected by the work activity; or a person whose property borders the workplace concerned. (**) Except where the complainant is an employee who may easily be identified and whose identification may endanger their future employment."
-],
-[
-"h",
 null,
 "Local authorities/councils"
 ],
@@ -421,5 +561,5 @@ null,
 "ehealth@nmandd.org"
 ]
 ],
-"sha": "3e83428c7bae"
+"sha": "a9d12f46b73e"
 }

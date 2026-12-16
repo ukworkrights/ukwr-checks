@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/dismiss-staff/eligibility-to-claim-unfair-dismissal",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Dismissing staff",
@@ -13,22 +13,22 @@ null,
 [
 "p",
 null,
-"Employees can usually only claim unfair dismissal if they’ve worked for a qualifying period. This is usually 2 years."
+"Employees can usually only claim unfair dismissal if they have employee status and have completed a qualifying period of employment. This is usually 2 years."
 ],
 [
 "p",
 null,
-"In some cases, the qualifying period is shorter or does not apply. For example, if an employee is claiming for an automatically unfair reason."
+"In Northern Ireland, the qualifying period is usually 1 year."
+],
+[
+"p",
+null,
+"In some cases, the qualifying period is shorter or does not apply. For example, an employee may be able to claim unfair dismissal from the first day of employment if the dismissal was for certain types of automatically unfair reasons ."
 ],
 [
 "p",
 null,
 "From 1 January 2027, most employees will be able to claim unfair dismissal after 6 months."
-],
-[
-"p",
-null,
-"In Northern Ireland, the qualifying period is still usually 1 year."
 ],
 [
 "h",
@@ -38,7 +38,7 @@ null,
 [
 "p",
 null,
-"The right to complain to a tribunal about unfair dismissal is not available to:"
+"The right to complain to a tribunal about unfair dismissal is not usually available to:"
 ],
 [
 "li",
@@ -48,32 +48,27 @@ null,
 [
 "li",
 1,
+"limb (b) workers"
+],
+[
+"li",
+1,
 "independent contractors"
 ],
 [
 "li",
 1,
-"members of the armed forces"
+"employees who have reached a settlement with their employer about their dismissal, either through Acas (Advisory, Conciliation and Arbitration Service) or the Labour Relations Agency ( LRA ) in Northern Ireland"
 ],
 [
 "li",
 1,
-"employees who have reached a settlement with their employer through Acas (Advisory, Conciliation and Arbitration Service) or the Labour Relations Agency ( LRA ) in Northern Ireland"
+"employees who have reached a settlement with their employer through a settlement agreement (sometimes called a compromise agreement) after taking legal advice"
 ],
 [
 "li",
 1,
-"employees who have reached a settlement with their employer through a ‘settlement agreement’ or ‘compromise agreement’ after taking legal advice"
-],
-[
-"li",
-1,
-"employees employed under an illegal contract, for example a barman under the age of 18"
-],
-[
-"li",
-1,
-"employees covered by a dismissal procedure agreement that’s been legally exempted from the unfair dismissal rules"
+"employees employed under an illegal contract, for example a barman under the age of 18 or an employee who does not have the right to work in the UK"
 ],
 [
 "li",
@@ -83,13 +78,53 @@ null,
 [
 "li",
 1,
-"police officers (unless the dismissal relates to health and safety or reporting certain types of wrongdoing - this is known as whistleblowing )"
+"people in certain occupations that are excluded from unfair dismissal protection such as members of the armed forces, police officers (unless the dismissal relates to health and safety or employee whistleblowing )"
 ],
 [
 "li",
 1,
-"those working on a fishing vessel and paid by a share in the profits or gross earnings of the vessel"
+"people who work on fishing vessels and are paid through a share of the vessel’s profits or earnings"
+],
+[
+"li",
+1,
+"people who have diplomatic immunity"
+],
+[
+"li",
+1,
+"people who are out of time to bring a claim to an employment tribunal, as claims must usually be made within 6 months of being dismissed"
+],
+[
+"li",
+1,
+"people who have already brought a claim covering the same facts and the employment tribunal has already made a decision on it"
+],
+[
+"h",
+null,
+"Probation periods"
+],
+[
+"p",
+null,
+"A probation period at the start of employment can help you assess an employee’s performance and suitability for the role, while allowing your employee to decide whether the job is right for them."
+],
+[
+"p",
+null,
+"You may choose to set a probation period so that it ends before an employee has completed their qualifying period to claim unfair dismissal. Employees may still be able to bring a claim from day one if they are dismissed for certain reasons, including most automatically unfair reasons."
+],
+[
+"p",
+null,
+"There is no legal requirement to have a probation period."
+],
+[
+"p",
+null,
+"Find out more in the Acas guidance on probation periods"
 ]
 ],
-"sha": "f0a79d8e4390"
+"sha": "fb597adfcf98"
 }

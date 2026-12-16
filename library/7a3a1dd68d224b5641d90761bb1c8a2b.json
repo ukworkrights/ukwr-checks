@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/check-job-applicant-right-to-work",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk answer",
 "title": "Checking a job applicant's right to work",
@@ -38,7 +38,7 @@ null,
 [
 "p",
 null,
-"You do not need to do checks for existing employees from the EU, EEA or Switzerland if they came to the UK before 1 July 2021."
+"You do not need to do checks for existing employees from the EU , EEA or Switzerland if they came to the UK before 1 July 2021."
 ],
 [
 "p",
@@ -208,7 +208,7 @@ null,
 [
 "li",
 6,
-"arrived in the UK before 1989 and do not have documents to prove their immigration status or right to work"
+"arrived in the UK before 1988 and do not have documents to prove their immigration status or right to work"
 ],
 [
 "p",
@@ -276,5 +276,5 @@ null,
 "Student sponsor assessment unit studentsponsorassessmentunit@homeoffice.gov.uk"
 ]
 ],
-"sha": "eb05642fd5cf"
+"sha": "b07dc7c94162"
 }

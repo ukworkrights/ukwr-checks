@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/support-for-foster-carers/help-with-the-cost-of-fostering",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Help and support for foster carers in England",
@@ -183,6 +183,131 @@ null,
 [
 "h",
 null,
+"Weekly allowances for the tax year from 6 April 2027 to 5 April 2028"
+],
+[
+"p",
+null,
+"Child’s age"
+],
+[
+"p",
+null,
+"London"
+],
+[
+"p",
+null,
+"South East"
+],
+[
+"p",
+null,
+"Rest of England"
+],
+[
+"p",
+null,
+"0 to 2"
+],
+[
+"p",
+null,
+"£211"
+],
+[
+"p",
+null,
+"£201"
+],
+[
+"p",
+null,
+"£181"
+],
+[
+"p",
+null,
+"3 to 4"
+],
+[
+"p",
+null,
+"£214"
+],
+[
+"p",
+null,
+"£209"
+],
+[
+"p",
+null,
+"£187"
+],
+[
+"p",
+null,
+"5 to 10"
+],
+[
+"p",
+null,
+"£240"
+],
+[
+"p",
+null,
+"£230"
+],
+[
+"p",
+null,
+"£207"
+],
+[
+"p",
+null,
+"11 to 15"
+],
+[
+"p",
+null,
+"£274"
+],
+[
+"p",
+null,
+"£262"
+],
+[
+"p",
+null,
+"£234"
+],
+[
+"p",
+null,
+"16 to 17"
+],
+[
+"p",
+null,
+"£318"
+],
+[
+"p",
+null,
+"£307"
+],
+[
+"p",
+null,
+"£275"
+],
+[
+"h",
+null,
 "Allowance rates when the child is 18"
 ],
 [
@@ -226,5 +351,5 @@ null,
 "religious festivals"
 ]
 ],
-"sha": "9e0920aecdc5"
+"sha": "5f804fb6c467"
 }

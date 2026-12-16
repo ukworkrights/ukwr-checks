@@ -1,6 +1,6 @@
 {
 "url": "https://ico.org.uk/for-the-public/your-right-to-data-portability/",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "Your right to data portability | ICO",
@@ -11,260 +11,410 @@ null,
 "Your right to data portability"
 ],
 [
+"p",
+null,
+"14 December 2026 - This guidance was updated in line with the changes made in the Data (Use and Access) Act 2025."
+],
+[
+"p",
+null,
+"It includes examples of the personal information that applies to these kinds of requests."
+],
+[
+"p",
+null,
+"It provides information about how to complain if an organisation ignores your request, takes too long to respond or you're not happy with the response."
+],
+[
+"h",
+null,
+"What is the right to data portability?"
+],
+[
+"p",
+null,
+"You have the right to a copy of some of your personal information from an organisation in a format that is easy to reuse, move or transfer between services. This is called the right to data portability."
+],
+[
+"p",
+null,
+"The organisation should provide your information in a structured, commonly used and machine-readable format (a data file) for use in spreadsheets or other applications. For example, CSV, XML or JSON files."
+],
+[
+"p",
+null,
+"You can use the information yourself or ask the organisation to transfer it directly to another organisation, if this is technically feasible."
+],
+[
+"p",
+null,
+"The right to portability does not apply to all the personal information an organisation holds about you. If you want to ask for a copy of the personal information an organisation holds about you, you can make a subject access request (SAR) . A SAR gives you the right to access your information, but the organisation doesn’t have to provide it in a machine-readable format."
+],
+[
+"h",
+null,
+"What types of information does this right apply to?"
+],
+[
+"p",
+null,
+"This right only applies to specific types of personal information that:"
+],
+[
 "li",
 1,
-"Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change. The Plans for new and updated guidance page will tell you about which guidance will be updated and when this will happen."
+"you’ve provided to the organisation;"
+],
+[
+"li",
+1,
+"is held electronically; and"
+],
+[
+"li",
+1,
+"the organisation is using either based on your consent, or to enter into or fulfil a contract with you."
 ],
 [
 "p",
 null,
-"You have the right to get your personal data from an organisation in a way that is accessible and machine-readable, for example as a csv file."
+"You can refer to the organisation’s privacy notice to see what types of personal information they hold and how they are using it."
 ],
 [
 "p",
 null,
-"You also have the right to ask an organisation to transfer your data to another organisation. They must do this if the transfer is, as the regulation says, “technically feasible”."
-],
-[
-"p",
-null,
-"This is known as the right to data portability."
-],
-[
-"h",
-null,
-"What kind of data this right relates to"
-],
-[
-"p",
-null,
-"This right is similar to your right of access but there are some differences. Specifically, the right only applies to data that:"
+"Information you have provided doesn’t only mean information you’ve entered yourself, such as a username or email address. It may also include information the organisation has gathered from monitoring your use of a device or service. This may include:"
 ],
 [
 "li",
 2,
-"is held electronically, and"
+"website or search usage history;"
 ],
 [
 "li",
 2,
-"you have provided to the organisation."
+"traffic and location data;"
+],
+[
+"li",
+2,
+"records of purchases or usage, such as books bought from an online bookstore or songs played through a music streaming service; or"
+],
+[
+"li",
+2,
+"‘raw’ data processed by connected objects such as smart meters and wearable devices (eg data recorded on a fitness app)."
 ],
 [
 "p",
 null,
-"Data you have provided does not just mean information you have typed in, such as a username or email address. It may include data the organisation has gathered from monitoring your activities when you have used a device or service. This may include:"
+"Examples"
 ],
 [
 "li",
 3,
-"website or search usage history"
+"You want to use a budgeting spreadsheet to better understand your spending habits, so you ask your bank to provide your transaction information in a structured, commonly used, and machine-readable format. This allows you to quickly enter your information into your budgeting spreadsheet without having to manually add the information from your statements."
 ],
 [
 "li",
 3,
-"traffic and location data, or"
-],
-[
-"li",
-3,
-"‘raw’ data processed by connected objects such as smart meters and wearable devices. An example of this could be data recorded on a fitness app."
+"You switch to a new fitness tracking application but want to keep your past progress, so you ask your current provider to transfer your data directly to the new provider. They confirm it is technically feasible and they securely send your information in a structured, commonly used, and machine-readable format to the new provider. This allows you to continue viewing and monitoring your progress in your new application."
 ],
 [
 "h",
 null,
-"How to ask an organisation to give you your data or transfer it"
+"How do I make a data portability request?"
 ],
 [
 "p",
 null,
-"To exercise your right to portability you should:"
+"To ask for a copy of your information in a machine-readable format, or ask for it to be transferred to another organisation, you should:"
 ],
 [
 "li",
 4,
-"make your request directly to the organisation,"
+"make your request directly to the organisation that has your information;"
 ],
 [
 "li",
 4,
-"state what you want."
+"explain exactly what information you want and the type of file you want to receive it in;"
+],
+[
+"li",
+4,
+"tell them whether you want them to send it to you directly, to another organisation if it’s possible, or both; and"
+],
+[
+"li",
+4,
+"give details of the organisation you want them to transfer your information to, if relevant."
 ],
 [
 "p",
 null,
-"A request can be verbal or in writing. We recommend you follow up any verbal request in writing because this will allow you to explain your complaint, give evidence and state your desired solution. It will also provide clear proof of your actions if you decide to challenge the organisation’s initial response."
-],
-[
-"h",
-null,
-"When to make a portability request"
-],
-[
-"p",
-null,
-"You can make a portability request at any time to any organisation that:"
+"You can make your request verbally or in writing. We suggest you follow up a verbal request in writing because this allows you to:"
 ],
 [
 "li",
 5,
-"relies on your consent to use your personal data, or"
+"refer back to your request;"
 ],
 [
 "li",
 5,
-"uses your data as part of a contract you have with them."
+"raise a complaint with the organisation about how they've handled your request; and"
+],
+[
+"li",
+5,
+"complain about the organisation at a later stage if you remain unhappy with how they've handled your request."
 ],
 [
 "p",
 null,
-"The organisation’s privacy notice will tell you more about why it is using your data."
+"There are no specific words that you must use, but you may find it useful to use the template below to help you."
+],
+[
+"p",
+null,
+"[Name of the organisation]"
+],
+[
+"p",
+null,
+"[Address of the organisation]"
+],
+[
+"p",
+null,
+"[Reference number]"
+],
+[
+"p",
+null,
+"[Date]"
+],
+[
+"p",
+null,
+"Dear [name of team, department, or person you’ve been in contact with],"
+],
+[
+"p",
+null,
+"Right to data portability"
+],
+[
+"p",
+null,
+"[Your name and any other details to help identify you]"
+],
+[
+"p",
+null,
+"I’d like to exercise my right under data protection law to receive a copy of my personal information in a machine-readable format [and/or] transfer my personal information to [provide details of the organisation you want them to send your information to]."
+],
+[
+"p",
+null,
+"[Give details of your request and make it clear what information you are asking to receive or transfer to another organisation]"
+],
+[
+"p",
+null,
+"If you need any more information, please let me know as soon as possible."
+],
+[
+"p",
+null,
+"It may be helpful for you to know that data protection law requires you to respond to a data protection rights request within one calendar month."
+],
+[
+"p",
+null,
+"If you don’t normally deal with these requests, please pass this letter to your data protection officer or relevant staff member."
+],
+[
+"p",
+null,
+"If you need advice on dealing with this request, you can find guidance on the Information Commission’s website ."
+],
+[
+"p",
+null,
+"Yours faithfully"
+],
+[
+"p",
+null,
+"[Signature]"
+],
+[
+"p",
+null,
+"If you’re considering using an artificial intelligence (AI) tool to help you write your request, we have advice to help you decide if this is right for you. It explains what to consider, including how an AI tool may use your personal information. You’ll also find practical tips and example prompts to help you keep your request clear and focused on the information you need. It’s important to check AI-generated content before sending it, as it may add inaccurate or unnecessary information or make assumptions about what you want to ask for."
+],
+[
+"p",
+null,
+"You can also ask someone else to make the request on your behalf or make a request on behalf of someone else (eg a child or to help a friend or relative)."
+],
+[
+"p",
+null,
+"The organisation will usually need proof of authority if they are handling a request made on behalf of someone else. This might include a letter providing permission or a registered Power of Attorney document. The organisation doesn’t have to comply with a request if they’re not satisfied the person has the authority to make the request on someone’s behalf."
 ],
 [
 "h",
 null,
-"What to do if the organisation does not respond or you are dissatisfied with the outcome"
+"What response should I expect?"
 ],
 [
 "p",
 null,
-"If you are unhappy with how the organisation has handled your request, you should first complain to it ."
-],
-[
-"p",
-null,
-"Having done so, if you remain dissatisfied you can make a complaint to the ICO."
-],
-[
-"p",
-null,
-"You can also seek to enforce your rights through the courts. If you decide to do this, we strongly advise you to seek independent legal advice first."
-],
-[
-"h",
-null,
-"How should I raise my complaint about how an organisation has handled my information?"
-],
-[
-"p",
-null,
-"You can use the template letter below to help you raise your complaints."
-],
-[
-"p",
-null,
-"[Your full address] [Your phone number] [The date]"
-],
-[
-"p",
-null,
-"[Name and address of the organisation] [Reference number (if provided within the initial response)]"
-],
-[
-"p",
-null,
-"Dear [Sir or Madam / name of the person you have been in contact with]"
-],
-[
-"p",
-null,
-"Information rights complaint [Your full name and address and any other details such as account number to help identify you]"
-],
-[
-"p",
-null,
-"I am concerned that you have not handled my personal information properly."
-],
-[
-"p",
-null,
-"[Give details of your complaint, explaining clearly and simply what has happened and, where appropriate, the effect it has had on you.]"
-],
-[
-"p",
-null,
-"I understand that before reporting my complaint to the Information Commission’s Office (ICO) I should give you the chance to deal with it."
-],
-[
-"p",
-null,
-"If, when I receive your response, I would still like to report my complaint to the ICO, I will give them a copy of it to consider."
-],
-[
-"p",
-null,
-"You can find guidance on your obligations under information rights legislation on the ICO’s website ( www.ico.org.uk ) as well as information on their regulatory powers and the action they can take."
-],
-[
-"p",
-null,
-"Please send a full response within one calendar month. If you cannot respond within that timescale, please tell me when you will be able to respond."
-],
-[
-"p",
-null,
-"If there is anything you would like to discuss, please contact me on the following number [telephone number]."
-],
-[
-"p",
-null,
-"Yours faithfully [Signature]"
-],
-[
-"h",
-null,
-"What organisations should do"
-],
-[
-"p",
-null,
-"The organisation must provide a copy of the requested data in a commonly used and machine-readable format, such as a csv file. The organisation may also allow you to access the data yourself through an automated tool."
-],
-[
-"p",
-null,
-"Depending on what you have requested, the organisation should send the data to you or to an organisation you have identified. Before doing this, the organisation may need to confirm your identity."
-],
-[
-"p",
-null,
-"The organisation may not automatically delete your data after giving it you or sending it to another organisation. So if you want your data to be deleted, you may need to exercise your right to erasure ."
-],
-[
-"h",
-null,
-"When can the organisation say no?"
-],
-[
-"p",
-null,
-"If the organisation believes that a request is, as the law states, “manifestly unfounded or excessive”, it can:"
+"An organisation needs to respond to your request within one month and either:"
 ],
 [
 "li",
 6,
-"request a reasonable fee to deal with the request, or"
+"provide you with a copy of your information in a commonly used machine-readable format;"
 ],
 [
 "li",
 6,
-"refuse to deal with the request."
+"let you know they’ve transferred it to another organisation;"
+],
+[
+"li",
+6,
+"explain why they can’t provide or share your information; or"
+],
+[
+"li",
+6,
+"let you know that they need to extend the time limit by two months if you’ve made a number of requests or it’s complex."
 ],
 [
 "p",
 null,
-"In reaching this decision, it can take into account whether the request is repetitive. In either case it will need to tell you and justify its decision."
+"They may also allow you to access the information yourself through an automated tool (eg they may provide links to download your information)."
+],
+[
+"p",
+null,
+"Sometimes, the organisation may need to clarify your request before they respond. If they need more information, you should respond as soon as possible as they may not be able to provide or transfer your information if they don’t have the information they need."
+],
+[
+"p",
+null,
+"They also might ask you for proof of identity (ID) before dealing with your request. ID checks are usually required for security – they are part of an organisation’s measures to protect your information from unauthorised access. The one-month time limit for their response starts once they’ve received your ID."
 ],
 [
 "h",
 null,
-"How long should an organisation take?"
+"When can an organisation say no or limit what they do?"
 ],
 [
 "p",
 null,
-"The organisation has one month to respond to your request. In certain circumstances it may need extra time to consider your request and can take up to an extra two months. If it is going to do this, it should let you know within one month that it needs more time and why. For more on this, see our guidance on Time Limits."
+"In some circumstances an organisation doesn't have to provide or transfer your information when you make a data portability request."
+],
+[
+"p",
+null,
+"For example, if it’s not technically feasible to transfer your information directly to another organisation, they don’t have to create a new system to make the transfer possible."
+],
+[
+"p",
+null,
+"They may also rely on an exemption to refuse all or part of your request. For example, they may not have to provide or transfer your information if it also relates to someone else and it would affect their rights or privacy."
+],
+[
+"p",
+null,
+"An organisation doesn’t always have to tell you that they have used an exemption. We've published guidance on data protection exemptions for organisations which explains when exemptions can apply."
+],
+[
+"p",
+null,
+"They can also refuse to deal with the request, or charge a fee, if they believe that a request is:"
+],
+[
+"li",
+7,
+"manifestly unfounded, which means they believe your request was made with no real purpose except to cause harassment or disruption; or"
+],
+[
+"li",
+7,
+"manifestly excessive, which means they believe the request overlaps or repeats the substance of a previous request that they have already dealt with appropriately."
+],
+[
+"p",
+null,
+"The organisation must consider each request individually and explain their reasons to you."
+],
+[
+"h",
+null,
+"Can an organisation charge a fee?"
+],
+[
+"p",
+null,
+"In most circumstances, no."
+],
+[
+"p",
+null,
+"An organisation can only charge a fee if they think the request is manifestly unfounded or excessive. If so, they may ask for a reasonable fee for administrative costs associated with the request."
+],
+[
+"h",
+null,
+"Can I ask an organisation to delete my information too?"
+],
+[
+"p",
+null,
+"Yes, if you don’t want your information to be held by the organisation anymore, you can ask them to delete it. Our guidance on the right to erasure explains this in more detail, including information on when they can refuse to delete it."
+],
+[
+"p",
+null,
+"However, once you have received your information, or it has been transferred to another organisation, the original organisation doesn’t have to delete it automatically. In most cases, the organisation will continue to hold your information, unless they tell you otherwise."
+],
+[
+"h",
+null,
+"What should I do if I don't receive a response to my data portability request, or I'm unhappy with how they responded?"
+],
+[
+"p",
+null,
+"If the organisation hasn’t responded to your request within one month, or you are unhappy with how they have handled it, you should first complain to them to give them the opportunity to resolve the matter."
+],
+[
+"p",
+null,
+"They must acknowledge your complaint within 30 days, look into the issues raised and provide you with an outcome without an unjustifiable or excessive delay."
+],
+[
+"p",
+null,
+"If you’ve already complained to them and remain dissatisfied with their response, you can make a complaint to the ICO . You can read about how we handle data protection complaints to understand what we can look into and what to expect."
+],
+[
+"p",
+null,
+"If you're considering using an AI tool to help you write your data protection complaint, we have advice that explains what to consider, including how the tool may use your personal information. You’ll also find example prompts to help you set out your complaint clearly and focus on the issues you want the organisation to address. Before sending your complaint, check any AI-generated content carefully to make sure it accurately reflects your concerns and hasn’t added unnecessary details, made assumptions or changed what you intended to say."
+],
+[
+"p",
+null,
+"You can also seek to enforce your rights through the courts. If you decide to do this, we strongly advise that you seek independent legal advice first."
 ]
 ],
-"sha": "53bf3642fdba"
+"sha": "3db7682a444e"
 }

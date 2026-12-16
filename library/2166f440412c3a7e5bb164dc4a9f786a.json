@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/the-fair-work-agency-licensing-standards-for-gangmasters",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "The Fair Work Agency licensing standards for gangmasters",
@@ -563,12 +563,17 @@ null,
 [
 "p",
 null,
-"Section 18(1) Offence: Obstruction"
+"Section 18(1) Offence: Obstruction (Northern Ireland only)"
 ],
 [
 "p",
 null,
 "8.6 It is an offence to obstruct an FWA officer in the course of his or her duties. It is also an offence to fail to comply, without reasonable cause, with any requirement made by an FWA officer."
+],
+[
+"p",
+null,
+"8.7 In England, Wales and Scotland, the offence of obstruction is now covered by section 142 of the Employment Rights Act 2025."
 ],
 [
 "h",
@@ -2181,5 +2186,5 @@ null,
 "The standard will not be failed if the licence holder has complied with the Reasonable Steps guidance or FWA ’s Active Check process for verifying that the sub-contractor or other labour provider is licensed, and has retained documentary evidence of such compliance to establish a statutory defence."
 ]
 ],
-"sha": "325a970706fd"
+"sha": "ca2509891392"
 }

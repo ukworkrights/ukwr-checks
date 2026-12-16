@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/dismiss-staff/how-to-dismiss-someone",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Dismissing staff",
@@ -13,37 +13,177 @@ null,
 [
 "p",
 null,
-"During the dismissal procedure, make sure you act fairly and reasonably. You must treat the employee with sensitivity."
+"You must have a fair reason for dismissing an employee and act reasonably throughout the dismissal process. Find out more about fair dismissals ."
 ],
 [
 "p",
 null,
-"Your written rules and procedures should follow the advice given in the code of practice."
+"Your written rules and procedures should usually follow the advice given in the Acas Code of Practice on disciplinary and grievance procedures ."
 ],
 [
 "p",
 null,
-"If you do not follow the advice and are taken to an employment or industrial tribunal, you may have to pay compensation."
+"If you do not follow the Code of Practice without good reason and are taken to an employment or industrial tribunal and lose, you may have to pay additional compensation."
+],
+[
+"p",
+null,
+"In Northern Ireland, follow the advice set out in the Labour Relations Agency ( LRA ) Code of Practice ."
 ],
 [
 "h",
 null,
-"In England, Scotland and Wales"
+"Notice periods"
 ],
 [
 "p",
 null,
-"Follow the advice set out in the Acas (Advisory, Conciliation and Arbitration Service) Code of Practice ."
+"When you dismiss an employee, you must usually tell them in advance that their employment is ending. The time between being told and their employment ending is called the ‘notice period’."
+],
+[
+"p",
+null,
+"The date their notice period ends will usually be their dismissal date, which can affect whether they have worked for you long enough to claim unfair dismissal."
+],
+[
+"p",
+null,
+"If you dismiss an employee without giving notice (for example, for gross misconduct), their employment ends on the day the dismissal takes effect."
+],
+[
+"p",
+null,
+"Normally, you must give at least the notice stated in the employee’s contract or the statutory minimum notice period, whichever is longer."
+],
+[
+"p",
+null,
+"Whether you must tell your employee in writing that you are dismissing them will depend on the employee’s contract. The law does not generally require notice of dismissal to be given in writing."
+],
+[
+"p",
+null,
+"This is separate from providing a written statement explaining the reasons for dismissal, although you may choose to include both in the same document."
+],
+[
+"p",
+null,
+"The statutory minimum notice period is:"
+],
+[
+"li",
+1,
+"one week for someone employed for between one month and 2 years"
+],
+[
+"li",
+1,
+"one week for each year of employment, for someone employed for 2 to 12 years"
+],
+[
+"li",
+1,
+"12 weeks for someone employed for 12 years or more"
+],
+[
+"p",
+null,
+"If you dismiss an employee with notice or they give notice to you to terminate their employment, the date of their dismissal is the date at the end of their notice period."
 ],
 [
 "h",
 null,
-"In Northern Ireland"
+"Example"
 ],
 [
 "p",
 null,
-"Follow the advice set out in the Labour Relations Agency ( LRA ) Code of Practice ."
+"An employee starts work on 7 October 2025 and is given one week’s notice of dismissal on 21 September 2026."
+],
+[
+"p",
+null,
+"Because they have been employed for between one month and two years, they must receive at least one week’s notice. Their employment therefore ends on 28 September 2026, when their notice period expires."
+],
+[
+"p",
+null,
+"As the employee’s employment ended before they had completed 2 years’ service, they would not usually qualify to bring a claim for unfair dismissal. However, they may still be able to bring a claim if, for example, the dismissal was for certain types of automatically unfair reason."
+],
+[
+"h",
+null,
+"Redundancy"
+],
+[
+"p",
+null,
+"Read more about the steps to making staff redundant ."
+],
+[
+"h",
+null,
+"Ending a fixed term contract"
+],
+[
+"p",
+null,
+"The expiry of a fixed-term (or limited-term) contract at the end of its term is considered a dismissal. If an employee has worked for you for at least 2 years by the end of their fixed term contract, they could challenge the dismissal as being unfair."
+],
+[
+"p",
+null,
+"From 1 January 2027, most employees will be able to claim unfair dismissal after 6 months."
+],
+[
+"p",
+null,
+"You should take steps to ensure that the dismissal is fair when the contract ends. These could include:"
+],
+[
+"li",
+2,
+"being clear at the outset that the intention is for their employment to end at the end of the contract"
+],
+[
+"li",
+2,
+"before the contract ends, consulting the employee about what should happen at the end of the contract and recording these conversations"
+],
+[
+"li",
+2,
+"considering whether there are any alternative roles that the employee could fill"
+],
+[
+"h",
+null,
+"Written reasons for dismissal"
+],
+[
+"p",
+null,
+"If an employee asks for a written statement explaining the reasons for their dismissal, you must provide one if they have employee status and have worked for you for at least 2 years."
+],
+[
+"p",
+null,
+"You must provide the statement within 14 days of the employee’s request. This is the minimum required by law, although your own policies may say that you will give a written statement sooner."
+],
+[
+"p",
+null,
+"You must provide a written statement of the reasons for dismissal if you dismiss an employee while they are pregnant, on statutory maternity leave or on statutory adoption leave. In these circumstances, you must provide the statement:"
+],
+[
+"li",
+3,
+"even if the employee has not asked for one"
+],
+[
+"li",
+3,
+"regardless of how long they have worked for you"
 ],
 [
 "h",
@@ -57,24 +197,24 @@ null,
 ],
 [
 "li",
-1,
+4,
 "holiday pay"
 ],
 [
 "li",
-1,
+4,
 "unpaid wages"
 ],
 [
 "li",
-1,
+4,
 "company benefits, for example bonuses"
 ],
 [
 "p",
 null,
-"What you’ll deduct tax and National Insurance on depends on what’s included in the employee’s termination payment."
+"You may need to deduct tax and National Insurance , depending on what’s included in the employee’s termination payment."
 ]
 ],
-"sha": "2adc152aa964"
+"sha": "a7e1a0adffdc"
 }

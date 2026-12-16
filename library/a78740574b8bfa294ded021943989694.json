@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/contact-jobcentre-plus/existing-benefit-claims",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Contact Jobcentre Plus",
@@ -34,6 +34,11 @@ null,
 "p",
 null,
 "You’ll need your National Insurance number when you call any of these numbers."
+],
+[
+"p",
+null,
+"Check Christmas and New Year opening times ."
 ],
 [
 "h",
@@ -101,5 +106,5 @@ null,
 "Telephone: 0800 151 2012 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 151 2012 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Welsh language: 0800 731 0453 Monday to Friday, 8am to 5pm Find out about call charges"
 ]
 ],
-"sha": "83a2a36a9b4c"
+"sha": "71cbd4f58c7d"
 }

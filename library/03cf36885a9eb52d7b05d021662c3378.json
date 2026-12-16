@@ -1,15 +1,10 @@
 {
 "url": "https://www.gov.uk/government/publications/compliance-checks-penalties-for-inaccuracies-in-returns-or-documents-ccfs7a/compliance-checks-for-penalties-of-inaccuracies-in-returns-or-documents-ccfs7a-factsheet",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk html_publication",
-"title": "Compliance check series — CC/FS7A",
+"title": "Penalties for inaccuracies in returns and documents — CC/FS7A",
 "blocks": [
-[
-"h",
-null,
-"Penalties for inaccuracies in returns and documents"
-],
 [
 "p",
 null,
@@ -43,6 +38,21 @@ null,
 [
 "h",
 null,
+"If you need extra support"
+],
+[
+"p",
+null,
+"If you have any health or personal circumstances that may make it difficult for you to deal with us, please tell the officer who contacted you. They’ll help you in whatever way they can. For more information about this, go to GOV.UK and search ‘get help from HMRC’."
+],
+[
+"p",
+null,
+"You can also ask someone else to deal with us on your behalf. For example, a professional adviser, friend or relative. However, we may still need to talk or write to you directly about some things. If we need to write to you, we’ll send a copy to the person you’ve asked us to deal with. If we need to talk to you, they can be with you when we do, if you prefer."
+],
+[
+"h",
+null,
 "When we may charge you a penalty for an inaccuracy"
 ],
 [
@@ -58,12 +68,12 @@ null,
 [
 "li",
 2,
-"was careless, deliberate or deliberate and concealed (we refer to these as ‘behaviours’ which are explained later in this factsheet)"
+"was careless, deliberate or deliberate and concealed (we refer to these as ‘behaviours’ — we explain more about them later in this factsheet)"
 ],
 [
 "p",
 null,
-"If you ask someone else, such as an employee or adviser, to do something on your behalf, you must do everything you reasonably can to prevent any inaccuracies. If you don’t do this, we may charge you a penalty."
+"If you ask someone else to do something on your behalf, such as an adviser, you must still do everything you reasonably can to prevent any inaccuracies. If you don’t do this, we may charge you a penalty."
 ],
 [
 "h",
@@ -73,7 +83,7 @@ null,
 [
 "p",
 null,
-"We won’t charge you a penalty for an inaccuracy if you took reasonable care to get things right, but your return or document was still wrong. Some of the ways you can show that you took reasonable care include:"
+"We won’t charge you a penalty for an inaccuracy if you took reasonable care to get things right, but your return or document was still wrong. Some of the ways you can show you took reasonable care include:"
 ],
 [
 "li",
@@ -93,7 +103,7 @@ null,
 [
 "p",
 null,
-"If you tell us about an inaccuracy before you have any reason to believe that we’ve discovered, or about to discover it, we call this an ‘unprompted disclosure’. If you tell us about an inaccuracy at any other time, we call it a ‘prompted disclosure’."
+"If you tell us about an inaccuracy before you have any reason to believe we’ve discovered it, or we’re about to discover it, we call this an ‘unprompted disclosure’. If you tell us about an inaccuracy at any other time, we call it a ‘prompted disclosure’."
 ],
 [
 "p",
@@ -108,7 +118,7 @@ null,
 [
 "li",
 4,
-"you had no reason to believe that we could have found it during our check"
+"you had no reason to believe we could have found it during our check"
 ],
 [
 "p",
@@ -118,7 +128,7 @@ null,
 [
 "p",
 null,
-"If you send us a return or document you believe is correct but later find that it contains a careless inaccuracy, we may reduce the penalty to nil. We can only do this if you make an unprompted disclosure."
+"If you send us a return or document you believe is correct but later find it contains a careless inaccuracy, we may reduce the penalty to nil if you make an unprompted disclosure."
 ],
 [
 "h",
@@ -183,7 +193,7 @@ null,
 [
 "li",
 5,
-"giving us access to documents we may not know about, as well as those that we ask to see"
+"giving us access to documents we may not know about, as well as those we ask to see"
 ],
 [
 "p",
@@ -208,7 +218,7 @@ null,
 [
 "p",
 null,
-"If we don’t need any extra assistance from you, we’ll give you some reduction for telling, helping and giving."
+"Sometimes we may not need assistance from you to establish the reasons why you gave us an inaccurate document or to work out how much additional tax is due. In those circumstances, we can still give a reduction for the quality of disclosure."
 ],
 [
 "h",
@@ -218,7 +228,7 @@ null,
 [
 "p",
 null,
-"If there are any special circumstances you believe the officer dealing with the check should consider when working out the penalty, you should tell them straightaway."
+"If there are any special circumstances you believe the officer you’re dealing with should consider when working out the penalty, you should tell them straightaway."
 ],
 [
 "h",
@@ -283,7 +293,7 @@ null,
 [
 "p",
 null,
-"If there was anything about your health or personal circumstances that made it difficult for you to take reasonable care, please tell the officer dealing with the check. Telling them will mean that they can take this into account when considering whether you took reasonable care."
+"If there was anything about your health or personal circumstances that made it difficult for you to take reasonable care, please tell the officer dealing with the check. Telling them will mean they can take this into account when considering whether you took reasonable care."
 ],
 [
 "p",
@@ -328,7 +338,7 @@ null,
 [
 "p",
 null,
-"This is where you knew that a return or document was inaccurate when you sent it to us. Examples of deliberate inaccuracies include deliberately:"
+"This is where you knew a return or document was inaccurate when you sent it to us. Examples of deliberate inaccuracies include deliberately:"
 ],
 [
 "li",
@@ -353,7 +363,7 @@ null,
 [
 "p",
 null,
-"This is where you knew that a return or document was inaccurate and you took active steps to hide the inaccuracy from us, either before or after you sent it to us. An example of taking active steps to conceal an inaccuracy is where you create a false invoice to cover a non-existent stock purchase."
+"This is where you knew a return or document was inaccurate and you took active steps to hide the inaccuracy from us, either before or after you sent it to us. An example of taking active steps to conceal an inaccuracy is where you create a false invoice to cover a non-existent stock purchase."
 ],
 [
 "h",
@@ -363,12 +373,12 @@ null,
 [
 "p",
 null,
-"This determines the minimum penalty percentage that we can charge. This is explained in more detail in the section of this factsheet titled ‘Disclosing an inaccuracy before we find it’."
+"This determines the minimum penalty percentage we can charge. This is explained in more detail in the section of this factsheet titled ‘Disclosing an inaccuracy before we find it’."
 ],
 [
 "h",
 null,
-"4. Deciding the range that the penalty falls within"
+"4. Deciding the range the penalty falls within"
 ],
 [
 "p",
@@ -478,7 +488,7 @@ null,
 [
 "p",
 null,
-"When we work out the quality of disclosure, we’ll also consider how long it’s taken you to disclose the inaccuracy. If you take a long time (for example, 3 years or more) to make a disclosure, we’ll usually restrict the maximum reduction for the quality of disclosure. We’ll restrict it to 10 percentage points above the minimum of the penalty range. This means you will not benefit from the lowest penalty percentage that’s normally available."
+"When we work out the quality of disclosure, we’ll also consider how long it’s taken you to disclose the inaccuracy. If you take a long time (for example, 3 years or more) to make a disclosure, we’ll usually restrict the maximum reduction for the quality of disclosure. We’ll restrict it to 10 percentage points above the minimum of the penalty range. This means you won’t benefit from the lowest penalty percentage normally available."
 ],
 [
 "h",
@@ -568,7 +578,7 @@ null,
 [
 "p",
 null,
-"After working out the amount of the penalty, we then take into account any other reductions that are necessary. This then gives the amount of penalty that we’ll charge."
+"After working out the amount of the penalty, we then take into account any other reductions that are necessary. This then gives the amount of penalty we’ll charge."
 ],
 [
 "h",
@@ -593,17 +603,17 @@ null,
 [
 "p",
 null,
-"We can suspend a penalty for up to a maximum of 2 years. Normally the suspension period will be as short as possible to allow you to meet the conditions. If we suspend your penalty, you won’t have to pay it if you meet the conditions, unless you become liable to another inaccuracy penalty during the suspension period."
+"We can suspend a penalty for up to a maximum of 2 years. Normally the suspension period will be as short as possible to allow you to meet the conditions."
 ],
 [
 "p",
 null,
-"During the suspension period you must make sure you don’t send us any other returns that contain inaccuracies. If you do, this may make you liable to another inaccurate penalty during the suspension period. If you become liable to another inaccuracy penalty during the suspension period, you’ll have to pay the previously suspended penalty."
+"If we suspend a penalty, you won’t have to pay it if you’ve met all the conditions at the end of the suspension period. You must also not have incurred another penalty within the suspension period."
 ],
 [
 "p",
 null,
-"You can find more information about this in our factsheet CC/FS10, ‘Suspending penalties for careless inaccuracies in returns or documents’. Go to GOV.UK and search ‘CC/FS10’. We cannot suspend penalties for any other type of behaviour."
+"You can find more information in our factsheet CC/FS10, ‘Suspending penalties for careless inaccuracies in returns or documents’. Go to GOV.UK and search ‘CC/FS10’. We cannot suspend penalties for any other type of behaviour."
 ],
 [
 "h",
@@ -658,12 +668,7 @@ null,
 [
 "p",
 null,
-"If the company pays the penalty, we won’t ask the individual officers to pay."
-],
-[
-"p",
-null,
-"A company officer is a director, shadow director, company secretary or manager of a company, or a member of a limited liability partnership."
+"If the company pays the penalty, we won’t ask the individual officers to pay. A company officer is a director, shadow director, company secretary or manager of a company, or a member of a limited liability partnership."
 ],
 [
 "h",
@@ -693,7 +698,7 @@ null,
 [
 "p",
 null,
-"If you deliberately got your tax affairs wrong, and we find this during the check, we may monitor your tax affairs more closely. We have an enhanced monitoring programme called ‘managing serious defaulters’. For more information, read our factsheet CC/FS14, ‘Managing serious defaulters’. Go to GOV.UK and search ‘CC/FS14’."
+"If you deliberately got your tax affairs wrong, and we find this during a check, we may monitor your tax affairs more closely. We have an enhanced monitoring programme called ‘managing serious defaulters’. For more information, read our factsheet CC/FS14, ‘Managing serious defaulters’. Go to GOV.UK and search ‘CC/FS14’."
 ],
 [
 "h",
@@ -713,12 +718,7 @@ null,
 [
 "p",
 null,
-"If there’s something that you don’t agree with, please tell us."
-],
-[
-"p",
-null,
-"If we make a decision that you can appeal against, we’ll write to you about the decision and tell you what to do if you disagree. For more information about appeals, go to GOV.UK and search ‘disagree with a tax decision or penalty’."
+"If there’s something that you don’t agree with, please tell us. If we make a decision you can appeal against, we’ll write to you about the decision and tell you what to do if you disagree. For more information about appeals, go to GOV.UK and search ‘disagree with a tax decision or penalty’."
 ],
 [
 "h",
@@ -728,7 +728,7 @@ null,
 [
 "p",
 null,
-"The European Convention on Human Rights gives you certain important rights. If we’re considering penalties, we’ll tell you. We’ll also tell you that these rights apply and ask you to confirm that you understand them. These rights are that:"
+"The European Convention on Human Rights gives you certain important rights. If we’re considering penalties, we’ll tell you. We’ll also tell you these rights apply and ask you to confirm that you understand them. These rights are:"
 ],
 [
 "li",
@@ -763,12 +763,7 @@ null,
 [
 "p",
 null,
-"You can find full details about these rights in our factsheet CC/FS9 ‘The Human Rights Act and penalties’."
-],
-[
-"p",
-null,
-"Go to GOV.UK and search ‘CC/FS9’."
+"You can find full details about these rights in our factsheet CC/FS9 ‘The Human Rights Act and penalties’. Go to GOV.UK and search ‘CC/FS9’."
 ],
 [
 "h",
@@ -978,21 +973,6 @@ null,
 [
 "h",
 null,
-"If you need extra support"
-],
-[
-"p",
-null,
-"If you have any health or personal circumstances that may make it difficult for you to deal with us, please tell the officer who contacted you. They’ll help you in whatever way they can. For more information about this, go to GOV.UK and search ‘get help from HMRC if you need extra support’."
-],
-[
-"p",
-null,
-"You can also ask someone else to deal with us on your behalf. For example, a professional adviser, friend or relative. However, we may still need to talk or write to you directly about some things. If we need to write to you, we’ll send a copy to the person you’ve asked us to deal with. If we need to talk to you, they can be with you when we do, if you prefer."
-],
-[
-"h",
-null,
 "Additional information"
 ],
 [
@@ -1016,5 +996,5 @@ null,
 "Please tell the person or office you’ve been dealing with. They’ll try to put things right. If you are still not happy, they’ll tell you how to make a formal complaint."
 ]
 ],
-"sha": "1e651a53ca58"
+"sha": "e489b40ae8ca"
 }

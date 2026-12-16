@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/dismissal",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Dismissal: your rights",
@@ -13,37 +13,57 @@ null,
 [
 "p",
 null,
-"Dismissal is when your employer ends your employment - they do not always have to give you notice."
-],
-[
-"p",
-null,
-"If you’re dismissed, your employer must show they’ve:"
+"A dismissal is when your employment comes to an end in one of the following ways:"
 ],
 [
 "li",
 1,
-"a valid reason that they can justify"
+"your employer ends your employment (also called ‘being sacked’ or ‘fired’)"
 ],
 [
 "li",
 1,
-"acted reasonably in the circumstances"
+"a fixed-term or limited-term contract expires without renewal"
+],
+[
+"li",
+1,
+"you resign because of a serious breach in your employment contract - known as constructive dismissal"
 ],
 [
 "p",
 null,
-"They must also:"
+"For a dismissal to be fair, your employer must be able to show they have:"
 ],
 [
 "li",
 2,
+"a valid, fair reason for dismissing you that they can justify"
+],
+[
+"li",
+2,
+"acted reasonably in all the circumstances"
+],
+[
+"p",
+null,
+"Acting reasonably means that your employer must have followed a fair procedure. Their decision to dismiss you must also be one that a reasonable employer could make in the same circumstances. This usually means that they must:"
+],
+[
+"li",
+3,
 "be consistent - for example, not dismiss you for doing something that they let other employees do"
 ],
 [
 "li",
-2,
-"have investigated the situation fully before dismissing you - for example, if a complaint was made about you"
+3,
+"investigate a situation fully before dismissing you - for example, if a complaint was made about you"
+],
+[
+"p",
+null,
+"If your employer did not have a fair reason for dismissing you, or did not act reasonably, you may be able to make an unfair dismissal claim to an employment tribunal. You should try to resolve the issue directly with your employer first."
 ],
 [
 "p",
@@ -53,53 +73,18 @@ null,
 [
 "h",
 null,
-"Notice period"
+"Automatically unfair reasons for dismissal"
 ],
 [
 "p",
 null,
-"You must be given at least the notice stated in your contract or the statutory minimum notice period, whichever is longer."
+"There are some reasons for dismissal that are classed as automatically unfair , such as being dismissed because you are pregnant or because you acted as a trade union representative."
 ],
 [
 "p",
 null,
-"There are some situations where you can be dismissed immediately - for example, for violence."
-],
-[
-"h",
-null,
-"Getting your dismissal in writing"
-],
-[
-"p",
-null,
-"You have the right to ask for a written statement from your employer giving the reasons why you’ve been dismissed if you’re an employee and have completed 2 years’ service."
-],
-[
-"p",
-null,
-"Your employer must supply the statement within 14 days of you asking for it."
-],
-[
-"p",
-null,
-"Your employer must give you a written statement if you’re dismissed while you are on Statutory Maternity Leave . You get this:"
-],
-[
-"li",
-3,
-"even if you’ve not asked for one"
-],
-[
-"li",
-3,
-"regardless of how long you’ve worked for your employer"
-],
-[
-"p",
-null,
-"Speak to your employer or check your employment status if you’re unsure of your employment status."
+"If you’re dismissed for an automatically unfair reason, you can usually make a claim from your first day of employment."
 ]
 ],
-"sha": "6c92a3e39fc3"
+"sha": "a66e38fa96ad"
 }

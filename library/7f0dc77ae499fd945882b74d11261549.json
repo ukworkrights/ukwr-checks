@@ -1,6 +1,6 @@
 {
 "url": "https://www.mygov.scot/homeowner-has-died",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "web",
 "title": "If the owner of your home dies - mygov.scot",
@@ -198,7 +198,7 @@ null,
 [
 "p",
 null,
-"You must apply within 6 months of the person's death."
+"You must apply within 12 months of the person's death."
 ],
 [
 "p",
@@ -261,5 +261,5 @@ null,
 "If you decide to rent out the property, you'll need to meet the legal responsibilities of a landlord ."
 ]
 ],
-"sha": "3a2135810ef0"
+"sha": "0e110742cc09"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/private-renting/your-rights-and-responsibilities",
-"read_at": "2026-12-09T21:16:06+00:00",
+"read_at": "2026-12-16T09:46:42+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Private renting",
@@ -43,7 +43,7 @@ null,
 [
 "li",
 1,
-"know who your landlord is"
+"know who your landlord is and that they’ve registered themselves and the property (if the property is in England)"
 ],
 [
 "li",
@@ -131,5 +131,5 @@ null,
 "You may have to deduct tax from your rent under HMRC ’s ‘ non-resident landlord scheme ’."
 ]
 ],
-"sha": "243fd9102238"
+"sha": "5b0d925f5795"
 }
