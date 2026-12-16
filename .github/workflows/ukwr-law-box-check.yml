@@ -37,7 +37,7 @@ jobs:
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: 'a3e24472ea6a'   # 15 Dec 2026: knock-on changes, joined quotes, start dates (owner's yes in a chat). Was e307c80c2e63
+      EXPECTED_FINGERPRINT: '182c46b7185b'   # 16 Dec 2026: knock-on scan stricter, laws already read are read once more. Was a3e24472ea6a
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UKWR_PAUSE: '6'   # 9 Dec 2026: legislation.gov.uk robots.txt asks for Crawl-delay: 5 (the script default of 2 was too fast)
     steps:
