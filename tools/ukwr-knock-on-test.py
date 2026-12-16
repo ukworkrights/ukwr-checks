@@ -30,6 +30,18 @@ ok({(a['kind'], a['num']) for a in c} == {('section', '98'), ('section', '124a')
 c = K.changes(law('<Body>' + P(1, 'In these Regulations “the 1996 Act” means the Employment Rights Act 1996.') + P(2, 'In section 47C of the 1996 Act, for “six” substitute “nine”.') + '</Body>'), names, known)
 ok(('section', '47c') in {(a['kind'], a['num']) for a in c}, 'a short name the new law gives')
 ok(K.wanted('ssi/2026/276', 'The Police Service of Scotland (Conduct) Amendment Regulations 2026') and not K.wanted('uksi/2026/5', 'The A12 Trunk Road (Temporary Speed Limit) Order 2026') and not K.wanted('ukpga/2026/3', 'Some Act 2026'), 'which laws are read')
+# 16 Dec 2026: the kinds of mention the first night took for changes (82 findings, none real)
+N2 = {K.tname('Police Act 1997'): 'ukpga/1997/50', K.tname('Electricity Act 1989'): 'ukpga/1989/29', K.tname('Town and Country Planning (General Permitted Development) (England) Order 2015'): 'uksi/2015/596',
+      K.tname('Trade Union and Labour Relations (Consolidation) Act 1992'): 'ukpga/1992/52', K.tname('Parliamentary Commissioner Act 1967'): 'ukpga/1967/13'}; K2 = set(N2.values())
+def got2(*t): return {(a['law'], a['kind'], a['num']) for a in K.changes(law('<Schedule id="s"><ScheduleBody>' + ''.join(P(i + 1, x_) for i, x_ in enumerate(t)) + '</ScheduleBody></Schedule>'), N2, K2)}
+ok(not got2('In the Schedule (fees for information under section 116A of the Police Act 1997), in sub-paragraph (a), for “x” substitute “y”.'), 'a section only mentioned')
+ok(not got2('The Town and Country Planning (General Permitted Development) (England) Order 2015 is amended in accordance with articles 3 to 9.'), 'the new law\'s own articles')
+ok(not got2('“the undertaking” has the meaning given in article 2(1) of this Order and paragraph 2 of Schedule 6 to the Electricity Act 1989, substituted by this Order.'), 'a definition')
+ok(not got2('In Schedule A2 (tribunal jurisdictions to which section 207A applies) to the Trade Union and Labour Relations (Consolidation) Act 1992, after the entry relating to section 189 of that Act insert “x”.') & {('ukpga/1992/52', 'section', '207a'), ('ukpga/1992/52', 'section', '189')}, 'a heading in brackets')
+ok(got2('In Schedule 2 to the Parliamentary Commissioner Act 1967, omit paragraph 4.', 'The Hallmarking Act 1973 is amended as follows.', 'In section 6(3) (standard trial plates), for “x” substitute “y”.') == {('ukpga/1967/13', 'paragraph', '4'), ('ukpga/1967/13', 'schedule', '2')} or ('ukpga/1967/13', 'section', '6') not in got2('In Schedule 2 to the Parliamentary Commissioner Act 1967, omit paragraph 4.', 'The Hallmarking Act 1973 is amended as follows.', 'In section 6(3) (standard trial plates), for “x” substitute “y”.'), 'another law that starts in between')
+G1 = 'https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-d-porches/paragraph/D.1'
+c = K.changes(law('<Schedule id="s"><ScheduleBody>' + P(1, 'In the Town and Country Planning (General Permitted Development) (England) Order 2015, Class D of Part 2 of Schedule 2 is amended as follows.') + P(2, 'In paragraph D.1 of Part 2, omit “x”.') + '</ScheduleBody></Schedule>'), N2, K2)
+ok(not any(K.touches(a, G1) for a in c) and any(K.touches(a, G1.replace('part/1', 'part/2')) for a in c), 'the right Part of a schedule: %s' % [(a['kind'], a['num'], a['parts']) for a in c])
 rows, more = K.feed_entries('<leg:page>1</leg:page><leg:morePages>2</leg:morePages><entry><id>' + ID + 'uksi/2026/7</id><title>The X Regulations 2026</title><published>2026-12-14T10:00:00Z</published></entry>')
 ok(rows == [('uksi/2026/7', 'The X Regulations 2026', '2026-12-14')] and more, 'the list of new laws')
 

@@ -184,7 +184,9 @@ upd += [u for u in urls if item_of(u) in updated and u not in set(soon) and u no
 todo = soon + upd + [u for u in todo if u not in set(soon) and u not in set(upd)]
 # 15 Dec 2026: knock-on changes. Read each new instrument's own text once; keep the ones that change a provision we quote.
 KNOCK_MAX = int(os.environ.get('UKWR_KNOCK_MAX', '250')); KNOCK_FROM = '2026-05-01'
-kn = state.get('knock') or {'queue': [], 'read': [], 'lists': {}, 'day': '', 'hits': []}
+KNOCK_V = 2                                                  # 16 Dec 2026: the reader got stricter, so the laws read by the first version are read once more
+kn = state.get('knock') or {'queue': [], 'read': [], 'lists': {}, 'day': '', 'hits': [], 'v': KNOCK_V}
+if kn.get('v') != KNOCK_V: kn['queue'] = kn['queue'] + kn['read']; kn['read'] = []; kn['hits'] = []; kn['v'] = KNOCK_V
 kn_read = 0; kn_note = ''
 def knock_list(url):
     global kn_note

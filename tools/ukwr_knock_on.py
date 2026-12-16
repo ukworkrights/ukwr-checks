@@ -21,7 +21,13 @@ NOISE = re.compile(r'(?i)(road traffic|trunk road|\(a\d+|\ba\d+\b|\bm\d+\b|motor
 KINDS = {'section': 'section', 'sections': 'section', 'regulation': 'regulation', 'regulations': 'regulation', 'article': 'article',
          'articles': 'article', 'rule': 'rule', 'rules': 'rule', 'paragraph': 'paragraph', 'paragraphs': 'paragraph', 'schedule': 'schedule'}
 VERB = re.compile(r'(?i)\b(amended|substitute[ds]?|insert(?:ed)?|omit(?:ted)?|repealed|revoked|for the words|at the end add|renumber)')
-REF = re.compile(r'(?i)\b(sections?|regulations?|articles?|rules?|paragraphs?|schedule)\s+((?:[0-9]+[A-Za-z]{0,3}(?:\([^)\s]{1,5}\))*(?:\s*(?:,|and|or|to)\s*)?)+)')
+REF = re.compile(r'\b((?i:sections?|regulations?|articles?|rules?|paragraphs?|schedule))\s+((?:(?:[0-9]+[A-Za-z]{0,3}|[A-Z](?:\.[0-9]+[A-Z]?)?)(?:\([^)\s]{1,5}\))*(?:\s*(?:,|and|or|to)\s*)?)+)(?![A-Za-z])')
+# 16 Dec 2026: the first night raised 82 findings and none was real. A reference counts only where the new law acts on it
+# ("In rule 6(3)(b)", "After section 12", "Omit regulation 4", "section 12 is repealed"), not where it only mentions it
+# ("under section 116A of the Police Act 1997", "amended in accordance with regulations 3 to 10", "article 2(1) of this Order").
+ACTS = re.compile(r'(?:^|[—:;,.]|\band|\]|\b[0-9]{1,3}[A-Z]?|\s[a-z]{1,2}|\([0-9a-z]{1,4}\))\s*(?:In|in|After|after|Before|before|For|for|Omit|omit)\s+(?:the (?:heading (?:to|of)|table in|entry for) )?$')
+DONE = re.compile(r'^[^.;]{0,60}?\b(?:is|are) (?:further )?(?:amended|omitted|repealed|revoked|substituted)\b')
+OWN = re.compile(r'^\s*(?:\([^)]{0,80}\)\s*)?(?:of|to) (?:this|these) (?:Order|Regulations|Rules|Scheme|Act)\b')
 TITLE = re.compile(r'((?:[A-Z(][^,;:“”"]{3,220}?)\b(?:Act|Order|Regulations|Rules|Measure|Scheme)\b(?:\s*\([^)]{2,40}\))*\s+(?:18|19|20)\d\d)')
 
 
@@ -32,7 +38,7 @@ def item_of(u):
 
 def tname(t):
     """A law's title as a key: small letters and digits only, no leading "the"."""
-    return re.sub(r'^the(?=[a-z])', '', re.sub(r'[^a-z0-9]+', '', html.unescape(t or '').lower()))
+    return re.sub(r'^the(?=[a-z0-9])', '', re.sub(r'[^a-z0-9]+', '', html.unescape(t or '').lower()))
 
 
 def title_in(name):
@@ -46,6 +52,9 @@ def prov_of(url):
     p = re.findall(r'/(section|regulation|article|rule|paragraph)/([0-9]+[A-Za-z]*)', url)
     s = re.search(r'/schedule(?:/([0-9]+[A-Za-z]*))?', url)
     if p: return item_of(url), p[0][0], p[0][1].lower(), bool(s)
+    q = re.search(r'/paragraph/([A-Z](?:\.[0-9]+[A-Z]?)?)$', url)  # planning classes: paragraph A.1 of Part 1
+    if q: return item_of(url), 'paragraph', q.group(1).lower(), True
+    if re.search(r'/schedule/[^/]+/.+', url): return item_of(url), '', '', True   # a part or heading of a schedule: too wide to match by number
     if s: return item_of(url), 'schedule', (s.group(1) or '').lower(), True
     return item_of(url), '', '', False
 
@@ -111,22 +120,25 @@ def changes(x, names, known):
         for c in e:
             if _tag(c) == 'Title' or _tag(c) == 'TitleBlock': title = words(c) or title
         if t == 'P1':
-            w = words(e); laws = named(w, names, short, known) or (named(title, names, short, known) if title else [])
-            if laws: 
-                if re.search(r'(?i)amended as follows|amended in accordance|as follows', w) or len(laws) == 1: cur[0], cur[1] = laws[0], part
-            elif cur[1] == part and cur[0] and not re.search(r'\[\[', w): laws = [cur[0]]
-            else: cur[0] = None
+            w = words(e); laws = acted_on(w, names, short, known)
+            other = [m for m in TITLE.finditer(w) if not named(m.group(0), names, short, known) and re.match(r'[^.;]{0,90}\b(?:is|are) (?:further )?amended', w[m.end():])]
+            if not laws and title and not other: laws = named(title, names, short, known) if re.search(r'(?i)amend|revo|repeal|modif', title) else []
+            if laws: cur[0], cur[1] = (laws[0], part) if len(laws) == 1 else (None, None)
+            elif other or (title and TITLE.search(title) and re.search(r'(?i)amend', title)): cur[0] = None   # another law, one we do not quote
+            elif cur[1] == part and cur[0]: laws = [cur[0]]
             if laws and VERB.search(w):
                 clean = re.sub(r'“[^”]{0,400}”', '“…”', re.sub(r'\[\[[^\]]*\]\]', ' ', w))   # words being taken out are not provisions being changed
+                parts_ = re.findall(r'\bPart ([0-9]+[A-Z]?)\b', clean)
                 for m in REF.finditer(clean):
+                    if OWN.match(clean[m.end():]) or not (ACTS.search(clean[:m.start()]) or DONE.match(clean[m.end():])): continue
                     k = KINDS[m.group(1).lower()]
-                    for n in re.findall(r'(?:^|[\s,])([0-9]+[A-Za-z]{0,3})(?=[\s,(]|$)', m.group(2)):
+                    for n in re.findall(r'(?:^|[\s,])([0-9]+[A-Za-z]{0,3}|[A-Z](?:\.[0-9]+[A-Z]?)?)(?=[\s,(]|$)', m.group(2)):
                         if re.fullmatch(r'(18|19|20)\d\d', n): continue     # "Regulations 2025" is a year
                         for law in laws:
                             key = (law, k, n.lower())
                             if key in seen: continue
                             seen.add(key)
-                            out.append({'law': law, 'kind': k, 'num': n.lower(), 'at': (e.get('IdURI') or '').split('/id/')[-1],
+                            out.append({'law': law, 'kind': k, 'num': n.lower(), 'parts': parts_, 'at': (e.get('IdURI') or '').split('/id/')[-1],
                                         'words': clean[max(0, m.start() - 20):m.end() + 180].strip()})
             return
         for c in e: walk(c, title, part)
@@ -149,11 +161,34 @@ def named(w, names, short, known):
     return got
 
 
+def acted_on(w, names, short, known):
+    """The quoted laws this paragraph changes, not those it only mentions: "X is amended as follows", "In section 47C of X", "X is revoked"."""
+    t = re.sub(r'\s*\[\[([^\]]+)\]\]', lambda m: ' ⟦%s⟧' % m.group(1), w); got = []
+    ends = [(m.start(), m.end(), named(m.group(0), names, short, known)) for m in TITLE.finditer(t)]
+    ends += [(m.start(), m.end(), [m.group(1)] if m.group(1) in known else []) for m in re.finditer('⟦([^⟧]+)⟧', t)]
+    for m in re.finditer(r'\bthe ([0-9]{4} [A-Z][A-Za-z ]{2,50}|[A-Z][A-Za-z ]{2,50})', t):
+        k = tname(m.group(1)); hit = [i for s_, i in short.items() if k.startswith(s_)]
+        if hit: ends.append((m.start(), m.end(), hit[:1]))
+    for a, b, laws in ends:
+        if not laws: continue
+        after = re.sub('⟦[^⟧]*⟧', '', t[b:b + 200]); before = t[max(0, a - 260):a]
+        acts = re.match(r'[^.;]{0,90}?\b(?:is|are) (?:further )?(?:amended|revoked|repealed)', after)
+        if not acts:
+            refs = [m for m in REF.finditer(before)]
+            acts = any(ACTS.search(before[:m.start()]) and re.match(r'\s*(?:\([^)]{0,120}\)\s*)?(?:of|to) ', before[m.end():]) and not re.search(r'[.;]', before[m.end():]) for m in refs)
+        if acts:
+            for i in laws:
+                if i not in got: got.append(i)
+    return got
+
+
 def touches(change, url):
     """Does this change name the provision the link points to?"""
     item, kind, num, sched = prov_of(url)
     if item != change['law'] or not num or num != change['num']: return False
-    return kind == change['kind'] or (sched and kind == 'paragraph' and change['kind'] in ('rule', 'paragraph', 'regulation', 'article'))
+    pt = re.search(r'/part/([0-9]+[A-Z]?)', url)
+    if pt and change.get('parts') and pt.group(1) not in change['parts']: return False     # another Part of the same schedule
+    return kind == change['kind'] or (sched and kind == 'paragraph' and change['kind'] == 'rule')
 
 
 def shown(x, amending):
