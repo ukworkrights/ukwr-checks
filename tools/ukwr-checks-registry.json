@@ -424,7 +424,8 @@
    "pc": false,
    "issue": false,
    "wakes": [
-    "inbox"
+    "inbox",
+    "C"
    ],
    "woken_by": "check",
    "baseline": false,

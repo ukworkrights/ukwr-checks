@@ -7,10 +7,14 @@ workflow .github/workflows/ukwr-brief.yml in the private site repo (when an inbo
 (its STEP 5), and on Mondays the weekly update wrote a second Brief to the dashboard for "UKWR records (API)" to copy over it.
 needsYou, in order: rows a chat added (any link that is not a github.com issue or pull request), kept as they are; one row
 per open ukwr-inbox issue; one per open preview into main (not HELD); one per open ukwr-checks pull request.
+news (19 Dec 2026, the owner's pick "Short list in the Brief"): the update emails the inbox task listed (LinkedIn newsletters,
+The Week and the official update emails), read from news.json beside brief.json on the records branch (the one file the
+inbox task "UKWR inbox (API)" writes there: {"at", "items": [...]}), up to 15 items no older than 7 days, each
+{"title", "link", "from", "date"}. Titles and links only, never a build. This writer never reads mail itself.
 checks: the status rows on the ukwr-checks status branch (red: failed or past its due_again_by; amber: findings; green: the rest).
 Needs gh signed in with read access to the private repo. Writes nothing but the file it is given.
 Usage: python3 tools/ukwr-brief.py <path to brief.json> [--by "<who>"] [--dry]"""
-import json, re, subprocess, sys, datetime, base64
+import json, os, re, subprocess, sys, datetime, base64
 try:
     from zoneinfo import ZoneInfo
 except Exception:
@@ -55,6 +59,21 @@ def main():
             needs.append({'item': 'Publish: ' + p['title'], 'detail': 'Waiting for your Merge.', 'link': p['html_url'], 'status': 'amber'})
     for p in gh('repos/%s/pulls?state=open&per_page=100' % CHECKS) or []:
         needs.append({'item': 'Merge ukwr-checks #%d: %s' % (p['number'], p['title']), 'detail': 'Waiting for your Merge.', 'link': p['html_url'], 'status': 'amber'})
+    news = []
+    try:
+        src = json.load(open(os.path.join(os.path.dirname(os.path.abspath(path)), 'news.json'), encoding='utf-8')).get('items') or []
+    except Exception:
+        src = []
+    for r in src:
+        if not isinstance(r, dict) or not r.get('title'):
+            continue
+        try:
+            if (now.date() - datetime.date.fromisoformat(str(r.get('date') or '')[:10])).days > 7:
+                continue
+        except ValueError:
+            continue
+        news.append({k: str(r.get(k) or '')[:200] for k in ('title', 'link', 'from', 'date')})
+    news = news[:15]
     counts = {'green': 0, 'amber': 0, 'red': 0}
     for f in gh('repos/%s/contents/status?ref=status' % CHECKS) or []:
         if not f['name'].endswith('.json'):
@@ -76,12 +95,12 @@ def main():
         live = json.loads(base64.b64decode(gh('repos/%s/contents/ukwr-build.json' % SITE)['content']))['build']
     except Exception:
         pass
-    doc = {'at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'by': by, 'date': today, 'needsYou': needs, 'checks': counts, 'live': live,
+    doc = {'at': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'by': by, 'date': today, 'needsYou': needs, 'news': news, 'checks': counts, 'live': live,
            'copiedAt': now.strftime('%Y-%m-%dT%H:%M:%SZ')}
     if not dry:
         json.dump(doc, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-    print('brief: needs you %d (kept from chats %d), checks %d green %d amber %d red, live %s%s' % (
-        len(needs), sum(1 for r in needs if not gh_link.match(str(r.get('link') or ''))), counts['green'], counts['amber'], counts['red'], live, ' (dry run, not written)' if dry else ''))
+    print('brief: news %d, needs you %d (kept from chats %d), checks %d green %d amber %d red, live %s%s' % (
+        len(news), len(needs), sum(1 for r in needs if not gh_link.match(str(r.get('link') or ''))), counts['green'], counts['amber'], counts['red'], live, ' (dry run, not written)' if dry else ''))
 
 if __name__ == '__main__':
     main()
