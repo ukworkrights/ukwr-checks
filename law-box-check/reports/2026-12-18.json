@@ -1,0 +1,1814 @@
+{
+ "at": "2026-12-18T21:10:24+00:00",
+ "boxes": 18498,
+ "links": 7813,
+ "checked_tonight": 316,
+ "requests": 443,
+ "left_this_round": 0,
+ "stopped": "",
+ "kinds": {
+  "made_link": 29,
+  "part_quote": 46,
+  "outstanding": 31,
+  "not_in_law": 1
+ },
+ "read_first_for_dates": 0,
+ "law_updates": {
+  "days": [
+   "2026-12-17"
+  ],
+  "feed_done": "2026-12-16",
+  "feed_pages": 14,
+  "laws_updated_quoted": [
+   "asp/2011/1",
+   "ukpga/1989/41"
+  ],
+  "links_read_first": 43,
+  "left_for_tomorrow": 0,
+  "note": "the feed answered 502 on 2026-12-17: carries on tomorrow"
+ },
+ "knock_on": {
+  "laws_read": 102,
+  "laws_waiting": 0,
+  "laws_read_in_all": 837,
+  "matches": 107,
+  "day": "2026-12-17",
+  "note": ""
+ },
+ "resorting": 0,
+ "open": 4117,
+ "baseline": false,
+ "new": [],
+ "new_count": 0,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/2026/1294/made|",
+   "kind": "made_link",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is Acas early conciliation?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1294/made",
+   "name": "Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026, regulations 1(2) and (4), 2 and 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "Council and housing association homes: what is Awaab's Law?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-tribunals-disputes.html|https://www.legislation.gov.uk/uksi/2026/1294/made|",
+   "kind": "made_link",
+   "guide": "guide-tribunals-disputes.html",
+   "heading": "What is Acas early conciliation?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1294/made",
+   "name": "Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026, regulations 1(2) and (4), 2 and 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, regulation 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/schedule/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/schedule/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, schedule",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "part_quote|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/11|unit1thisparagraphappliestoainvestigatio",
+   "kind": "part_quote",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "How do I complain that a public authority broke its equality scheme?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/11",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 11(1)(b)",
+   "detail": {
+    "ours": "any other investigation carried out by the Commission where it believes that a public authority may have failed to comply with a scheme approved or made under p",
+    "missing_letters": 63,
+    "unit_letters": 208,
+    "missing_starts": "1thisparagraphappliestoainvestigationsrequiredbyparagraph10a"
+   },
+   "first_seen": "2026-12-09"
+  },
+  {
+   "key": "part_quote|guide-service-complaints.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/4|unit2thestatementofcomplaintmuststateaho",
+   "kind": "part_quote",
+   "guide": "guide-service-complaints.html",
+   "heading": "What are the time limits for a service complaint?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/4",
+   "name": "The Armed Forces (Service Complaints) Regulations 2015, regulation 4(2)(d)",
+   "detail": {
+    "ours": "if the complaint is not made within the period which applies under regulation 6(1), (4) or (5), the reason why the complaint was not made within that period",
+    "missing_letters": 522,
+    "unit_letters": 707,
+    "missing_starts": "2thestatementofcomplaintmuststateahowthecomplainantthinkshim"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-armed-forces.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/6|unit61subjecttoparagraphs4and5apersonmay",
+   "kind": "part_quote",
+   "guide": "guide-armed-forces.html",
+   "heading": "What are the time limits for a service complaint?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/6",
+   "name": "Armed Forces (Service Complaints) Regulations 2015, regulation 6(4)",
+   "detail": {
+    "ours": "(4) If a matter is or has been capable of being pursued as a claim under Chapter 3 of Part 9 of the Equality Act 2010, a service complaint may not be made about",
+    "missing_letters": 342,
+    "unit_letters": 1608,
+    "missing_starts": "3whereitappearstothespecifiedofficerthatbeforeaservicecompla"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-service-complaints.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/9|unit3thepersonorpanelofpersonsappointedt",
+   "kind": "part_quote",
+   "guide": "guide-service-complaints.html",
+   "heading": "How is my complaint decided?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/9",
+   "name": "The Armed Forces (Service Complaints) Regulations 2015, regulation 9(3)",
+   "detail": {
+    "ours": "must notify the complainant in writing of a decision made under paragraph (2)(a) or (b), giving reasons for the decision.",
+    "missing_letters": 101,
+    "unit_letters": 195,
+    "missing_starts": "3thepersonorpanelofpersonsappointedtodealwiththeservicecompl"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/schedule/1|httpwwwlegislationgovukiduksi20261268sch",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "How is my income counted?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/schedule/1",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, Schedule 1, paragraph 9",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1268",
+    "provision": "Sch. 1 para. 44B",
+    "reaches": "E+W",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/schedule/2|httpwwwlegislationgovukiduksi20261268sch",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "What about less common situations?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/schedule/2",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, Schedule 2, paragraph 3",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1268",
+    "provision": "Sch. 2 para. 45",
+    "reaches": "E+W",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/schedule/2|unit5inthisparagraphchildistobeconstrued",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "Will I have to sell my home to pay for a care home?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/schedule/2",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, Schedule 2, paragraph 4",
+   "detail": {
+    "ours": "“qualifying relative” means the adult’s - partner; other family member or relative who is aged 60 or over or who is incapacitated; or child who is under 18.",
+    "missing_letters": 87,
+    "unit_letters": 209,
+    "missing_starts": "5inthisparagraphchildistobeconstruedinaccordancewithsection1"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/78|httpwwwlegislationgovukidasp202616s781a",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-scotland.html",
+   "heading": "Can a foster carer go to a children's hearing?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/78",
+   "name": "Children's Hearings (Scotland) Act 2011, section 78",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 78(1)(a)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/60|httpwwwlegislationgovukidasp202616s602b",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/60",
+   "name": "Children's Hearings (Scotland) Act 2011, section 60",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 60(2)(b)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/60|httpwwwlegislationgovukidasp202616s602a",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/60",
+   "name": "Children's Hearings (Scotland) Act 2011, section 60",
+   "detail": {
+    "change": "word inserted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 60(2)(a)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/60|httpwwwlegislationgovukidasp202616s604",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/60",
+   "name": "Children's Hearings (Scotland) Act 2011, section 60",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 60(4)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/60|httpwwwlegislationgovukidasp202616s6056",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/60",
+   "name": "Children's Hearings (Scotland) Act 2011, section 60",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 60(5)(6)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/64|httpwwwlegislationgovukidasp202616s641b",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/64",
+   "name": "Children's Hearings (Scotland) Act 2011, section 64",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 64(1)(b)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/64|httpwwwlegislationgovukidasp202616s641a",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/64",
+   "name": "Children's Hearings (Scotland) Act 2011, section 64",
+   "detail": {
+    "change": "word inserted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 64(1)(a)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-reporting-care-concerns-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/64|httpwwwlegislationgovukidasp202616s643",
+   "kind": "outstanding",
+   "guide": "guide-reporting-care-concerns-scotland.html",
+   "heading": "Harm to a child: who do I tell in Scotland?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/64",
+   "name": "Children's Hearings (Scotland) Act 2011, section 64",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/asp/2026/16",
+    "provision": "s. 64(3)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-11-30"
+  },
+  {
+   "key": "outstanding|guide-school-attendance-scotland.html|https://www.legislation.gov.uk/asp/2011/1/section/67|httpwwwlegislationgovukidasp20245s676",
+   "kind": "outstanding",
+   "guide": "guide-school-attendance-scotland.html",
+   "heading": "Can my child be referred to a children's hearing for not going to school?",
+   "url": "https://www.legislation.gov.uk/asp/2011/1/section/67",
+   "name": "Children's Hearings (Scotland) Act 2011, section 67",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/asp/2024/5",
+    "provision": "s. 67(6)",
+    "reaches": "S",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-school-attendance-england.html|https://www.legislation.gov.uk/ukpga/1989/41/schedule/3/paragraph/13|unit2whereaneducationsupervisionorderism",
+   "kind": "part_quote",
+   "guide": "guide-school-attendance-england.html",
+   "heading": "What is an education supervision order?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/schedule/3/paragraph/13",
+   "name": "Children Act 1989, Schedule 3 paragraph 13",
+   "detail": {
+    "ours": "(iii) sections 411 and 423 of that Act (parental preference and appeals against admission decisions);",
+    "missing_letters": 359,
+    "unit_letters": 898,
+    "missing_starts": "cayouthrehabilitationordermadeunderchapter1ofpart9ofthesente"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-school-attendance-england.html|https://www.legislation.gov.uk/ukpga/1989/41/schedule/3/paragraph/13|httpwwwlegislationgovukidukpga202621sch3",
+   "kind": "outstanding",
+   "guide": "guide-school-attendance-england.html",
+   "heading": "What is an education supervision order?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/schedule/3/paragraph/13",
+   "name": "Children Act 1989, Schedule 3 paragraph 13",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+    "provision": "Sch. 3 para. 13(2)(b)(i)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-school-attendance-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/schedule/3/paragraph/13|unit2whereaneducationsupervisionorderism",
+   "kind": "part_quote",
+   "guide": "guide-school-attendance-wales.html",
+   "heading": "What is an education supervision order?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/schedule/3/paragraph/13",
+   "name": "Children Act 1989, Schedule 3 paragraph 13",
+   "detail": {
+    "ours": "(iii) sections 411 and 423 of that Act (parental preference and appeals against admission decisions);",
+    "missing_letters": 359,
+    "unit_letters": 898,
+    "missing_starts": "cayouthrehabilitationordermadeunderchapter1ofpart9ofthesente"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga201619s17",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "How is a child in need assessed?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "amendment to earlier affecting provision 2002 c. 41, Sch. 3",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2016/19",
+    "provision": "s. 17",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga20125s179",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "How is a child in need assessed?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+    "provision": "s. 17(9)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga20125s1712",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "How is a child in need assessed?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+    "provision": "s. 17(12)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga200924s179",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "How is a child in need assessed?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2009/24",
+    "provision": "s. 17(9)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|unit1itshallbethegeneraldutyofeverylocal",
+   "kind": "part_quote",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "ours": "(b) so far as is consistent with that duty, to promote the upbringing of such children by their families,",
+    "missing_letters": 67,
+    "unit_letters": 316,
+    "missing_starts": "byprovidingarangeandlevelofservicesappropriatetothosechildre"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|unit171itshallbethegeneraldutyofeveryloc",
+   "kind": "part_quote",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "ours": "(6) The services provided by a local authority in the exercise of functions conferred on them by this section may include providing accommodation and giving ass",
+    "missing_letters": 776,
+    "unit_letters": 3575,
+    "missing_starts": "11forthepurposesofthispartachildisdisabledifheisblinddeaford"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|unit4abeforedeterminingwhatifanyservices",
+   "kind": "part_quote",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "ours": "(b) give due consideration (having regard to his age and understanding) to such wishes and feelings of the child as they have been able to ascertain.",
+    "missing_letters": 205,
+    "unit_letters": 399,
+    "missing_starts": "4abeforedeterminingwhatifanyservicestoprovideforaparticularc"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|unit10forthepurposesofthispartachildshal",
+   "kind": "part_quote",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "ours": "and “ family ”, in relation to such a child, includes any person who has parental responsibility for the child and any other person with whom he has been living",
+    "missing_letters": 56,
+    "unit_letters": 493,
+    "missing_starts": "10forthepurposesofthispartachildshallbetakentobeinneedifahei"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga201619s17",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "amendment to earlier affecting provision 2002 c. 41, Sch. 3",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2016/19",
+    "provision": "s. 17",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga20125s179",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+    "provision": "s. 17(9)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga20125s1712",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2012/5",
+    "provision": "s. 17(12)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/ukpga/1989/41/section/17|httpwwwlegislationgovukidukpga200924s179",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can the council give in England?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/17",
+   "name": "Children Act 1989, section 17",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2009/24",
+    "provision": "s. 17(9)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/2|unit2whereachildsfatherandmotherwerenotm",
+   "kind": "part_quote",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "Who has parental responsibility?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/2",
+   "name": "Children Act 1989, section 2",
+   "detail": {
+    "ours": "(a) the mother shall have parental responsibility for the child;",
+    "missing_letters": 130,
+    "unit_letters": 271,
+    "missing_starts": "bthefathershallhaveparentalresponsibilityforthechildifhehasa"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-children-send.html|https://www.legislation.gov.uk/ukpga/1989/41/section/22|unit221inthissectionanyreferencetoachild",
+   "kind": "part_quote",
+   "guide": "guide-children-send.html",
+   "heading": "What about children in the council's care?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/22",
+   "name": "Children Act 1989, section 22",
+   "detail": {
+    "ours": "(3A) The duty of a local authority under subsection (3)(a) to safeguard and promote the welfare of a child looked after by them includes in particular a duty to",
+    "missing_letters": 1443,
+    "unit_letters": 2343,
+    "missing_starts": "3capersonappointedbyalocalauthorityundersubsection3bmustbean"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-children-send.html|https://www.legislation.gov.uk/ukpga/1989/41/section/22|unit3itshallbethedutyofalocalauthoritylo",
+   "kind": "part_quote",
+   "guide": "guide-children-send.html",
+   "heading": "What about children in the council's care?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/22",
+   "name": "Children Act 1989, section 22",
+   "detail": {
+    "ours": "(b) to make such use of services available for children cared for by their own parents as appears to the authority reasonable in his case.",
+    "missing_letters": 54,
+    "unit_letters": 200,
+    "missing_starts": "3itshallbethedutyofalocalauthoritylookingafteranychildatosaf"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/33|httpwwwlegislationgovukidukpga202619s333",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "What does it mean if a child is put in the care of the council?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/33",
+   "name": "Children Act 1989, section 33",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2026/19",
+    "provision": "s. 33(3A)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-school-attendance-england.html|https://www.legislation.gov.uk/ukpga/1989/41/section/36|httpwwwlegislationgovukidukpga202621s365",
+   "kind": "outstanding",
+   "guide": "guide-school-attendance-england.html",
+   "heading": "What is an education supervision order?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/36",
+   "name": "Children Act 1989, section 36",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2026/21",
+    "provision": "s. 36(5)(a)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/4|httpwwwlegislationgovukidukpga200924s41a",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "How do I get parental responsibility?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/4",
+   "name": "Children Act 1989, section 4",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2009/24",
+    "provision": "s. 4(1A)(aa)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/4|httpwwwlegislationgovukidukpga200924s41c",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "How do I get parental responsibility?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/4",
+   "name": "Children Act 1989, section 4",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2009/24",
+    "provision": "s. 4(1C)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/4ZA|httpwwwlegislationgovukidukpga200924s4za",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "Who has parental responsibility?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/4ZA",
+   "name": "Children Act 1989, section 4ZA",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2009/24",
+    "provision": "s. 4ZA(3A)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-england.html|https://www.legislation.gov.uk/ukpga/1989/41/section/70|unit701apersonshallbeguiltyofanoffenceif",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-england.html",
+   "heading": "Do I have to tell the council about a private fostering arrangement?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/70",
+   "name": "Children Act 1989, section 70",
+   "detail": {
+    "ours": "(2) Where a person contravenes section 68(3), he shall not be guilty of an offence under this section if he proves that he did not know, and had no reasonable g",
+    "missing_letters": 765,
+    "unit_letters": 2018,
+    "missing_starts": "4apersonguiltyofanoffenceundersubsection1bcorgshallbeliableo"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/70|unit701apersonshallbeguiltyofanoffenceif",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Do I have to tell the council about a private fostering arrangement?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/70",
+   "name": "Children Act 1989, section 70",
+   "detail": {
+    "ours": "(2) Where a person contravenes section 68(3), he shall not be guilty of an offence under this section if he proves that he did not know, and had no reasonable g",
+    "missing_letters": 765,
+    "unit_letters": 2018,
+    "missing_starts": "4apersonguiltyofanoffenceundersubsection1bcorgshallbeliableo"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/8|unit1inthisactchildarrangementsordermean",
+   "kind": "part_quote",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "What happens if we go to court about a child?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/8",
+   "name": "Children Act 1989, section 8(1)",
+   "detail": {
+    "ours": "“a specific issue order” means an order giving directions for the purpose of determining a specific question which has arisen, or which may arise, in connection",
+    "missing_letters": 118,
+    "unit_letters": 586,
+    "missing_starts": "withwhomachildistolivespendtimeorotherwisehavecontactandwhen"
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/8|httpwwwlegislationgovukidukpga202619s83",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "What happens if we go to court about a child?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/8",
+   "name": "same section",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2026/19",
+    "provision": "s. 8(3)",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "outstanding|guide-family-rights-england-wales.html|https://www.legislation.gov.uk/ukpga/1989/41/section/8|httpwwwlegislationgovukidukpga199627s83",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-england-wales.html",
+   "heading": "What happens if we go to court about a child?",
+   "url": "https://www.legislation.gov.uk/ukpga/1989/41/section/8",
+   "name": "same section",
+   "detail": {
+    "change": "amended (prosp.)",
+    "by": "http://www.legislation.gov.uk/id/ukpga/1996/27",
+    "provision": "s. 8(3)",
+    "reaches": "E+W",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-06"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2015/1818/regulation/26|unit1wheretheresponsibleauthorityissatis",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend get temporary approval as a foster carer?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/1818/regulation/26",
+   "name": "The Care Planning, Placement and Case Review (Wales) Regulations 2015, regulation 26",
+   "detail": {
+    "ours": "(b) it is necessary for C to be placed with the connected person before the connected person's suitability to be a local authority foster parent has been assess",
+    "missing_letters": 164,
+    "unit_letters": 559,
+    "missing_starts": "itmayapprovethatpersonasalocalauthorityfosterparentforatempo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2015/1818/regulation/26|unit2beforemakingaplacementunderparagrap",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can a relative or friend get temporary approval as a foster carer?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/1818/regulation/26",
+   "name": "The Care Planning, Placement and Case Review (Wales) Regulations 2015, regulation 26",
+   "detail": {
+    "ours": "(v) honour contact arrangements made in accordance with any order of the court or made by the responsible authority.",
+    "missing_letters": 65,
+    "unit_letters": 1641,
+    "missing_starts": "2beforemakingaplacementunderparagraph1theresponsibleauthorit"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2015/1818/regulation/31|unit2subjecttoparagraphs3to6theresponsib",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "When must my foster child’s social worker visit?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/1818/regulation/31",
+   "name": "The Care Planning, Placement and Case Review (Wales) Regulations 2015, regulation 31",
+   "detail": {
+    "ours": "(iii) in any other case, at intervals of not more than 6 weeks.",
+    "missing_letters": 69,
+    "unit_letters": 538,
+    "missing_starts": "2subjecttoparagraphs3to6theresponsibleauthoritymustensuretha"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2015/1818/schedule/3|unit3whereatheresponsibleauthorityhasori",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "What decisions can I make for my foster child?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/1818/schedule/3",
+   "name": "The Care Planning, Placement and Case Review (Wales) Regulations 2015, Schedule 3, paragraph 3",
+   "detail": {
+    "ours": "(a) the responsible authority,",
+    "missing_letters": 177,
+    "unit_letters": 207,
+    "missing_starts": "hasorisnotifiedofchildprotectionconcernsrelatingtocorbchasgo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-wales.html|https://www.legislation.gov.uk/wsi/2015/1844/schedule/2|unit41thevalueofanypremisesawhichwouldbe",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-wales.html",
+   "heading": "Is my home counted for the care home charge?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/1844/schedule/2",
+   "name": "Care and Support (Financial Assessment) (Wales) Regulations 2015, Schedule 2, paragraph 4(5)",
+   "detail": {
+    "ours": "(2) A local authority may disregard the value of any premises which is occupied in whole or in part by a qualifying relative of A’s as their main or only home w",
+    "missing_letters": 90,
+    "unit_letters": 1455,
+    "missing_starts": "partnerotherfamilymemberorrelativewhoisaged60oroverorwhoisin"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-wales.html|https://www.legislation.gov.uk/wsi/2015/1844/schedule/2|unit5inthisparagraphchildplentynistobeco",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-wales.html",
+   "heading": "Is my home counted for the care home charge?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/1844/schedule/2",
+   "name": "Care and Support (Financial Assessment) (Wales) Regulations 2015, Schedule 2, paragraph 4(5)",
+   "detail": {
+    "ours": "“qualifying relative” (“perthynas cymwys”) means the A’s—",
+    "missing_letters": 90,
+    "unit_letters": 227,
+    "missing_starts": "partnerotherfamilymemberorrelativewhoisaged60oroverorwhoisin"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-council-tax-discounts-wales.html|https://www.legislation.gov.uk/wsi/2015/2068/regulation/3|httpwwwlegislationgovukidwsi202689reg32",
+   "kind": "outstanding",
+   "guide": "guide-council-tax-discounts-wales.html",
+   "heading": "What are the rules for empty homes and second homes?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/2068/regulation/3",
+   "name": "Council Tax (Exceptions to Higher Amounts) (Wales) Regulations 2015, regulation 3",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/wsi/2026/89",
+    "provision": "reg. 3(2)",
+    "reaches": "E+W",
+    "starts": [
+     "2027-04-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-council-tax.html|https://www.legislation.gov.uk/wsi/2015/2068/regulation/3|httpwwwlegislationgovukidwsi202689reg32",
+   "kind": "outstanding",
+   "guide": "guide-council-tax.html",
+   "heading": "What are the rules for empty homes and second homes?",
+   "url": "https://www.legislation.gov.uk/wsi/2015/2068/regulation/3",
+   "name": "Council Tax (Exceptions to Higher Amounts) (Wales) Regulations 2015, regulation 3",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/wsi/2026/89",
+    "provision": "reg. 3(2)",
+    "reaches": "E+W",
+    "starts": [
+     "2027-04-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-workers-wales.html|https://www.legislation.gov.uk/wsi/2017/1264/regulation/35|unit1theserviceprovidermustnotaemployape",
+   "kind": "part_quote",
+   "guide": "guide-care-workers-wales.html",
+   "heading": "Do I have to register with Social Care Wales?",
+   "url": "https://www.legislation.gov.uk/wsi/2017/1264/regulation/35",
+   "name": "Regulated Services (Service Providers and Responsible Individuals) (Wales) Regulations 2017, regulation 35(1)",
+   "detail": {
+    "ours": "(a) employ a person under a contract of employment to work at the service unless that person is fit do so",
+    "missing_letters": 277,
+    "unit_letters": 386,
+    "missing_starts": "ballowavolunteertoworkattheserviceunlessthatpersonisfittodos"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2018/1333/regulation/7|unit2subjecttoparagraph3thefosteringserv",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "What happens in the full fostering assessment?",
+   "url": "https://www.legislation.gov.uk/wsi/2018/1333/regulation/7",
+   "name": "The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018, regulation 7",
+   "detail": {
+    "ours": "(f) may, where the person has been approved as a prospective adopter by an adoption agency and consents, request access to the relevant records compiled by that",
+    "missing_letters": 48,
+    "unit_letters": 1812,
+    "missing_starts": "2subjecttoparagraph3thefosteringservicesprovideramustassoona"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2018/1333/regulation/7|unit7attheendofthe10workingdaysreferredt",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "What happens in the full fostering assessment?",
+   "url": "https://www.legislation.gov.uk/wsi/2018/1333/regulation/7",
+   "name": "The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018, regulation 7",
+   "detail": {
+    "ours": "(c) any other relevant information obtained by the fostering services provider,",
+    "missing_letters": 142,
+    "unit_letters": 304,
+    "missing_starts": "7attheendofthe10workingdaysreferredtoinparagraph5dorwhenthep"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2018/1333/regulation/9|unit7iftakingintoaccountanyrecommendatio",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can my approval be ended or its terms changed?",
+   "url": "https://www.legislation.gov.uk/wsi/2018/1333/regulation/9",
+   "name": "The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018, regulation 9",
+   "detail": {
+    "ours": "(ii) apply to the Welsh Ministers for a review of the determination by an independent review panel.",
+    "missing_letters": 249,
+    "unit_letters": 719,
+    "missing_starts": "7iftakingintoaccountanyrecommendationmadebythefosteringpanel"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2018/1333/regulation/9|unit9ifwithintheperiodreferredtoinparagr",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can my approval be ended or its terms changed?",
+   "url": "https://www.legislation.gov.uk/wsi/2018/1333/regulation/9",
+   "name": "The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018, regulation 9",
+   "detail": {
+    "ours": "(b) the foster parent does not apply to the Welsh Ministers for a review of the determination by an independent review panel,",
+    "missing_letters": 41,
+    "unit_letters": 261,
+    "missing_starts": "9ifwithintheperiodreferredtoinparagraph7bathefosteringservic"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2018/1333/regulation/9|unit10ifwithintheperiodreferredtoinparag",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can my approval be ended or its terms changed?",
+   "url": "https://www.legislation.gov.uk/wsi/2018/1333/regulation/9",
+   "name": "The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018, regulation 9",
+   "detail": {
+    "ours": "(b) make a decision, taking into account any recommendation made by the fostering panel.",
+    "missing_letters": 118,
+    "unit_letters": 243,
+    "missing_starts": "10ifwithintheperiodreferredtoinparagraph7bthefosteringservic"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2018/1333/regulation/9|unit12assoonaspracticableaftermakingthed",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "Can my approval be ended or its terms changed?",
+   "url": "https://www.legislation.gov.uk/wsi/2018/1333/regulation/9",
+   "name": "The Fostering Panels (Establishment and Functions) (Wales) Regulations 2018, regulation 9",
+   "detail": {
+    "ours": "(c) the revised terms of the approval and the reasons for the revision.",
+    "missing_letters": 159,
+    "unit_letters": 425,
+    "missing_starts": "12assoonaspracticableaftermakingthedecisionreferredtoinparag"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-wales.html|https://www.legislation.gov.uk/wsi/2021/406|unit1thepresidentmayconsideraanyappealwh",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-wales.html",
+   "heading": "What is the time limit for appealing?",
+   "url": "https://www.legislation.gov.uk/wsi/2021/406",
+   "name": "Education Tribunal for Wales Regulations 2021, regulation 14(1)",
+   "detail": {
+    "ours": "(a) any appeal which is out of time if, in all the circumstances of the case, the President considers that it is fair and just to do so",
+    "missing_letters": 65,
+    "unit_letters": 193,
+    "missing_starts": "banyclaimwhichisoutoftimeunderparagraph43ofschedule17tothe20"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-wales.html|https://www.legislation.gov.uk/wsi/2022/6/regulation/5|unit2thelandlordmustensurethatduringeach",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-wales.html",
+   "heading": "Fitness for human habitation: what about alarms and electrics?",
+   "url": "https://www.legislation.gov.uk/wsi/2022/6/regulation/5",
+   "name": "Renting Homes (Fitness for Human Habitation) (Wales) Regulations 2022, regulation 5(2)",
+   "detail": {
+    "ours": "a carbon monoxide alarm which is in repair and proper working order is in each room of the dwelling which contains a gas appliance, an oil-fired combustion appl",
+    "missing_letters": 54,
+    "unit_letters": 228,
+    "missing_starts": "2thelandlordmustensurethatduringeachperiodofoccupationacarbo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/wsi/2022/6/regulation/5|unit1thelandlordmustensurethatduringeach",
+   "kind": "part_quote",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "What about alarms and electrical safety?",
+   "url": "https://www.legislation.gov.uk/wsi/2022/6/regulation/5",
+   "name": "Renting Homes (Fitness for Human Habitation) (Wales) Regulations 2022, regulation 5(1)",
+   "detail": {
+    "ours": "(c) linked to every other smoke alarm in the dwelling which is connected to the electrical supply.",
+    "missing_letters": 54,
+    "unit_letters": 256,
+    "missing_starts": "1thelandlordmustensurethatduringeachperiodofoccupationoneach"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-repairs-damp-mould-wales.html|https://www.legislation.gov.uk/wsi/2022/6/regulation/5|unit2thelandlordmustensurethatduringeach",
+   "kind": "part_quote",
+   "guide": "guide-repairs-damp-mould-wales.html",
+   "heading": "What about alarms and electrical safety?",
+   "url": "https://www.legislation.gov.uk/wsi/2022/6/regulation/5",
+   "name": "Renting Homes (Fitness for Human Habitation) (Wales) Regulations 2022, regulation 5(2)",
+   "detail": {
+    "ours": "a carbon monoxide alarm which is in repair and proper working order is in each room of the dwelling which contains a gas appliance, an oil-fired combustion appl",
+    "missing_letters": 54,
+    "unit_letters": 228,
+    "missing_starts": "2thelandlordmustensurethatduringeachperiodofoccupationacarbo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-wales.html|https://www.legislation.gov.uk/wsi/2022/6/regulation/6|unit2anelectricalconditionreportaisacond",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-wales.html",
+   "heading": "Fitness for human habitation: what about alarms and electrics?",
+   "url": "https://www.legislation.gov.uk/wsi/2022/6/regulation/6",
+   "name": "Renting Homes (Fitness for Human Habitation) (Wales) Regulations 2022, regulation 6(2)(b)(i)",
+   "detail": {
+    "ours": "until the end of the period of 5 years beginning with the day on which the electrical safety inspection is carried out",
+    "missing_letters": 250,
+    "unit_letters": 481,
+    "missing_starts": "theinspectiondateoriiiftheelectricalconditionreportstatestha"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-eviction-wales.html|https://www.legislation.gov.uk/wsi/2022/781/regulation/3|unit2theapplicationtoarentassessmentcomm",
+   "kind": "part_quote",
+   "guide": "guide-eviction-wales.html",
+   "heading": "What are the rules on rent increases?",
+   "url": "https://www.legislation.gov.uk/wsi/2022/781/regulation/3",
+   "name": "Renting Homes (Rent Determination) (Converted Contracts) (Wales) Regulations 2022, regulation 3(2)(b)",
+   "detail": {
+    "ours": "within 2 months following receipt of the notice under section 104 or 123 of the Act.",
+    "missing_letters": 75,
+    "unit_letters": 143,
+    "missing_starts": "2theapplicationtoarentassessmentcommitteemustbemadeainthepre"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-wales.html|https://www.legislation.gov.uk/wsi/2022/781/regulation/3|unit2theapplicationtoarentassessmentcomm",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-wales.html",
+   "heading": "What are the rules on raising the rent?",
+   "url": "https://www.legislation.gov.uk/wsi/2022/781/regulation/3",
+   "name": "Renting Homes (Rent Determination) (Converted Contracts) (Wales) Regulations 2022, regulation 3(2)(b)",
+   "detail": {
+    "ours": "within 2 months following receipt of the notice under section 104 or 123 of the Act",
+    "missing_letters": 75,
+    "unit_letters": 143,
+    "missing_starts": "2theapplicationtoarentassessmentcommitteemustbemadeainthepre"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-wales.html|https://www.legislation.gov.uk/wsi/2025/293/article/15|unit2inthisarticlebirthandadoptiongrantg",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-wales.html",
+   "heading": "What allowances are there?",
+   "url": "https://www.legislation.gov.uk/wsi/2025/293/article/15",
+   "name": "Agricultural Wages (Wales) Order 2025, article 15(2)",
+   "detail": {
+    "ours": "where the agricultural worker has given their employer a copy of the child's Birth Certificate or Adoption Order (naming the agricultural worker as the child's ",
+    "missing_letters": 116,
+    "unit_letters": 939,
+    "missing_starts": "andincircumstanceswherebothparentsoradoptiveparentsareagricu"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-wales.html|https://www.legislation.gov.uk/wsi/2025/293/article/15|unit1thefollowingallowancesandpaymentsdo",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-wales.html",
+   "heading": "What allowances are there?",
+   "url": "https://www.legislation.gov.uk/wsi/2025/293/article/15",
+   "name": "Agricultural Wages (Wales) Order 2025, article 15(1)(d)",
+   "detail": {
+    "ours": "a birth and adoption grant of £87.85 for each child",
+    "missing_letters": 83,
+    "unit_letters": 523,
+    "missing_starts": "1thefollowingallowancesandpaymentsdonotformpartofanagricultu"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-wales.html|https://www.legislation.gov.uk/wsi/2025/293/article/18|unit18anagriculturalworkerqualifiesforag",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-wales.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/wsi/2025/293/article/18",
+   "name": "Agricultural Wages (Wales) Order 2025, article 18",
+   "detail": {
+    "ours": "(c) in circumstances where the sickness absence has continued for a period of 8 or more consecutive days, provided their employer with a certificate from a regi",
+    "missing_letters": 194,
+    "unit_letters": 621,
+    "missing_starts": "18anagriculturalworkerqualifiesforagriculturalsickpayunderth"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-wales.html|https://www.legislation.gov.uk/wsi/2025/293/article/2|unit1inthisorderagriculturalworkergweith",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-wales.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/wsi/2025/293/article/2",
+   "name": "Agricultural Wages (Wales) Order 2025, article 2(1)",
+   "detail": {
+    "ours": "but does not include any injury suffered by the agricultural worker when not at their place of work nor any injury suffered when the agricultural worker is not ",
+    "missing_letters": 832,
+    "unit_letters": 4748,
+    "missing_starts": "waitingataplaceofdeparturetobeginajourneybyamodeoftransportw"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-wales.html|https://www.legislation.gov.uk/wsi/2025/293/article/20|unit2duringeachperiodofentitlementthemax",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-wales.html",
+   "heading": "What sick pay can I get?",
+   "url": "https://www.legislation.gov.uk/wsi/2025/293/article/20",
+   "name": "Agricultural Wages (Wales) Order 2025, article 20(2)",
+   "detail": {
+    "ours": "(e) 26 weeks in the sixth and all subsequent years of employment.",
+    "missing_letters": 111,
+    "unit_letters": 299,
+    "missing_starts": "2duringeachperiodofentitlementthemaximumnumberofweeksthatana"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-wales.html|https://www.legislation.gov.uk/wsi/2025/293/article/5|unit5anagriculturalworkerwhoahaslessthan",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-wales.html",
+   "heading": "What are the grades?",
+   "url": "https://www.legislation.gov.uk/wsi/2025/293/article/5",
+   "name": "Agricultural Wages (Wales) Order 2025, article 5",
+   "detail": {
+    "ours": "(b) cannot provide documentary evidence to an employer that they have been awarded the main qualification or qualifications required for a level 2 apprenticeshi",
+    "missing_letters": 285,
+    "unit_letters": 524,
+    "missing_starts": "whichisrelevanttotheirroleinagricultureinaccordancewiththeap"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-foster-carers-wales.html|https://www.legislation.gov.uk/wsi/2026/31/regulation/17|thewelshministersmustensurethatawrittenr",
+   "kind": "not_in_law",
+   "guide": "guide-foster-carers-wales.html",
+   "heading": "What happens at an independent review panel in Wales?",
+   "url": "https://www.legislation.gov.uk/wsi/2026/31/regulation/17",
+   "name": "The Independent Review of Determinations (Adoption and Fostering) (Wales) Regulations 2026, regulation 17",
+   "detail": {
+    "ours": "The Welsh Ministers must ensure that a written record of a panel’s review of the qualifying determination, including the reasons for its recommendation and whether the recommendation was unanimous or that of a majority, is retained for a period of 5 years from the date on which the recommendation is",
+    "as_made": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-wales.html|https://www.legislation.gov.uk/wsi/2026/6/article/2|unit2thefollowingprovisionsoftheactcomei",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-wales.html",
+   "heading": "What about children and benefits?",
+   "url": "https://www.legislation.gov.uk/wsi/2026/6/article/2",
+   "name": "Renters' Rights Act 2025 (Commencement) (Wales) Order 2026, article 2",
+   "detail": {
+    "ours": "(b) section 44 (discrimination relating to children or benefits status: English language)",
+    "missing_letters": 248,
+    "unit_letters": 447,
+    "missing_starts": "csection45amendmentofshorttitleofrentinghomesfeesetcwalesact"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-council-tax.html|https://www.legislation.gov.uk/wsi/2026/8/regulation/1|unit2theseregulationscomeintoforceon1apr",
+   "kind": "part_quote",
+   "guide": "guide-council-tax.html",
+   "heading": "What discounts are there for living alone or with people who are not counted?",
+   "url": "https://www.legislation.gov.uk/wsi/2026/8/regulation/1",
+   "name": "Council Tax (Discounts, Disregards and Exemptions) (Wales) Regulations 2026, regulation 1(2)",
+   "detail": {
+    "ours": "These Regulations come into force on 1 April 2026",
+    "missing_letters": 272,
+    "unit_letters": 314,
+    "missing_starts": "otherthanthefollowingprovisionswhichcomeintoforceon26january"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-council-tax-discounts-wales.html|https://www.legislation.gov.uk/wsi/2026/8/regulation/29|httpwwwlegislationgovukidwsi2026118reg29",
+   "kind": "outstanding",
+   "guide": "guide-council-tax-discounts-wales.html",
+   "heading": "What are the rules for empty homes and second homes?",
+   "url": "https://www.legislation.gov.uk/wsi/2026/8/regulation/29",
+   "name": "Council Tax (Discounts, Disregards and Exemptions) (Wales) Regulations 2026, regulation 29 (Class Y)",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/wsi/2026/118",
+    "provision": "reg. 29",
+    "reaches": "E+W",
+    "starts": [
+     "2027-04-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-council-tax.html|https://www.legislation.gov.uk/wsi/2026/8/regulation/29|httpwwwlegislationgovukidwsi2026118reg29",
+   "kind": "outstanding",
+   "guide": "guide-council-tax.html",
+   "heading": "What are the rules for students and care leavers?",
+   "url": "https://www.legislation.gov.uk/wsi/2026/8/regulation/29",
+   "name": "Council Tax (Discounts, Disregards and Exemptions) (Wales) Regulations 2026, regulation 29 (Class X)",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/wsi/2026/118",
+    "provision": "reg. 29",
+    "reaches": "E+W",
+    "starts": [
+     "2027-04-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-council-tax.html|https://www.legislation.gov.uk/wsi/2026/8/regulation/3|unit3theamountofcounciltaxpayableinrespe",
+   "kind": "part_quote",
+   "guide": "guide-council-tax.html",
+   "heading": "What discounts are there for living alone or with people who are not counted?",
+   "url": "https://www.legislation.gov.uk/wsi/2026/8/regulation/3",
+   "name": "Council Tax (Discounts, Disregards and Exemptions) (Wales) Regulations 2026, regulation 3",
+   "detail": {
+    "ours": "The amount of council tax payable in respect of any chargeable dwelling and any day is subject to a discount equal to 25% of that amount if on that day -",
+    "missing_letters": 199,
+    "unit_letters": 322,
+    "missing_starts": "athereisonlyoneresidentofthedwellingandthatresidentdoesnotfa"
+   },
+   "first_seen": "2026-12-11"
+  }
+ ],
+ "reviewed_count": 9,
+ "reviewed": [
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/1|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What is the Section 75 duty on public authorities?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/1",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 1",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "t process)   — a in paragraph 1— i for “…”, in each place it occurs, substitute [new words] ; ii omit the definition of “…”; b in paragraph 2(1), for “…” substitute [new words] ; c in paragraph 4(4)(b), for “…”"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/2|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What are equality schemes?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/2",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 2",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "nition of “…”; b in paragraph 2(1), for “…” substitute [new words] ; c in paragraph 4(4)(b), for “…” substitute [new words] ; d in the italic heading before paragraph 21, for “…” substitute [new words] ; e in paragr"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/4|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What are equality schemes?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/4",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 4(1)",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "[new words] ; c in paragraph 4(4)(b), for “…” substitute [new words] ; d in the italic heading before paragraph 21, for “…” substitute [new words] ; e in paragraph 21(2), for “…” substitute [new words] . 7 In Schedule"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/8|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What are equality schemes?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/8",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 8",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "[new words] ; c in paragraph 8(3), for “…”, substitute [new words] ; d after paragraph 9(3), insert— [new words] ; e in paragraph 10(1), for “…”, substitute [new words] ; f in paragraph 10(3), for “…”, substitute ["
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/9|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "What are equality schemes?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/9",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 9",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "ew words] ; d after paragraph 9(3), insert— [new words] ; e in paragraph 10(1), for “…”, substitute [new words] ; f in paragraph 10(3), for “…”, substitute [new words] ; g in paragraphs 11(1), 14(1)(b), 15, 18(1), a"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-dwp-complaints-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/10|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-dwp-complaints-northern-ireland.html",
+   "heading": "How do I complain that the Department did not follow its Equality Scheme?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/10",
+   "name": "Northern Ireland Act 1998, Schedule 9 paragraph 10",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "[new words] ; e in paragraph 10(1), for “…”, substitute [new words] ; f in paragraph 10(3), for “…”, substitute [new words] ; g in paragraphs 11(1), 14(1)(b), 15, 18(1), and 19(2), in each place that it occurs, inse"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/10|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "How do I complain that a public authority broke its equality scheme?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/10",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 10(1)",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "[new words] ; e in paragraph 10(1), for “…”, substitute [new words] ; f in paragraph 10(3), for “…”, substitute [new words] ; g in paragraphs 11(1), 14(1)(b), 15, 18(1), and 19(2), in each place that it occurs, inse"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-equality-enforcement-northern-ireland.html|https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/11|uksi20261186",
+   "kind": "knock_on",
+   "guide": "guide-equality-enforcement-northern-ireland.html",
+   "heading": "How do I complain that a public authority broke its equality scheme?",
+   "url": "https://www.legislation.gov.uk/ukpga/1998/47/schedule/9/paragraph/11",
+   "name": "Northern Ireland Act 1998, Schedule 9, paragraph 11(3)",
+   "detail": {
+    "by": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "starts": [
+     "2026-11-12"
+    ],
+    "at": "uksi/2026/1186/regulation/3",
+    "words": "[new words] ; g in paragraphs 11(1), 14(1)(b), 15, 18(1), and 19(2), in each place that it occurs, insert [new words] before [new words] ."
+   },
+   "quiet": false,
+   "reviewed": "2026-12-16: owner added it on card #366; read on legislation.gov.uk today: SI 2026/1186 reg 3 amends sections 6(2), 24(1), 69(10A) and 74(7) and Schedules 6A and 6B (Windsor Framework) of the Northern Ireland Act 1998, not Schedule 9; our box's provision is not touched, a knock-on misread"
+  },
+  {
+   "key": "knock_on|guide-industrial-injuries-benefit-gb.html|https://www.legislation.gov.uk/uksi/2008/1963/regulation/5|nisr2026169",
+   "kind": "knock_on",
+   "guide": "guide-industrial-injuries-benefit-gb.html",
+   "heading": "How much is the 2008 scheme payment?",
+   "url": "https://www.legislation.gov.uk/uksi/2008/1963/regulation/5",
+   "name": "The Mesothelioma Lump Sum Payments (Conditions and Amounts) Regulations 2008, regulation 5",
+   "detail": {
+    "by": "nisr/2026/169",
+    "title": "The Mesothelioma Lump Sum Payments (Conditions and Amounts) (Amendment No. 2) Regulations (Northern Ireland) 2026",
+    "starts": [
+     "2026-10-31"
+    ],
+    "at": "nisr/2026/169/regulation/2",
+    "words": "2) and (3). 2 After regulation 5 (amount of lump sum payment) insert— [new words] 3 In the Schedule, for Table 2 (together with the headings to the Table) substitute— [new words] ."
+   },
+   "quiet": false,
+   "reviewed": "2026-12-18: owner added it on card #387; read on legislation.gov.uk today: NISR 2026/169 reg 2 amends S.R. 2008 No. 354 (the Northern Ireland 2008 regulations, its footnote 1), not the GB SI 2008/1963; GB regulation 5 shows the same words as our box word for word, with no known outstanding effects"
+  }
+ ],
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "boxes": 18498,
+  "links": 7813,
+  "checked_tonight": 316,
+  "requests": 443,
+  "left_this_round": 0,
+  "open": 4117,
+  "changed": 0,
+  "kinds": {
+   "made_link": 29,
+   "part_quote": 46,
+   "outstanding": 31,
+   "not_in_law": 1
+  },
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new things to look at",
+  "lines": [
+   "{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.",
+   "Every one of these is a question for the owner (a wording file), never an automatic change."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}

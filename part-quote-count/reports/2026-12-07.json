@@ -1,0 +1,86 @@
+{
+ "version": "part-quote-count v1 (5 Dec 2026)",
+ "at": "2026-12-07T10:00:53+00:00",
+ "result": "ok",
+ "why": "349 part-quote findings open on 112 guides, 349 new this week; the nightly check has not yet been round the whole site once, so the count still grows. To fix them now, say \"build the law box part-quote fixes\" in a UKWR chat; otherwise they wait for the January build",
+ "counts": {
+  "open": 349,
+  "guides": 112,
+  "new_7d": 349,
+  "top_guides": [
+   [
+    "guide-older-tenancies-scotland.html",
+    16
+   ],
+   [
+    "guide-neighbour-disputes-scotland.html",
+    11
+   ],
+   [
+    "guide-regulated-tenancies-england.html",
+    10
+   ],
+   [
+    "guide-right-to-buy-england.html",
+    10
+   ],
+   [
+    "guide-spent-convictions-scotland.html",
+    9
+   ],
+   [
+    "guide-landlord-obligations-england.html",
+    9
+   ],
+   [
+    "guide-spent-convictions-england-wales.html",
+    8
+   ],
+   [
+    "guide-police-misconduct-performance-scotland.html",
+    7
+   ],
+   [
+    "guide-faulty-goods.html",
+    7
+   ],
+   [
+    "guide-park-homes-england.html",
+    7
+   ]
+  ],
+  "top_laws": [
+   [
+    "ukpga/1992/52",
+    20
+   ],
+   [
+    "ukpga/1974/53",
+    17
+   ],
+   [
+    "ukpga/1985/17",
+    14
+   ],
+   [
+    "ukpga/1985/70",
+    14
+   ],
+   [
+    "ukpga/1988/43",
+    13
+   ]
+  ],
+  "rounds": 0,
+  "whole_trip_done": false,
+  "open_all_kinds": 2337,
+  "last_night": "2026-12-07T01:45:38+00:00",
+  "left_this_round": 3574,
+  "kinds_last_night": {
+   "made_link": 28,
+   "part_quote": 41,
+   "not_in_law": 58,
+   "outstanding": 224
+  }
+ }
+}

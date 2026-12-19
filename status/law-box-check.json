@@ -1,0 +1,27 @@
+{
+ "job": "law-box-check",
+ "ran_at": "2026-12-19T18:01:19+00:00",
+ "ran_at_london": "2026-12-19 18:01",
+ "result": "ok",
+ "why": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/asp/2002/13/section/1: stopped for tonight",
+ "counts": {
+  "boxes": 18498,
+  "links": 7813,
+  "checked_tonight": 29,
+  "requests": 47,
+  "left_this_round": 7535,
+  "open": 4110,
+  "changed": 0,
+  "kinds": {
+   "made_link": 27,
+   "extent": 11,
+   "outstanding": 1,
+   "part_quote": 2
+  },
+  "baseline": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/50519187328",
+ "script_fingerprint": "182c46b7185b",
+ "due_again_by": "2026-12-21T00:01:19+00:00",
+ "report": "law-box-check/reports/2026-12-19.json"
+}

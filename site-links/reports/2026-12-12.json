@@ -1,0 +1,36 @@
+{
+ "mode": "links",
+ "at": "2026-12-12T04:30:51+00:00",
+ "pages": 458,
+ "pagesBad": [],
+ "linksChecked": 10,
+ "pdfsChecked": 351,
+ "pdfList": 351,
+ "broken": [],
+ "brokenPdfs": [],
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 458,
+  "pages_bad": 0,
+  "links_checked": 10,
+  "pdfs_checked": 351,
+  "broken": 0,
+  "broken_pdfs": 0,
+  "changed": 0
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} broken links or pages",
+  "lines": [
+   "{pages} sitemap pages, {links_checked} internal links and {pdfs_checked} PDFs checked. {pages_bad} pages and {broken} links do not answer ({broken_pdfs} PDFs)."
+  ],
+  "mark": {
+   "first": [
+    "broken",
+    "pagesBad"
+   ]
+  }
+ }
+}

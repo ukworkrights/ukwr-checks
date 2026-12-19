@@ -1,0 +1,17 @@
+{
+ "job": "site-seo",
+ "ran_at": "2026-12-13T04:46:05+00:00",
+ "ran_at_london": "2026-12-13 04:46",
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 458,
+  "issues": 0,
+  "cert_days_left": 60,
+  "changed": 0
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/49068203818",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-20T10:46:05+00:00",
+ "report": "site-seo/reports/2026-12-13.json"
+}

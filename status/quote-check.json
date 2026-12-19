@@ -1,0 +1,30 @@
+{
+ "job": "quote-check",
+ "ran_at": "2026-12-19T12:15:40+00:00",
+ "ran_at_london": "2026-12-19 12:15",
+ "result": "ok",
+ "why": "Re-checked the 3 flagged official pages after v1000 went live: all clear.",
+ "counts": {
+  "boxes": 48453,
+  "source_pages": 4934,
+  "checked": 47911,
+  "ok": 47911,
+  "changed": 0,
+  "changed_pages": 0,
+  "gone": 0,
+  "unread": 49,
+  "unread_boxes": 542,
+  "not_on_linked_page": 8,
+  "only_in_child_page": 2,
+  "new_not_on_linked_page": 0,
+  "waiting": 0,
+  "turned_down": 0
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/50477902511",
+ "script_fingerprint": "66ef01a0d34a",
+ "due_again_by": "2026-12-23T16:32:29+00:00",
+ "report": "quote-check/reports/2026-12-19.json",
+ "live_build": "v1000",
+ "recheck": true,
+ "last_full_run_at": "2026-12-19T10:32:29+00:00"
+}

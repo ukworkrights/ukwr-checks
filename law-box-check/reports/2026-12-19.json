@@ -1,0 +1,552 @@
+{
+ "at": "2026-12-19T17:45:48+00:00",
+ "boxes": 18498,
+ "links": 7813,
+ "checked_tonight": 29,
+ "requests": 47,
+ "left_this_round": 7535,
+ "stopped": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/asp/2002/13/section/1: stopped for tonight",
+ "kinds": {
+  "made_link": 27,
+  "extent": 11,
+  "outstanding": 1,
+  "part_quote": 2
+ },
+ "read_first_for_dates": 0,
+ "law_updates": {
+  "days": [
+   "2026-12-18"
+  ],
+  "feed_done": "2026-12-17",
+  "feed_pages": 16,
+  "laws_updated_quoted": [
+   "nisi/2002/3150",
+   "ukpga/2024/21",
+   "uksi/2025/1042"
+  ],
+  "links_read_first": 24,
+  "left_for_tomorrow": 1,
+  "note": "the feed answered 502 on 2026-12-18: carries on tomorrow"
+ },
+ "knock_on": {
+  "laws_read": 0,
+  "laws_waiting": 0,
+  "laws_read_in_all": 843,
+  "matches": 107,
+  "day": "2026-12-18",
+  "note": ""
+ },
+ "resorting": 0,
+ "open": 4110,
+ "baseline": false,
+ "new": [],
+ "new_count": 0,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "Council and housing association homes: what is Awaab's Law?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, regulation 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/schedule/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/schedule/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, schedule",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|1aprovisioninanagreementisvoidinsofarasi",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(1) A provision in an agreement is void in so far as it purports to preclude the making of a disclosure falling within subsection (2).",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|3butaprovisioninanagreementisnotvoidbyvi",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(3) But a provision in an agreement is not void by virtue of subsection (1) so far as it purports to preclude a disclosure made for the primary purpose of relea",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "outstanding|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|httpwwwlegislationgovukidukpga202619s17",
+   "kind": "outstanding",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/ukpga/2026/19",
+    "provision": "s. 17",
+    "reaches": "A+C+D+E+F+M+S+T",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|unit2adisclosurefallswithinthissubsectio",
+   "kind": "part_quote",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(g) to a child, parent or partner of the person making the disclosure, for the purpose of obtaining support in relation to relevant conduct.\"",
+    "missing_letters": 130,
+    "unit_letters": 1344,
+    "missing_starts": "2adisclosurefallswithinthissubsectionifitisadisclosureofinfo"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|atoanypersonwhohaslawenforcementfunction",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(a) to any person who has law enforcement functions, for the purpose of those functions being exercised in relation to relevant conduct;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|btoaqualifiedlawyerforthepurposeofseekin",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(b) to a qualified lawyer, for the purpose of seeking legal advice about relevant conduct;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|ctoanyindividualwhoisentitledtopractisea",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(c) to any individual who is entitled to practise a regulated profession, for the purpose of obtaining professional support in relation to relevant conduct;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|dtoanyindividualwhoprovidesaservicetosup",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(d) to any individual who provides a service to support victims, for the purpose of obtaining support from that service in relation to relevant conduct;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|etoaregulatorofaregulatedprofessionforth",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(e) to a regulator of a regulated profession for the purpose of co-operating with the regulator in relation to relevant conduct;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|eatothecriminalinjuriescompensationautho",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(ea) to the Criminal Injuries Compensation Authority, for the purpose of a claim for compensation in relation to relevant conduct under the Criminal Injuries Co",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|ebtoacourtortribunalforthepurposeofissui",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(eb) to a court or tribunal, for the purpose of issuing or pursuing any proceedings in relation to a decision of the Criminal Injuries Compensation Authority ma",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|ftoapersonwhoisauthorisedtoreceiveinform",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(f) to a person who is authorised to receive information on behalf of a person mentioned in paragraph (a), (b), (c), (d), (e) or (ea), or on behalf of a court o",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-settlement-agreements-gb.html|https://www.legislation.gov.uk/ukpga/2024/21/section/17|gtoachildparentorpartnerofthepersonmakin",
+   "kind": "extent",
+   "guide": "guide-settlement-agreements-gb.html",
+   "heading": "What can a confidentiality clause not stop?",
+   "url": "https://www.legislation.gov.uk/ukpga/2024/21/section/17",
+   "name": "Victims and Prisoners Act 2024, section 17",
+   "detail": {
+    "ours": "(g) to a child, parent or partner of the person making the disclosure, for the purpose of obtaining support in relation to relevant conduct.\"",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-housing-complaints-scotland.html|https://www.legislation.gov.uk/asp/2002/11/section/8|unit2hermajestymaybyorderincouncilamends",
+   "kind": "part_quote",
+   "guide": "guide-housing-complaints-scotland.html",
+   "heading": "When can the SPSO not investigate?",
+   "url": "https://www.legislation.gov.uk/asp/2002/11/section/8",
+   "name": "Scottish Public Services Ombudsman Act 2002, section 8",
+   "detail": {
+    "ours": "(b) remove any entry from it,",
+    "missing_letters": 69,
+    "unit_letters": 106,
+    "missing_starts": "2hermajestymaybyorderincouncilamendschedule4soastoamodifyany"
+   },
+   "first_seen": "2026-12-11"
+  }
+ ],
+ "reviewed_count": 0,
+ "reviewed": [],
+ "result": "ok",
+ "why": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/asp/2002/13/section/1: stopped for tonight",
+ "counts": {
+  "boxes": 18498,
+  "links": 7813,
+  "checked_tonight": 29,
+  "requests": 47,
+  "left_this_round": 7535,
+  "open": 4110,
+  "changed": 0,
+  "kinds": {
+   "made_link": 27,
+   "extent": 11,
+   "outstanding": 1,
+   "part_quote": 2
+  },
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new things to look at",
+  "lines": [
+   "{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.",
+   "Every one of these is a question for the owner (a wording file), never an automatic change."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}

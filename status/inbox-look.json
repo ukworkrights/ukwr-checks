@@ -1,0 +1,30 @@
+{
+ "job": "inbox-look",
+ "ran_at": "2026-12-19T13:46:11+00:00",
+ "ran_at_london": "2026-12-19 13:46",
+ "result": "findings",
+ "why": "6 new since the last look: inbox task woken",
+ "counts": {
+  "last_look": "2026-12-19T09:27:00+00:00",
+  "newest_uid": 2370,
+  "box": "[Gmail]/All Mail",
+  "quoted_pages_known": 5088,
+  "opened": 1,
+  "links_followed": 14,
+  "new_mail": 6,
+  "listed": {
+   "LinkedIn newsletters": 3,
+   "gov.scot daily news update": 1
+  },
+  "news": 3,
+  "matched_pages": 0,
+  "new_site_items": null,
+  "site_items_note": "no UKWR_SITE_READ_TOKEN: owner inbox items not counted (the task reads them itself)",
+  "new_total": 6,
+  "woke_at": "2026-12-19T13:45:47+00:00"
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/50494763536",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-20T19:46:11+00:00",
+ "report": "inbox-look/reports/2026-12-19.json"
+}

@@ -1,0 +1,86 @@
+{
+ "version": "part-quote-count v1 (5 Dec 2026)",
+ "at": "2026-12-14T10:00:55+00:00",
+ "result": "ok",
+ "why": "1671 part-quote findings open on 296 guides, 1364 new this week; the nightly check has been round the whole site 2 times. To fix them now, say \"build the law box part-quote fixes\" in a UKWR chat; otherwise they wait for the January build",
+ "counts": {
+  "open": 1671,
+  "guides": 296,
+  "new_7d": 1364,
+  "top_guides": [
+   [
+    "guide-school-attendance-england.html",
+    38
+   ],
+   [
+    "guide-landlord-obligations-england.html",
+    29
+   ],
+   [
+    "guide-landlord-obligations-scotland.html",
+    26
+   ],
+   [
+    "guide-school-attendance-wales.html",
+    26
+   ],
+   [
+    "guide-landlord-obligations-wales.html",
+    25
+   ],
+   [
+    "guide-faulty-goods.html",
+    23
+   ],
+   [
+    "guide-police-misconduct-performance-northern-ireland.html",
+    23
+   ],
+   [
+    "guide-neighbour-disputes-scotland.html",
+    21
+   ],
+   [
+    "guide-domestic-rates-northern-ireland.html",
+    21
+   ],
+   [
+    "guide-school-admissions-wales.html",
+    21
+   ]
+  ],
+  "top_laws": [
+   [
+    "ukpga/1996/18",
+    76
+   ],
+   [
+    "ukpga/1996/56",
+    55
+   ],
+   [
+    "nisi/1996/1919",
+    45
+   ],
+   [
+    "ukpga/2010/15",
+    35
+   ],
+   [
+    "ukpga/1998/31",
+    28
+   ]
+  ],
+  "rounds": 2,
+  "whole_trip_done": true,
+  "open_all_kinds": 5873,
+  "last_night": "2026-12-14T05:00:58+00:00",
+  "left_this_round": 7691,
+  "kinds_last_night": {
+   "made_link": 26,
+   "part_quote": 32,
+   "outstanding": 103,
+   "not_in_law": 23
+  }
+ }
+}

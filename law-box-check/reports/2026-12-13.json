@@ -1,0 +1,2168 @@
+{
+ "at": "2026-12-13T05:00:54+00:00",
+ "boxes": 18494,
+ "links": 7809,
+ "checked_tonight": 111,
+ "requests": 115,
+ "left_this_round": 2119,
+ "stopped": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/uksi/1997/307/regulation/3: stopped for tonight",
+ "kinds": {
+  "made_link": 28,
+  "not_in_law": 20,
+  "extent": 102,
+  "part_quote": 9
+ },
+ "read_first_for_dates": 0,
+ "law_updates": {
+  "days": [],
+  "feed_done": "2026-12-12",
+  "feed_pages": 0,
+  "laws_updated_quoted": [],
+  "links_read_first": 0,
+  "left_for_tomorrow": 0,
+  "note": ""
+ },
+ "open": 5875,
+ "baseline": false,
+ "new": [],
+ "new_count": 0,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What are the electrical safety rules?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-landlord-obligations-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-landlord-obligations-northern-ireland.html",
+   "heading": "What are the gas safety rules?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/178/regulation/2/made",
+   "name": "Gas Safety (Installation and Use) (Amendment) Regulations (Northern Ireland) 2026, regulation 2(4)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "Council and housing association homes: what is Awaab's Law?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1195/regulation/3/made",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) (Amendment) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-repairs-damp-mould-england.html|https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-repairs-damp-mould-england.html",
+   "heading": "What about gas, electrics and alarms?",
+   "url": "https://www.legislation.gov.uk/uksi/2026/1196/regulation/4/made",
+   "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) (Amendment) Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|1anunoccupieddwellingwhicheitherawouldbe",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(1) an unoccupied dwelling which either— (a) would be the sole or main residence of a person who is an owner or tenant of the dwelling and is detained elsewhere in the circumstances specified in paragraph 1 of Schedule 1 to the Act but for his detention, or (b) was previously his sole or main reside",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|anunoccupieddwellingwhichwaspreviouslyth",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "an unoccupied dwelling which was previously the sole or main residence of a person who is an owner or tenant of the dwelling and who— (a) has his sole or main residence in another place for the purpose of providing, or better providing, personal care for a person who requires such care by reason of ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|1anunoccupieddwellingawhichhasbeenunoccu",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(1) an unoccupied dwelling— (a) which has been unoccupied since the date of death of a person (“the deceased”); and (b) in relation to which one of the conditions set out in paragraph (2) below is satisfied;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|2theconditionsreferredtoinparagraph1abov",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(2) the conditions referred to in paragraph (1) above are, subject to paragraph (3) below, that— (a) (a) the deceased had, at the date of his death, a freehold interest in the dwelling, or a leasehold interest in the dwelling which was granted for a term of six months or more, and (i) no person a qu",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|anunoccupieddwellingatheoccupationofwhic",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "an unoccupied dwelling— (a) the occupation of which is restricted by a condition which— (i) prevents occupancy, and (ii) (is imposed by any planning permission granted or deemed to be granted under Part 3 of the Town and Country Planning Act 1990; or (b) the occupation of which is otherwise prohibit",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|anunoccupieddwellingawhichwaslastoccupie",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "an unoccupied dwelling— (a) which was last occupied as the sole or main residence of a qualifying person (“the last occupier”); and (b) in relation to which every qualifying person is a student and either— (i) has been a student throughout the period since the last occupier ceased to occupy the dwel",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|adwellingcomprisingahallofresidenceprovi",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "a dwelling comprising a hall of residence provided predominantly for the accommodation of students which is either— (a) owned or managed by an institution within the meaning of paragraph 5 of Schedule 1 to the Act or by a body established for charitable purposes only; or (b) the subject of an agreem",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|1adwellingwhichiseitheraoccupiedbyoneorm",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(1) a dwelling which is either— (a) occupied by one or more residents all of whom are relevant persons; or (b) occupied only by one or more relevant persons as term time accommodation;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|2forthepurposesofparagraph1arelevantpers",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(2) for the purposes of paragraph (1)— (a) “relevant person” means— (i) a student; (ii) a student’s spouse, civil partner, or dependant being in each case a person who is not a British citizen and who is prevented, by the terms of his leave to enter or remain in the United Kingdom, from taking paid ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|iiiapersontowhomclasscschoolandcollegele",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(iii) a person to whom Class C (school and college leavers) of regulation 3(1) of the Council Tax (Additional Provision for Discount Disregards) Regulations 1992 applies; or (iv) where there are other residents of the dwelling who fall within (i), (ii) or (iii) above, a relevant Ukrainian person; (b",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|anunoccupieddwellingwhichaformspartofasi",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "an unoccupied dwelling which— (a) forms part of a single property which includes another dwelling; and (b) may not be let separately from that other dwelling without a breach of planning control within the meaning of section 171A of the Town and County Planning Act 1990.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|1adwellingoccupiedonlyabyoneormoresevere",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(1) a dwelling occupied only— (a) by one or more severely mentally impaired persons, where, but for this Order, either such a person, or a relevant person, would be liable to pay the council tax; or (b) by one or more severely mentally impaired persons, together with one or more relevant persons.",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|2forthepurposesofparagraph1abovearelevan",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(2) For the purposes of paragraph (1) above— (a) “relevant person” means— (i) a person falling within paragraphs (i), (ii) or (iii) of paragraph (2)(a) of Class N above; or (ii) a relevant Ukrainian person; and (b) “severely mentally impaired” has the meaning given in paragraph 2 of Schedule 1 to th",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-council-tax-discounts-england.html|https://www.legislation.gov.uk/uksi/1992/558/article/3|2theconditionreferredtoinparagraph1istha",
+   "kind": "not_in_law",
+   "guide": "guide-council-tax-discounts-england.html",
+   "heading": "What are the rules for second homes and empty homes?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/558/article/3",
+   "name": "Council Tax (Exempt Dwellings) Order 1992, article 3 (Classes B, D to J, L, Q and R)",
+   "detail": {
+    "ours": "(2) the condition referred to in paragraph (1) is that the person— (a) is a person on whom privileges and immunities are conferred by the Diplomatic Privileges Act 1964, or (b) is a person on whom privileges and immunities are conferred under paragraph 5(1) of Part II of the Schedule to the Commonwe",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/21|1awherealiablepersonrequestsbynoticeinwr",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/21",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 21",
+   "detail": {
+    "ours": "(1A) Where a liable person requests by notice in writing to the billing authority to pay the amount mentioned in regulation 20(2) by 12 monthly instalments para",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|unit1subjecttoparagraph2whereaademandnot",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(1)",
+   "detail": {
+    "ours": "the billing authority in England shall, and the billing authority in Wales may, serve a notice (“reminder notice”) on the liable person.",
+    "missing_letters": 318,
+    "unit_letters": 798,
+    "missing_starts": "wherethenoticeisservedbyabillingauthorityinenglanditmuststat"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|5aremindernoticeservedbyabillingauthorit",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(5)",
+   "detail": {
+    "ours": "(5) A reminder notice served by a billing authority in Wales under regulation 23(1) must state—",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|atheamountwhichistheaggregateoftheinstal",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(5)",
+   "detail": {
+    "ours": "(a) the amount which is the aggregate of the instalments which are due under the demand notice or any subsequent notice given under paragraph 10 of Schedule 1, ",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|btheinstalmentsthatwillbecomedueunderthe",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(5)",
+   "detail": {
+    "ours": "(b) the instalments that will become due under the demand notice or any subsequent notice given under paragraph 10 of Schedule 1, within the period of seven day",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|cthattheamountstatedinsubparagraphaisove",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(5)",
+   "detail": {
+    "ours": "(c) that the amount stated in sub-paragraph (a) is overdue,",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|dthattheamountstatedinsubparagraphbisdue",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(5)",
+   "detail": {
+    "ours": "(d) that the amount stated in sub-paragraph (b) is due to be paid within the period mentioned in that sub-paragraph, and",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/23|eanyotherinformationasthebillingauthorit",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/23",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 23(5)",
+   "detail": {
+    "ours": "(e) any other information as the billing authority considers necessary.",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|4afinalnoticeservedbyabillingauthorityin",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(4) A final notice served by a billing authority in Wales must be served—",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|anotlessthan14daysafterthedayonwhichthem",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(a) not less than 14 days after the day on which the most recent reminder notice has been issued, and",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|bnotlessthan41daysafterthedayonwhichthep",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(b) not less than 41 days after the day on which the payment was due to be paid and remains unpaid.",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|5afinalnoticeservedbyabillingauthorityin",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(5) A final notice served by a billing authority in Wales must state—",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|atheamountthatisunpaidonthedaythefinalno",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(a) the amount that is unpaid on the day the final notice is served,",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|bthattheamountstatedinsubparagraphaisdue",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(b) that the amount stated in sub-paragraph (a) is due by the end of the period of 21 days beginning with the day on which the final notice is served, and",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|ctheeffectofparagraph6belowandtheamountt",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(c) the effect of paragraph (6) below and the amount that becomes payable by the liable person in the circumstances mentioned in that paragraph.",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/33|6iftheliablepersonhasfailedtopaytheamoun",
+   "kind": "extent",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/33",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 33",
+   "detail": {
+    "ours": "(6) If the liable person has failed to pay the amount due by the end of the period of 21 days beginning with the day on which the final notice was served by a b",
+    "law_extent": "W",
+    "guide_nation": "E+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/34|unit341ifanamountwhichhasfallendueunderp",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/34",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 34",
+   "detail": {
+    "ours": "the authority shall accept the amount and the application shall not be proceeded with. (6) The court shall make the order if it is satisfied that the sum has be",
+    "missing_letters": 647,
+    "unit_letters": 2593,
+    "missing_starts": "7anordermadepursuanttoparagraph6shallbemadeinrespectofanamou"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/34|unit5ifafterasummonshasbeenissuedinaccor",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/34",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 34",
+   "detail": {
+    "ours": "(b) a sum of an amount equal to the costs reasonably incurred by the authority in connection with the application up to the time of the payment or tender,",
+    "missing_letters": 149,
+    "unit_letters": 440,
+    "missing_starts": "5ifafterasummonshasbeenissuedinaccordancewithparagraph2butbe"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|1wherealiabilityorderhasbeenmadeandthede",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(1) Where a liability order has been made and the debtor against whom it was made is an individual, the authority which applied for the order may, subject to pa",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|unit1aforthepurposesofthisregulationthea",
+   "kind": "part_quote",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(a) any outstanding sum which is or forms part of the amount in respect of which the liability order was made.",
+    "missing_letters": 68,
+    "unit_letters": 156,
+    "missing_starts": "1aforthepurposesofthisregulationtheappropriateamountistheagg"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|aanyoutstandingsumwhichisorformspartofth",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(a) any outstanding sum which is or forms part of the amount in respect of which the liability order was made.",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|2anorderunderthisregulation",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(2) An order under this regulation—",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|ashallbeintheformspecifedinandaccordingl",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(a) shall be in the form specifed in (and accordingly contain the matters specified in) Schedule 3; and",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|bshallremaininforceuntildischargedunderr",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(b) shall remain in force until discharged under regulation 41(2) or the whole amount to which it relates has been paid (whether by attachment of earnings or ot",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/37|3theauthoritymayserveacopyoftheorderonap",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/37",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 37",
+   "detail": {
+    "ours": "(3) The authority may serve a copy of the order on a person who appears to the authority to have the debtor in his employment; and a person on whom it is so ser",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|1subjecttoparagraphs2and3thesumtobededuc",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(1) Subject to paragraphs (2) and (3), the sum to be deducted by an employer under an attachment of earnings order on any pay-day shall be—",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|awherethedebtorsearningsfromtheemployera",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(a) where the debtor’s earnings from the employer are payable weekly, a sum equal to the appropriate percentage of the net earnings otherwise payable on that pa",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|bwherehisearningsfromtheemployerarepayab",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(b) where his earnings from the employer are payable monthly, a sum equal to the appropriate percentage of the net earnings otherwise payable on that pay-day; a",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|cwherehisearningsfromtheemployerarepayab",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(c) where his earnings from the employer are payable at regular intervals of a whole number of weeks or months, the sum arrived at by—",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|icalculatingwhatwouldbehisweeklyormonthl",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(i) calculating what would be his weekly or monthly net earnings by dividing the net earnings payable to him by the employer on the pay-day by that whole number",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|iiascertainingthepercentageorpercentages",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(ii) ascertaining the percentage (or percentages) specified in column 2 of Table A (if the whole number is of weeks) or of Table B (if the whole number is of mo",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/38|iiicalculatingthesumwhichequalstheapprop",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/38",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 38",
+   "detail": {
+    "ours": "(iii) calculating the sum which equals the appropriate percentage (or percentages) of the notional net earnings for any of those weeks or months and multiplying",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|1anemployerwhodeductsandpaysamountsunder",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(1) An employer who deducts and pays amounts under an attachment of earnings order may, on each occasion that he makes such a deduction, also deduct from the de",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|2anemployerwhodeductsandpaysamountsunder",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(2) An employer who deducts and pays amounts under an attachment of earnings order shall, in accordance with paragraph (3), notify the debtor in writing of—",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|athetotalamountofthesumsincludingsumsded",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(a) the total amount of the sums (including sums deducted under paragraph (1)) deducted under the order up to the time of the notification; or",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|bthetotalamountofthesumsincludingsumsded",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(b) the total amount of the sums (including sums deducted under paragraph (1)) that will fall to be so deducted after that time.",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|3anotificationunderparagraph2mustbegiven",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(3) A notification under paragraph (2) must be given at the time that the pay statement given by the employer to the debtor next after a deduction has been made",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|4apersononwhomacopyofanattachmentofearni",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(4) A person on whom a copy of an attachment of earnings order has been served shall, in accordance with paragraph (5), notify in writing the authority which ma",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|5anotificationunderparagraph4mustbegiven",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(5) A notification under paragraph (4) must be given within 14 days of the day on which the copy of the order was served on him or the debtor ceased to be in hi",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|6whileanattachmentofearningsorderisinfor",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(6) While an attachment of earnings order is in force, any person who becomes the debtor’s employer and knows that the order is in force and by what authority i",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/39|7anotificationunderparagraph6mustbegiven",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/39",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 39",
+   "detail": {
+    "ours": "(7) A notification under paragraph (6) must be given within 14 days of the day on which the debtor became the person’s employee or of the day on which the perso",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|1whileanattachmentofearningsorderisinfor",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(1) While an attachment of earnings order is in force, the debtor in respect of whom the order has been made shall notify in writing the authority which made it",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|ahisearningsandsofarasheisableexpectedea",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(a) his earnings and (so far as he is able) expected earnings from the employment concerned,",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|bthedeductionsandsofarasheisableexpected",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(b) the deductions and (so far as he is able) expected deductions from such earnings—",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|iinrespectofincometax",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(i) in respect of income tax;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|iiinrespectofprimaryclass1contributionsu",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(ii) in respect of primary Class 1 contributions under Part I of the Social Security Contributions and Benefits Act 1992;",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|iiiforthepurposesofsuchasuperannuationsc",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(iii) for the purposes of such a superannuation scheme as is mentioned in the definition of “net earnings” in regulation 32(1),",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|cthenameandaddressoftheemployerand",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(c) the name and address of the employer, and",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|dhisworkoridentitynumberintheemploymenti",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(d) his work or identity number in the employment (if any).",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/40|2anotificationunderparagraph1mustbegiven",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Can unpaid council tax be taken from my wages in England or Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/40",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 40",
+   "detail": {
+    "ours": "(2) A notification under paragraph (1) must be given within 14 days of the day on which the debtor leaves or commences (or recommences) the employment (as the c",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/42|1whereanemployerwouldbutforthisparagraph",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Which deductions come first if I have more than one?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/42",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 42",
+   "detail": {
+    "ours": "(1) Where an employer would, but for this paragraph, be obliged to make deductions on any pay-day under more than one attachment of earnings order, he shall",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/42|adealwiththeordersaccordingtotherespecti",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Which deductions come first if I have more than one?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/42",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 42",
+   "detail": {
+    "ours": "(a) deal with the orders according to the respective dates on which they were made, disregarding any later order until an earlier one has been dealt with; and",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/42|bdealwithanylaterorderasiftheearningstow",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Which deductions come first if I have more than one?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/42",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 42",
+   "detail": {
+    "ours": "(b) deal with any later order as if the earnings to which it relates were the residue of the debtor’s earnings after the making of any deduction to comply with ",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/42|2subjecttoparagraph3whereanemployerwould",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Which deductions come first if I have more than one?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/42",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 42",
+   "detail": {
+    "ours": "(2) Subject to paragraph (3), where an employer would, but for this paragraph, be obliged to comply with one or more attachment of earnings order and with one o",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/42|3anemployershallnotdealwithadeductionord",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Which deductions come first if I have more than one?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/42",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 42",
+   "detail": {
+    "ours": "(3) An employer shall not deal with a deduction order made either wholly or in part in respect of the payment of a judgment debt or payments under an administra",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/42|4inthisregulationdeductionordermeansanor",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Which deductions come first if I have more than one?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/42",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 42",
+   "detail": {
+    "ours": "(4) In this regulation “deduction order” means an order under the Attachment of Earnings Act 1971 or section 31(2) (deductions from earnings orders) of the Chil",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-debt-help-england-wales.html|https://www.legislation.gov.uk/uksi/1992/613/regulation/47|unit7theorderinthewarrantshallbethatthed",
+   "kind": "part_quote",
+   "guide": "guide-debt-help-england-wales.html",
+   "heading": "What happens if I am behind with council tax?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/regulation/47",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, regulation 47(7)",
+   "detail": {
+    "ours": "The order in the warrant shall be that the debtor be imprisoned for a time specified in the warrant which shall not exceed 3 months, unless the amount stated in",
+    "missing_letters": 713,
+    "unit_letters": 866,
+    "missing_starts": "butawhereawarrantisissuedafterapostponementunderparagraph3ba"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|tableadeductionsfromweeklyearnings",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "TABLE A DEDUCTIONS FROM WEEKLY EARNINGS",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|deductionratepercentage",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Deduction rate (percentage)",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£75butnotexceeding£135",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £75 but not exceeding £135",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£135butnotexceeding£185",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £135 but not exceeding £185",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£185butnotexceeding£225",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £185 but not exceeding £225",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£225butnotexceeding£355",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £225 but not exceeding £355",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£355butnotexceeding£505",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £355 but not exceeding £505",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|17inrespectofthefirst£505and50inrespecto",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "17 in respect of the first £505 and 50 in respect of the remainder",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|tablebdeductionsfrommonthlyearnings",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "TABLE B DEDUCTIONS FROM MONTHLY EARNINGS",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£300butnotexceeding£550",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £300 but not exceeding £550",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£550butnotexceeding£740",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £550 but not exceeding £740",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£740butnotexceeding£900",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £740 but not exceeding £900",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£900butnotexceeding£1420",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £900 but not exceeding £1,420",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£1420butnotexceeding£2020",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £1,420 but not exceeding £2,020",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|17inrespectofthefirst£2020and50inrespect",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "17 in respect of the first £2,020 and 50 in respect of the remainder",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|tablecdeductionsbasedondailyearnings",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "TABLE C DEDUCTIONS BASED ON DAILY EARNINGS",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£11butnotexceeding£20",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £11 but not exceeding £20",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£20butnotexceeding£27",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £20 but not exceeding £27",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£27butnotexceeding£33",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £27 but not exceeding £33",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£33butnotexceeding£52",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £33 but not exceeding £52",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£52butnotexceeding£72",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "Exceeding £52 but not exceeding £72",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|17inrespectofthefirst£72and50inrespectof",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in England?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (England)",
+   "detail": {
+    "ours": "17 in respect of the first £72 and 50 in respect of the remainder",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£105butnotexceeding£190",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £105 but not exceeding £190",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£190butnotexceeding£260",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £190 but not exceeding £260",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£260butnotexceeding£320",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £260 but not exceeding £320",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£320butnotexceeding£505",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £320 but not exceeding £505",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£505butnotexceeding£715",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £505 but not exceeding £715",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|17inrespectofthefirst£715then50inrespect",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "17 in respect of the first £715, then 50 in respect of the remainder",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£430butnotexceeding£780",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £430 but not exceeding £780",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£780butnotexceeding£1050",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £780 but not exceeding £1,050",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£1050butnotexceeding£1280",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £1,050 but not exceeding £1,280",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£1280butnotexceeding£2010",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £1,280 but not exceeding £2,010",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£2010butnotexceeding£2860",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £2,010 but not exceeding £2,860",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|17inrespectofthefirst£2860then50inrespec",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "17 in respect of the first £2,860, then 50 in respect of the remainder",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£16butnotexceeding£28",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £16 but not exceeding £28",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£28butnotexceeding£38",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £28 but not exceeding £38",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£38butnotexceeding£47",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £38 but not exceeding £47",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£47butnotexceeding£74",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £47 but not exceeding £74",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|exceeding£74butnotexceeding£102",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "Exceeding £74 but not exceeding £102",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/1992/613/schedule/4|17inrespectofthefirst£102then50inrespect",
+   "kind": "extent",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "How much can be taken from my wages for council tax in Wales?",
+   "url": "https://www.legislation.gov.uk/uksi/1992/613/schedule/4",
+   "name": "Council Tax (Administration and Enforcement) Regulations 1992, Schedule 4 (Wales)",
+   "detail": {
+    "ours": "17 in respect of the first £102, then 50 in respect of the remainder",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-employment-appeal-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1993/2854/rule/34|unit341inthecircumstanceslistedinrule34a",
+   "kind": "part_quote",
+   "guide": "guide-employment-appeal-tribunal-gb.html",
+   "heading": "Can the Employment Appeal Tribunal order one side to pay the other's costs?",
+   "url": "https://www.legislation.gov.uk/uksi/1993/2854/rule/34",
+   "name": "Employment Appeal Tribunal Rules 1993, rule 34",
+   "detail": {
+    "ours": "(1) In the circumstances listed in rule 34A the Appeal Tribunal may make an order (“a costs order”) that a party or a special advocate, (“the paying party”) mak",
+    "missing_letters": 222,
+    "unit_letters": 1580,
+    "missing_starts": "6wheretheappealtribunalmakesacostsorderitshallprovidewritten"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-council-tax-discounts-scotland.html|https://www.legislation.gov.uk/uksi/1993/355/regulation/5|unit7wherealistisalteredsoastoshowadwell",
+   "kind": "part_quote",
+   "guide": "guide-council-tax-discounts-scotland.html",
+   "heading": "When can I ask the assessor to change my council tax band?",
+   "url": "https://www.legislation.gov.uk/uksi/1993/355/regulation/5",
+   "name": "The Council Tax (Alteration of Lists and Appeals) (Scotland) Regulations 1993, regulation 5(8)",
+   "detail": {
+    "ours": "(c) the proposal is made by a person who has within the last 6 months first become a taxpayer in respect of the dwelling and none of the circumstances specified",
+    "missing_letters": 219,
+    "unit_letters": 712,
+    "missing_starts": "7wherealistisalteredsoastoshowadwellingwhichwasnotshownonthe"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/10|10anemploymenttribunalshallnotinproceedi",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/10",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 10",
+   "detail": {
+    "ours": "(10) An employment tribunal shall not in proceedings in respect of a contract claim, or in respect of a number of contract claims relating to the same contract,",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/3|proceedingsmaybebroughtbeforeanemploymen",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/3",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 3(c)",
+   "detail": {
+    "ours": "Proceedings may be brought before an employment tribunal in respect of a claim of an employee for the recovery of damages or any other sum (other than a claim f",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/3|atheclaimisonetowhichsection1312ofthe197",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/3",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 3(c)",
+   "detail": {
+    "ours": "(a) the claim is one to which section 131(2) of the 1978 Act applies and which a court in England and Wales would under the law for the time being in force have",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/3|btheclaimisnotonetowhicharticle5appliesa",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/3",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 3(c)",
+   "detail": {
+    "ours": "(b) the claim is not one to which article 5 applies; and",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/3|ctheclaimarisesorisoutstandingonthetermi",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/3",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 3(c)",
+   "detail": {
+    "ours": "(c) the claim arises or is outstanding on the termination of the employee’s employment.",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/7|7subjecttoarticle8banemploymenttribunals",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/7",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 7",
+   "detail": {
+    "ours": "(7) Subject to article 8B, an employment tribunal shall not entertain a complaint in respect of an employee’s contract claim unless it is presented—",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/7|awithintheperiodofsixmonthsbeginningwith",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/7",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 7",
+   "detail": {
+    "ours": "(a) within the period of six months beginning with the effective date of termination of the contract giving rise to the claim, or",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/7|bwherethereisnoeffectivedateofterminatio",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/7",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 7",
+   "detail": {
+    "ours": "(b) where there is no effective date of termination, within the period of six months beginning with the last day upon which the employee worked in the employmen",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/7|bawheretheperiodwithinwhichacomplaintmus",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/7",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 7",
+   "detail": {
+    "ours": "(ba) where the period within which a complaint must be presented in accordance with paragraph (a) or (b) is extended by regulation 15 of the Employment Act 2002",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "extent|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/1994/1623/article/7|cwherethetribunalissatisfiedthatitwasnot",
+   "kind": "extent",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is the time limit for notice pay and other money under my contract?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/7",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 7",
+   "detail": {
+    "ours": "(c) where the tribunal is satisfied that it was not reasonably practicable for the complaint to be presented within whichever of those periods is applicable, wi",
+    "law_extent": "E+W",
+    "guide_nation": "E+S+W"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-tribunals-disputes.html|https://www.legislation.gov.uk/uksi/1994/1623/article/7|unit7subjecttoarticle8banemploymenttribu",
+   "kind": "part_quote",
+   "guide": "guide-tribunals-disputes.html",
+   "heading": "What other time limits are there?",
+   "url": "https://www.legislation.gov.uk/uksi/1994/1623/article/7",
+   "name": "Employment Tribunals Extension of Jurisdiction (England and Wales) Order 1994, article 7(a)",
+   "detail": {
+    "ours": "within the period of six months beginning with the effective date of termination of the contract giving rise to the claim",
+    "missing_letters": 602,
+    "unit_letters": 824,
+    "missing_starts": "orbwherethereisnoeffectivedateofterminationwithintheperiodof"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|unit2intheseregulationsunlessthecontexto",
+   "kind": "part_quote",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "“system of work” includes the provision of suitable equipment which is in good working order.",
+    "missing_letters": 463,
+    "unit_letters": 1127,
+    "missing_starts": "seriousinjurytoanypersonatworkarisingfromafireorexplosionwit"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|aseriousinjurytoanypersonatworkarisingfr",
+   "kind": "not_in_law",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "(a) serious injury to any person at work arising from a fire or explosion;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|bwithoutprejudicetoparagrapha",
+   "kind": "not_in_law",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "(b) without prejudice to paragraph (a)—",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|ithelossofconsciousnessofanypersonatwork",
+   "kind": "not_in_law",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "(i) the loss of consciousness of any person at work arising from an increase in body temperature;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|iithelossofconsciousnessorasphyxiationof",
+   "kind": "not_in_law",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "(ii) the loss of consciousness or asphyxiation of any person at work arising from gas, fume, vapour or the lack of oxygen;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|cthedrowningofanypersonatworkarisingfrom",
+   "kind": "not_in_law",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "(c) the drowning of any person at work arising from an increase in the level of a liquid; or",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "not_in_law|guide-health-safety-at-work-gb.html|https://www.legislation.gov.uk/uksi/1997/1713/regulation/1|dtheasphyxiationofanypersonatworkarising",
+   "kind": "not_in_law",
+   "guide": "guide-health-safety-at-work-gb.html",
+   "heading": "What rules apply to work in a confined space?",
+   "url": "https://www.legislation.gov.uk/uksi/1997/1713/regulation/1",
+   "name": "The Confined Spaces Regulations 1997, regulation 1(2)",
+   "detail": {
+    "ours": "(d) the asphyxiation of any person at work arising from a free flowing solid or the inability to reach a respirable environment due to entrapment by a free flowing solid;",
+    "as_made": false
+   },
+   "first_seen": "2026-12-10"
+  }
+ ],
+ "reviewed_count": 0,
+ "reviewed": [],
+ "result": "ok",
+ "why": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/uksi/1997/307/regulation/3: stopped for tonight",
+ "counts": {
+  "boxes": 18494,
+  "links": 7809,
+  "checked_tonight": 111,
+  "requests": 115,
+  "left_this_round": 2119,
+  "open": 5875,
+  "changed": 0,
+  "kinds": {
+   "made_link": 28,
+   "not_in_law": 20,
+   "extent": 102,
+   "part_quote": 9
+  },
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new things to look at",
+  "lines": [
+   "{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.",
+   "Every one of these is a question for the owner (a wording file), never an automatic change."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "job": "dated-lines",
+ "ran_at": "2026-12-19T06:35:38+00:00",
+ "ran_at_london": "2026-12-19 06:35",
+ "result": "ok",
+ "why": "next date 2026-12-21; 8 in the next 7 days",
+ "counts": {
+  "guides": 366,
+  "boxes": 67068,
+  "dates": 395,
+  "today": 0,
+  "today_table_rows": 0,
+  "changed": 0,
+  "next_7_days": 8,
+  "law_dates": 68,
+  "next": "2026-12-21"
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/50454710303",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-20T12:35:38+00:00",
+ "report": "dated-lines/reports/2026-12-19.json"
+}
