@@ -1,5 +1,7 @@
 # UKWR inbox look (5 Dec 2026, owner's yes: phone-first plan part 5). Every day at 13:20 UTC it LOOKS at the mailbox over
-# IMAP (counts only: never a subject, a sender or a body) and, with a read key, at the owner inbox items opened in the
+# IMAP (v2, 19 Dec 2026: every email counts, Promotions and Social too; the senders in tools/ukwr-email-senders.json are opened
+# and an official sender's links are matched to the pages the guides quote, a match waking task C; the report holds counts
+# and matched official addresses only, never a subject, a sender or a body) and, with a read key, at the owner inbox items opened in the
 # private site repo since the last look. If anything is new it wakes the Claude task "UKWR inbox (API)", which reads the
 # mail properly, drafts replies for the owner and keeps the admin Inbox up to date. If nothing is new, nobody is woken and
 # no Claude usage is spent. It only looks: it cannot send, draft, delete, edit, build or publish anything.
@@ -36,4 +38,6 @@ jobs:
       GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
       ROUTINE_INBOX_URL: ${{ secrets.ROUTINE_INBOX_URL }}
       ROUTINE_INBOX_TOKEN: ${{ secrets.ROUTINE_INBOX_TOKEN }}
+      ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}        # 19 Dec 2026 (v2): an email link to a quoted page wakes task C
+      ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
       UKWR_SITE_READ_TOKEN: ${{ secrets.UKWR_SITE_READ_TOKEN }}

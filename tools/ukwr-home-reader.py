@@ -168,7 +168,8 @@ class Sites:
 def blocked_list():
     """The pages the GitHub checks could not read, newest reports first, robots-blocked pages left out."""
     found = collections.OrderedDict()
-    for name in ('page-watch/report-latest.json', 'quote-check/report-latest.json'):
+    # 19 Dec 2026: the email look's matches first (a page an official update email linked today), then the page watch and quote check
+    for name in ('inbox-look/report-latest.json', 'page-watch/report-latest.json', 'quote-check/report-latest.json'):
         code, body, _ = fetch(RAW + name + '?r=%d' % time.time(), timeout=60)
         if code != '200': say('could not read', name, code); continue
         try: rep = json.loads(body.decode('utf-8'))

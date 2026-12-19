@@ -24,6 +24,52 @@ try:
     check('inbox look: no secrets gives heads-up (not set up yet) and exit 0', rc == 0 and rep['result'] == 'heads-up' and 'GMAIL_USER' in rep['why'], log[-200:])
     check('inbox look: report never holds a subject, sender or body', not any(k in json.dumps(rep).lower() for k in ('subject', 'from:', 'body')))
 
+    # 1b. inbox look v2 (19 Dec 2026, the owner: "update my email look to include everything"): canned emails, no mailbox.
+    # Every email counts; listed senders are counted by name; an official email's links are matched to the quoted pages
+    # (a tracked link followed, a GOV.UK part folded to its guide); a matched page GitHub cannot read goes on the unread list.
+    import gzip
+    st2 = os.path.join(tmp, 'st2'); os.makedirs(os.path.join(st2, 'page-watch')); os.makedirs(os.path.join(st2, 'status'))
+    json.dump({'ran_at': '2026-12-18T13:20:00+00:00', 'counts': {'newest_uid': 4}}, open(os.path.join(st2, 'status', 'inbox-look.json'), 'w'))
+    with gzip.open(os.path.join(st2, 'page-watch', 'fingerprints.json.gz'), 'wt', encoding='utf-8') as f:
+        json.dump({'https://www.mygov.scot/foster-care': {}, 'https://www.gov.uk/holiday-entitlement-rights': {}, 'https://www.gov.uk/other': {}}, f)
+    json.dump({'unread': [{'url': 'https://www.mygov.scot/foster-care', 'status': '202', 'boxes': 3}]}, open(os.path.join(st2, 'page-watch', 'report-latest.json'), 'w'))
+    eml = lambda frm, body: 'From: %s\nSubject: Private words\nContent-Type: text/html; charset=utf-8\n\n%s' % (frm, body)
+    mail = [
+        {'uid': 3, 'from': 'noreply@notifications.gov.scot', 'eml': eml('noreply@notifications.gov.scot', '<a href="https://www.mygov.scot/old">old</a>')},
+        {'uid': 5, 'from': 'gov.scot <noreply@notifications.gov.scot>', 'eml': eml('noreply@notifications.gov.scot',
+            '<a href="https://www.mygov.scot/foster-care/?utm_source=x">a</a> <a href="https://lnks.gd/l/abc">b</a> <a href="https://www.gov.scot/news/x">c</a>')},
+        {'uid': 6, 'from': 'LinkedIn <newsletters-noreply@linkedin.com>', 'eml': eml('newsletters-noreply@linkedin.com', '<a href="https://www.gov.uk/other">o</a>')},
+        {'uid': 7, 'from': 'A Friend <friend@example.com>', 'eml': eml('friend@example.com', '<a href="https://www.gov.uk/other">o</a>')}]
+    mf = os.path.join(tmp, 'mail.json'); json.dump(mail, open(mf, 'w'))
+    ff = os.path.join(tmp, 'follow.json'); json.dump({'https://lnks.gd/l/abc': 'https://www.gov.uk/holiday-entitlement-rights/entitlement'}, open(ff, 'w'))
+    out2 = os.path.join(tmp, 'il2')
+    rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-inbox-look.py'), out2, st2],
+                  env={'GMAIL_USER': 'x@example.com', 'GMAIL_APP_PASSWORD': 'abcd', 'UKWR_INBOX_TEST_MAIL': mf, 'UKWR_INBOX_TEST_FOLLOW': ff,
+                       'UKWR_INBOX_GAP': '0', 'ROUTINE_INBOX_URL': '', 'ROUTINE_INBOX_TOKEN': '', 'ROUTINE_C_URL': '', 'ROUTINE_C_TOKEN': '', 'UKWR_SITE_READ_TOKEN': ''})
+    rep = json.load(open(os.path.join(out2, 'report.json'))); c = rep['counts']
+    check('inbox look v2: every new email counts (3 after the last look, the older one left out)', rc == 0 and c.get('new_mail') == 3, log[-300:])
+    check('inbox look v2: listed senders counted by name, the friend not', c.get('listed') == {'LinkedIn newsletters': 1, 'gov.scot daily news update': 1} and c.get('news') == 1, json.dumps(c))
+    check('inbox look v2: official links matched (query cut, tracked link followed, GOV.UK part folded), news links never matched',
+          rep.get('matched') == ['https://www.mygov.scot/foster-care', 'https://www.gov.uk/holiday-entitlement-rights'], json.dumps(rep.get('matched')))
+    check('inbox look v2: a matched page GitHub cannot read is on the unread list for the home reader',
+          [x['url'] for x in rep.get('unread', [])] == ['https://www.mygov.scot/foster-care'] and rep['unread'][0]['status'] == '202')
+    check('inbox look v2: report never holds a subject, a sender address or an email\'s words',
+          not any(k in json.dumps(rep).lower() for k in ('subject', 'from:', 'body', 'private words', 'friend', 'notifications.gov.scot', 'linkedin.com')))
+    check('inbox look v2: findings with nothing woken when the wake secrets are missing', rep['result'] == 'findings' and 'not set up' in rep['why'], rep['why'])
+
+    # 1c. the Brief writer keeps the news list the inbox task wrote to news.json (19 Dec 2026): at most 15, none older than 7 days
+    import importlib.util, datetime
+    spec = importlib.util.spec_from_file_location('ukwr_brief_t', os.path.join(HERE, 'ukwr-brief.py')); bm = importlib.util.module_from_spec(spec); spec.loader.exec_module(bm)
+    bm.gh = lambda path: []
+    bd = os.path.join(tmp, 'brief'); os.makedirs(bd); bp = os.path.join(bd, 'brief.json'); json.dump({'needsYou': []}, open(bp, 'w'))
+    td = datetime.date.today()
+    items = [{'title': 'Item %d' % i, 'link': 'https://example.org/%d' % i, 'from': 'The Week', 'date': td.isoformat()} for i in range(20)]
+    items.append({'title': 'Old', 'link': 'https://example.org/old', 'from': 'The Week', 'date': (td - datetime.timedelta(days=8)).isoformat()})
+    json.dump({'items': [{'link': 'no title'}, items[-1]] + items[:-1]}, open(os.path.join(bd, 'news.json'), 'w'))
+    keep_argv = sys.argv; sys.argv = ['ukwr-brief.py', bp]; bm.main(); sys.argv = keep_argv
+    nw = json.load(open(bp)).get('news')
+    check('brief: news from news.json, at most 15, nothing older than 7 days or without a title', isinstance(nw, list) and len(nw) == 15 and all(n['title'] != 'Old' for n in nw), json.dumps(nw)[:200])
+
     # 2. the 30 Nov law changes check against canned pages: a fake curl answers from files by URL
     fake = os.path.join(tmp, 'bin'); os.makedirs(fake)
     pages = os.path.join(tmp, 'pages'); os.makedirs(pages)

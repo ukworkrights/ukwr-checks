@@ -1,0 +1,11 @@
+{
+ "note": "UKWR email look senders (19 Dec 2026, the owner: 'update my email look to include everything', LinkedIn news included). One line per sender. 'from' is matched against the sender's address (any part of it, lower case). kind 'official': the email's links are read and matched to the official pages the guides quote (a match wakes the findings task). kind 'news': counted only, and listed in the Brief by the inbox task (titles and links, no build). Add a sender here and nothing else changes.",
+ "senders": [
+  {"from": "noreply@notifications.gov.scot", "name": "gov.scot daily news update", "kind": "official"},
+  {"from": "no-reply@ros.gov.uk", "name": "Registers of Scotland newsletter", "kind": "official"},
+  {"from": "registration@sssc.uk.com", "name": "SSSC", "kind": "official"},
+  {"from": "england.nhs.uk", "name": "NHS England bulletins", "kind": "official"},
+  {"from": "newsletters-noreply@linkedin.com", "name": "LinkedIn newsletters", "kind": "news"},
+  {"from": "theweek.", "name": "The Week", "kind": "news"}
+ ]
+}

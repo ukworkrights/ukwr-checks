@@ -222,6 +222,9 @@ def main():
     A, C = 'UKWR build from GitHub finding (API)', 'UKWR site and law findings (API)'
     old = {'govuk-quick': [A], 'page-watch': [A], 'quote-check': [A], 'whole-passage': [A], 'law-box-check': [C], 'site-pages': [C]}
     new = dict(old, **{'dated-lines': [A], 'download-watch': [A], 'law-applied': [A, C]})
+    # 19 Dec 2026 (inbox look v2, the owner: "update my email look to include everything"): an official update email linking a
+    # quoted page wakes task C, so the cost bars count the inbox look's task C wakes too
+    new['inbox-look'] = [C]
     check('cost bars: the 6 wakes they had, plus the 3 that were missing (dates check, download watch, 30 Nov law changes)', R.cost_wakes() == new, R.cost_wakes())
     cfg = json.load(open(os.path.join(HERE, 'ukwr-costs-config.json'), encoding='utf-8'))
     check('costs config no longer holds its own "wakes" list', 'wakes' not in cfg)
