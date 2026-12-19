@@ -76,6 +76,8 @@ HELD_RX = rx(RULES['held_title'])
 # every site publish costs Netlify credits, so a site pull request merges itself only from 18:00 London (until midnight).
 # URGENT in the title (a law or dated line that starts today) and the owner's Undo go straight out. Checks repo: no wait.
 PUBLISH_HOUR = RULES['publish_hour']
+# 19 Dec 2026 (the owner: "one at 8am and the other at 8pm"): two publishes a day, each in its own hour (08:00 and 20:00 London).
+PUBLISH_HOURS = sorted(set(RULES.get('publish_hours') or [])) or None
 URGENT_RX = rx(RULES['urgent_title'])
 UNDO_RX = rx(RULES['undo_title'])
 
@@ -84,7 +86,11 @@ def evening_wait(repo, pr, now):
     """'' = it may go now. Otherwise why a site pull request waits for the evening publish. now None = no time rule. Pure."""
     if now is None or not (CFG.get(repo) or {}).get('evening'): return ''
     t = str(pr.get('title') or '')
-    if URGENT_RX.search(t) or UNDO_RX.search(t) or now.hour >= PUBLISH_HOUR: return ''
+    if URGENT_RX.search(t) or UNDO_RX.search(t): return ''
+    if PUBLISH_HOURS:
+        if now.hour in PUBLISH_HOURS: return ''
+        return ('it waits for the next publish (%s London),' % ' or '.join('%02d:00' % h for h in PUBLISH_HOURS)) + ' so the changes go out together; URGENT in its title sends it now'
+    if now.hour >= PUBLISH_HOUR: return ''
     return ('it waits for the %02d:00 publish (London),' % PUBLISH_HOUR) + ' so the day\'s changes go out as one deploy; URGENT in its title sends it now'
 NETLIFY_RX = re.compile(RULES['gates']['site']['status_context'])
 SMOKE_NAME, SMOKE_APP = RULES['gates']['checks']['check_run'], RULES['gates']['checks']['app']
