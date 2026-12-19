@@ -1,0 +1,1857 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>What exemptions are relevant for SARs? | ICO</title>
+    
+
+<meta name="DC.Subject" content="What exemptions are relevant for SARs?" />
+<meta name="DC.Date" content="Wednesday, August 05, 2026" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="What exemptions are relevant for SARs?" />
+<meta name="DC.PageID" content="5836" />
+
+<meta property="og:title" content="What exemptions are relevant for SARs?" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="What exemptions are relevant for SARs?" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow bg-primary md:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For organisations</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">UK GDPR guidance and resources</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">Individual rights - guidance and resources</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">Right of access</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">What exemptions are relevant for SARs?</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-yellow">What exemptions are relevant for SARs?</h1>
+                    </div>
+                </div>
+            
+
+            
+<div class="grid grid-cols-4">
+
+
+<div class="col-span-4 md:hidden border-b-2 border-dotted border-neutral-200 flex justify-between pb-2 mb-4 cursor-pointer print:hidden" id="multipage-nav-toggle">
+    <p class="text-sm text-primary justify-start">Contents</p>
+    <div class="justify-end">
+        <span class="icon icon-search text-primary" id="multipage-search-button"></span>
+        <span class="icon icon-pointer-down text-primary"></span>
+    </div>
+</div>
+
+<aside class="col-span-4 md:col-span-1 hidden md:block motion-safe:transition-all motion-safe:duration-200 overflow-hidden md:overflow-auto max-h-0 md:max-h-fit mb-6 md:mb-0" id="multipage-nav">
+    <form id="multipage-search" class="mb-3" method="get">
+        <label for="multipage-search-input" class="font-serif">Search this document</label>
+        <div class="flex mt-2">
+            <input type="search"
+                   name="search"
+                   value=""
+                   class="w-full py-2 px-2 text-sm bg-slate-100 border-r-0"
+                   id="multipage-search-input"/>
+            <button type="submit"
+                    title="Search"
+                    aria-hidden="false"
+                    aria-label="Search"
+                    class="icon icon-search px-2 bg-slate-100 border border-solid border-l-0 border-slate-700">
+            </button>
+        </div>
+    </form>
+    <nav>
+        
+<ul>
+    <li>
+        <div class="mb-2 pb-2 border-b-2 border-dotted border-neutral-200">
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5628">
+                <span>Right of access</span>
+            </a>
+        </div>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-is-the-right-of-access/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5805">
+                <span>What is the right of access?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-prepare-for-a-subject-access-request-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5815">
+                <span>How can we prepare for a subject access request (SAR)?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-recognise-a-subject-access-request-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5818">
+                <span>How do we recognise a subject access request (SAR)?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5825">
+                <span>What should we consider when responding to a request?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-find-and-retrieve-the-relevant-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5829">
+                <span>How do we find and retrieve the relevant information?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5831">
+                <span>How can we supply information to the requester?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid bg-neutral-100 text-neutral-600 border-theme-yellow pl-[10px]"
+               data-id="5836">
+                <span>What exemptions are relevant for SARs?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="83052">
+                <span>When can we consider a SAR to be manifestly unfounded or excessive?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-an-exemption-apply-to-information-about-other-people-in-a-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5837">
+                <span>When can an exemption apply to information about other people in a SAR?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/are-there-any-special-cases/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5842">
+                <span>Are there any special cases?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/health-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5846">
+                <span>Health information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5847">
+                <span>Education information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/social-work-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5852">
+                <span>Social work information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-the-right-of-access-be-enforced/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5854">
+                <span>Can the right of access be enforced?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-we-force-a-person-to-make-a-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="7857">
+                <span>Can we force a person to make a SAR?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+    </li>
+</ul>
+
+    </nav>
+</aside>
+    <div class="col-span-4 md:col-span-3 md:pl-10">
+            <div class="mb-10">
+                
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="04a84bf6-47ae-472a-bdf7-5aeb99bada90"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="f326f2a9-2352-4830-a28c-ea9dd28afcff">Click to toggle details</span>
+
+<div class="prose prose-theme-yellow">
+    <details>
+        <summary aria-describedby="f326f2a9-2352-4830-a28c-ea9dd28afcff">Latest updates - 08 December 2025</summary>
+        <div>
+            <p><strong>08 December 2025</strong> - the right of access guidance was updated.</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="47da7e51-aaa6-4959-a8a3-65df36935d65"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2>In more detail</h2>
+<ul>
+<li><a href="#WhatAreExemptions" data-anchor="#WhatAreExemptions">What are exemptions and how do they work?</a></li>
+<li><a href="#WhatToDoIfWeRefuseRequest" data-anchor="#WhatToDoIfWeRefuseRequest">What do we need to do if we refuse to comply with a request?</a></li>
+<li><a href="#WhatDoesPrejudiceMean" data-anchor="#WhatDoesPrejudiceMean">What does ‘prejudice’ mean?</a></li>
+<li><a href="#ExcemptionPreventPrejudiceAnotherOrg" data-anchor="#ExcemptionPreventPrejudiceAnotherOrg">Can an exemption be used to prevent prejudice to another organisation’s function?</a></li>
+<li><a href="#CrimeTaxationGeneral" data-anchor="#CrimeTaxationGeneral">Crime and taxation: general</a></li>
+<li><a href="#CrimeTaxationRiskAssessment" data-anchor="#CrimeTaxationRiskAssessment">Crime and taxation: risk assessment</a></li>
+<li><a href="#LegalProfessionalPrivilege" data-anchor="#LegalProfessionalPrivilege">Legal professional privilege</a></li>
+<li><a href="#FunctionsDesignedToProtectPublic" data-anchor="#FunctionsDesignedToProtectPublic">Functions designed to protect the public</a></li>
+<li><a href="#RegulatoryFunctionsLegalHealthChildrensService" data-anchor="#RegulatoryFunctionsLegalHealthChildrensService">Regulatory functions relating to legal services, the health service and children’s services</a></li>
+<li><a href="#OtherRegulatoryFunctions" data-anchor="#OtherRegulatoryFunctions">Other regulatory functions</a></li>
+<li><a href="#JudicialAppointmentsIndependenceProceedings" data-anchor="#JudicialAppointmentsIndependenceProceedings">Judicial appointments, independence and proceedings</a></li>
+<li><a href="#JournalismAcademiaArtLiterature" data-anchor="#JournalismAcademiaArtLiterature">Journalism, academia, art and literature</a></li>
+<li><a href="#ResearchAndStatistics" data-anchor="#ResearchAndStatistics">Research and statistics</a></li>
+<li><a href="#ArchivingInPublicInterest" data-anchor="#ArchivingInPublicInterest">Archiving in the public interest</a></li>
+<li><a href="#HealthEducationAndSocialWorkInfo" data-anchor="#HealthEducationAndSocialWorkInfo">Health, education and social work information</a></li>
+<li><a href="#ChildAbuseInfo" data-anchor="#ChildAbuseInfo">Child abuse information</a></li>
+<li><a href="#ManagementInfo" data-anchor="#ManagementInfo">Management information</a></li>
+<li><a href="#NegotiationsWithRequester" data-anchor="#NegotiationsWithRequester">Negotiations with the requester</a></li>
+<li><a href="#ConfidentialReferences" data-anchor="#ConfidentialReferences">Confidential references</a></li>
+<li><a href="#ExamScriptsAndMarks" data-anchor="#ExamScriptsAndMarks">Exam scripts and exam marks</a></li>
+<li><a href="#ManifestlyUnfoundedExcessiveRequests" data-anchor="#ManifestlyUnfoundedExcessiveRequests">Manifestly unfounded or excessive requests</a></li>
+<li><a href="#InformationAboutOtherPeople" data-anchor="#InformationAboutOtherPeople">Information about other people</a></li>
+<li><a href="#OtherExemptions" data-anchor="#OtherExemptions">Other exemptions</a></li>
+</ul>
+<h3><a id="WhatAreExemptions"></a>What are exemptions and how do they work?</h3>
+<p>There are a number of exemptions from the right of access. Where an exemption applies to the facts of a particular request, you <strong>could</strong> refuse to provide all or some of the requested information, depending on the circumstances. You can apply an exemption to any of the information you are required to provide to a person in response to their SAR. This includes:</p>
+<ul>
+<li>confirmation that you are processing their personal information;</li>
+<li>a copy of their personal information; and</li>
+<li>other supplementary information.</li>
+</ul>
+<p>You can also apply an exemption to providing the supplementary information where doing this would prejudice the operation of the exemption. For further details about how this works, see <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-an-exemption-apply-to-information-about-other-people-in-a-sar/#DoesExcemptionApplySupplimentary" title="Exemptions: can we refuse a SAR if it involves information about other people?" data-anchor="#DoesExcemptionApplySupplimentary">Does this exemption apply to supplementary information?</a></p>
+<p>Not all the exemptions apply in the same way. You <strong>should</strong> look at each exemption carefully to see how it applies to a particular SAR. Some exemptions apply because of the nature of the personal information (eg information contained in a confidential reference). Others apply because disclosing the information is likely to prejudice your purpose.</p>
+<p>For more on prejudice, see <a href="#WhatDoesPrejudiceMean" data-anchor="#WhatDoesPrejudiceMean">What does ‘prejudice’ mean?</a></p>
+<p>If an exemption does apply, you may sometimes be obliged to rely on it (for instance, if complying with a SAR would break another law). In other cases, you can choose whether to use the exemption or not.</p>
+<p>You <strong>should </strong>consider whether an exemption applies on a case-by-case basis. You cannot routinely rely on exemptions or apply them in a blanket fashion.</p>
+<p>In line with the accountability principle, you <strong>should</strong> document your reasons for relying on an exemption and be able to justify it.</p>
+<h3><a id="WhatToDoIfWeRefuseRequest"></a>What do we need to do if we refuse to comply with a request?</h3>
+<p>If you refuse to comply with a request, you <strong>must</strong> inform the person of:</p>
+<ul>
+<li>the reasons why;</li>
+<li>their right to make a complaint to the controller;</li>
+<li>their right to make a complaint to the ICO; and</li>
+<li>their ability to seek to enforce these rights through the courts.</li>
+</ul>
+<p>If you believe that an exemption applies, you <strong>must</strong> be able to demonstrate this.</p>
+<p>If you rely on an exemption, the reasons you give to the requester may depend on the circumstances. For example, if telling a person that you have applied a particular exemption would prejudice the purpose of that exemption, your response may be more general. However, where possible, you <strong>should</strong> be transparent about your reasons for withholding information.</p>
+<h3><a id="WhatDoesPrejudiceMean"></a>What does ‘prejudice’ mean?</h3>
+<p>‘Prejudice’ is a term often used in the context of exemptions. Many of the exemptions discussed in this section allow a controller to withhold information to the extent that disclosure would prejudice a particular purpose or function.</p>
+<p>The meaning of ‘prejudice’ may vary depending on the nature of the information and the specific circumstances. In general, it can mean:</p>
+<ul>
+<li>compromising or undermining a purpose or function;</li>
+<li>preventing a purpose or function from being carried out independently or fairly; or</li>
+<li>limiting rights and freedoms (for example, by compromising a person’s position in a negotiation).</li>
+</ul>
+<p>Where you are applying an exemption based on prejudice to a particular purpose, function or right, you <strong>should</strong> clearly identify and document:</p>
+<ul>
+<li>the specific nature of the prejudice;</li>
+<li>a clear and direct link between the disclosure of the information and the prejudice likely to be suffered; and</li>
+<li>why the prejudice likely to be suffered is actual, real and of substance.</li>
+</ul>
+<p>If a disclosure will only have trivial or insignificant consequences, this is unlikely to be sufficient to establish prejudice.</p>
+<p>Prejudice may also occur where confirming or denying that you hold the information would itself undermine the purpose of an exemption. In these circumstances, you may be able to rely on an exemption to issue a ‘neither confirm nor deny’ (NCND) response.</p>
+<h3><a id="ExcemptionPreventPrejudiceAnotherOrg"></a>Can an exemption be used to prevent prejudice to another organisation’s function?</h3>
+<p>Yes — but only in very specific circumstances. In the sections below, we discuss three exemptions you may apply if complying with a SAR (in full or in part) would likely prejudice another organisation’s function. These exemptions are:</p>
+<ul>
+<li>functions designed to protect the public;</li>
+<li>regulatory functions relating to legal services, the health service and children’s services; and</li>
+<li>other regulatory functions.</li>
+</ul>
+<p>Please see the relevant sections below for more information about each of these exemptions.</p>
+<p>When considering the use of an exemption in these circumstances, you <strong>could</strong> consult with the other organisation and seek their views before you respond. In such cases, you may consider the request to be complex, which will allow you to extend the time limit by up to two months. For more information, see&nbsp;<a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/#ExtendTimeForRequest" title="What should we consider when responding to a request?" data-anchor="#ExtendTimeForRequest">Can we extend the time for a response?</a></p>
+<p>You are responsible for deciding whether to disclose personal information in response to a SAR, and whether an exemption can be applied to withhold requested information. If you do apply an exemption, you <strong>must </strong>be able to explain why. If you choose to apply an exemption in these circumstances, consulting with the other organisation can support your reasoning and help you explain your actions more clearly.</p>
+<h3><a id="CrimeTaxationGeneral"></a>Crime and taxation: general</h3>
+<p>There are two parts to this exemption.</p>
+<p>The first part applies to personal information processed for the following crime- and taxation-related purposes:</p>
+<ul>
+<li>The prevention, investigation or detection of crime.</li>
+<li>The apprehension or prosecution of offenders.</li>
+<li>The assessment or collection of a tax or duty, or an imposition of a similar nature.</li>
+</ul>
+<p>You can only rely on this exemption to withhold this information to the extent that complying with a SAR is likely to prejudice these purposes. You need to judge whether or not this is likely in each case. You cannot use the exemption to justify denying access to whole categories of personal information, if its disclosure is unlikely to prejudice the crime and taxation purposes.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A bank investigates one of their customers for suspected financial fraud. During the investigation, the customer who is under suspicion makes a SAR for all their personal information.</p>
+<p>The bank decides that it will withhold information about the investigation. This is because disclosing it would likely damage the investigation, as the person may abscond or destroy evidence. However, the bank can provide other information that would not damage the investigation (eg the person’s account details and transactions).</p>
+</div>
+<p>The second part of this exemption applies when another organisation obtains personal information used for any of the reasons mentioned above for the purposes of discharging statutory functions. The organisation that obtains the personal information is exempt from complying with a SAR to the same extent that the original organisation was exempt.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>The Independent Office for Police Conduct (IOPC) obtains information from the police for the purpose of carrying out its statutory function to investigate a complaint made against the police. The police advises the IOPC that this information is also being used as part of a criminal investigation. It tells the IOPC that it received a SAR while its investigations were in progress, and it applied a restriction under the relevant law enforcement provisions of the DPA to withhold the information to avoid prejudicing the prevention, investigation and detection of crime.</p>
+<p>As this information is being used as part of a criminal investigation, the IOPC can rely on the crime and taxation exemption to withhold the relevant information if it receives a SAR, to avoid prejudicing the prevention, investigation and detection of crime.</p>
+</div>
+<p>If you are a competent authority using personal information for law enforcement purposes (eg the police conducting a criminal investigation), see our guidance on <a href="/for-organisations/law-enforcement/guide-to-le-processing/accountability-and-governance/logging/" title="Logging for law enforcement purposes">logging for law enforcement purposes</a> for more information. If you are an intelligence service under part 4 of the DPA, see our guidance on <a href="/for-organisations/intelligence-services-processing/" title="Intelligence services processing">intelligence services processing</a>.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="014ac6e4-204e-4df3-beb8-0cd26d52c80c"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; see Schedule 2, paragraph 2"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="16f47c25-2810-43ff-b566-172ea5e3a96a"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), 21(1), 34(1) and (4)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="ac7b77e8-759d-4eb8-93e5-b9e983b09040"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="CrimeTaxationRiskAssessment"></a>Crime and taxation: risk assessment</h3>
+<p>Personal information is exempt from the right of access if it would disclose a person’s classification within a risk assessment system, but only to the extent that complying with a SAR would prevent the system from operating effectively. For example, where a person has been classified as a tax compliance risk following review of their tax returns by HMRC, disclosing this information would compromise the effectiveness of this system (by notifying the person of their classification or revealing the methods used).</p>
+<p>A government department, local authority or other authority administering housing benefit <strong>must</strong> operate the risk assessment system for:</p>
+<ul>
+<li>the assessment or collection of a tax or duty, or an imposition of a similar nature; or</li>
+<li>the prevention or detection of crime or the apprehension or prosecution of offenders, where the offence involves the unlawful use of public money or an unlawful claim for payment out of public money.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="9cc4817b-7653-4fe6-b655-3ca3e62599b9"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; see Schedule 2, paragraph 3"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="33725582-f120-4ddc-9a2c-43ea28f4ea7d"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="62bf4659-95e0-40a8-90b6-bc13b1927ee2"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="LegalProfessionalPrivilege"></a>Legal professional privilege</h3>
+<p>Personal information is exempt from the right of access if it consists of information:</p>
+<ul>
+<li>to which a claim to legal professional privilege (or confidentiality of communications in Scotland) may be maintained in legal proceedings; or</li>
+<li>about which a professional legal adviser owes a duty of confidentiality to their client.</li>
+</ul>
+<p>This exemption covers the two branches of legal professional privilege: litigation privilege and legal advice privilege. In England, Wales and Northern Ireland, the concept of legal professional privilege encompasses both these branches, which apply as follows:</p>
+<ul>
+<li>Litigation privilege applies to confidential communications between a client, professional legal adviser or a third party, but only where litigation is contemplated or in progress.</li>
+<li>Legal advice privilege only applies to confidential communications between a client and a professional legal adviser for the purpose of seeking or obtaining legal advice.</li>
+</ul>
+<p>Under Scottish law, the concept of confidentiality of communications gives protection for:</p>
+<ul>
+<li>confidential communications between a client and solicitor, where the client seeks, and the solicitor gives, legal advice; and</li>
+<li>confidential communications made in connection with legal proceedings (this extends beyond communications solely between solicitors and clients to cover communications with third parties, such as experts or witnesses).</li>
+</ul>
+<p>In Scotland, you may withhold information that comprises confidential communications between a client and their professional legal adviser in the same way that you may withhold information covered by legal advice privilege under English law.</p>
+<p>The Scottish law also says that a litigant is not required to disclose material they have brought into existence for the purpose of preparing their case. This is similar to litigation privilege under English law.</p>
+<p>Legal professional privilege is only available for communications that are confidential in nature, and:</p>
+<ul>
+<li>where litigation is not contemplated or in progress, made solely between client and professional legal adviser acting in a professional capacity; or</li>
+<li>made for the dominant purpose of obtaining or providing legal advice or being used by lawyers where litigation is contemplated or in progress.</li>
+</ul>
+<p>A communication is a document that conveys information. It can take any form, including a letter, report, email, memo, photograph, note of a conversation, or an audio or visual recording. It can also include draft documents prepared with the intention of putting them before a legal adviser.</p>
+<p>This exemption only applies where the obligations under data protection legislation prejudice the confidentiality of the work that lawyers are doing for their clients. It does not apply to all the processing that a lawyer or a law firm carries out.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="c0e70a98-365a-4a26-8f93-66430c297e7b"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; see Schedule 2, paragraph 19"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="7c898534-d5cb-4750-b040-2866fc3e9582"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="da8f3f91-f9de-4101-a893-20bc33e2001c"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="FunctionsDesignedToProtectPublic"></a>Functions designed to protect the public</h3>
+<p>Personal information is exempt from the right of access if you process it to perform one of six functions designed to protect the public, or if it relates to the actions of another organisation to carry out these functions — for example, if it’s information:</p>
+<ul>
+<li>that you have shared with the other organisation; or</li>
+<li>that shows that the other organisation has contacted you about the person in relation to its investigations.</li>
+</ul>
+<p>This exemption only applies to the extent that complying with a SAR would likely prejudice the performance of a specific function or functions. If you can comply with a SAR (even partially) without prejudicing the function, you <strong>must</strong> do so.</p>
+<p>The first four functions are to:</p>
+<ul>
+<li>protect the public against financial loss because of the seriously improper conduct (or unfitness or incompetence) of financial services providers, or in the management of bodies corporate, or because of the conduct of bankrupts;</li>
+<li>protect the public against dishonesty, malpractice or other seriously improper conduct (or unfitness or incompetence);</li>
+<li>protect charities or community interest companies against misconduct or mismanagement in their administration, to protect the property of charities or community interest companies from loss or misapplication or to recover the property of charities or community interest companies; or</li>
+<li>secure workers’ health, safety and welfare, or to protect others against health and safety risks in connection with (or arising from) someone at work.</li>
+</ul>
+<p>However, to rely on this exemption, you <strong>must</strong> be able to show that one of the above functions is:</p>
+<ul>
+<li>conferred on a person by enactment;</li>
+<li>a function of the Crown, a Minister of the Crown or a government department; or</li>
+<li>of a public nature and exercised in the public interest.</li>
+</ul>
+<p>The fifth function is to:</p>
+<ul>
+<li>protect the public from maladministration, or a failure in services provided by a public body, or from the failure to provide a service that it is a function of a public body to provide.</li>
+</ul>
+<p>You can only rely on this if you are one of the following bodies or if you have shared the requested information with one of these bodies to enable it to discharge its function:</p>
+<ul>
+<li>the Parliamentary Commissioner for Administration;</li>
+<li>the Commissioner for Local Administration in England;</li>
+<li>the Health Service Commissioner for England;</li>
+<li>the Public Services Ombudsman for Wales;</li>
+<li>the Northern Ireland Public Services Ombudsman;</li>
+<li>the Prison Ombudsman for Northern Ireland; or</li>
+<li>the Scottish Public Services Ombudsman.</li>
+</ul>
+<p>The sixth function needs to be conferred by enactment on the Competition and Markets Authority. This function is to:</p>
+<ul>
+<li>protect members of the public from business conduct adversely affecting them, to regulate conduct (or agreements) preventing, restricting or distorting commercial competition, or to regulate undertakings abusing a dominant market position.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8ba6ea14-83d4-4157-b2ba-44759a04c63c"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; see Schedule 2, paragraph 7"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8ef323eb-674f-4aa2-be44-4a18236e37d0"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2) and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="b35c9d31-9f6d-41c9-86a4-7af9d658dcf5"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="RegulatoryFunctionsLegalHealthChildrensService"></a>Regulatory functions relating to legal services, the health service and children’s services</h3>
+<p>Personal information is exempt from the right of access if it’s used for carrying out a function of:</p>
+<ul>
+<li>the Legal Services Board;</li>
+<li>considering a complaint under:
+<ul style="list-style-type: circle;">
+<li>part 6 of the Legal Services Act 2007,</li>
+<li>section 14 of the NHS Redress Act 2006,</li>
+<li>section 113(1) or (2), or section 114(1) or (3) of the Health and Social Care (Community Health and Standards) Act 2003,</li>
+<li>section 24D or 26 of the Children’s Act 1989, or</li>
+<li>part 2A of the Public Services Ombudsman (Wales) Act 2005; or</li>
+</ul>
+</li>
+<li>considering a complaint or representations under chapter 1, part 10 of the Social Services and Well-being (Wales) Act 2014.</li>
+</ul>
+<p>The exemption only applies to the extent that complying with a SAR would likely prejudice the performance of a function or functions. If you can comply with a SAR (even partially) without prejudicing a function, you <strong>must</strong> do so.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="530d8eac-c689-4726-82fc-960d64910df8"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; see Schedule 2, part 2, paragraph 10"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="6c89a432-22f4-4a9a-8c06-e713a2b67e61"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="3c24b17e-7d0d-469f-a898-f36de068c86e"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="OtherRegulatoryFunctions"></a>Other regulatory functions</h3>
+<p>This exemption is only available where a function has been conferred on one of the following bodies or persons (the ‘specified organisations’):</p>
+<ul>
+<li>the ICO;</li>
+<li>the Scottish Information Commissioner;</li>
+<li>the Pensions Ombudsman;</li>
+<li>the Board of the Pension Protection Fund;</li>
+<li>the Ombudsman for the Board of the Pension Protection Fund;</li>
+<li>the Pensions Regulator;</li>
+<li>the Financial Conduct Authority;</li>
+<li>the Financial Ombudsman;</li>
+<li>the investigator of complaints against the financial regulators;</li>
+<li>the monitoring officer of a relevant authority;</li>
+<li>the monitoring officer of a relevant Welsh authority;</li>
+<li>the Public Services Ombudsman for Wales; or</li>
+<li>the Charity Commission.</li>
+</ul>
+<p>Personal information is exempt from the right of access if it’s used to either:</p>
+<ul>
+<li>perform a function conferred on one of the specified organisations; or</li>
+<li>enable one of the specified organisations to perform a function.</li>
+</ul>
+<p>This exemption only applies to the extent that, in either case, disclosure of the information would likely prejudice the function, or the performance of a specific function or functions. For further details about prejudice, see <a href="#WhatDoesPrejudiceMean" data-anchor="#WhatDoesPrejudiceMean">What does ‘prejudice’ mean?</a></p>
+<p>When considering the use of this exemption you <strong>could</strong> consult with the other organisation and seek their views before you respond. If you do this, you may extend the time limit by up to two months if you deem the request to be complex.</p>
+<p>If disclosing the information is not likely to prejudice a function, then you <strong>must</strong> comply with the SAR.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person makes a SAR to their bank asking for all their personal information. The bank withholds some of the details because they relate to an ongoing investigation by the Financial Conduct Authority.</p>
+<p>Although the bank is not one of the specified organisations, it is helping the FCA’s investigation by providing it with relevant information. This means that it can rely on the exemption to withhold information (including correspondence between it and the FCA), as disclosure would likely prejudice the investigation.</p>
+<p>If the person makes a SAR after the FCA investigation has ended, the bank cannot rely on this exemption if disclosing the information would no longer be prejudicial to the FCA.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="6743e3cd-6567-4337-ad4a-71f357fde08c"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; See Schedule 2, paragraphs 11-12"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="dd74f3da-f397-48aa-b3a4-ca544d587c48"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="JudicialAppointmentsIndependenceProceedings"></a>Judicial appointments, independence and proceedings</h3>
+<p>Personal information is exempt from the right of access if you use it:</p>
+<ul>
+<li>for the purposes of assessing a person’s suitability for judicial office or the office of King’s Counsel;</li>
+<li>as a person acting in a judicial capacity; or</li>
+<li>as a court or tribunal acting in its judicial capacity.</li>
+</ul>
+<p>This exemption only applies to the extent that providing access would likely prejudice judicial independence or judicial proceedings.</p>
+<p>The purpose of this exemption is to protect judicial independence. It applies to any information used by the person, court or tribunal in the exercise of their judicial function — not just their final decision. This includes pleadings, statements and reports considered as part of the judicial decision-making process. For example, this exemption applies to notes made by a judge for their own use during a trial.</p>
+<p>This exemption does not apply to all information used in connection with legal proceedings. For example, legal representatives cannot rely on it to refuse to disclose information contained in documents filed or placed in the custody of the court (eg witness statements, medical or forensic reports or skeleton arguments). However, there may be other rules that apply to this information.</p>
+<p>Some exemptions specifically apply to health, education or social work information processed by the courts.</p>
+<p>If you are not acting in a judicial capacity, you may rely on this exemption to the extent that disclosing personal information would likely prejudice judicial proceedings or judicial independence. This may apply to information that has been shared with you by a court or body acting in a judicial capacity – or to information you have shared with them. For example, this may apply if a judge has disclosed the information to you in confidence or has attached specific conditions to its disclosure. In such cases, it’s important that you consider any court order or specific judicial instruction about the handling of the information.</p>
+<p>If you process information in connection with a criminal investigation or criminal proceedings, including proceedings for the sentencing of an offender, please see our guidance on <a href="/for-organisations/law-enforcement/the-right-of-access-part-3-of-the-dpa-2018/what-do-we-need-to-consider-if-a-court-processes-personal-information-for-the-law-enforcement-purposes/" title="What do we need to consider if personal information is processed by a court for law enforcement purposes?">the right of access – part 3: what you need to consider if personal information is processed by a court for law enforcement purposes</a>.</p>
+<p>We do not regulate the processing of personal information by a person, court or tribunal acting in a judicial capacity. Other bodies with a regulatory remit over those acting in a judicial capacity oversee such processing.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="630dd4f3-65ea-4109-bad1-fa5c55a5af94"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) &#x2013; See Schedule 2, paragraphs 14"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="9df766c7-59d3-4bcc-a86d-2af0948eca3a"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; See Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2) and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="5ff66c9b-7127-4696-a3ab-5d4e73bede98"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="JournalismAcademiaArtLiterature"></a>Journalism, academia, art and literature</h3>
+<p>Personal information may be exempt from the right of access if you process it for:</p>
+<ul>
+<li>journalistic purposes;</li>
+<li>academic purposes;</li>
+<li>artistic purposes; or</li>
+<li>literary purposes.</li>
+</ul>
+<p>These are known as the ‘special purposes’.</p>
+<p>This exemption only applies to the extent that:</p>
+<ul>
+<li>you are processing the information with a view to the publication of some journalistic, academic, artistic or literary material;</li>
+<li>you reasonably believe that the publication of the material would be in the public interest, taking into account:
+<ul style="list-style-type: circle;">
+<li>the special importance of the general public interest in freedom of expression,</li>
+<li>any specific public interest in the particular subject, and</li>
+<li>the potential harm to the requester if they do not receive their information; and</li>
+</ul>
+</li>
+<li>as the controller, you reasonably believe that compliance with a SAR would be incompatible with the special purposes (ie it is more than just an inconvenience).</li>
+</ul>
+<p>When deciding whether it’s reasonable to believe that publication would be in the public interest, you <strong>must</strong> (if relevant) take into account the:</p>
+<ul>
+<li>BBC Editorial Guidelines;</li>
+<li>Ofcom Broadcasting Code; or</li>
+<li>Editors’ Code of Practice.</li>
+</ul>
+<p>If you rely on this exemption and the person makes a complaint to the ICO, you <strong>should </strong>be able to explain:</p>
+<ul>
+<li>why you require the exemption in each case;</li>
+<li>how you applied it; and</li>
+<li>who considered it at the time.</li>
+</ul>
+<p>We do not have to agree with your view, but we need to be satisfied that you have a reasonable belief that this exemption applies to the request in the circumstances, and you <strong>should</strong> document your reasons why you believe this exemption applies.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An investigative journalist plans to publish an article about the illegal and abusive treatment of animals at several slaughterhouses. The journalist has interviewed multiple people in connection with this matter and will be ready to publish the piece later in the year. A person whose anonymised interview will feature in the publication makes a SAR for a copy of their interview many months before the planned publication date.</p>
+<p>Although the person’s responses to the interview questions are their personal information, the journalist is concerned that the nature of the questions and responses reveals the purpose of the investigation.</p>
+<p>In deciding whether or not to apply the exemption, the journalist considers the following points:</p>
+<ul>
+<li>They are processing the person’s information with a view to publishing a piece of journalism.</li>
+<li>Publishing the material is in the public interest, as it relates to broader animal welfare issues in agriculture. Also, this matter does not impact the requester personally. As the journalist intends to fully anonymise the information, the person cannot be identified through the publication.</li>
+<li>Disclosing the information at this stage could damage the ongoing investigation (eg lead to concealment of evidence), particularly if the requester were to share this information with others.</li>
+</ul>
+<p>On balance, the journalist decides to apply the exemption and does not provide a copy of the interview. They explain to the requester the reason for this and keep a record of their reasoning.</p>
+</div>
+<p>Please refer to our <a href="/for-organisations/uk-gdpr-guidance-and-resources/data-protection-and-journalism-code-of-practice/journalism-code/" title="Data protection and journalism code of practice">Data protection and journalism code of practice</a> for further information about this topic.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="4a62baf8-e588-4075-9f5a-3cbdca590cfb"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - Schedule 2, paragraph 26"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="6d10b97f-fafa-4f0a-aecd-b7b47be27b9d"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5(1)(a)-(e), 6, 7, 8(1)-(2), 9, 10, 11(2), 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1)(a)-(b) and (d), 19, 20(1)-(2), 21(1), 34(1) and (4), 36, 44 and 60-67"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="2e61d484-9407-4b46-839d-a5bc3cdbb353"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="ResearchAndStatistics"></a>Research and statistics</h3>
+<p>There is an exemption from the right of access if you use personal information for:</p>
+<ul>
+<li>scientific or historical research purposes; or</li>
+<li>statistical purposes.</li>
+</ul>
+<p>This exemption only applies to the extent that complying with the SAR would prevent or seriously impair the achievement of these purposes, <strong>and</strong> if:</p>
+<ul>
+<li>the processing is subject to appropriate safeguards for people’s rights and freedoms (see article 84C of the UK GDPR);</li>
+<li>the processing is not likely to cause substantial damage or substantial distress to a person;</li>
+<li>the processing is not used for measures or decisions about a particular person (unless the purposes for which the processing is necessary include approved medical research); and</li>
+<li>the research results are not made available in a way that identifies people.</li>
+</ul>
+<p>Please refer to our guidance on <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/the-research-provisions/">the research provisions</a> for further information about this exemption.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="e9f54e85-aa7a-45e9-aae8-ae0a54f2ae43"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - Schedule 2, paragraph 27"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="691f65bc-d722-45bd-a0f6-71a5dbf754f0"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5(1)(b) and (e), and 15(1)-(3"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="bbc5256d-dd14-41a0-88ce-eae2eabb80ac"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/chapter/8A"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the appropriate safeguards) - see Articles 84B and 84C"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8680c139-36e0-4406-849d-61f7f4d54749"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (safeguards) - see Section 19"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="27db283b-24ae-4608-9885-3cd1636c0ca7"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="ArchivingInPublicInterest"></a>Archiving in the public interest</h3>
+<p>There is an exemption from the right of access if you use personal information for archiving purposes in the public interest.</p>
+<p>This exemption only applies to the extent that complying with the SAR would prevent or seriously impair the achievement of this purpose, <strong>and</strong> if:</p>
+<ul>
+<li>the processing is subject to appropriate safeguards for people’s rights and freedoms (see article 84C of the UK GDPR);</li>
+<li>the processing is not likely to cause substantial damage or substantial distress to any person; and</li>
+<li>you are not using the processing for measures or decisions about a particular person (unless the purposes for which the processing is necessary include approved medical research).</li>
+</ul>
+<p>Please refer to our guidance on <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/the-research-provisions/">the research provisions</a> for further information about this exemption.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="28bf0f0f-d773-4e48-a202-c51400a80ebe"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemptions) - see Schedule 2, paragraph 28"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="c129a19f-7ef4-4c09-a497-d94f1fc74638"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5(1)(b) and (e), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="5e6f0b05-baf2-47f6-b4f1-70a7fd773eb0"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/chapter/8A"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the appropriate safeguards) - see Articles 84B and 84C"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="384e48bb-0d03-425e-a2db-eaf903ab4925"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (safeguards) - see Section 19"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="b9558622-75c5-446b-b008-5972780d03d7"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="HealthEducationAndSocialWorkInfo"></a>Health, education and social work information</h3>
+<p>The exemptions that may apply when a SAR relates to personal information included in health, education and social work information are explained in detail in these sections:</p>
+<ul>
+<li><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-an-exemption-apply-to-information-about-other-people-in-a-sar/#WhatIfSARInvolvesOtherPeople" title="Exemptions: can we refuse a SAR if it involves information about other people?" data-anchor="#WhatIfSARInvolvesOtherPeople">What if a SAR involves information about other people?</a></li>
+<li><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/health-information/" title="Health information">Health information</a></li>
+<li><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/" title="Education information">Education information</a></li>
+<li><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/social-work-information/" title="Social work information">Social work information</a></li>
+</ul>
+<h3><a id="ChildAbuseInfo"></a>Child abuse information</h3>
+<p>Child abuse information is personal information consisting of information about whether the person is or has been the subject of, or may be at risk of, child abuse. This includes physical injury (other than accidental injury) to, and physical and emotional neglect, ill-treatment and sexual abuse of, a person aged under 18.</p>
+<p>You are exempt from providing child abuse information in response to a SAR if you receive a request (in exercise of a power conferred by an enactment or rule of law) from someone:</p>
+<ul>
+<li>with parental responsibility for a person aged under 18; or</li>
+<li>appointed by a court to manage the affairs of a person who is incapable of managing their own affairs.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with the request would not be in the best interests of the child.</p>
+<p>This exemption can only apply in England, Wales and Northern Ireland. It does not apply in Scotland.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8781887a-c97e-49ad-b085-1cf7e5af5a4e"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - see Schedule 3, paragraph 21"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="7ae216e2-154b-42fa-b389-586854d07578"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="d0e8e573-3cf8-441e-bf4d-0162a282a2d7"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="ManagementInfo"></a>Management information</h3>
+<p>An exemption applies to personal information that you process for management forecasting or management planning about a business or other activity. This information is exempt from the right of access to the extent that complying with a SAR would likely prejudice the conduct of the business or activity.</p>
+<p>To rely on the exemption, you <strong>should</strong> be able to do the following:</p>
+<ul>
+<li>Show that the personal information is relevant to, and is being used for, the purpose of management forecasting or management planning. It may therefore involve an element of forward-looking strategic thinking or consideration, although this is likely to be at a relatively high level.</li>
+<li>Justify that disclosing the personal information would likely prejudice the conduct of your business or activity.</li>
+<li>Show that the prejudice likely to be suffered by your organisation is greater than the harm likely to be experienced by the person as a result of not having access to their personal information.</li>
+<li>Provide the person with your reasons for applying the exemption (in most cases).</li>
+</ul>
+<p>This is not a blanket exemption, and you <strong>should</strong> be selective, ensuring that you disclose any information not covered by it.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>The senior management of an organisation is planning a reshuffle. This is likely to involve making certain employees redundant, and this possibility is included in management plans. Before the organisation reveals the plans to the workforce, an employee makes a SAR.</p>
+<p>In responding to the SAR, the organisation does not have to reveal its plans to make the employee redundant if this would likely prejudice the conduct of the business — for example, by causing staff unrest before the management’s plans are announced.</p>
+</div>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A business services organisation plans to onboard a new client to do a niche piece of work. The organisation reviews its current staffing levels to establish whether it has enough suitably qualified staff. It produces an inventory of its current staff, with each person assessed against a list of criteria. This will help the organisation assess its recruitment needs for the year ahead.</p>
+<p>An employee who has been identified as suitably qualified in the inventory makes a SAR for all their personal information. However, the organisation decides to withhold the relevant information in its staff inventory. It believes that disclosing the information may cause staff to become concerned that their job roles are changing or at risk, or that their workload may increase, which could result in a drop in morale or staff applying for other roles. Staff may also incorrectly assume that the organisation is planning to promote some staff above others. The organisation will inform staff about the new client in due course, but at present, it is only at the planning stage.</p>
+<p>Taking this into account, the organisation decides to apply the management forecasting exemption and withhold the information. However, it <strong>must</strong> still comply with the SAR and provide the employee with the rest of the information it holds about them.</p>
+</div>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An employee of a local authority makes a SAR asking for all their information, including any records of discussions between senior managers about their performance. The employee is an administrative assistant and has been through various disciplinary procedures because of their absenteeism. Senior managers have been involved in discussions about whether to terminate their employment.</p>
+<p>The organisation considers whether it can withhold the records of the discussions between senior managers about the possibility of terminating the employee’s contract. In considering the relevance of the management forecasting exemption, the organisation considers:</p>
+<ul>
+<li>whether the discussions relate to its wider strategic thinking or forward planning; and</li>
+<li>whether disclosure of the information would cause prejudice to its wider conduct or activities.</li>
+</ul>
+<p>The discussions are about the specific employee, not about the wider strategy of the organisation. They do not relate to or impact other staff within the organisation. Therefore, the requirements of the management forecasting exemption are not met. The authority <strong>must</strong> disclose the personal information that relates to the employee. However, it may be able to withhold information that relates to other people.</p>
+</div>
+<p>You may also consider applying the management forecasting exemption to refuse to confirm or deny that you hold the information where this would prejudice the exemption.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person (the requester) has been employed by a technology company for six months. Recently, they have heard rumours that many employees might be made redundant in the next few months.</p>
+<p>In fact, because of financial challenges, the company is considering several options — including potential redundancies. However, no final decisions have been made. Despite this, as the information relates to management forecasting, and the company is still considering its options, it is likely to be prejudicial to release details at this stage.</p>
+<p>The requester makes a SAR for “any information you have about me which relates to your planned redundancies”. Their name is on a list of employees who have been identified as being ‘at risk’ of being made redundant.</p>
+<p>If the company confirms that it holds the information, the requester is likely to infer that they are being considered for redundancy — even if the company withholds a copy of the list itself. In the circumstances, confirming the information is held is likely to prejudice the company’s ability to carry on its business, as it is likely to reveal that the company is considering redundancies, and the requester may be affected. The company decides to neither confirm nor deny whether it holds the information.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="dcaafdfe-d2a4-4005-be8d-8bc75b8fca0e"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - see Schedule 2, paragraph 22"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="17d85d18-7977-4565-99b6-e942174b60ff"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="1bc80a50-cab8-4889-8273-c4a1c559bacc"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="NegotiationsWithRequester"></a>Negotiations with the requester</h3>
+<p>Personal information that is a record of your intentions in negotiations with a person is exempt from the right of access. This only applies to the extent that complying with a SAR would likely prejudice the negotiations.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person makes a claim to their insurance company. The claim is for compensation for personal injuries they sustained in an accident. The insurance company disputes the seriousness of the injuries and the amount of compensation it needs to pay.</p>
+<p>An internal paper sets out the company’s position on these matters, including the maximum sum it is willing to pay to avoid the claim going to court. If the person makes a SAR to the insurance company, it does not have to send them the internal paper — because doing so would likely prejudice the negotiations to settle the claim.</p>
+</div>
+<p>The exemption does not set limits on the timing of negotiations or say you can only withhold information where negotiations are still ongoing. Therefore, you may be able to apply the exemption after negotiations have ended, but only if you can show that disclosure would likely prejudice negotiations. This may be most relevant where you can show that disclosure would prejudice your position in future negotiations.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="4374f6b4-d1af-42a3-bb46-9219b6a8e464"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - see Schedule 2, paragraph 23"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="afc60f0d-96f6-4d6a-a98a-0cc7436b5ee7"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="993c914f-b4bb-4426-94cb-d42b0ccaf70e"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="ConfidentialReferences"></a>Confidential references</h3>
+<p>From time to time, you may give or receive references about a person. The personal information included in a confidential reference is exempt from the right of access when it relates to the prospective or actual:</p>
+<ul>
+<li>education, training or employment of a person;</li>
+<li>placement of a person as a volunteer;</li>
+<li>appointment of a person to office; or</li>
+<li>provision of any service by a person.</li>
+</ul>
+<p>The exemption applies regardless of whether you give or receive the reference.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>Company A provides an employment reference in confidence for one of their employees to company B. If the employee makes a SAR to company A or company B, the reference is exempt from disclosure.</p>
+</div>
+<p>This exemption only applies to references given in confidence. You <strong>should</strong> make it clear to people, and those providing references, whether you will treat references confidentially or adopt a policy of openness. You <strong>should</strong> do this through the privacy information you provide when you request the reference.</p>
+<p>You <strong>should</strong> be as open as possible with people about information that relates to them. You <strong>must</strong> ensure that people are able to challenge information that they consider to be inaccurate or misleading, particularly when, as in the case of a reference, this may have an adverse impact on them.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="f48cfad3-2c87-4644-8898-99d00d75a721"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - see Schedule 2, paragraph 24"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="a8410ff5-1f89-4ab9-ae05-88dc4b13e8c0"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="01a56d98-5900-4844-8730-7fb8f74cc721"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="ExamScriptsAndMarks"></a>Exam scripts and exam marks</h3>
+<p>This applies to academic, professional or other examinations. There are two parts to this exemption.</p>
+<p>The first part applies to information recorded by candidates in an examination. Candidates don’t have the right to a copy of their answers to the questions.</p>
+<p>The second part applies to information recorded by the person marking the exam. If the SAR is made <strong>before</strong> the results are announced, you can delay providing this information. Instead, you <strong>must</strong> provide the information within:</p>
+<ul>
+<li>five months of receiving the request; or</li>
+<li>40 days of announcing the exam results, if this is earlier.</li>
+</ul>
+<p>However, if the SAR is made after the results are announced, you cannot rely on this exemption.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="388f8b62-6dcb-497e-8156-8dbf5a6ad2c8"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the DPA (the exemption) - see Schedule 2, paragraph 25"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="c2924e0d-b713-46d0-89ec-9ece2bfaf0b0"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="ad7f4fcf-722f-49f5-99d3-1225f5f2a652"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h3><a id="ManifestlyUnfoundedExcessiveRequests"></a>Manifestly unfounded or excessive requests</h3>
+<p>See <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/" title="Exemptions: when can we consider a request to be manifestly unfounded or excessive?">Exemptions: when can we consider a request to be manifestly unfounded or excessive?</a></p>
+<h3><a id="InformationAboutOtherPeople"></a>Information about other people</h3>
+<p>See <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-an-exemption-apply-to-information-about-other-people-in-a-sar/" title="Exemptions: can we refuse a SAR if it involves information about other people?">Exemptions: can we refuse a SAR if it involves information about other people?</a></p>
+<h3><a id="OtherExemptions"></a>Other exemptions</h3>
+<p>The exemptions described in this section are those most likely to apply to SARs. However, other exemptions may be relevant. For more information, see our guidance on <a href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/" title="A guide to the data protection exemptions">A guide to the data protection exemptions</a>.</p>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+            </div>
+
+        
+
+    <nav class="print:hidden inline-flex flex-col items-start gap-5">
+
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/" class="group text-primary">
+                <div class="flex items-center">
+                    <i class="icon icon-arrow-left"></i>
+                    <span class="pl-3 flex flex-col">
+                        <span class="text-lg font-semibold">Previous</span>
+                        <span class="text-sm underline underline-offset-4 decoration-dotted decoration-1 group-hover:decoration-solid">How can we supply information to the requester?</span>
+                    </span>
+                </div>
+            </a>
+
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/" class="group text-primary">
+                <div class="flex items-center">
+                    <i class="icon icon-arrow-right"></i>
+                    <span class="pl-3 flex flex-col">
+                        <span class="text-lg font-semibold">Next</span>
+                        <span class="text-sm underline underline-offset-4 decoration-dotted decoration-1 group-hover:decoration-solid">When can we consider a SAR to be manifestly unfounded or excessive?</span>
+                    </span>
+                </div>
+            </a>
+
+    </nav>
+
+    </div>
+</div>
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c2fd5a6dd0cbb1',t:'MTc5NzY0NzQ3MQ==',u:'01a28c239514748980d782b8776b9095',ut:'ChKY1huvYNfzQxkrRzMQD1p6Li1EZiZTs4HVxVxokpiOj3ZPmY9OvScZRrEXQXpifovrW_162udIOCH3GS0obpsSDnJGLtOATJP0N-ee64SdtURErYgXZugQWYqd7FqY-dANx7RVaxINFIqDIjasxOfa9OYInPHeCKnAz1cuJWMUfsP15KdYPGLvArxjGuOIiA',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c2fd5a6dd0cbb1',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

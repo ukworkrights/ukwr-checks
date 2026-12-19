@@ -1,0 +1,1002 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>Immigration exemption: a guide | ICO</title>
+    
+
+<meta name="DC.Subject" content="Immigration exemption: a guide" />
+<meta name="DC.Date" content="Thursday, October 09, 2025" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="Immigration exemption: a guide" />
+<meta name="DC.PageID" content="5618" />
+
+<meta property="og:title" content="Immigration exemption: a guide" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="Immigration exemption: a guide" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow bg-primary md:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For organisations</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">UK GDPR guidance and resources</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">Exemptions</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">Immigration exemption: a guide</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-yellow">Immigration exemption: a guide</h1>
+                    </div>
+                </div>
+            
+
+<ul class="mb-2 sm:mb-3.5 md:mb-5">
+        <li class="mt-2 sm:mt-3.5 md:mt-5">
+            
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="766e3ac5-b52c-4d35-a555-681fb1c71d93"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-amber">
+<p>Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change. The&nbsp;<a href="/about-the-ico/what-we-do/our-plans-for-new-and-updated-guidance/" title="Our plans for new and updated guidance">Plans for new and updated guidance page</a> will tell you about which guidance will be updated and when this will happen.</p>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+        </li>
+</ul>
+
+            
+
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="rightAsideLayout"
+             data-content-element-type-key="7ca5bc32-4d2c-4fe0-90a2-b8a3541e892f"
+             data-element-udi="b24d974c-cdea-4cf9-ac65-44a7983bf2b9"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+<div class="umb-block-grid__area-container"
+     style="--umb-block-grid--area-grid-columns: 12;">
+
+<div class="umb-block-grid__area"
+     data-area-col-span="9"
+     data-area-row-span="1"
+     data-area-alias="left"
+     style="--umb-block-grid--grid-columns: 9;--umb-block-grid--area-column-span: 9; --umb-block-grid--area-row-span: 1;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="aaad3851-4e6b-4c41-8e77-d2cb56598269"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="b12f251d-3a2d-45c9-9ca0-910f46d4ede0">Click to toggle details</span>
+
+<div class="prose prose-theme-yellow">
+    <details>
+        <summary aria-describedby="b12f251d-3a2d-45c9-9ca0-910f46d4ede0">Latest updates</summary>
+        <div>
+            <p><strong><span style="font-weight: 400;"><strong>8 March 2024</strong> - We have updated this guidance to reflect a legislative amendment that came into force on 8 March 2024.</span></strong></p>
+<p><strong>19 May 2023</strong> - we have broken the Guide to the UK GDPR down into smaller guides. All the content stays the same.</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="fcb86d57-e517-4c0c-b099-642e773f7080"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2>About this guidance</h2>
+<p>This guidance discusses the immigration exemption in detail. Read it if you have detailed questions not answered in the guide, or if you need a deeper understanding to help you apply this exemption in practice. It is aimed at data protection officers (DPOs) and those with specific data protection responsibilities in larger organisations.</p>
+<p>If you haven’t yet read the <a href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/#ex7" title="A guide to the data protection exemptions" data-anchor="#ex7">‘in brief’ page on the immigration exemption</a> in the Guide to data protection, you should read that first. It introduces this topic and sets out the key points you need to know, along with practical checklists to help you comply.</p>
+<h2>How should we use this guidance?</h2>
+<p>To help you to understand the law and good practice as clearly as possible, this guidance says what organisations&nbsp;<strong>must</strong>,&nbsp;<strong>should</strong>, and&nbsp;<strong>could</strong>&nbsp;do to comply.</p>
+<h3>Legislative requirements</h3>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><strong>Must</strong>&nbsp;refers to legislative requirements.</li>
+</ul>
+<h3>Good practice</h3>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><strong>Should</strong>&nbsp;does not refer to a legislative requirement, but what we expect you to do to comply effectively with the law. You should do this unless there is a good reason not to. If you choose to take a different approach, you <strong>must</strong> be able to demonstrate that this approach also complies with the law.</li>
+<li style="font-weight: 400;" aria-level="1"><strong>Could</strong>&nbsp;refers to an option or example that you could consider to help you to comply effectively. There are likely to be various other ways you could comply.​​​​​​​</li>
+</ul>
+<p>This approach only applies where indicated in our guidance. We will update other guidance in due course.</p>
+<h2>In detail</h2>
+<ul>
+<li><a href="#exemption1">What is the immigration exemption?</a></li>
+<li><a href="#exemption2">When can we use this exemption?</a></li>
+<li><a href="#exemption3">What is the prejudice test?</a></li>
+<li><a href="#exemption4">What rights does the immigration exemption apply to?</a></li>
+<li><a href="#exemption5">How does the exemption affect people's right to be informed?</a></li>
+<li><a href="#exemption6">How does the exemption affect people's right of access?</a></li>
+<li><a href="#inform" data-anchor="#inform">Do we need to inform people that we have applied the immigration exemption?</a></li>
+<li><a href="#exemption7">What happens if an immigration investigation becomes a criminal investigation?</a></li>
+</ul>
+<h2><a id="exemption1"></a>What is the immigration exemption?</h2>
+<p>The immigration exemption can provide an exemption from some of people’s data protection rights, if those rights would be likely to prejudice:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">the maintenance of effective immigration control; or</li>
+<li style="font-weight: 400;" aria-level="1">the investigation or detection of activities which would undermine the maintenance of effective immigration control.</li>
+</ul>
+<p>The exemption can only be applied by the Secretary of State (including the Home Office and its agencies) to personal information handled for those immigration control purposes.&nbsp;</p>
+<p>It is not available to other controllers who liaise with the Home Office on immigration matters, such as employers, universities and the police.</p>
+<p>The exemption was amended on 8 March 2024 in response to a Court of Appeal decision. The amendments introduce the following safeguards to the exemption. You <strong>must</strong>:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">apply the exemption on a case-by-case basis;</li>
+<li style="font-weight: 400;" aria-level="1">make a separate decision about each right you restrict for someone;</li>
+<li style="font-weight: 400;" aria-level="1">make a new decision on each occasion that you consider restricting a person’s rights;&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">take into account all the circumstances of the case including any potential vulnerability of the person, and the impact it will have on their rights and freedoms;</li>
+<li style="font-weight: 400;" aria-level="1">carry out the balancing test – you <strong>must</strong> ensure that the risk to immigration control is substantial and outweighs the risk to the person’s interests;</li>
+<li style="font-weight: 400;" aria-level="1">ensure your use of the exemption is necessary and proportionate;</li>
+<li style="font-weight: 400;" aria-level="1">record your decision to use the exemption and your reasons for using it; and</li>
+<li style="font-weight: 400;" aria-level="1">inform the person of the decision, unless doing so would prejudice immigration matters.</li>
+</ul>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person seeking asylum in the UK has had their application refused. They make a request to the Home Office for all their personal information so that they can appeal against this decision.&nbsp;</p>
+<p>The Home Office is not investigating the person and can provide the information it holds without prejudice to its immigration control function. It does not hold any confidential intelligence which the person is unaware of and it has no reason to withhold any of the requested personal information. It <strong>must</strong> not use the exemption to frustrate a lawful appeal.</p>
+<p>In these circumstances the exemption does not apply. The Home Office should therefore disclose the information it holds.</p>
+</div>
+<p>There are various immigration offences (eg overstaying leave to remain) and these are usually dealt with by the administrative removal of the offender rather than through the criminal justice process. Therefore the ‘crime and taxation’ exemption does not usually apply in circumstances where immigration control is involved. However the two exemptions cover similar considerations. The immigration exemption requires you to consider prejudice to the administrative functions concerning effective immigration control, rather than to the apprehension or prosecution of offenders.&nbsp;</p>
+<p>There is no assumption of criminal proceedings with the immigration exemption, although the section below <a href="#exemption7" data-anchor="#exemption7">considers what happens if an immigration investigation does become a criminal investigation</a>.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="39cdfacd-0797-4263-967e-3ac76e5527ff"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/schedule/2/enacted"
+                 x-title="Relevant provisions - see the Data Protection Act 2018 schedule 2, paragraph 4"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="3717b65b-90ca-4880-a70f-2ad1dfe69b99"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/uksi/2022/76/contents/made"
+                 x-title="Relevant provisions - see&#xA0;Data Protection Act 2018 (amendment of schedule 2 exemptions) Regulations 2022"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="a5308cf5-a727-4559-b8cb-aae080b4703c"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukdsi/2024/9780348257106"
+                 x-title="Relevant provisions - see&#xA0;Data Protection Act 2018 (amendment of schedule 2 Exemptions) Regulations 2024"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="dba46f31-1120-4ad1-a886-68c5b13ffd55"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/#ex1">The crime and taxation exemption</a></p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="704deba8-f407-445c-90c5-5839e19ed53a"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="exemption2"></a>When can we use this exemption?</h2>
+<p>The immigration exemption applies to <a href="#exemption4">specific rights</a> in the UK GDPR which can be restricted <strong>to the extent that</strong> giving effect to those rights <strong>would be likely to prejudice</strong>:</p>
+<ul>
+<li>the maintenance of effective immigration control; or</li>
+<li>the investigation or detection of activities that would undermine the maintenance of effective immigration control.</li>
+</ul>
+<p>The phrase “to the extent that” means that you <strong>must</strong><strong> not</strong> apply the immigration exemption as a blanket exemption to restrict all of those rights for all the information you hold. Instead, the law is clear that you <strong>must</strong> decide whether the exemption applies in each instance:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">on a case-by-case basis;</li>
+<li style="font-weight: 400;" aria-level="1">separately for each right claimed; and</li>
+<li style="font-weight: 400;" aria-level="1">afresh at the time of each decision.</li>
+</ul>
+<p>The scope of the exemption is limited to those rights which, if exercised, would prejudice the identified immigration purposes.&nbsp;</p>
+<p>Your default position is to comply with the requirements of the UK GDPR and the DPA 2018 as far as possible. You <strong>must</strong> identify the specific reason for applying the exemption in each case.&nbsp;</p>
+<p>You <strong>must</strong> make a decision separately for each of the rights affected by the exemption. For example, just because you have determined that you can rely on the exemption to restrict someone’s right to be informed, that doesn’t mean you can assume that you can rely on the exemption to restrict their right of access. You <strong>must</strong> make these decisions separately, on a case-by-case basis, each time.</p>
+<p>When making a decision about whether to apply the exemption, you <strong>must</strong> take into account all circumstances of the case, including:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">any potential vulnerability of the person affected;</li>
+<li style="font-weight: 400;" aria-level="1">all the person’s rights and freedoms, including (but not limited to) their rights under the Human Rights Act 1998; and</li>
+<li style="font-weight: 400;" aria-level="1">any relevant duties or obligations of the UK, the Secretary of State or any other person, including—
+<ul>
+<li style="list-style-type: none;">
+<ul>
+<li style="font-weight: 400;" aria-level="1">the UK’s obligations under the Refugee Convention and the Trafficking Convention;&nbsp;</li>
+<li style="font-weight: 400;" aria-level="3">any duty under section 55 of the Borders, Citizenship and Immigration Act 2009(b) (duty regarding the welfare of children); and&nbsp;</li>
+<li style="font-weight: 400;" aria-level="3">the need to ensure compliance with the UK GDPR.</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p>Many of the rights set out in the UK GDPR contain built-in restrictions or exceptions. You <strong>should</strong> rely on these more generic built-in restrictions rather than the immigration exemption, if they can achieve the same outcome. This is because the immigration exemption (along with the other exemptions set out in schedules 2-4 of the DPA 2018) is an exemption for a specific purpose. You can only use it if applying the usual provisions of the UK GDPR would cause a specific problem.&nbsp;</p>
+<p>You <strong>should</strong> therefore first consider the restrictions to a person’s rights as laid out in other relevant UK GDPR articles. For example, you <strong>should</strong> consider whether an objection to processing is valid under Article 21, or whether you <strong>should</strong> allow or refuse a request for information to be erased under Article 17.&nbsp;</p>
+<p>You <strong>should</strong> only use the immigration exemption if there are no viable alternatives.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person with leave to remain in the UK applies to the Home Office to have their personal information erased.&nbsp;</p>
+<p>The person is under investigation for an immigration offence, and the information in question is still necessary for the purpose it was originally collected for. This means that the Home Office can rely on article 17(3)(b) to refuse the request. This is because the right to erasure does not apply if information needs to be retained for:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">compliance with a legal obligation which requires processing by domestic law to which the controller is subject; or&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller.&nbsp;</li>
+</ul>
+<p>In this case, the Home Office can refuse to comply with the request to erase the information without relying on the immigration exemption.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="35c460b2-7135-4f6e-86e7-b94be77f0317"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-title="Relevant provisions - see UK GDPR article 17(3)(b)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="e4fd1fec-7671-4246-ac23-de13d2886d26"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/" title="Individual rights">Individual rights</a></p>
+</div>
+<h2><a id="exemption3"></a>What is the prejudice test?</h2>
+<p>To rely on the immigration exemption, you <strong>must</strong> show that giving full effect to the right in question “would be likely to prejudice” immigration matters. You <strong>must</strong> show that:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">giving full effect to the right would give rise to a substantial risk of prejudice to immigration matters;</li>
+<li style="font-weight: 400;" aria-level="1">this risk outweighs the risk of prejudice to the person’s interests that comes from applying the exemption; and</li>
+<li style="font-weight: 400;" aria-level="1">applying the exemption is necessary and proportionate to the risks in the particular case.</li>
+</ul>
+<p>You <strong>must</strong>:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">ensure there is a real and substantial chance of prejudice, rather than just a hypothetical or remote possibility that complying with the provision would noticeably damage the discharge of the function concerned;</li>
+<li style="font-weight: 400;" aria-level="1">ensure there is a causal link between compliance and the prejudice claimed and be able to show how exercising the specific right would be likely to lead to the prejudice;&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">keep a record of your reasoning, and make this available to the ICO, if required;</li>
+<li style="font-weight: 400;" aria-level="1">not apply the exemption in a blanket fashion (the prejudice test has a high threshold). You <strong>must</strong> ensure it is both necessary and proportionate to apply the exemption and you <strong>must</strong> only apply it to specific rights where the likelihood of prejudice is present, rather than applying this across the board to all the rights;&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">consider whether applying the exemption is a proportionate response. You may consider that there is a pressing social need to apply the immigration exemption, but you <strong>must</strong> also take into account whether this outweighs your obligation to people under the UK GDPR. They have rights over their information that you <strong>must</strong> consider in all circumstances, in particular, the right of access; and&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">consider whether people’s rights over their information override the identified risk of prejudice. You <strong>must</strong> be proportionate in your application of the exemption circumstances and carefully consider and document each instance.</li>
+</ul>
+<p>It is also important to note that prejudice changes over time. While you may withhold personal information during an ongoing investigation, disclosing this information is unlikely to present the same risk once you have completed the investigation.</p>
+<p>Therefore, you <strong>should</strong> keep the immigration exemption under review. You <strong>must</strong> always consider the person’s current circumstances, and make a fresh decision each time you are considering applying the exemption. For example, you <strong>must not</strong> assume that if you have once refused to provide someone with all their personal information under this exemption, then your response will always remain the same. If they submit a new subject access request to you, you <strong>must</strong> assess whether circumstances have changed and whether providing the information would now prejudice the maintenance of effective immigration control. If not, you may be able to respond more fully to this new request.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person is suspected of overstaying their student visa in the UK. While an investigation is carried out, they make a request for all personal information held about them.&nbsp;</p>
+<p>The Home Office may withhold information which, if disclosed, will prejudice the investigation. This might include information which identifies any proposed actions against the person.&nbsp;</p>
+<p>However, the Home Office <strong>must</strong><strong> not</strong> apply a blanket exemption. It could disclose any personal information relating to the person’s previous visa application and any other information it holds, unless it can show that the disclosure will be likely to impact the ongoing investigation or any expected actions arising from it.&nbsp;</p>
+<p>The person successfully extends their visa due to extenuating circumstances and is allowed to remain in the UK for another two years. They make another request for their personal information.&nbsp;</p>
+<p>The Home Office will have to carefully consider this. As there are no active proceedings against the person, the exemption will only continue to apply if there is any remaining prejudice to immigration controls. The Home Office <strong>must</strong><strong> not</strong> use it simply because it applied previously.&nbsp;</p>
+<p>Although the immigration exemption may no longer apply in this context, other exemptions under schedule 2 of the DPA 2018 may be relevant.</p>
+</div>
+<div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a rel="noopener" data-id="79c038b7-3b31-41f2-bcb0-5158bfe3b387" href="/for-organisations/foi/freedom-of-information-and-environmental-information-regulations/the-prejudice-test/" target="_blank" title="The prejudice test">Guidance on the prejudice test</a>.</p>
+</div>
+<h2><a id="exemption4"></a>What rights does the immigration exemption apply to?</h2>
+<p>The exemption applies to the following rights:&nbsp;&nbsp;</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">right to be informed;</li>
+<li style="font-weight: 400;" aria-level="1">right of access;</li>
+<li style="font-weight: 400;" aria-level="1">right to erasure;</li>
+<li style="font-weight: 400;" aria-level="1">right to restrict processing; and</li>
+<li style="font-weight: 400;" aria-level="1">right to object.</li>
+</ul>
+<p>The exemption does not restrict other rights.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person being investigated for an immigration offence contacts the Home Office to request that their date of birth is rectified, as this is inaccurately reflected in their records.&nbsp;</p>
+<p>The right to rectification is not a right which is restricted under this exemption. The Home Office <strong>must</strong> therefore update their records and respond within the timeframe permitted.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="247635ef-737b-4730-8f80-a69ec454e37d"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - see UK GDPR articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 17(1)-(2), 18(1) and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="30dd589b-6791-4231-8ce8-596193d9be58"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/" title="Individual rights"><span style="font-weight: 400;">Individual rights</span></a></p>
+</div>
+<h2><a id="exemption5"></a>How does the exemption affect people's right to be informed?</h2>
+<p><span style="font-weight: 400;">The right to be informed means that people have the right to be given certain privacy information about how you use their information. For example, your identity and contact details as controller, and your purposes for processing. This applies whether you obtain personal information from the person directly or from someone else.&nbsp;</span></p>
+<p><span style="font-weight: 400;">The provision of this privacy information also meets the transparency requirement of article 5(a).&nbsp;</span></p>
+<p><span style="font-weight: 400;">However, if you are investigating someone, you may not wish to tell them that you are processing their information for the purposes of immigration control. This would alert them to your investigation, and would be likely to prejudice the purpose of the processing.&nbsp;</span></p>
+<p><span style="font-weight: 400;">In these circumstances, you may apply the immigration exemption and restrict the person’s right to be informed. You do not have to provide privacy information if this is likely to prejudice the identified immigration purposes.&nbsp;</span></p>
+<p><span style="font-weight: 400;">As discussed above, the immigration exemption also provides an exemption from the data protection principles so far as their provisions correspond to the listed rights that people have. Therefore in these circumstances, it provides an exemption from the transparency requirement of article 5(a) </span><strong>to the extent that</strong> <span style="font-weight: 400;">this corresponds with the right to be informed.&nbsp;</span></p>
+<p><span style="font-weight: 400;">However, although you may therefore be exempt from providing privacy information to the person you are investigating, you </span><strong>must</strong><span style="font-weight: 400;"> still comply with the other requirements of article 5(a) and identify a lawful basis for processing. This lawfulness part of article 5(a) does not affect (or correspond to) any of the rights listed above and so you are not exempt from this particular obligation.</span></p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="5369ba96-9f3a-4451-b473-a421f1335bbe"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-title="Relevant provisions in the UK GDPR - See UK GDPR articles 5, 13 and 14 and recitals 39, 60 and 61"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="c18104ad-66b4-4823-b8ca-53343072fd7e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/" title="Right to be informed">Right to be informed</a></p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="b44a6339-0f14-4456-a18e-3409a34bb8dc"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="exemption6"></a>How does the exemption affect people's right of access?</h2>
+<p>A person may make a subject access request to you in order to obtain a copy of the information you hold about them. You <strong>must</strong> consider the circumstances of each case. You <strong>must</strong> only apply the exemption if you decide that providing them with all their information would be likely to prejudice effective immigration control.&nbsp;</p>
+<p>You may not wish to provide a copy of all the information you hold, if:&nbsp;</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">this would prejudice a current investigation into that person’s immigration status; or&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">would otherwise prejudice the maintenance of effective immigration controls; and&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">this is a significant risk to the person’s rights and interests.&nbsp;</li>
+</ul>
+<p>However, you may be able to provide some information in response to the request, if this does not prejudice your investigation.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person who has been refused entry to the UK at an airport e-Passport gate makes a subject access request to the Home Office, asking for information about why their entry was refused.</p>
+<p>Providing them with this information would involve disclosing details about the technical operation of the e-Passport gates. If this was made public, this could have a detrimental effect on border control, potentially enabling attempts to undermine the system.</p>
+<p>In this case, the Home Office may legitimately rely on the immigration exemption as a reason to refuse to disclose the requested information.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="cbb4ddcf-c40d-4eae-b931-9f6f09e9bb18"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-title="Relevant provisions in the UK GDPR - See UK GDPR article 15 and recitals 63 and 64"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="1f7a8008-17b0-4d9e-b21a-fd41b1928894"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-of-access/" title="Right of access">Right of access</a></p>
+</div>
+<h2><a id="inform"></a>Do we need to inform people that we have applied the immigration exemption?</h2>
+<p>You <strong>must</strong> keep a record of the decision to apply the immigration exemption, and your reasoning, each time you apply it. You <strong>must</strong> inform people that you have applied the immigration exemption, unless revealing this would itself be prejudicial to effective immigration control. See ‘<a href="#exemption3" data-anchor="#exemption3">What is the prejudice test?</a>’ for guidance on how to assess whether informing someone that you have used the immigration exemption would be prejudicial to immigration control.</p>
+<h2><a id="exemption7"></a>What happens if an immigration investigation becomes a criminal investigation?</h2>
+<p>You <strong>must </strong>comply with part 3 of the DPA 2018, rather than the UK GDPR regime, if:</p>
+<ul>
+<li style="font-weight: 400;" aria-level="1">the investigation of an immigration offence develops into a criminal investigation; and&nbsp;</li>
+<li style="font-weight: 400;" aria-level="1">you are a competent authority processing personal information for the purposes of law enforcement.&nbsp;</li>
+</ul>
+<p>Part 3 has its own requirements about when you can restrict people’s rights.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>he Home Office is investigating a person for an immigration offence. Investigations show that they were involved in trafficking people into forced labour in the UK. The Home Office now has to investigate under part 3 of the DPA 2018 as a criminal offence.</p>
+<p>Should they choose to exercise any of their information rights, the Home Office must consider these under the requirements of part 3 of the DPA 2018 and apply restrictions accordingly.&nbsp;</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="11b5d036-2776-4a5e-8865-868addedbacc"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://services.parliament.uk/bills/2017-19/dataprotection.html"
+                 x-title="Relevant provisions in the DPA 2018 - see DPA 2018, part 3, sections 45, 47 and 48"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="b2943a75-8c28-414c-a9c7-7b0555a93f6b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p><a href="/for-organisations/law-enforcement/guide-to-le-processing/" title="Guide to LE Processing">Guide to law enforcement processing</a></p>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+<div class="umb-block-grid__area"
+     data-area-col-span="3"
+     data-area-row-span="1"
+     data-area-alias="right"
+     style="--umb-block-grid--grid-columns: 3;--umb-block-grid--area-column-span: 3; --umb-block-grid--area-row-span: 1;">
+    
+
+</div>
+</div>
+
+        </div>
+</div>
+
+</div>
+
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c2fbd63acfced6',t:'MTc5NzY0NzQwOQ==',u:'01a28c22a22e7374912a2b76a2e58cc7',ut:'CvVp7Ftzf1LnDNf32cepRg8vU8EOjulXJlYB3KBn_pnidyNqAdLDD6sPb6HR6hsSE-dmx-XuK2V43Es6qwUzcoIy68fCwFLvxThA1PSgxw0P0mickQXXpdQHSrmPg9k9-GMWypRwSmKEWSDm7XnSbwRxRa7thh4DUNw5QK9_MhKOMFwijEp4O5QOMJU91Vx0og',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c2fbd63acfced6',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

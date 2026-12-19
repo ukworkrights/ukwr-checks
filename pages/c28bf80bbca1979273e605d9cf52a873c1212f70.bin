@@ -1,0 +1,2879 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>A guide to the data protection exemptions | ICO</title>
+    
+
+<meta name="DC.Subject" content="A guide to the data protection exemptions" />
+<meta name="DC.Date" content="Thursday, May 08, 2025" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="A guide to the data protection exemptions" />
+<meta name="DC.PageID" content="5607" />
+
+<meta property="og:title" content="A guide to the data protection exemptions" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="A guide to the data protection exemptions" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow bg-primary md:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For organisations</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">UK GDPR guidance and resources</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">Exemptions</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">A guide to the data protection exemptions</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-yellow">A guide to the data protection exemptions</h1>
+                    </div>
+                </div>
+            
+
+<ul class="mb-2 sm:mb-3.5 md:mb-5">
+        <li class="mt-2 sm:mt-3.5 md:mt-5">
+            
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="766e3ac5-b52c-4d35-a555-681fb1c71d93"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-amber">
+<p>Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change. The&nbsp;<a href="/about-the-ico/what-we-do/our-plans-for-new-and-updated-guidance/" title="Our plans for new and updated guidance">Plans for new and updated guidance page</a> will tell you about which guidance will be updated and when this will happen.</p>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+        </li>
+</ul>
+
+            
+
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="rightAsideLayout"
+             data-content-element-type-key="7ca5bc32-4d2c-4fe0-90a2-b8a3541e892f"
+             data-element-udi="638ff5c1-b13b-4a38-8306-1d2ae56e953d"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+<div class="umb-block-grid__area-container"
+     style="--umb-block-grid--area-grid-columns: 12;">
+
+<div class="umb-block-grid__area"
+     data-area-col-span="9"
+     data-area-row-span="1"
+     data-area-alias="left"
+     style="--umb-block-grid--grid-columns: 9;--umb-block-grid--area-column-span: 9; --umb-block-grid--area-row-span: 1;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="fb27ee06-04c7-4fb7-a1a6-71cd69d1820c"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="54f949b6-8682-420c-8fd2-ad0051555f79">Click to toggle details</span>
+
+<div class="prose prose-theme-yellow">
+    <details>
+        <summary aria-describedby="54f949b6-8682-420c-8fd2-ad0051555f79">Latest updates</summary>
+        <div>
+            <p><strong><span style="font-weight: 400;"><strong>8 March 2024</strong> - We have updated this guidance to reflect a legislative amendment to the immigration exemption that came into force on 8 March 2024.</span></strong></p>
+<p><strong>28 November 2023&nbsp;</strong>- We have made updates to the section ‘Functions designed to protect the public’. The guidance now makes clear that this exemption can apply if you handle personal data to perform one of six functions designed to protect the public, or to enable another body to perform those functions. It also makes clear that if you can comply with these provisions and discharge your functions (or enable the relevant body to discharge their functions) as normal, you must do so.</p>
+<p><strong>19 May 2023</strong> - we have broken the Guide to the UK GDPR down into smaller guides. All the content stays the same.</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="0161f72a-c6d5-408b-a3d8-b6a6538fd084"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2>&nbsp;&nbsp;At a glance</h2>
+<ul>
+<li>The UK GDPR and the Data Protection Act 2018 set out exemptions from some of the rights and obligations in some circumstances.</li>
+<li>Whether or not you can rely on an exemption often depends on why you process personal data.</li>
+<li>You should not routinely rely on exemptions; you should consider them on a case-by-case basis.</li>
+<li>You should justify and document your reasons for relying on an exemption.</li>
+<li>If no exemption covers what you do with personal data, you need to comply with the UK GDPR as normal.</li>
+</ul>
+<h2>Checklists</h2>
+<div class="rt-block rt-letter">
+<h3>Exemptions</h3>
+<p><span>☐</span> We consider whether we can rely on an exemption on a case-by-case basis.</p>
+<p><span>☐</span> Where appropriate, we carefully consider the extent to which the relevant UK GDPR requirements would be likely to prevent, seriously impair, or prejudice the achievement of our processing purposes.</p>
+<p><span>☐</span> We justify and document our reasons for relying on an exemption.</p>
+<p><span>☐</span> When an exemption does not apply (or no longer applies) to our processing of personal data, we comply with the UK GDPR’s requirements as normal.</p>
+</div>
+<h2>In brief</h2>
+<ul>
+<li><a href="#ib2">What are exemptions?</a></li>
+<li><a href="#ib3">How do exemptions work?</a></li>
+<li><a href="#ib4">What exemptions are available?</a></li>
+</ul>
+<h2><a id="ib2"></a>What are exemptions?</h2>
+<p>In some circumstances, the DPA 2018 provides an exemption from particular UK GDPR provisions. If an exemption applies, you may not have to comply with all the usual rights and obligations.</p>
+<p>There are several different exemptions; these are detailed in Schedules 2-4 of the DPA 2018. They add to and complement a number of exceptions already built in to certain UK GDPR provisions.</p>
+<p>This part of the Guide focuses on the exemptions in Schedules 2-4 of the DPA 2018. We give guidance on the exceptions built in to the UK GDPR in the parts of the Guide that relate to the relevant provisions.</p>
+<p>The exemptions in the DPA 2018 can relieve you of some of your obligations for things such as:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access;</li>
+<li>dealing with other individual rights;</li>
+<li>reporting personal data breaches; and</li>
+<li>complying with the principles.</li>
+</ul>
+<p>Some exemptions apply to only one of the above, but others can exempt you from several things.</p>
+<p style="font-weight: 400;">Some things are not listed here as exemptions, although in practice they work a bit like an exemption. This is simply because they are not covered by the UK GDPR. Here are some examples:</p>
+<ul>
+<li style="font-weight: 400;"><strong>Domestic purposes </strong>– personal data processed in the course of a purely personal or household activity, with no connection to a professional or commercial activity, is outside the UK GDPR’s scope. This means that if you only use personal data for such things as writing to friends and family or taking pictures for your own enjoyment, you are not subject to the UK GDPR.</li>
+<li><strong>Law enforcement</strong> – the processing of personal data by competent authorities for law enforcement purposes is outside the UK GDPR’s scope (e.g. the Police investigating a crime). Instead, this type of processing is subject to the rules in Part 3 of the DPA 2018. See our <a data-id="336b1c9b-f9d4-4ba7-b999-ee6ab27541c2" href="/for-organisations/law-enforcement/guide-to-le-processing/" title="Guide to Law Enforcement Processing (Part 3 of the DP Act 2018)">Guide to Law Enforcement Processing</a> for further information.</li>
+<li><strong>Intelligence services processing</strong> – personal data processed by the intelligence services (eg MI5) and their processors is outside the UK GDPR’s scope. Instead, this type of processing is subject to the rules in Part 4 of the DPA 2018. See our <a data-id="90ed7c83-6666-4bbe-ace3-114d2354d108" href="/for-organisations/intelligence-services-processing/" title="Intelligence services processing">Guide to Intelligence Services Processing</a> for further information.</li>
+</ul>
+<h2><a id="ib3"></a>How do exemptions work?</h2>
+<p>Whether or not you can rely on an exemption generally depends on your purposes for processing personal data.</p>
+<p>Some exemptions apply simply because you have a particular purpose. But others only apply to the extent that complying with the UK GDPR would:</p>
+<ul>
+<li>be likely to <em>prejudice</em> your purpose (e.g. have a damaging or detrimental effect on what you are doing); or</li>
+<li><em>prevent</em> or <em>seriously impair</em> you from processing personal data in a way that is <em>required</em> or <em>necessary</em> for your purpose.</li>
+</ul>
+<p>Exemptions should not routinely be relied upon or applied in a blanket fashion. You must consider each exemption on a case-by-case basis.</p>
+<p>If an exemption does apply, sometimes you will be obliged to rely on it (for instance, if complying with UK GDPR would break another law), but sometimes you can choose whether or not to rely on it.</p>
+<p>In line with the accountability principle, you should justify and document your reasons for relying on an exemption so you can demonstrate your compliance.</p>
+<p>If you cannot identify an exemption that covers what you are doing with personal data, you must comply with the UK GDPR as normal.</p>
+<h2><a id="ib4"></a>What exemptions are available?</h2>
+<h3>Crime, law and public protection</h3>
+<ul>
+<li><a href="#ex1">Crime and taxation: general</a></li>
+<li><a href="#ex2">Crime and taxation: risk assessment</a></li>
+<li><a href="#ex3">Information required to be disclosed by law or in connection with legal proceedings</a></li>
+<li><a href="#ex4">Legal professional privilege</a></li>
+<li><a href="#ex5">Self incrimination</a></li>
+<li><a href="#ex6">Disclosure prohibited or restricted by an enactment</a></li>
+<li><a href="#ex7">Immigration</a></li>
+<li><a href="#ex8">Functions designed to protect the public</a></li>
+<li><a href="#ex9">Audit functions</a></li>
+<li><a href="#ex10">Bank of England functions</a></li>
+</ul>
+<h3>Regulation, parliament and the judiciary</h3>
+<ul>
+<li><a href="#ex11">Regulatory functions relating to legal services, the health service and children’s services</a></li>
+<li><a href="#ex12">Other regulatory functions</a></li>
+<li><a href="#ex13">Parliamentary privilege</a></li>
+<li><a href="#ex14">Judicial appointments, independence and proceedings</a></li>
+<li><a href="#ex15">Crown honours, dignities and appointments</a></li>
+</ul>
+<h3>Journalism, research and archiving</h3>
+<ul>
+<li><a href="#ex16">Journalism, academia, art and literature</a></li>
+<li><a href="#ex17">Research and statistics</a></li>
+<li><a href="#ex18">Archiving in the public interest</a></li>
+</ul>
+<h3>Health, social work, education and child abuse</h3>
+<ul>
+<li><a href="#ex19">Health data – processed by a court</a></li>
+<li><a href="#ex20">Health data – an individual’s expectations and wishes</a></li>
+<li><a href="#ex21">Health data – serious harm</a></li>
+<li><a href="#ex22">Health data – restriction of the right of access</a></li>
+<li><a href="#ex23">Social work data – processed by a court</a></li>
+<li><a href="#ex24">Social work data – an individual’s expectations and wishes</a></li>
+<li><a href="#ex25">Social work data – serious harm</a></li>
+<li><a href="#ex26">Social work data – restriction of the right of access</a></li>
+<li><a href="#ex27">Education data – processed by a court</a></li>
+<li><a href="#ex28">Education data – serious harm</a></li>
+<li><a href="#ex29">Education data – restriction of the right of access</a></li>
+<li><a href="#ex30">Child abuse data</a></li>
+</ul>
+<h3>Finance, management and negotiations</h3>
+<ul>
+<li><a href="#ex31">Corporate finance</a></li>
+<li><a href="#ex32">Management forecasts</a></li>
+<li><a href="#ex33">Negotiations</a></li>
+</ul>
+<h3>References and exams</h3>
+<ul>
+<li><a href="#ex34">Confidential references</a></li>
+<li><a href="#ex35">Exam scripts and exam marks</a></li>
+</ul>
+<h3>Subject access requests – information about other people</h3>
+<ul>
+<li><a href="#ex36">Protection of the rights of others</a></li>
+</ul>
+<h3>National security and defence</h3>
+<ul>
+<li><a href="#national-security">National security and defence</a></li>
+</ul>
+<h2><a id="ex1"></a>Crime and taxation: general</h2>
+<p>There are two parts to this exemption. The first part can apply if you process personal data for the purposes of:</p>
+<ul>
+<li>the prevention and detection of crime;</li>
+<li>the apprehension or prosecution of offenders; or</li>
+<li>the assessment or collection of a tax or duty or an imposition of a similar nature.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling;</li>
+<li>notifying individuals of personal data breaches;</li>
+<li>the lawfulness, fairness and transparency principle, except the requirement for processing to be lawful;</li>
+<li>the purpose limitation principle; and</li>
+<li>all the other principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would be likely to <em>prejudice</em> your purposes of processing. If this is not so, you must comply with the UK GDPR as normal.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A bank conducts an investigation into suspected financial fraud. The bank wants to pass its investigation file, including the personal data of several customers, to the National Crime Agency (NCA) for further investigation. The bank’s investigation and proposed disclosure to the NCA are for the purposes of the prevention and detection of crime. The bank decides that, were it to inform the individuals in question about this processing of their personal data, this would be likely to prejudice the investigation because they might abscond or destroy evidence. So the bank relies on the crime and taxation exemption and, in this case, does not comply with the right to be informed.</p>
+</div>
+<p>The second part of this exemption applies when another controller obtains personal data processed for any of the purposes mentioned above for the purposes of discharging statutory functions. The controller that obtains the personal data is exempt from the UK GDPR provisions below to the same extent that the original controller was exempt:</p>
+<ul>
+<li>The right to be informed.</li>
+<li>The right of access.</li>
+<li>All the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>Note that if you are a competent authority processing personal data for law enforcement purposes (e.g. the Police conducting a criminal investigation), your processing is subject to the rules of Part 3 of the DPA 2018. See our <a data-id="336b1c9b-f9d4-4ba7-b999-ee6ab27541c2" href="/for-organisations/law-enforcement/guide-to-le-processing/" title="Guide to Law Enforcement Processing (Part 3 of the DP Act 2018)">Guide to Law Enforcement Processing</a> for information on how individual rights may be restricted when personal data is processed for law enforcement purposes by competent authorities.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="86787faa-0d76-4f1a-8f72-67aa7efc5e6d"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 2"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8492e428-b449-46a5-b7f8-6d33b625b8bb"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1) and (2), 18(1), 19, 20(1) and (2), 21(1), and 34(1) and (4)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="98679131-11c3-4439-b640-42c8d01d5fe2"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex2"></a>Crime and taxation: risk assessment</h2>
+<p>This exemption can apply to personal data in a classification applied to an individual as part of a risk assessment system.</p>
+<p>The risk assessment system must be operated by a government department, local authority, or another authority administering housing benefit, for the purposes of:</p>
+<ul>
+<li>the assessment or collection of a tax or duty; or</li>
+<li>the prevention or detection of crime or the apprehension or prosecution of offenders, where the offence involves the unlawful use of public money or an unlawful claim for payment out of public money.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access;</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would <em>prevent</em> the risk assessment system from operating <em>effectively</em>. If this is not so, you must comply with these provisions as normal.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="ec0d73a9-0c99-48d4-ba0a-a9968c5fb806"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 3"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="dbe339ed-84b4-4e4d-98be-851dd96e4fe4"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="c7cc7b51-5677-4e85-8f55-de6ec3d1f6dc"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex3"></a>Information required to be disclosed by law or in connection with legal proceedings</h2>
+<p>This exemption has three parts. The first part can apply if you are <em>required</em> by law to make personal data available to the public.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling;</li>
+<li>the lawfulness, fairness and transparency principle, except the requirement for processing to be lawful;</li>
+<li>the purpose limitation principle; and</li>
+<li>all the other principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would <em>prevent</em> you meeting your legal obligation to make personal data publicly available.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>The Registrar of Companies is legally obliged to maintain a public register of certain information about companies, including the names and (subject to certain restrictions) addresses of company directors. A director asks to exercise his right to erasure by having his name and address removed from the register. The request does not need to be complied with as it would prevent the Registrar meeting his legal obligation to make that information publicly available.</p>
+</div>
+<p>The second part of this exemption can apply if you are <em>required</em> by law, or court order, to disclose personal data to a third party. It exempts you from the same provisions as above, but only to the extent that complying with those provisions would <em>prevent</em> you disclosing the personal data.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An employer receives a court order to hand over the personnel file of one of its employees to an insurance company for the assessment of a claim. Normally, the employer would not be able to disclose this information because doing so would be incompatible with the original purposes for collecting the data (contravening the purpose limitation principle). However, on this occasion the employer is exempt from the purpose limitation principle’s requirements because it would prevent the employer disclosing personal data that it must do by court order.</p>
+</div>
+<p>The third part of this exemption can apply if it is <em>necessary</em> for you to disclose personal data for the purposes of, or in connection with:</p>
+<ul>
+<li>legal proceedings, including prospective legal proceedings;</li>
+<li>obtaining legal advice; or</li>
+<li>establishing, exercising or defending legal rights.</li>
+</ul>
+<p>It exempts you from the same provisions as above, but only to the extent that complying with them would <em>prevent</em> you disclosing the personal data. If complying with these provisions would not prevent the disclosure, you cannot rely on the exemption.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A primary school collects information about the parents of the children who attend the school. The school has informed the parents that they will only use their personal data for specified purposes related to the care, welfare and education of their children.</p>
+<p>However, a dispute has arisen between a teacher and one of the parents of a 7 year old child. The matter escalates, and the parent makes a number of allegations against the teacher. The school is concerned that the parent’s behaviour is threatening and abusive, and decides to take legal action against them. The parent writes to the school and asks it not to share their information with any other organisation or individual.</p>
+<p>The school relies on the exemption to the extent that complying with the request, and complying with the purpose limitation principle, would prevent it from disclosing the information to its solicitor.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="582620db-be90-4331-8fb0-7bd0904c4418"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 5"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="9373ef9e-c6aa-4e9f-9c63-218b4e665b0b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="502dd1cb-d30f-4b92-bb4d-fbb97c82f04c"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex4"></a>Legal professional privilege</h2>
+<p>This exemption applies if you process personal data:</p>
+<ul>
+<li>to which a claim to legal professional privilege (or confidentiality of communications in Scotland) could be maintained in legal proceedings; or</li>
+<li>in respect of which a duty of confidentiality is owed by a professional legal adviser to their client.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="9c099354-c065-442c-a131-4480a934ea61"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 19"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="121c213a-c498-4465-bd69-72f9ba5d54e3"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="4cd1b9a3-e971-4f6c-b6a6-eab206b0959e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex5"></a>Self incrimination</h2>
+<p>This exemption can apply if complying with the UK GDPR provisions below would reveal evidence that you have committed an offence.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would expose you to proceedings for the offence.</p>
+<p>This exemption does not apply to an offence under the DPA 2018 or an offence regarding false statements made otherwise than on oath.</p>
+<p>But any information you do provide to an individual in response to a subject access request is not admissible against you in proceedings for an offence under the DPA 2018.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="66e83625-2b76-4b0b-a615-dea50957b0ea"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 20"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="cada5d2d-588d-46cb-98f0-2d0ae8f6cdcd"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="3b199d08-de02-4bd0-a530-b3f2c6437dba"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex6"></a>Disclosure prohibited or restricted by an enactment</h2>
+<p>Five separate exemptions apply to personal data that is prohibited or restricted from disclosure by an enactment.</p>
+<p>Each of them exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right of access.</li>
+</ul>
+<p>But the exemptions only apply to personal data restricted or prohibited from disclosure by certain specific provisions of enactments covering:</p>
+<ul>
+<li>human fertilisation and embryology;</li>
+<li>adoption;</li>
+<li>special educational needs;</li>
+<li>parental orders; and</li>
+<li>children’s hearings.</li>
+</ul>
+<p>If you think any of these exemptions might apply to your processing of personal data, see Schedule 4 of the DPA 2018 for full details of the enactments that are covered.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="95dec93c-e304-4eb4-ab57-791f258dc910"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemptions) - Schedule 4"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="a8f013de-62f4-4e02-a453-6f4799f7803e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5 and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="dbb8cf09-0d04-4817-912f-b1d0e7468ab7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex7"></a>Immigration</h2>
+<p><span style="font-weight: 400;">This exemption can apply to certain rights if complying with those rights would be likely to prejudice effective immigration control.</span></p>
+<p><span style="font-weight: 400;">The exemption can only be applied by the Secretary of State (including the Home Office and its agencies) when processing data for the purposes of maintaining effective immigration control, including investigatory/detection work (the immigration purposes).</span></p>
+<p><span style="font-weight: 400;">The exemption is&nbsp;</span>not<span style="font-weight: 400;">&nbsp;available to other controllers who liaise with the Home Office on immigration matters.</span></p>
+<p><span style="font-weight: 400;">It can exempt the Secretary of State from the UK GDPR’s provisions on:</span></p>
+<ul>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">the right to be informed;</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">the right of access;</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">the right to erasure;</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">the right to restrict processing;</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">the right to object;</span></li>
+<li style="font-weight: 400;" aria-level="1"><span style="font-weight: 400;">all the principles, but only so far as they relate to the rights to be informed, of access, to erasure, to restrict processing and to object.</span></li>
+</ul>
+<p><span style="font-weight: 400;">But the exemption only applies to the extent that applying these provisions would be likely to&nbsp;</span><span style="font-weight: 400;">prejudice</span><span style="font-weight: 400;">&nbsp;processing for the immigration purposes. If not, the exemption does not apply.</span></p>
+<p><span style="font-weight: 400;">The Secretary of State </span>must<span style="font-weight: 400;"> apply the exemption on a case-by-case basis, and balance the risk to immigration control against the risks to the person’s rights and freedoms (taking into account their potential vulnerabilities). They </span>must<span style="font-weight: 400;"> only apply the exemption if it is necessary and proportionate in that particular case.</span></p>
+<p><span style="font-weight: 400;">The Secretary of State is required to keep records of the use of the exemption and to inform individuals that the exemption has been applied unless it would be prejudicial to immigration purposes to inform them.</span></p>
+<p><span style="font-weight: 400;">There is no longer any requirement for the Secretary of State to have an immigration exemption policy document in place.</span></p>
+<div class="rt-block rt-green">
+<p><strong>Further reading </strong></p>
+<p>The ICO has produced <a data-id="54595c8f-4e4d-41a0-8e39-4f741f5ffd81" href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/" title="Immigration exemption">detailed guidance on the immigration exemption</a>.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="6133b5cc-76cb-4265-9f23-407ad9a1c7bc"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 4"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="2e880e01-9c34-445b-835e-da6b9d9378ae"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/uksi/2022/76/contents/made"
+                 x-target="_blank"
+                 x-title="As amended by - The Data Protection Act 2018 (Amendment of Schedule 2 Exemptions) Regulations 2022"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="1ed4c893-5d10-48df-bdfd-bd5c55842c04"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1) and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="06b958f4-abfa-4ced-9dea-b92ecf3c98b7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex8"></a>Functions designed to protect the public</h2>
+<p>This exemption can apply if you handle personal data to perform one of six functions designed to protect the public, or to enable another body to perform those functions.</p>
+<p>The first four functions must: be conferred on a person by enactment; be a function of the Crown, a Minister of the Crown or a government department; or be of a public nature and exercised in the public interest. These functions are:</p>
+<ol>
+<li>to protect the public against financial loss due to the seriously improper conduct (or unfitness, or incompetence) of financial services providers, or in the management of bodies corporate, or due to the conduct of bankrupts;</li>
+<li>to protect the public against seriously improper conduct (or unfitness, or incompetence);</li>
+<li>to protect charities or community interest companies against misconduct or mismanagement in their administration, to protect the property of charities or community interest companies from loss or misapplication, or to recover the property of charities or community interest companies; or</li>
+<li>to secure workers’ health, safety and welfare or to protect others against health and safety risks in connection with (or arising from) someone at work.</li>
+</ol>
+<p>The fifth function must be conferred by enactment on: the Parliamentary Commissioner for Administration; the Commissioner for Local Administration in England; the Health Service Commissioner for England; the Public Services Ombudsman for Wales; the Northern Ireland Public Services Ombudsman; the Prison Ombudsman for Northern Ireland; or the Scottish Public Services Ombudsman. This function is:</p>
+<ol start="5">
+<li>to protect the public from maladministration, or a failure in services provided by a public body, or from the failure to provide a service that it is a function of a public body to provide.</li>
+</ol>
+<p>The sixth function must be conferred by enactment on the Competition and Markets Authority. This function is:</p>
+<ol start="6">
+<li>to protect members of the public from business conduct adversely affecting them, to regulate conduct (or agreements) preventing, restricting or distorting commercial competition, or to regulate undertakings abusing a dominant market position.</li>
+</ol>
+<p>If you process personal data for any of the above functions, you are exempt from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would be likely to <em>prejudice</em> the proper discharge of those functions. If you can comply with these provisions and discharge your functions (or enable the relevant body to discharge their functions) as normal, you must do so.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="2b5861b3-0fa6-4a43-980b-64cb4e71ab74"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 7"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="cfcc0fde-e555-4945-bf5c-f38e815fa55b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="eaf13f73-18b1-43de-af27-31de245a8b7b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex9"></a>Audit functions</h2>
+<p>This exemption can apply if you process personal data for the purposes of discharging a function conferred by enactment on:</p>
+<ul>
+<li>the Comptroller and Auditor General;</li>
+<li>the Auditor General for Scotland;</li>
+<li>the Auditor General for Wales; or</li>
+<li>the Comptroller and Auditor General for Northern Ireland.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would be likely to <em>prejudice</em> the proper discharge of your functions. If it does not, you must comply with the UK GDPR as normal.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="3d68f820-a15d-40a1-a9b7-5e55b8be7c17"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 8"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="51661eab-f89f-4775-810e-952359f5bb8b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="dd5833b3-3bc5-42f3-82d8-f764d08d97b4"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex10"></a>Bank of England functions</h2>
+<p>This exemption can apply if you process personal data for the purposes of discharging a function of the Bank of England:</p>
+<ul>
+<li>in its capacity as a monetary authority;</li>
+<li>that is a public function (within the meaning of Section 349 of the Financial Services and Markets Act 2000); or</li>
+<li>that is conferred on the Prudential Regulation Authority by enactment.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would be likely to <em>prejudice</em> the proper discharge of your functions. If this is not so, the exemption does not apply.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8e9b6e0e-25bb-4bf3-a509-73058ad4a58e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 1, Paragraph 9"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="0886f472-1921-4b73-9854-15d28d05b109"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="9c649427-822f-4e8a-b6f8-667ea9cd0fc7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex11"></a>Regulatory functions relating to legal services, the health service and children’s services</h2>
+<p>This exemption can apply if you process personal data for the purposes of discharging a function of:</p>
+<ul>
+<li>the Legal Services Board;</li>
+<li>considering a complaint under:
+<ul>
+<li>Part 6 of the Legal Services Act 2007,</li>
+<li>Section 14 of the NHS Redress Act 2006,</li>
+<li>Section 113(1) or (2), or Section 114(1) or (3) of the Health and Social Care (Community Health and Standards) Act 2003,</li>
+<li>Section 24D or 26 of the Children’s Act 1989, or</li>
+<li>Part 2A of the Public Services Ombudsman (Wales) Act 2005; or</li>
+</ul>
+</li>
+<li>considering a complaint or representations under Chapter 1, Part 10 of the Social Services and Well-being (Wales) Act 2014.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would be likely to <em>prejudice</em> the proper discharge of your functions. If you can comply with these provisions and discharge your functions as normal, you cannot rely on the exemption.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="52b4e846-02de-4b2c-8116-6174595d1d35"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 2, Paragraph 10"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="0061b776-ffb9-4d5e-bfef-f012909b3271"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="21c5bf38-6789-4e2d-ac00-1b6fce9fd1ec"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex12"></a>Other regulatory functions</h2>
+<p>This exemption can apply if you process personal data for the purpose of discharging a regulatory function conferred under specific, listed legislation on any one of 14 bodies and persons. These are:</p>
+<ul>
+<li>the Information Commissioner;</li>
+<li>the Scottish Information Commissioner;</li>
+<li>the Pensions Ombudsman;</li>
+<li>the Board of the Pension Protection Fund;</li>
+<li>the Ombudsman for the Board of the Pension Protection Fund;</li>
+<li>the Pensions Regulator;</li>
+<li>the Financial Conduct Authority;</li>
+<li>the Financial Ombudsman;</li>
+<li>the investigator of complaints against the financial regulators;</li>
+<li>a consumer protection enforcer (other than the Competition and Markets Authority);</li>
+<li>the monitoring officer of a relevant authority;</li>
+<li>the monitoring officer of a relevant Welsh authority;</li>
+<li>the Public Services Ombudsman for Wales; or</li>
+<li>the Charity Commission.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with these provisions would be likely to <em>prejudice</em> the proper discharge of your function. If this is not so, you must comply with these provisions as you normally would.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="2efc8daf-15cc-4be5-918d-3fde8d8fa208"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 2, Paragraphs 11-12"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="e52eb522-7ac9-4cee-a545-c3d166d9ace2"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), 21(1) and 34(1) and (4)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="8068e684-ecb7-435e-91d6-ee008f1a69e7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex13"></a>Parliamentary privilege</h2>
+<p>This exemption can apply if it is <em>required</em> to avoid the privileges of either House of Parliament being infringed.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling;</li>
+<li>the communication of personal data breaches to individuals; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But if you can comply with these provisions without infringing parliamentary privilege, you must do so.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="758cb20b-e5b9-4fb4-8061-08f67e711f42"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 2, Paragraph 13"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="f58dcea3-e4fd-437e-8c3f-105d63019001"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), 21(1), and 34(1) and (4)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="ea9af56c-9813-498d-a7cb-df105b8889ad"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex14"></a>Judicial appointments, independence and proceedings</h2>
+<p>This exemption applies if you process personal data:</p>
+<ul>
+<li>for the purposes of assessing a person’s suitability for judicial office or the office of Queen’s Counsel;</li>
+<li>as an individual acting in a judicial capacity; or</li>
+<li>as a court or tribunal acting in its judicial capacity.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>Additionally, even if you do not process personal data for the reasons above, you are also exempt from the same provisions of the UK GDPR to the extent that complying with them would be likely to <em>prejudice</em> judicial independence or judicial proceedings.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="ba4fe6fc-d3f7-4692-8f1c-4d963bad0daf"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 2, Paragraph 14"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="b4e51373-1c9a-4323-8e7a-3d2f1f6f1ed0"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="7a0c24fc-beab-49bb-b988-b94b2501ae82"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex15"></a>Crown honours, dignities and appointments</h2>
+<p>This exemption applies if you process personal data for the purposes of:</p>
+<ul>
+<li>conferring any honour or dignity by the Crown; or</li>
+<li>assessing a person’s suitability for any of the following offices:
+<ul>
+<li>archbishops and diocesan and suffragan bishops in the Church of England,</li>
+<li>deans of cathedrals of the Church of England,</li>
+<li>deans and canons of the two Royal Peculiars,</li>
+<li>the First and Second Church Estates Commissioners,</li>
+<li>lord-lieutenants,</li>
+<li>Masters of Trinity College and Churchill College, Cambridge,</li>
+<li>the Provost of Eton,</li>
+<li>the Poet Laureate, or</li>
+<li>the Astronomer Royal.</li>
+</ul>
+</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="52c57117-7b69-49c2-b82c-353ccb66904a"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 2, Paragraph 15"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="28558931-600b-42d7-bea7-e88e874c4319"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 19, 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="64e1deb7-f058-40fa-9877-dd6fc899e945"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex16"></a>Journalism, academia, art and literature</h2>
+<p>This exemption can apply if you process personal data for:</p>
+<ul>
+<li>journalistic purposes;</li>
+<li>academic purposes;</li>
+<li>artistic purposes; or</li>
+<li>literary purposes.</li>
+</ul>
+<p>Together, these are known as the ‘special purposes’.</p>
+<p>The exemption relieves you from your obligations regarding the UK GDPR’s provisions on:</p>
+<ul>
+<li>all the principles, except the security and accountability principles;</li>
+<li>the lawful bases;</li>
+<li>the conditions for consent;</li>
+<li>children’s consent;</li>
+<li>the conditions for processing special categories of personal data and data about criminal convictions and offences;</li>
+<li>processing not requiring identification;</li>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling;</li>
+<li>the communication of personal data breaches to individuals;</li>
+<li>consultation with the ICO for high risk processing;</li>
+<li>international transfers of personal data; and</li>
+<li>cooperation and consistency between supervisory authorities.</li>
+</ul>
+<p>But the exemption only applies to the extent that:</p>
+<ul>
+<li>as controller for the processing of personal data, you reasonably believe that compliance with these provisions would be incompatible with the special purposes (this must be more than just an inconvenience);</li>
+<li>the processing is being carried out with a view to the publication of some journalistic, academic, artistic or literary material; and</li>
+<li>you reasonably believe that the publication of the material would be in the public interest, taking into account the special importance of the general public interest in freedom of expression, any specific public interest in the particular subject, and the potential to harm individuals.</li>
+</ul>
+<p>When deciding whether it is reasonable to believe that publication would be in the public interest, you must (if relevant) have regard to:</p>
+<ul>
+<li>the BBC Editorial Guidelines;</li>
+<li>the Ofcom Broadcasting Code; and</li>
+<li>the Editors’ Code of Practice.</li>
+</ul>
+<p>We expect you to be able to explain why the exemption is required in each case, and how and by whom this was considered at the time. The ICO does not have to agree with your view – but we must be satisfied that you had a reasonable belief.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="e04ddd37-6a4d-4758-8a63-c489c1d59cd3"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 5, Paragraph 26"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="a6f5f568-4fd4-42fa-aea8-cb8238bc1455"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5(1)(a)-(e), 6, 7, 8(1)-(2), 9, 10, 11(2), 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1)(a)-(b) and (d), 19, 20(1)-(2), 21(1), 34(1) and (4), 36, 44, and 60-67"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="1ceb2b73-74d0-4682-b636-a8c06ebdb9cf"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex17"></a>Research and statistics</h2>
+<p>This exemption can apply if you process personal data for:</p>
+<ul>
+<li>scientific or historical research purposes; or</li>
+<li>statistical purposes.</li>
+</ul>
+<p>It is unlikely to apply to the processing of personal data for commercial research purposes such as market research or customer satisfaction surveys, unless you can demonstrate that this research uses rigorous scientific methods and furthers a general public interest.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right of access;</li>
+<li>the right to rectification;</li>
+<li>the right to restrict processing; and</li>
+<li>the right to object.</li>
+</ul>
+<p>The UK GDPR also provides exceptions from its provisions on the right to be informed (for indirectly collected data) and the right to erasure.</p>
+<p>But the exemption and the exceptions only apply:</p>
+<ul>
+<li>to the extent that complying with the provisions above would <em>prevent</em> or <em>seriously impair</em> the achievement of the purposes for processing;</li>
+<li>if the processing is subject to appropriate safeguards for individuals’ rights and freedoms (see Article 89(1) of the UK GDPR – among other things, you must implement data minimisation measures);</li>
+<li>if the processing is not likely to cause substantial damage or substantial distress to an individual;</li>
+<li>if the processing is not used for measures or decisions about particular individuals, except for approved medical research; and</li>
+<li>as regards the right of access, the research results are not made available in a way that identifies individuals.</li>
+</ul>
+<p>Additionally, the UK GDPR contains specific provisions that adapt the application of the <a rel="noopener" data-id="07704ccb-9ca7-499a-b89e-eee34d5a152f" href="/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/purpose-limitation/" target="_blank" title="Purpose limitation">purpose limitation</a> and <a data-id="268700ff-03de-4aee-87cc-77a45192629e" href="/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/storage-limitation/" title="Storage limitation">storage limitation</a> principles when you process personal data for scientific or historical research purposes, or statistical purposes. See the Guide pages on these principles for more detail.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="a2f07f50-e0b3-4b5e-bdf4-10fecfa3b499"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 6, Paragraph 27"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="795dd594-af02-4718-9ec3-f14d519542b9"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5(1)(b) and (e), 14(1)-(4), 15(1)-(3), 16, 18(1) and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="f73efd25-9147-4ece-a3d4-c86285f700ce"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex18"></a>Archiving in the public interest</h2>
+<p>This exemption can apply if you process personal data for archiving purposes in the public interest.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right of access;</li>
+<li>the right to rectification;</li>
+<li>the right to restrict processing;</li>
+<li>the obligation to notify others regarding rectification, erasure or restriction;</li>
+<li>the right to data portability; and</li>
+<li>the right to object.</li>
+</ul>
+<p>The UK GDPR also provides exceptions from its provisions on the right to be informed (for indirectly collected data) and the right to erasure.</p>
+<p>But the exemption and the exceptions only apply:</p>
+<ul>
+<li>to the extent that complying with the provisions above would prevent or seriously impair the achievement of the purposes for processing;</li>
+<li>if the processing is subject to appropriate safeguards for individuals’ rights and freedoms (see Article 89(1) of the UK GDPR – among other things, you must implement data minimisation measures);</li>
+<li>if the processing is not likely to cause substantial damage or substantial distress to an individual; and</li>
+<li>if the processing is not used for measures or decisions about particular individuals, except for approved medical research.</li>
+</ul>
+<p>Additionally, the UK GDPR contains specific provisions that adapt the application of the <a href="/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/purpose-limitation/" title="Purpose limitation">purpose limitation</a> and <a href="/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/storage-limitation/" title="Storage limitation">storage limitation</a> principles when you process personal data for archiving purposes in the public interest. See the Guide pages on these principles for more detail.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="7541decf-a58f-4cb7-8589-b5350fdc3716"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 6, Paragraph 28"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="e5fcf10f-e312-4c90-8c08-fccefb591c08"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the GDPR (the exempt provisions) -  Articles 5(1)(b) and (e), 14(1)-(4), 15(1)-(3), 16, 18(1), 19, 20(1) and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="7d35c563-66ac-4d8f-a7dd-7829f211f0d7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the GDPR (the appropriate safeguards) - Article 89(1) and Recital 156"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="af8aae99-88b7-4731-b19f-257d2d7ede1b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (safeguards) - Section 19"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="e4092dae-99c8-4e90-9a4c-b81918bca741"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading – The National Archives</strong></p>
+<p>The National Archives is the official archive and publisher for the UK Government and for England and Wales. It has published a detailed <a rel="noopener" href="http://www.nationalarchives.gov.uk/information-management/legislation/data-protection/" target="_blank">guide to archiving personal data</a>.</p>
+</div>
+<p>&nbsp;</p>
+<div class="rt-block rt-green">
+<p><strong>Further reading - ICO guidance</strong></p>
+<p>The ICO has produced <a href="/for-organisations/uk-gdpr-guidance-and-resources/the-research-provisions/" title="The research provisions">guidance on the research provisions</a>.</p>
+</div>
+<h2><a id="ex19"></a>Health data – processed by a court</h2>
+<p>This exemption can apply to health data (personal data concerning health) that is processed by a court.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies if the health data is:</p>
+<ul>
+<li>supplied in a report or evidence given to the court in the course of proceedings; and</li>
+<li>those proceedings are subject to certain specific statutory rules that allow the data to be withheld from the individual it relates to.</li>
+</ul>
+<p>If you think this exemption might apply to your processing of personal data, see paragraph 3(2) of Schedule 3, Part 2 of the DPA 2018 for full details of the statutory rules.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="cf058f6e-d091-4dba-95e1-74c303a7e894"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 2, Paragraph 3"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="80aef8af-23f0-44f5-80f0-d1b32367bb10"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="0c08fc36-11f5-4cd4-8630-44d09a1f506d"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex20"></a>Health data – an individual’s expectations and wishes</h2>
+<p>This exemption can apply if you receive a request (in exercise of a power conferred by an enactment or rule of law) for health data from:</p>
+<ul>
+<li>someone with parental responsibility for an individual aged under 18 (or 16 in Scotland); or</li>
+<li>someone appointed by the court to manage the affairs of an individual who is incapable of managing their own affairs.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with the request would disclose information that:</p>
+<ul>
+<li>the individual provided in the expectation that it would not be disclosed to the requestor, unless the individual has since expressly indicated that they no longer have that expectation;</li>
+<li>was obtained as part of an examination or investigation to which the individual consented in the expectation that the information would not be disclosed in this way, unless the individual has since expressly indicated that they no longer have that expectation; or</li>
+<li>the individual has expressly indicated should not be disclosed in this way.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="d2d100cd-c8c3-46d2-b0b4-51a18df6b6ca"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 2, Paragraph 4"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="c4265a6a-171c-480e-b784-a1864ece6a53"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="baeeff8f-e7e5-42ad-b314-da3838cafdd3"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex21"></a>Health data – serious harm</h2>
+<p>This exemption can apply if you receive a subject access request for health data.</p>
+<p>It exempts you from the UK GDPR’s provisions on the right of access regarding your processing of health data.</p>
+<p>But the exemption only applies to the extent that compliance with the right of access would be likely to cause <em>serious harm</em> to the <em>physical</em> or <em>mental</em> <em>health</em> of any individual. This is known as the ‘serious harm test’ for health data.</p>
+<p>You can only rely on this exemption if:</p>
+<ul>
+<li>you are a health professional; or</li>
+<li>within the last six months you have obtained an opinion from an appropriate health professional that the serious harm test for health data is met. Even if you have done this, you still cannot rely on the exemption if it would be reasonable in all the circumstances to re-consult the appropriate health professional.</li>
+</ul>
+<p>If you think this exemption might apply to a subject access request you have received, see paragraph 2(1) of Schedule 3, Part 2 of the DPA 2018 for full details of who is considered an appropriate health professional.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="28bac1e6-a9a6-44d7-add2-fea165641dd5"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 2, Paragraph 5"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="3d95972e-f7f8-40a7-be57-1ffc1f5effa0"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="48c01352-c569-4d86-a927-a8aafc82f1c9"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex22"></a>Health data – restriction of the right of access</h2>
+<p>This is a restriction rather than an exemption. It applies if you receive a subject access request for health data.</p>
+<p>It restricts you from disclosing health data in response to a subject access request, unless:</p>
+<ul>
+<li>you are a health professional; or</li>
+<li>within the last six months you have obtained an opinion from an appropriate health professional that the serious harm test for health data is <em>not</em> met. Even if you have done this, you must re-consult the appropriate health professional if it would be reasonable in all the circumstances.</li>
+</ul>
+<p>This restriction does not apply if you are satisfied that the health data has already been seen by, or is known by, the individual it is about.</p>
+<p>If you think this restriction could apply to a subject access request you have received, see paragraph 2(1) of Schedule 3, Part 2 of the DPA 2018 for full details of who is considered an appropriate health professional.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="99cc4567-5cba-4ba8-8660-80afe791954e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 2, Paragraph 6"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="231acaad-0497-42f4-9ff6-7d78f8240376"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the restricted provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="e01e7e31-20d2-4962-be3d-2d89eb4872e8"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex23"></a>Social work data – processed by a court</h2>
+<p>This exemption can apply to social work data (personal data that isn’t health or education data) processed by a court. If you are unsure whether the data you process is social work data, see paragraphs 7(1) and 8 of Schedule 3, Part 3 of the DPA 2018 for full details of what this is.</p>
+<p>The exemption relieves you from your obligations regarding the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies if the social work data is:</p>
+<ul>
+<li>supplied in a report or evidence given to the court in the course of proceedings; and</li>
+<li>those proceedings are subject to certain specific statutory rules that allow the social work data to be withheld from the individual it relates to.</li>
+</ul>
+<p>If you think this exemption might apply to your processing of personal data, see paragraph 9(2) of Schedule 3, Part 3 of the DPA 2018 for full details of the statutory rules.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="33acc88c-493b-476d-8cfe-d6370a3b4ea6"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 3, Paragraph 9"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="a24bae76-c644-45cd-b22a-c31102bf84ef"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="632f1916-d8a9-4d8e-bf6d-e2851a4aaadc"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex24"></a>Social work data – an individual’s expectations and wishes</h2>
+<p>This exemption can apply if you receive a request (in exercise of a power conferred by an enactment or rule of law) for social work data concerning an individual from:</p>
+<ul>
+<li>someone with parental responsibility for an individual aged under 18 (or 16 in Scotland); or</li>
+<li>someone appointed by court to manage the affairs of an individual who is incapable of managing their own affairs.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with the request would disclose information that:</p>
+<ul>
+<li>the individual provided in the expectation that it would not be disclosed to the requestor, unless the individual has since expressly indicated that they no longer have that expectation;</li>
+<li>was obtained as part of an examination or investigation to which the individual consented in the expectation that the information would not be disclosed in this way, unless the individual has since expressly indicated that they no longer have that expectation; or</li>
+<li>the individual has expressly indicated should not be disclosed in this way.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="69225301-c169-4b94-84f8-1a5421d71637"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 3, Paragraph 10"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="4c341a39-65f0-47ac-93ff-c417c93c5d53"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="c333ea79-f4cc-46fa-a315-b4e8a800113c"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex25"></a>Social work data – serious harm</h2>
+<p>This exemption can apply if you receive a subject access request for social work data.</p>
+<p>It exempts you from the UK GDPR’s provisions on the right of access regarding your processing of social work data.</p>
+<p>But the exemption only applies to the extent that complying with the right of access would be likely to <em>prejudice</em> carrying out social work because it would be likely to cause <em>serious harm</em> to the <em>physical</em> or <em>mental health</em> of any individual. This is known as the ‘serious harm test’ for social work data.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="8a03da85-f090-42f1-adec-e9ea93967121"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 3, Paragraph 11"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="5c3d72f0-f30f-4328-8458-fc709adde8d7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="9b96c221-ff90-4be1-9b8c-e53d29ff5125"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex26"></a> Social work data – restriction of the right of access</h2>
+<p>This is a restriction rather than an exemption. It applies if you process social work data as a local authority in Scotland (as defined by the Social Work (Scotland) Act 1968), and you receive a subject access request for that data.</p>
+<p>It restricts you from disclosing social work data in response to a subject access request if:</p>
+<ul>
+<li>the data came from the Principal Reporter (as defined by the Children’s Hearings (Scotland) Act 2011) in the course of his statutory duties; and</li>
+<li>the individual whom the data is about is not entitled to receive it from the Principal Reporter.</li>
+</ul>
+<p>If there is a question as to whether you need to comply with a subject access request in this situation, you must inform the Principal Reporter within 14 days of the question arising.</p>
+<p>You must not disclose the social work data in response to the subject access request unless the Principal Reporter has told you they think the serious harm test for social work data is not met.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="ad3952b9-5d0c-40f5-9e6e-8c2aa9830cfc"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 3, Paragraph 12"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="0e508bd1-d3fa-4950-a115-2047afc76a5b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the restricted provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="5f4b0d6b-7331-4d76-8de5-7ecdb9bd040d"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex27"></a>Education data – processed by a court</h2>
+<p>This exemption can apply to education data (personal data in an educational record) processed by a court. If you are unsure whether the data you process is ‘education data’, see paragraphs 13-17 of Schedule 3, Part 4 of the DPA 2018 for full details of what this is.</p>
+<p>The exemption relieves you from your obligations regarding the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>all the other individual rights, except rights related to automated individual decision-making including profiling; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the other individual rights.</li>
+</ul>
+<p>But the exemption only applies if the education data is:</p>
+<ul>
+<li>supplied in a report or evidence given to the court in the course of proceedings; and</li>
+<li>those proceedings are subject to certain specific statutory rules that allow the education data to be withheld from the individual it relates to.</li>
+</ul>
+<p>If you think this exemption might apply to your processing of personal data, see paragraph 18(2) of Schedule 3, Part 4 of the DPA 2018 for full details of the statutory rules.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="07c0f58c-5dde-4658-a3d1-e0d5e32c4b57"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 4, Paragraph 18"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="fca95f41-d7ac-448e-a8b6-de25f053f242"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), 15(1)-(3), 16, 17(1)-(2), 18(1), 20(1)-(2), and 21(1)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="3c2cdb33-54d1-4e72-bc01-b671f3d6f6df"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex28"></a>Education data – serious harm</h2>
+<p>This exemption can apply if you receive a subject access request for education data.</p>
+<p>It exempts you from the UK GDPR’s provisions on the right of access regarding your processing of education data.</p>
+<p>But the exemption only applies to the extent that complying with the right of access would be likely to cause <em>serious harm</em> to the <em>physical</em> or <em>mental health</em> of any individual. This is known as the ‘serious harm test’ for education data.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="7d78ac26-7fde-4dd5-88af-c8a5b0307a04"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 4, Paragraph 19"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="127ce056-2551-445a-b902-8afc504d5619"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="b9c9cb5d-ebf6-416b-9ba0-ee2102ad50ae"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex29"></a>Education data – restriction of the right of access</h2>
+<p>This is a restriction rather than an exemption. It applies if you process education data as an education authority in Scotland (as defined by the Education (Scotland) Act 1980), and you receive a subject access request for that data.</p>
+<p>It restricts you from disclosing education data in response to a subject access request if:</p>
+<ul>
+<li>you believe that the data came from the Principal Reporter (as defined by the Children’s Hearings (Scotland) Act 2011) in the course of his statutory duties; and</li>
+<li>the individual whom the data is about is not entitled to receive it from the Principal Reporter.</li>
+</ul>
+<p>If there is a question as to whether you need to comply with a subject access request in this situation, you must inform the Principal Reporter within 14 days of the question arising.</p>
+<p>You must not disclose the education data in response to the subject access request unless the Principal Reporter has told you they think the serious harm test for education data is not met.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="76108033-4e00-4555-bbaf-17ce47632d54"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 4, Paragraph 20"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="ece784ec-0b23-4eb1-b7be-6e25964eb791"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the restricted provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="5bd67cae-7810-478c-8ce2-eabdd5fdbd22"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex30"></a>Child abuse data</h2>
+<p>This exemption can apply if you receive a request (in exercise of a power conferred by an enactment or rule of law) for child abuse data. If you are unsure whether the data you process is ‘child abuse data’, see paragraph 21(3) of Schedule 3, Part 5 of the DPA 2018 for a definition.</p>
+<p>The exemption applies if the request is from:</p>
+<ul>
+<li>someone with parental responsibility for an individual aged under 18; or</li>
+<li>someone appointed by court to manage the affairs of an individual who is incapable of managing their own affairs.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on the right of access.</p>
+<p>But the exemption only applies to the extent that complying with the request would not be in the best interests of the individual who the child abuse data is about.</p>
+<p>This exemption can only apply in England, Wales and Northern Ireland. It cannot apply in Scotland.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="65e1ba2e-a2e2-40ef-9e46-532d937450e2"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 3, Part 5"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="bd4132c9-9a2c-4992-8813-a2df9af75be5"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Article 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="277751a7-0b2f-466a-91fc-b97ceb38962d"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex31"></a>Corporate finance</h2>
+<p>This exemption can apply if you process personal data in connection with a corporate finance service (e.g. if you underwrite financial instruments or give corporate finance advice to undertakings) that you are permitted to provide (as set out in the Financial Services and Markets Act 2000).</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>But the exemption only applies to the extent that complying with the provisions above would:</p>
+<ul>
+<li>be likely to affect the price of an instrument; or</li>
+<li>have a prejudicial effect on the orderly functioning of financial markets (or the efficient allocation of capital within the economy), and you reasonably believe that complying with the provisions above could affect someone’s decision whether to:</li>
+<ul>
+<li>deal in, subscribe for or issue a financial instrument, or</li>
+<li>act in a way likely to have an effect on a business activity (e.g. an effect on an undertaking’s capital structure, the legal or beneficial ownership of a business or asset or a person’s industrial strategy</li>
+</ul>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="1367512e-0225-404a-943f-6816d6462b9c"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 21"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="7733ca40-de4a-4c6d-bb9f-0ffd42ea3bb7"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="341ee442-0ab9-46a1-8cda-d9d33c658de4"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex32"></a>Management forecasts</h2>
+<p>This exemption can apply if you process personal data for the purposes of management forecasting or management planning in relation to a business or other activity.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>But the exemption only applies to the extent that compliance with the above provisions would be likely to <em>prejudice</em> the conduct of the business or activity.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>The senior management of an organisation is planning a re-organisation. This is likely to involve making certain employees redundant, and this possibility is included in management plans. Before the plans are revealed to the workforce, an employee makes a subject access request. In responding to that request, the organisation does not have to reveal its plans to make him redundant if doing so would be likely to prejudice the conduct of the business (perhaps by causing staff unrest before the management’s plans are announced).</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="4b8efb1e-2bf0-40d3-a533-61d79dbb0d19"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 22"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="2e46531f-4c9d-484e-8a99-17affbff2463"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="af51177a-a6b8-410f-ae18-cbbbaa7b93c6"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex33"></a>Negotiations</h2>
+<p>This exemption can apply to personal data in records of your intentions relating to any negotiations with an individual.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>But it only applies to the extent that complying with the above provisions would be likely to <em>prejudice</em> negotiations with that individual.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An individual makes a claim to his insurance company. The claim is for compensation for personal injuries he sustained in an accident. The insurance company disputes the seriousness of the injuries and the amount of compensation it should pay. An internal paper sets out the company’s position on these matters including the maximum sum it would be willing to pay to avoid the claim going to court. If the individual makes a subject access request to the insurance company, it would not have to send him the internal paper – because doing so would be likely to prejudice the negotiations to settle the claim.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="30a425a2-aadf-4290-90ac-2dddc940a38b"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 23"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="3ab74f66-2084-4607-88cb-b8111cec1da0"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="cc2e99f7-cabf-46e3-9c38-5fe7d59ba91d"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex34"></a>Confidential references</h2>
+<p>This exemption applies if you give or receive a confidential reference for the purposes of prospective or actual:</p>
+<ul>
+<li>education, training or employment of an individual;</li>
+<li>placement of an individual as a volunteer;</li>
+<li>appointment of an individual to office; or</li>
+<li>provision by an individual of any service.</li>
+</ul>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>Company A provides an employment reference in confidence for one of its employees to company B. If the employee makes a subject access request to company A or company B, the reference will be exempt from disclosure. This is because the exemption applies to the reference regardless of whether it is in the hands of the company that gives it or receives it.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="2eaf3216-e8c7-494e-9a29-4a13fcd7b25f"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 24"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="48efdbb1-1988-4472-9505-70969482545a"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) - Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="7941f498-f0b6-4755-b51b-329888b23d64"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2><a id="ex35"></a>Exam scripts and exam marks</h2>
+<p>This exemption can apply to personal data in exam scripts.</p>
+<p>It exempts you from the UK GDPR’s provisions on:</p>
+<ul>
+<li>the right to be informed;</li>
+<li>the right of access; and</li>
+<li>all the principles, but only so far as they relate to the right to be informed and the right of access.</li>
+</ul>
+<p>But it only applies to the information recorded by candidates. This means candidates do not have the right to copies of their answers to the exam questions.</p>
+<p>However, the information recorded by the person marking the exam is not exempt from the above provisions. If an individual makes a subject access request for this information before the results are announced, special rules apply to how long you have to comply with the request. You must provide the information:</p>
+<ul>
+<li>within five months of receiving the request; or</li>
+<li>within 40 days of announcing the exam results, if this is earlier.</li>
+</ul>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="3aee47a9-9632-4b18-93c7-ce04af86305c"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.legislation.gov.uk/ukpga/2018/12/contents/enacted"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the Data Protection Act 2018 (the exemption) - Schedule 2, Part 4, Paragraph 25"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="2c83b4f9-9681-4bf4-a15c-995b51b84e26"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR (the exempt provisions) &#x2013; Articles 5, 13(1)-(3), 14(1)-(4), and 15(1)-(3)"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="fd54ba3d-7541-44c5-848f-260e5ff0f46e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <p>&nbsp;</p>
+<h2><a id="ex36"></a>Protection of the rights of others</h2>
+<p>Paragraphs 16 and 17 of Schedule 2, Part 3 of the DPA 2018 provide an exemption that can apply if you receive a subject access request for information containing the personal data of more than one individual.</p>
+<div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p>For guidance on what to do if you receive a request for information that includes the personal data of other people, see our <a data-id="242cc1bf-3009-4779-a6b7-4f8b746dfa06" href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-an-exemption-apply-to-information-about-other-people-in-a-sar/" title="Information about other individuals">Guide page on the right of access</a>.</p>
+</div>
+<h2><a id="national-security"></a>National security and defence</h2>
+<p>If you are processing personal data to safeguard national security or for defence purposes, there is an exemption provided for at section 26 of the DPA 2018. You may be able to apply this exemption if you process data under the UK GDPR.</p>
+<p>National security is not specifically defined but it can cover processing for:</p>
+<ul>
+<li>protection against specific threats, such as from terrorists or hostile states;</li>
+<li>protection of potential targets even in the absence of specific threats; and</li>
+<li>international co-operation with other countries.</li>
+</ul>
+<p>If the exemption applies, it can exempt you from:</p>
+<ul>
+<li>any of the data protection principles (except lawfulness requirements);</li>
+<li>any of the rights of individuals;</li>
+<li>personal data breach reporting;</li>
+<li>international transfers requirements; and</li>
+<li>some of the Commissioner’s duties and enforcement powers.</li>
+</ul>
+<p>You must always ensure that your processing is lawful, and that you have a lawful basis under Article 6. There is no exemption from the requirement to process lawfully.</p>
+<p>You must always comply with your general accountability and governance obligations.</p>
+<p>If you are processing special category data for national security purposes there is no exemption from Article 9, but special rules apply. Section 28 of the DPA permits the processing of special category data for safeguarding national security, provided you ensure there are appropriate safeguards for the rights and freedoms of data subjects.<br><br>This is not a blanket exemption. You must be able to show that the exemption from specified data protection standards is required for the purposes of safeguarding national security. When deciding whether to use this exemption, we suggest you consider whether complying with the UK GDPR would raise a real possibility of an adverse effect on national security.</p>
+<div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<p>See our <a data-id="bb73bee7-3c1c-438b-a922-66067f346791" href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/national-security-and-defence-exemption-a-guide/" title="National security and defence">National security and defence guidance</a> for more information about the National security and defence exemption.</p>
+</div>
+<p>&nbsp;</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="2f1dbfad-e81e-444b-89a4-bdae460131ff"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="49e60122-b982-4e24-a4c2-47bdb92198b4">Click to toggle details</span>
+
+<div class="prose prose-theme-yellow">
+    <details>
+        <summary aria-describedby="49e60122-b982-4e24-a4c2-47bdb92198b4">Latest updates</summary>
+        <div>
+            <p><strong>29 September 2022</strong> - we have added a link to the detailed guidance we have published about the research provisions</p>
+        </div>
+    </details>
+</div>
+        </div>
+</div>
+
+</div>
+
+<div class="umb-block-grid__area"
+     data-area-col-span="3"
+     data-area-row-span="1"
+     data-area-alias="right"
+     style="--umb-block-grid--grid-columns: 3;--umb-block-grid--area-column-span: 3; --umb-block-grid--area-row-span: 1;">
+    
+
+</div>
+</div>
+
+        </div>
+</div>
+
+</div>
+
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c2fbb009460017',t:'MTc5NzY0NzQwMw==',u:'01a28c228a3d735694f0dd36c0dd65bd',ut:'Cty_iN9pGT3EXkfv9q8eI415GI5Z2-QeLens2F7r0Dw6bb_It1bB40TNi4yAdTSzfMRk9uLPbA7_1RKCSzz6apzOLZhdZYGHd-3usULAWBiSWT5I4G_2omhbEt9RvZXhXIw5KD39y9XJh_R76o9IpRUo_E_0BK3P14QsdWlLmcm4efV2vi-xtvsFurIN0cXujQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c2fbb009460017',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

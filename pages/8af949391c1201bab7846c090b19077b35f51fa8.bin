@@ -1,0 +1,941 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>How can we supply information to the requester? | ICO</title>
+    
+
+<meta name="DC.Subject" content="How can we supply information to the requester?" />
+<meta name="DC.Date" content="Wednesday, April 01, 2026" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="How can we supply information to the requester?" />
+<meta name="DC.PageID" content="5831" />
+
+<meta property="og:title" content="How can we supply information to the requester?" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="How can we supply information to the requester?" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow bg-primary md:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For organisations</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">UK GDPR guidance and resources</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">Individual rights - guidance and resources</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">Right of access</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">How can we supply information to the requester?</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-yellow">How can we supply information to the requester?</h1>
+                    </div>
+                </div>
+            
+
+            
+<div class="grid grid-cols-4">
+
+
+<div class="col-span-4 md:hidden border-b-2 border-dotted border-neutral-200 flex justify-between pb-2 mb-4 cursor-pointer print:hidden" id="multipage-nav-toggle">
+    <p class="text-sm text-primary justify-start">Contents</p>
+    <div class="justify-end">
+        <span class="icon icon-search text-primary" id="multipage-search-button"></span>
+        <span class="icon icon-pointer-down text-primary"></span>
+    </div>
+</div>
+
+<aside class="col-span-4 md:col-span-1 hidden md:block motion-safe:transition-all motion-safe:duration-200 overflow-hidden md:overflow-auto max-h-0 md:max-h-fit mb-6 md:mb-0" id="multipage-nav">
+    <form id="multipage-search" class="mb-3" method="get">
+        <label for="multipage-search-input" class="font-serif">Search this document</label>
+        <div class="flex mt-2">
+            <input type="search"
+                   name="search"
+                   value=""
+                   class="w-full py-2 px-2 text-sm bg-slate-100 border-r-0"
+                   id="multipage-search-input"/>
+            <button type="submit"
+                    title="Search"
+                    aria-hidden="false"
+                    aria-label="Search"
+                    class="icon icon-search px-2 bg-slate-100 border border-solid border-l-0 border-slate-700">
+            </button>
+        </div>
+    </form>
+    <nav>
+        
+<ul>
+    <li>
+        <div class="mb-2 pb-2 border-b-2 border-dotted border-neutral-200">
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5628">
+                <span>Right of access</span>
+            </a>
+        </div>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-is-the-right-of-access/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5805">
+                <span>What is the right of access?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-prepare-for-a-subject-access-request-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5815">
+                <span>How can we prepare for a subject access request (SAR)?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-recognise-a-subject-access-request-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5818">
+                <span>How do we recognise a subject access request (SAR)?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5825">
+                <span>What should we consider when responding to a request?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-find-and-retrieve-the-relevant-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5829">
+                <span>How do we find and retrieve the relevant information?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid bg-neutral-100 text-neutral-600 border-theme-yellow pl-[10px]"
+               data-id="5831">
+                <span>How can we supply information to the requester?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5836">
+                <span>What exemptions are relevant for SARs?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="83052">
+                <span>When can we consider a SAR to be manifestly unfounded or excessive?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-an-exemption-apply-to-information-about-other-people-in-a-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5837">
+                <span>When can an exemption apply to information about other people in a SAR?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/are-there-any-special-cases/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5842">
+                <span>Are there any special cases?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/health-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5846">
+                <span>Health information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5847">
+                <span>Education information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/social-work-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5852">
+                <span>Social work information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-the-right-of-access-be-enforced/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="5854">
+                <span>Can the right of access be enforced?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-we-force-a-person-to-make-a-sar/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="7857">
+                <span>Can we force a person to make a SAR?</span>
+            </a>
+        </div>
+    </li>
+</ul>
+    </li>
+</ul>
+
+    </nav>
+</aside>
+    <div class="col-span-4 md:col-span-3 md:pl-10">
+            <div class="mb-10">
+                
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="f0937177-8759-47bd-adaf-9959e8020618"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="1f7b3169-67ac-41ac-94ca-42e0688b95d5">Click to toggle details</span>
+
+<div class="prose prose-theme-yellow">
+    <details>
+        <summary aria-describedby="1f7b3169-67ac-41ac-94ca-42e0688b95d5">Latest updates - 08 December 2025</summary>
+        <div>
+            <p><strong>08 December 2025</strong> - the right of access guidance was updated.</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="20f3ba3c-b24b-4d3e-bcf6-f2a32e29de37"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <h2>In more detail</h2>
+<ul>
+<li><a href="#WhatInformationToProvide" data-anchor="#WhatInformationToProvide">What information do we need to provide?</a></li>
+<li><a href="#HowToDecideInformationToSupply" data-anchor="#HowToDecideInformationToSupply">How do we decide what information to supply?</a></li>
+<li><a href="#WhatFormatToProvideInformation" data-anchor="#WhatFormatToProvideInformation">In what format do we need to provide the information?</a></li>
+<li><a href="#CommonlyUsedElectronicFormats" data-anchor="#CommonlyUsedElectronicFormats">What is a commonly used electronic format?</a></li>
+<li><a href="#CanWeProvideRemoteAccess" data-anchor="#CanWeProvideRemoteAccess">Can we provide remote access?</a></li>
+<li><a href="#CanWeProvideInfoVerbally" data-anchor="#CanWeProvideInfoVerbally">Can we provide the information verbally?</a></li>
+<li><a href="#HowDoWeProvideInfoSecurely" data-anchor="#HowDoWeProvideInfoSecurely">How do we provide the information securely?</a></li>
+<li><a href="#WhatIfDataPortabilityRequest" data-anchor="#WhatIfDataPortabilityRequest">What if we have also received a data portability request?</a></li>
+<li><a href="#DoWeExplainInformationSupplied" data-anchor="#DoWeExplainInformationSupplied">Do we need to explain the information supplied?</a></li>
+</ul>
+<h3><a id="WhatInformationToProvide"></a>What information do we need to provide?</h3>
+<p>The focus of a SAR is usually a copy of the requester’s personal information. However, the right of access also entitles the person to other supplementary information (eg the purposes of processing). For a full list of the supplementary information that you <strong>must</strong> provide, see&nbsp;<a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-is-the-right-of-access/#OtherInformationEntitled" title="What is the right of access?" data-anchor="#OtherInformationEntitled">What other information is a person entitled to?</a></p>
+<p>This supplementary information might be contained in the copy of the personal information you supply. If it is not, you <strong>must </strong>provide this supplementary information in addition to a copy of the personal information itself.</p>
+<h3><a id="HowToDecideInformationToSupply"></a>How do we decide what information to supply?</h3>
+<p>Documents (including draft documents) or files may contain a mixture of information that includes:</p>
+<ul>
+<li>the requester’s personal information;</li>
+<li>personal information about other people; and</li>
+<li>information that is not personal.</li>
+</ul>
+<p>In these circumstances, you <strong>could </strong>separately consider each document within a file, and even the content of individual documents, to assess the information they contain.</p>
+<p>It may be reasonable (and more helpful) to give a requester a mixture of all the personal information and ordinary information relevant to their request, rather than to look at every document in a file to decide whether or not it’s their personal information. This is an appropriate approach where:</p>
+<ul>
+<li>none of the information is particularly sensitive or contentious; and</li>
+<li>none of the information refers to third parties.</li>
+</ul>
+<p>When you respond to a SAR, you <strong>should</strong> provide enough contextual information to ensure that the response is concise, intelligible and easy for the person to understand.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person makes a SAR to their local authority, asking for specific personal information. The local authority provides an extract from a document that references the person’s name and initials. However, it is not clear from the extract what the document is, or why the person’s information is being used.</p>
+<p>To comply with its SAR obligations, the local authority <strong>must</strong> provide additional contextual information to ensure that the SAR response is transparent and intelligible. For example, it <strong>could</strong> provide a copy of the document in full, redacting any information that is covered by an exemption, or provide further explanatory information in its cover letter.</p>
+</div>
+<p>In general, it may often be better to leave information in (unless it’s covered by an exemption), particularly if it helps the person understand how you are using their information.</p>
+<h3><a id="WhatFormatToProvideInformation"></a>In what format do we need to provide the information?</h3>
+<p>Once you locate and retrieve the relevant personal information for the request, you <strong>must</strong> provide the requester with a copy.</p>
+<p>How you do this, and the format you use, depend upon how the requester submits their request (ie electronically or otherwise).</p>
+<p>If the SAR is submitted electronically (eg by email or via social media), you <strong>must</strong> provide a copy in a commonly used electronic format. You can choose the format, unless the requester makes a reasonable request for you to provide it in another commonly used format (electronic or otherwise).</p>
+<p>If the SAR is submitted by other means (eg by letter or verbally), you can provide a copy in any commonly used format (electronic or otherwise), unless the requester makes a reasonable request for you to provide it in another commonly used format.</p>
+<p>Where the information is sensitive, you <strong>should</strong> ensure that you transfer it to the requester using an appropriately secure method. See <a href="#HowDoWeProvideInfoSecurely" data-anchor="#HowDoWeProvideInfoSecurely">How do we provide the information securely?</a> for further details.</p>
+<p>Whatever form you use to provide the information, you <strong>must</strong> ensure that it’s clear and accessible to the person. It will not be sufficient to only allow them to view documents containing their personal information or listen to audio recordings — unless they are happy to do so.</p>
+<p>You are responsible for providing the information to the person (or their appointed representative). This means that they do not have to take action to receive the information (eg by collecting it from your premises), unless they agree to do so.</p>
+<p>You <strong>could</strong> supply a transcript or copy of a document if it exists. However, you do not have to create new information to respond to a SAR. Although the easiest way to provide the relevant information is often to supply copies of original documents, you are not obliged to do so.</p>
+<h3><a id="CommonlyUsedElectronicFormats"></a>What is a commonly used electronic format?</h3>
+<p>The UK GDPR does not define a ‘commonly used electronic format’. When deciding what format to use, you should consider both the circumstances of the request and whether the person can access information in that format.</p>
+<p>People do not have to take any specific action to access the information you provide in response to a SAR. This means that they do not have to download software, particularly because:</p>
+<ul>
+<li>it may involve people having to buy that software;</li>
+<li>depending on the source, it may pose a security risk to those people; and</li>
+<li>it does not provide them with ‘direct access’ to their personal information.</li>
+</ul>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person makes a SAR for their personal information. The organisation gives a copy of this information using what it considers to be a commonly used electronic format.</p>
+<p>When the person receives the response, some of the files are in a proprietary format, and they don’t have the software needed to access these files. The organisation considers that it has provided the information in a commonly used format because of the availability of that software package.</p>
+<p>However, the UK GDPR does not require people to purchase specific software packages to access a copy of their information. Therefore, the organisation has not fulfilled its obligation to provide a copy, as the person cannot access it.</p>
+</div>
+<p>You <strong>could</strong> ask the person for their preferred format before fulfilling their request.</p>
+<p>You are providing the person with direct access to their information if:</p>
+<ul>
+<li>you send the person their information in an encrypted format; <strong>and</strong></li>
+<li>you separately send them a secure code that they can use to access the encrypted information.</li>
+</ul>
+<p>You <strong>could</strong> also use other alternatives, such as allowing the person to access their information remotely and download a copy in an appropriate format. See <a href="#CanWeProvideRemoteAccess" data-anchor="#CanWeProvideRemoteAccess">Can we provide remote access?</a> for more information.</p>
+<h3><a id="CanWeProvideRemoteAccess"></a>Can we provide remote access?</h3>
+<p>The UK GDPR encourages controllers to provide people with remote access to their personal information via a secure system.</p>
+<p>This is not appropriate for all organisations, but there are some sectors where it may work well. It also helps you meet your obligations and reassure people about the amount and type of personal information you hold about them.</p>
+<p>In general, you <strong>could</strong> satisfy the requirement to comply with a SAR by giving the person remote access to their information on a secure system. However, this will depend on whether they can download a copy of the requested information in a format that is accessible to them.</p>
+<p>If a person can download a copy of their personal information in a commonly used electronic format, and they do not object to doing so, then this satisfies the requirement to provide a copy.</p>
+<p>You <strong>should</strong> make it clear that a person has a right to ask for their information to be provided in a different format. If a requester is unable to, or does not want to, use a secure online platform to access their information, you <strong>must</strong> respond to the SAR using alternative methods. You <strong>should</strong> consider making reasonable adjustments where necessary.</p>
+<p>If a person makes a reasonable request for you to provide their information in an alternative format, you <strong>should</strong> comply with their request where possible. However, if a person or their representative requests further copies in an alternative format after downloading their information from a portal, you <strong>could</strong> treat it as a manifestly unfounded or excessive request and refuse it, or charge a fee to respond. See&nbsp;<a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/" title="When can we consider a request to be manifestly unfounded or excessive?">When can we consider a request to be manifestly unfounded or excessive?</a></p>
+<h3><a id="CanWeProvideInfoVerbally"></a>Can we provide the information verbally?</h3>
+<p>Yes. If a person asks you to, you can respond to their SAR verbally, provided you have confirmed their identity by other means. You <strong>should</strong> keep a record of the:</p>
+<ul>
+<li>date the person made their request;</li>
+<li>date you responded;</li>
+<li>details of who provided the information; and</li>
+<li>information you provided.</li>
+</ul>
+<p>This is most likely to be appropriate if they have requested a small amount of information.</p>
+<p>You are not obliged to provide information in this way. However, you <strong>should </strong>take a reasonable approach when considering such requests.</p>
+<h3><a id="HowDoWeProvideInfoSecurely"></a>How do we provide the information securely?</h3>
+<p>As the controller of the information, you <strong>must</strong> take all reasonable steps to ensure its security. While there are many different ways to send the requested information to the person, there are some basic steps that you can take to help you with this.</p>
+<p>On an organisational level, you <strong>should</strong> try and safeguard against human error. For example, you <strong>should</strong>:</p>
+<ul>
+<li>ensure that you have proper systems in place to record SARs;</li>
+<li>ensure that you properly train those responsible for responding to a request; and</li>
+<li>have a system or procedure in place to check email or postal addresses before responding to a request.</li>
+</ul>
+<p>For more on this, see <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-prepare-for-a-subject-access-request-sar/" title="How can we prepare for a subject access request (SAR)?">How can we prepare for a subject access request (SAR)?</a></p>
+<p>The method you use to provide the information to the person may depend on any request they have made about the format they would like to receive their information in (see <a href="#WhatFormatToProvideInformation" data-anchor="#WhatFormatToProvideInformation">In what format do we need to provide the information?</a>).</p>
+<p>If you have any concerns over the method that the person has requested you use to send their information, you <strong>should</strong> contact them, explain your concerns and ask for an alternative method of providing the information.</p>
+<p>If the person asks you to provide the information in hard copy, sending the information by post is secure in many circumstances. However, depending on the nature and sensitivity of the information, you <strong>should</strong> consider sending it by special delivery or via a courier service.</p>
+<p>You <strong>could </strong>provide remote access to a secure system as a method of ensuring you provide the information securely. However, you <strong>must</strong> apply appropriate technical measures so that both the system and any information it holds are secure. You <strong>could </strong>use the security measures you already apply to your existing systems as a baseline. See <a href="#CanWeProvideRemoteAccess" data-anchor="#CanWeProvideRemoteAccess">Can we provide remote access?</a> for more information.</p>
+<p>Another option is that you <strong>could</strong> provide the information in an encrypted format and send a secure code to access the encrypted information separately.</p>
+<p>See our guidance on <a href="/for-organisations/uk-gdpr-guidance-and-resources/security/" title="Security">security</a> for more information on the security requirements of the UK GDPR, as well as our guidance on <a href="#" title="Encryption">encryption</a> for more details about how you can effectively implement encryption.</p>
+<h3><a id="WhatIfDataPortabilityRequest"></a>What if we have also received a data portability request?</h3>
+<p>If a person makes a SAR and a data portability request at the same time, you <strong>should</strong> consider what information comes under the scope of each request.</p>
+<p>Remember that:</p>
+<ul>
+<li>the right of access concerns <strong>all</strong> the personal information you hold about a person (unless an exemption applies), including any observed or inferred information; and</li>
+<li>the right to data portability <strong>only</strong> applies to personal information ‘provided by’ the person, where you process that information (by automated means) based on consent or contract.</li>
+</ul>
+<p>Also, while the right of access may require you to provide information in a commonly used electronic format, the right to data portability goes further. It gives people the right to receive personal information they have provided to you in a structured, commonly used <strong>and</strong> machine-readable format. It also gives them the right to request that you transfer this information directly to another controller.</p>
+<p>Therefore, the required format for providing each piece of information depends on which right applies to that information.</p>
+<h3><a id="DoWeExplainInformationSupplied"></a>Do we need to explain the information we supply?</h3>
+<p>You may need to explain some of the information you provide when you respond to a SAR. However, this depends on the type of information and the reason the person may have difficulty understanding it.</p>
+<p>You <strong>must</strong> provide the following information in a concise, transparent, intelligible and easily accessible form, using clear and plain language:</p>
+<ul>
+<li>confirmation of whether you are processing the person’s personal information;</li>
+<li>the other supplementary information you are required to provide (eg your purposes of processing); and</li>
+<li>any other communication you have with them about their request.</li>
+</ul>
+<p>This means that you <strong>should</strong>:</p>
+<ul>
+<li>ensure that you do not include irrelevant or unnecessary details;</li>
+<li>be open, honest and truthful;</li>
+<li>ensure the information is easy to understand for the average person (or child);</li>
+<li>ensure the information is easy to access; and</li>
+<li>use common, everyday language.</li>
+</ul>
+<p>This is particularly important to consider if you are providing the information to a child.</p>
+<p>For more detail on how to provide information in a concise, transparent, intelligible and easily accessible form, see our guidance on the <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-be-informed/" title="Right to be informed">right to be informed</a>.</p>
+<p>You <strong>should</strong> give the person additional information to put their personal information into context and aid their understanding if the requested personal information is not in a form that they can easily understand. However, this is not meant to require significant effort, and you are not expected to translate information or decipher unintelligible written notes.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A person makes a request for their personal information. When preparing the response, you notice that a lot of it is in coded form. For example, attendance at a particular training session is logged as ‘A’, while non-attendance at a similar event is logged as ‘M’. Also, some of the information is in the form of handwritten notes that are difficult to read.</p>
+<p>Without access to your key or index to explain the coded information, it is impossible for anyone outside your organisation to understand. In this case, you are expected to explain the meaning of the coded information. However, although you <strong>could</strong> do so, you are not required to decipher the poorly written notes, as the UK GDPR does not require you to make information legible.</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="4b50dcc3-31a0-4be8-99ee-82d3b21c7d4c"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.legislation.gov.uk/eur/2016/679/contents"
+                 x-target="_blank"
+                 x-title="Relevant provisions in the UK GDPR - see Articles 12, 15, 20 and Recitals 58, 63, 68"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="bac6b3f1-35cd-4e86-b9a2-cc6975c010b1"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading</strong></p>
+<ul>
+<li><a data-id="59e17f99-002f-405a-8f52-6589ef47e30d" href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/individual-rights/right-to-data-portability/" title="Right to data portability">Right to data portability</a></li>
+<li><a data-id="58cd3930-a152-45b3-9693-248ffcfc0d1f" href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/the-right-to-be-informed/" title="The right to be informed">Right to be informed</a>&nbsp;</li>
+</ul>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+            </div>
+
+        
+
+    <nav class="print:hidden inline-flex flex-col items-start gap-5">
+
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-find-and-retrieve-the-relevant-information/" class="group text-primary">
+                <div class="flex items-center">
+                    <i class="icon icon-arrow-left"></i>
+                    <span class="pl-3 flex flex-col">
+                        <span class="text-lg font-semibold">Previous</span>
+                        <span class="text-sm underline underline-offset-4 decoration-dotted decoration-1 group-hover:decoration-solid">How do we find and retrieve the relevant information?</span>
+                    </span>
+                </div>
+            </a>
+
+            <a href="/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/" class="group text-primary">
+                <div class="flex items-center">
+                    <i class="icon icon-arrow-right"></i>
+                    <span class="pl-3 flex flex-col">
+                        <span class="text-lg font-semibold">Next</span>
+                        <span class="text-sm underline underline-offset-4 decoration-dotted decoration-1 group-hover:decoration-solid">What exemptions are relevant for SARs?</span>
+                    </span>
+                </div>
+            </a>
+
+    </nav>
+
+    </div>
+</div>
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c2fcbecc66c91c',t:'MTc5NzY0NzQ0Ng==',u:'01a28c2333c0761eb59d1062ed7fac44',ut:'CtgJWefkfH5nZageRwWN3QgW0QkxnqPTjuoXEA3n1ZScT0rv-I2pxrqan-E9VC1voVJC5uU2R_tYq_kCiC0kD9MS399N-1KDbmcReEhF2WQNUclztUPGDN5sJ4Csw07eJVAcDJSfFibarY3N-FeB1obitwm6f5vvnysgh5tfD_zU6mvEaqkoKs7X5PL4LRkjcQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c2fcbecc66c91c',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

@@ -1,0 +1,721 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>Does an organisation always need my consent to use my personal information? | ICO</title>
+    
+
+<meta name="DC.Subject" content="Does an organisation always need my consent to use my personal information?" />
+<meta name="DC.Date" content="Friday, October 23, 2026" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="Does an organisation always need my consent to use my personal information?" />
+<meta name="DC.PageID" content="1314" />
+
+<meta property="og:title" content="Does an organisation always need my consent to use my personal information?" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-the-public/does-an-organisation-need-my-consent/" />
+<meta property="og:description" content="No. Organisations don&#x2019;t always need your consent to use your personal data. They can use it without consent if they have a valid reason. These reasons are known in the law as a &#x2018;lawful basis&#x2019;, and there are six lawful bases organisations can use." />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="Does an organisation always need my consent to use my personal information?" />
+<meta name="twitter:description" content="No. Organisations don&#x2019;t always need your consent to use your personal data. They can use it without consent if they have a valid reason. These reasons are known in the law as a &#x2018;lawful basis&#x2019;, and there are six lawful bases organisations can use." />
+
+<meta name="description" content="No. Organisations don&#x2019;t always need your consent to use your personal data. They can use it without consent if they have a valid reason. These reasons are known in the law as a &#x2018;lawful basis&#x2019;, and there are six lawful bases organisations can use." />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-the-public/does-an-organisation-need-my-consent/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-the-public/does-an-organisation-need-my-consent/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green bg-primary md:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-the-public/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For the public</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">Does an organisation always need my consent to use my personal information?</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-green">Does an organisation always need my consent to use my personal information?</h1>
+                    </div>
+                </div>
+            
+
+            
+
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="1b62d8f4-82fe-49b6-980d-138690bec2f7"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="9f2e4fb6-bf07-41fa-ad83-cc5d417d5c02">Click to toggle details</span>
+
+<div class="prose prose-theme-green">
+    <details>
+        <summary aria-describedby="9f2e4fb6-bf07-41fa-ad83-cc5d417d5c02">Latest updates - 23 October 2026</summary>
+        <div>
+            <p><strong>23 October 2026</strong> - this guidance was updated following amendments to the Data (Use and Access) Act. It also includes new examples and a template letter that can be used to send to organisation to withdraw consent.&nbsp;</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="9f109a08-75f5-4002-9a14-f7b36b897ca8"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <p>No. Organisations often won’t need your consent to use your personal information. They can use it without your consent if they have another valid reason. This is called having a ‘lawful basis’.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="71ae512f-f0eb-4940-bfde-7e5949ed9486"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>What are the lawful bases?</h2>
+<p>There are seven lawful bases and an organisation needs to apply at least one of these to use your personal information. They are:</p>
+<ul>
+<li><a href="#consent" data-anchor="#consent">consent</a>;</li>
+<li><a href="#contract" data-anchor="#contract">contract</a>;</li>
+<li><a href="#LegalObligation" data-anchor="#LegalObligation">legal obligation</a>;</li>
+<li><a href="#VitalInterests" data-anchor="#VitalInterests">vital interests</a>;</li>
+<li><a href="#PublicTask" data-anchor="#PublicTask">public task</a>;</li>
+<li><a href="#RLI" data-anchor="#RLI">recognised legitimate interest</a>; and</li>
+<li><a href="#LegitimateInterests" data-anchor="#LegitimateInterests">legitimate interests</a>.</li>
+</ul>
+<p>Consent is the most well-known, but they're all equally important. The organisation must choose the most appropriate basis. This depends on what they want to do with your information.</p>
+<p>Most of the lawful bases depend on the use of your personal information being necessary and proportionate for a particular purpose.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="421768b7-59b0-4d8a-ba6f-30268b90ff98"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-yellow">
+        <div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>See our <a href="/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/" title="A guide to lawful basis">guide to lawful basis</a> and our advice about when <a href="/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/#Necessary" title="A guide to lawful basis" data-anchor="#Necessary">using your personal information is necessary</a>. We made this for organisations but you may find it helpful.</p>
+</div>
+<h2><a id="consent"></a>When can an organisation rely on consent?</h2>
+<p>Consent is appropriate if the organisation can offer you a real choice and control over how they use your personal information. If an organisation decides that this is the most appropriate lawful basis, they need to make sure that:</p>
+<ul>
+<li>your consent is freely given, meaning that you can say no and it won't unfairly disadvantage you;</li>
+<li>they ask for your consent through a clear positive action, like ticking a box, rather than assuming your consent;</li>
+<li>the request for your consent is clear, easy to understand and separate from other things, such as terms and conditions;</li>
+<li>the organisation clearly explains what you're consenting to and if any third parties will also rely on your consent; and</li>
+<li>you can withdraw your consent at any time, in a way that's just as easy as giving it.</li>
+</ul>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An organisation asks if you'd like to receive a newsletter by email from their partner company. You decide that you do, so you tick the relevant box on their online form to provide your consent.</p>
+</div>
+<h3>Is consenting the same as agreeing to something?</h3>
+<p>Not necessarily. Consent in data protection law has a different meaning to ‘consent’ in everyday use. Often organisations have other reasons they ask for your ‘consent’, or permission, which are unrelated to data protection consent.</p>
+<p>For example, you may agree to sign a contract or agree to terms and conditions. However, this doesn't mean the organisation is using consent as their lawful basis.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>Your GP tells you they want to refer you to a specialist. To not breach confidentiality, they ask for your consent to share medical records. This is due to rules within the health sector and makes sure you're involved in decisions about your care.</p>
+<p>Asking for your permission or agreement may not mean your GP is also relying on consent as the lawful basis.</p>
+<p>Consent is rarely the most appropriate lawful basis for a medical practice. In this situation, public task or legitimate interests may be more appropriate.</p>
+</div>
+<h3>When can an organisation rely on children’s consent?</h3>
+<p>Children have the same rights as adults over their personal information. They can provide consent themselves, as long as they can understand what they're consenting to and it's clear they're not acting against their own best interests.</p>
+<p>This means that when relying on consent, organisations must make sure the information they provide is easy to understand and suitable for the child's age.</p>
+<p>In England, Wales and Northern Ireland, there's no set minimum age at which a child can give their own consent. What matters is whether they can understand what they're agreeing to. In Scotland, children are generally presumed to have this understanding from the age of 12, so this is often a useful guide.</p>
+<p>If a child doesn't have sufficient understanding but the organisation still wants to rely on consent as the lawful basis, they usually need consent from someone with parental responsibility. This may not be appropriate if involving that person would be against the child's best interests, for example where a service is providing confidential counselling or support.</p>
+<p>There are specific rules for online services that are offered directly to children, if they're relying on consent. Children aged 13 and over can lawfully give their own consent. However, for children under 13 organisations must get and reasonably verify parental consent.</p>
+<div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>See our <a href="/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/children-and-the-uk-gdpr/how-do-the-lawful-bases-apply-to-children-s-personal-information/#consent" title="How do the lawful bases apply to children’s personal information?" data-anchor="#consent">Children and the UK GDPR</a> guidance for more information around consent as the lawful basis. We wrote this for organisations but you may find it useful.</p>
+</div>
+<h3>Does a school need to rely on consent to share my child’s personal information?</h3>
+<p>There are many reasons it might be necessary for a school to share information about your child to a partner agency, such as:</p>
+<ul>
+<li>to report attendance data to the local authority;</li>
+<li>for safeguarding purposes; or</li>
+<li>to help the child receive special educational needs support.</li>
+</ul>
+<p>Schools don't need to rely on consent as the lawful basis when sharing personal information for safeguarding purposes or when carrying out their normal statutory duties.</p>
+<p>There's likely to be a different, more appropriate lawful basis than consent for schools to rely on, particularly as there's often an imbalance of power between children and schools.</p>
+<p>In this case, a state-funded school might rely on public task. A private school may need to rely on a different lawful basis, such as legitimate interests or legal obligation. The school <strong>must</strong> decide the most appropriate lawful basis.</p>
+<h3>Does an organisation need my consent to send me direct marketing?</h3>
+<p>Not necessarily. Organisations may ask for your consent to send you marketing but they don't always need to. They may seek to rely on the legitimate interests lawful basis instead. The most appropriate lawful basis will depend on the situation.</p>
+<p>There are additional privacy laws, known as the Privacy and Electronic Communications Regulations (PECR), which apply to electronic direct marketing and require consent. These rules say that organisations may need your consent to send you electronic marketing, but there are some exceptions. If consent is required under PECR, then the appropriate lawful basis under data protection law should also be consent.</p>
+<p>Find out more about <a href="/for-the-public/online/spam-emails/#does" title="Spam emails" data-anchor="#does">marketing emails</a> and <a href="/for-the-public/texts/" title="Texts">marketing texts</a> on our website.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An organisation wants to tell existing customers about similar products to those they've already bought. They decide that postal marketing is an effective way to do this and consider that existing customers are probably happy to receive this. They also consider that customers are likely to reasonably expect to receive such marketing, as there's already an existing relationship.</p>
+<p>The organisation could rely on consent, for example by asking customers to opt in when they make a purchase. However, they decide to rely on legitimate interests and to offer an opt-out option when someone makes a purchase. The organisation asks customers to confirm if they don't want to receive marketing letters and includes a way to opt out in every message after that.</p>
+</div>
+<div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>Our <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/sending-direct-marketing-choosing-your-lawful-basis/" title="Sending direct marketing: Choosing your lawful basis">sending direct marketing</a> guidance for organisations has more detail about choosing a lawful basis for different methods of direct marketing.</p>
+</div>
+<h3>How do I withdraw my consent?</h3>
+<p>If an organisation is relying on consent as their lawful basis for using your personal information, you have the right to withdraw that consent at any time. This doesn't affect the use of your personal information up to that point, but it does mean the organisation must stop using any information that was based on your consent. They should stop as soon as possible, although in some cases there might be a short delay.</p>
+<p>This only applies when you've provided an organisation with consent to use your personal information. If the organisation is relying on a different lawful basis, then you can't withdraw your consent. However, you may have the right to object to the organisation's use of your personal information. You can read our <a href="/for-the-public/the-right-to-object-to-the-use-of-your-information/" title="The right to object to the use of your information">right to object</a> guidance for more information.</p>
+<p>Organisations should explain how you can withdraw your consent in their privacy information. For example, they may have an online form you can use to withdraw your consent. You could also contact the organisation in writing, for example by email. If you're not sure how to get in touch with an organisation, you should be able to find their contact details in their privacy notice.</p>
+<p>There are no specific words you must use to withdraw your consent, but you may find the template below helpful.</p>
+<h3>Template letter</h3>
+<div class="rt-block rt-letter">
+<p>[Name of the organisation]<br>[Address of the organisation (if known)]<br>[Reference number (if applicable)]</p>
+<p>Dear [name of team / department / the person you've been in contact with]</p>
+<p><strong>Right to withdraw my consent</strong></p>
+<p>[Your name and any other details to help identify you]</p>
+<p>I'd like to exercise my right under data protection law to withdraw my consent to the use of my personal information.</p>
+<p>[Give details of what you're withdrawing your consent to]</p>
+<p>You can find guidance on your obligations under information rights legislation on the <a href="/" title="Home">Information Commission's website</a>.</p>
+<p>Please send a full response as soon as possible.</p>
+<p>If there's anything you'd like to discuss, please contact me on [provide preferred contact method].</p>
+<p>Yours sincerely</p>
+<p>[Signature]</p>
+</div>
+<h2><a id="contract"></a>What is the contract lawful basis?</h2>
+<p>An organisation may rely on the contract lawful basis when it's necessary to use your personal information because:</p>
+<ul>
+<li>you have a contract with them; or</li>
+<li>you've asked them to take certain steps before you enter into a contract with them, like providing you with a quote.</li>
+</ul>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>You ask a car insurance company for a quote. To do this, they use your personal information, such as your contact details and claims history.</p>
+<p>They can rely on contract as their lawful basis because you've asked them to take steps towards a contract, even though you haven't agreed to anything yet.</p>
+<p>You decide to take out the insurance, so the company continues to use your personal information to provide the policy. At this point, there's a contract in place, so they still rely on the contract lawful basis.</p>
+</div>
+<p>The age at which someone is considered to have the required level of understanding to enter into a contract differs across the UK. In Scotland it's generally 16, while in the rest of the UK it's generally 18. There can be exceptions to this, for example if it's necessary for a person under 18 to enter a contract to obtain shelter or food.</p>
+<h2><a id="LegalObligation"></a>What is the legal obligation lawful basis?</h2>
+<p>An organisation may rely on the legal obligation lawful basis when it's necessary to use your personal information to comply with the law or regulatory requirement, for example a law outside of data protection.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>Your employer processes your personal information because it's necessary to comply with their legal obligation to disclose employee salary details to HMRC.</p>
+</div>
+<h2><a id="VitalInterests"></a>What is the vital interests lawful basis?</h2>
+<p>An organisation may rely on the vital interests lawful basis when it's necessary to use or share your personal information to protect either your life or another person's life in an emergency.</p>
+<p>It's most likely to apply to your health information which is needed at that time. It's not normally appropriate for pre-planned medical care.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>You become unconscious following an incident at work. Your employer provides the ambulance crew with information about you and your health. Because you can't provide these details yourself and it's an emergency, they rely on vital interests as the lawful basis for sharing your information.</p>
+</div>
+<h2><a id="PublicTask"></a>What is the public task lawful basis?</h2>
+<p>An organisation may rely on the public task lawful basis if it's necessary to use personal information to carry out their official role or a specific task in the public interest.</p>
+<p>It's mainly relevant to public sector organisations, such as certain schools, councils, emergency services, government departments or health and social care organisations.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>Your employer shares your personal information with HMRC so they can calculate the right amount of tax. As HMRC is required to use your personal information for this purpose, they can rely on the public task lawful basis.</p>
+</div>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>The Department for Work and Pensions (DWP) contacts you to conduct a review of your universal credit allowance. They ask for copies of your personal information, such as your bank statement. Because the DWP have an obligation in law to carry out claim reviews, they rely on public task as their lawful basis.</p>
+</div>
+<div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>You have the <a href="/for-the-public/the-right-to-object-to-the-use-of-your-information/" title="The right to object to the use of your information">right to object</a> when an organisation relies on the public task lawful basis.</p>
+</div>
+<h2><a id="RLI"></a>What is the recognised legitimate interest lawful basis?</h2>
+<p>An organisation may rely on the recognised legitimate interest lawful basis if it's necessary to use your personal information for one of the pre-approved purposes listed below, which are set out in law and are recognised as being in the public interest.</p>
+<p>An organisation might rely on this basis to use or share your personal information for:</p>
+<ul>
+<li>crime prevention;</li>
+<li>public security, national security or defence;</li>
+<li>safeguarding;</li>
+<li>emergencies; or</li>
+<li>other organisations to perform their public task or official functions.</li>
+</ul>
+<p>The organisation must tell you which of these apply.</p>
+<div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>You have the <a href="/for-the-public/the-right-to-object-to-the-use-of-your-information/" title="The right to object to the use of your information">right to object</a> when an organisation relies on the recognised legitimate interest lawful basis.</p>
+<p>See our <a href="/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/a-guide-to-lawful-basis/recognised-legitimate-interest/" title="Recognised legitimate interest">Recognised legitimate interest guidance</a> for more detail. We made this for organisations but you may find it useful.</p>
+</div>
+<h2><a id="LegitimateInterests"></a>What is the legitimate interests lawful basis?</h2>
+<p>An organisation may rely on the legitimate interests lawful basis if it's necessary to use your personal information for their own legitimate interests or those of a third party. It's likely to be appropriate when an organisation wants to use your personal information in ways you'd expect and that have minimal impact on your privacy or if the organisation has a compelling reason for using your personal information. It covers a wide range of situations.</p>
+<p>The organisation also needs to balance the reason they want to use your personal information against your interests, rights and freedoms. The greater the impact on you, the stronger the organisation's justification needs to be. If your rights and freedoms override the organisation's interests, then they cannot rely on this lawful basis.</p>
+<p>Organisations can rely on the legitimate interests basis to use children's information, but they have to take extra care to protect their interests. If there's a serious mismatch between an organisation's interests and the interests, rights and freedoms of the child, the organisation should assume the child's interests are stronger and put them first.</p>
+<p>An organisation must tell you what their legitimate interests are.</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>Your sister is asked by her employer for the contact details of a relative in case she has an accident or becomes seriously ill at work. She gives her employer your contact details because she wants you to be her emergency contact.</p>
+<p>Her employer considers that being able to contact you in an emergency is a legitimate interest as a responsible employer. It's also in the interests of both you and your sister that you're told about the emergency.</p>
+<p>As the employer will only access your contact details in an actual emergency and the impact of holding those details is very low, they decide that they can rely on legitimate interests to process your details.</p>
+</div>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>An organisation shares a person's information with a debt collection agency to recover money owed for services they provided.</p>
+<p>The organisation has a legitimate purpose, which is to recover the unpaid debt. They decide that passing on the person's information to a debt collection agency is necessary.</p>
+<p>The organisation is satisfied that the person's interests, rights and freedoms don't outweigh their need to recover the debt.</p>
+<p>They only share information about the debt and they take into account that most people would expect an organisation to take steps to recover an unpaid debt.</p>
+<p>In this case, the organisation may rely on legitimate interests to share personal information about the debt. They could also rely on contract, where recovering payment is necessary to perform or enforce a contract they hold with that person.</p>
+<p>The debt collection agency also has a legitimate interest as a business in recovering the debt. They may also rely on legitimate interests to process the person's information.</p>
+<p>If the organisation was a public authority, such as a council recovering a council tax bill, they may rely on public task or legal obligation to share the information. This is because legitimate interests doesn't apply to a public authority carrying out their official tasks.</p>
+</div>
+<div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>You have the <a href="/for-the-public/the-right-to-object-to-the-use-of-your-information/" title="The right to object to the use of your information">right to object</a> when an organisation relies on the legitimate interests lawful basis.</p>
+</div>
+<h2>What can I expect from the organisation?</h2>
+<p>An organisation needs to tell you why they want to use your personal information and what their lawful basis is. They need to decide on the lawful basis before they use your personal information. Generally, they can't swap from one lawful basis to another.</p>
+<p>The organisation needs to proactively provide you with this information in their privacy information. It should be on their website, but if not you could ask them to send it to you. Their privacy information needs to tell you:</p>
+<ul>
+<li>why they're using your personal information; and</li>
+<li>which of the seven lawful bases they're relying on to use your personal information.</li>
+</ul>
+<p>Organisations often use your personal information for a variety of purposes, so they may be relying on more than one lawful basis.</p>
+<h2>What should I do if I’m unhappy with how an organisation has used my personal information?</h2>
+<p>If you think an organisation hasn't followed data protection law when using your personal information, you can complain to them. Data protection law requires organisations to have a process to handle complaints.</p>
+<p>You can also complain to us. However, we recommend giving the organisation a chance to complete their complaint handling process first. This gives them the opportunity to put things right and may mean we can handle your complaint more quickly if you're unhappy with the organisation's response.</p>
+<div class="rt-block rt-green">
+<p><strong>Further reading – ICO guidance</strong></p>
+<p>For more information see <a href="/for-the-public/how-to-make-a-data-protection-complaint/" title="How to make a data protection complaint">how to complain to an organisation</a>.</p>
+<p>For more information on how we handle complaints, read <a href="/make-a-complaint/data-protection-complaints/" title="Data protection complaints">making a complaint to the ICO about how an organisation has used your personal information</a>.</p>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c2fe439fcce539',t:'MTc5NzY0NzUwOQ==',u:'01a28c24265670729af8e7291db551ab',ut:'CmzKqT1GWMJCQCtUii29UsVKevJYrtpTSGcLvxui-s33stLuQQJBAdqkIlSZhd7gkFc2K7nT8EiYooTQi0HAOam-xDXdNFnI7UqaAc0chzk9HhK265uq7fnhKSYGvRHXyO8gqK-7n1FvFbkc1hbvonfctINGTg2ObgSxmn_IfrqdVcgsehAvdWLXifc2PdY1WQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c2fe439fcce539',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

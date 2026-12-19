@@ -1,0 +1,776 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>How to access information from a public authority | ICO</title>
+    
+
+<meta name="DC.Subject" content="How to access information from a public authority" />
+<meta name="DC.Date" content="Tuesday, April 29, 2025" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="How to access information from a public authority" />
+<meta name="DC.PageID" content="1302" />
+
+<meta property="og:title" content="How to access information from a public authority" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-the-public/official-information/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="https://ico.org.uk/media2/nualuthh/istock-174916821-1.jpg" />
+
+<meta name="twitter:title" content="How to access information from a public authority" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+    <meta name="twitter:image" content="https://ico.org.uk/media2/nualuthh/istock-174916821-1.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-the-public/official-information/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-the-public/official-information/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green bg-primary md:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-the-public/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For the public</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">How to access information from a public authority</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-green">How to access information from a public authority</h1>
+                            
+<div class="mt-2 md:mt-0 print:hidden">
+    <button type="button" id="download-toggle" class="flex items-center gap-3 group">
+        <span>
+            <span class="font-serif text-serif-base text-link whitespace-nowrap group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">Download options</span>
+            <span class="sr-only">(Opens download panel)</span>
+        </span>
+        <i class="icon icon-download text-base text-white bg-pink-600 rounded-full p-1"></i>
+    </button>
+</div>
+
+                    </div>
+                        
+<div class="bg-pink-600 mt-5 rounded-lg motion-safe:transition-all motion-safe:duration-200 overflow-hidden max-h-0 hidden" id="download-panel">
+    <form method="post" action="/for-the-public/official-information/" class="p-3 flex flex-col md:flex-row md:items-center md:justify-between gap-5">
+
+
+            <div class="flex flex-col md:flex-row md:items-center gap-5 md:gap-10 text-white">
+                    <fieldset class="flex items-center gap-5">
+                        <legend class="contents font-bold font-serif text-serif-base">Pages</legend>
+                        <ul class="flex gap-2">
+                                <li>
+                                    <input type="radio" id="download-Page-all" name="Page" value="all" class="hidden peer" checked="">
+                                    <label for="download-Page-all" class="cursor-pointer rounded-sm px-3 py-2 flex items-center gap-2 peer-checked:bg-pink-700">
+                                        <i class="icon icon-book text-base md:text-lg"></i>
+                                        <span class="text-sm md:text-base">All pages</span>
+                                    </label>
+                                </li>
+                        </ul>
+                    </fieldset>
+                    <fieldset class="flex items-center gap-5">
+                        <legend class="contents font-bold font-serif text-serif-base">Format</legend>
+                        <ul class="flex gap-2">
+                                <li>
+                                    <input type="radio" id="download-format-pdf" name="format" value="pdf" class="hidden peer" checked="">
+                                    <label for="download-format-pdf" class="cursor-pointer rounded-sm px-3 py-2 flex items-center gap-2 peer-checked:bg-pink-700">
+                                        <i class="icon icon-file-pdf text-base md:text-lg"></i>
+                                        <span class="text-sm md:text-base">PDF</span>
+                                    </label>
+                                </li>
+                        </ul>
+                    </fieldset>
+            </div>
+
+        <div>
+            <button class="btn btn-primary md:btn-lg icon-download" type="submit">
+                Download
+            </button>
+        </div>
+
+    </form>
+</div>
+
+                </div>
+            
+
+<ul class="mb-2 sm:mb-3.5 md:mb-5">
+        <li class="mt-2 sm:mt-3.5 md:mt-5">
+            
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="1a12aa84-6600-476b-8c3a-fcb1ab01f9b6"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <div class="rt-block rt-amber">
+<p>Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change. The&nbsp;<a href="/about-the-ico/what-we-do/our-plans-for-new-and-updated-guidance/" title="Our plans for new and updated guidance">Plans for new and updated guidance page</a> will tell you about which guidance will be updated and when this will happen.&nbsp;</p>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+        </li>
+</ul>
+
+            
+<div class="grid grid-cols-4">
+
+
+<div class="col-span-4 md:hidden border-b-2 border-dotted border-neutral-200 flex justify-between pb-2 mb-4 cursor-pointer print:hidden" id="multipage-nav-toggle">
+    <p class="text-sm text-primary justify-start">Contents</p>
+    <div class="justify-end">
+        <span class="icon icon-search text-primary" id="multipage-search-button"></span>
+        <span class="icon icon-pointer-down text-primary"></span>
+    </div>
+</div>
+
+<aside class="col-span-4 md:col-span-1 hidden md:block motion-safe:transition-all motion-safe:duration-200 overflow-hidden md:overflow-auto max-h-0 md:max-h-fit mb-6 md:mb-0" id="multipage-nav">
+    <form id="multipage-search" class="mb-3" method="get">
+        <label for="multipage-search-input" class="font-serif">Search this document</label>
+        <div class="flex mt-2">
+            <input type="search"
+                   name="search"
+                   value=""
+                   class="w-full py-2 px-2 text-sm bg-slate-100 border-r-0"
+                   id="multipage-search-input"/>
+            <button type="submit"
+                    title="Search"
+                    aria-hidden="false"
+                    aria-label="Search"
+                    class="icon icon-search px-2 bg-slate-100 border border-solid border-l-0 border-slate-700">
+            </button>
+        </div>
+    </form>
+    <nav>
+        
+<ul>
+    <li>
+        <div class="mb-2 pb-2 border-b-2 border-dotted border-neutral-200">
+            <a href="/for-the-public/official-information/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid bg-neutral-100 text-neutral-600 border-theme-green pl-[10px]"
+               data-id="1302">
+                <span>How to access information from a public authority</span>
+            </a>
+        </div>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-the-public/official-information/preparing-and-submitting-your-information-request/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="1333">
+                <span>How to write an effective request for information</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-the-public/official-information/what-to-expect-after-making-an-information-request/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="1337">
+                <span>What to expect after making an information request</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-the-public/official-information/what-to-do-if-you-are-dissatisfied-with-the-response/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="1349">
+                <span>What to do if you are dissatisfied with the response</span>
+            </a>
+        </div>
+    </li>
+</ul>
+
+<ul>
+    <li>
+        <div>
+            <a href="/for-the-public/official-information/information-rights-for-journalism-academic-research-and-commercial-purposes/"
+               class="pt-2 pr-2 pb-2 flex justify-between text-sm border-l-4 border-solid text-link border-transparent hover:border-neutral-200 hover:bg-neutral-100 pl-[10px]"
+               data-id="80772">
+                <span>Information rights for journalism, academic research and commercial purposes</span>
+            </a>
+        </div>
+    </li>
+</ul>
+    </li>
+</ul>
+
+    </nav>
+</aside>
+    <div class="col-span-4 md:col-span-3 md:pl-10">
+            <div class="mb-10">
+                
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="6c4a3a7d-c93e-41c5-9002-3dc68fd102f4"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="433d6b81-30b7-4c41-95cd-d0d2f106ac07">Click to toggle details</span>
+
+<div class="prose prose-theme-green">
+    <details>
+        <summary aria-describedby="433d6b81-30b7-4c41-95cd-d0d2f106ac07">Latest updates - last updated 29 August 2024</summary>
+        <div>
+            <p><strong>29 August 2024</strong> - We've added a "Searching for information" checklist to the "Top tips" section.</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="93998c7f-f067-43fd-87b1-a3a95df202e6"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>How does it work?</h2>
+<p>You have the right to request recorded information held by public authorities. The most obvious kind of recorded information is electronic or paper copies of formal documents, like policies or minutes of meetings. But you can also request information held in other kinds of records like emails, photographs or audio recordings.</p>
+<p>There are laws that give you this right of access, which are:&nbsp;</p>
+<ul>
+<li>the Freedom of Information Act (FOIA);</li>
+<li>Environmental Information Regulations (EIR); and</li>
+<li>INSPIRE Regulations.&nbsp;</li>
+</ul>
+<p>This guidance focuses on the FOIA and EIR. You can find more information on INSPIRE in our <a href="/for-organisations/eir-and-access-to-information/inspire-regulations/" title="INSPIRE Regulations">guide to the INSPIRE Regulations</a>.&nbsp;</p>
+<p>If you ask for information, public authorities must provide it, unless there’s a good reason not to.&nbsp;</p>
+<p>We use the phrase “information request” to cover the requests you can make using FOIA or EIR.&nbsp;</p>
+<p>If you want to request a copy of your own personal information from a public authority, make a <a href="/for-the-public/getting-copies-of-your-information-subject-access-request/" title="Your right to get copies of your data">subject access request</a>.</p>
+<h2>Who can you ask?</h2>
+<p>You can request information from any public authority in England, Wales and Northern Ireland, and UK-wide public authorities based in Scotland. <a rel="noopener" href="https://www.itspublicknowledge.info/" target="_blank" title="Scottish Information Commissioner">Scotland has its own legislation which covers Scottish public authorities and its own commissioner</a>.&nbsp;</p>
+<p>Examples of public authorities include:</p>
+<ul>
+<li><a rel="noopener" href="https://www.gov.uk/government/organisations" target="_blank" title="Government departments">government departments</a>, devolved administrations and other public bodies and committees;</li>
+<li><a rel="noopener" href="https://www.gov.uk/find-your-local-council" target="_blank" title="Local councils">local councils</a>;</li>
+<li>schools, colleges and universities;</li>
+<li>public health services – including hospitals, GPs, dentists, pharmacists and opticians;</li>
+<li>publicly-owned companies;</li>
+<li>publicly-funded museums, galleries and theatres; and</li>
+<li><a rel="noopener" href="https://www.police.uk/" target="_blank" title="Police">the police</a> and fire services.</li>
+</ul>
+<p>You can make an environmental information request to some private or public companies that have public responsibilities – such as water companies.</p>
+<p>If you are unsure if you can make a request to an organisation, you can contact us via our helpline on <strong>0303 123 1113</strong> or <a href="/global/contact-us/contact-us-public/public-advice/#liveChat" title="Public advice" data-anchor="#liveChat">our live chat</a>.</p>
+<h2>Top tips</h2>
+<p>To make information requests as efficiently and effectively as possible, we suggest you take this approach:</p>
+<ol>
+<li><strong>Search first.</strong> Public authorities publish a great deal of information. You may find what you’re looking for by searching online or looking at the website’s sitemap. If the information is already in the public domain, it may be quicker to find it than ask for it. For more tips, see "Searching for information" below.</li>
+<li><strong>Keep it clear.</strong> Make your request as simple and straightforward as possible. Use simple language. Numbered lists or bullet-points might help you to structure your request. In general, try to make it as easy as possible for the public authority to understand what you want to receive.</li>
+<li><strong>Be nice.</strong> Even if you’re dissatisfied with the organisation, try to put that to one side and focus on the information you want to receive. If possible, keep your information request separate from any ongoing email threads or complaints about wider issues.</li>
+<li><strong>Read it twice.</strong> Before you send a request, take another look at it to make sure it’s clear and easy to follow. If you’re unsure, you could seek a second opinion from someone you know. They might spot something confusing that you can fix before you send the request. If the public authority has to ask you to clarify your request, it will take longer for you to receive the information you want.</li>
+</ol>
+<div class="rt-block rt-green">
+<h3>Searching for information</h3>
+<p><span>The following resources could help you find the information you’re looking for.</span></p>
+<ul>
+<li><span><strong>Publication schemes, annual reports, policies and datasets published on public authorities’ websites.</strong></span><span> These kinds of documents explain who the organisation is, what they do, how they do it, and how they are performing. If you can’t easily find documents on their website, look for a sitemap, which may help.</span></li>
+<li><span> </span><span><strong>Disclosure logs on public authorities’ websites. </strong></span><span>These allow you to read a public authority’s responses to previous information requests.</span></li>
+<li><strong><a rel="noopener" href="https://www.whatdotheyknow.com/" target="_blank">WhatDoTheyKnow</a></strong><span> is a public register of over 1 million information requests, and responses from thousands of public authorities.</span></li>
+<li><span> </span><span><strong>Advanced searches</strong></span><span> of a public authority’s website. For example:</span>
+<ul>
+<li><span> </span><span>Use Google’s <a rel="noopener" href="https://www.google.co.uk/advanced_search" target="_blank">advanced search dashboard</a> or similar facilities on other search engines. </span></li>
+<li><span>Add “site:” to your search query (eg “annual report site:ico.org.uk”).&nbsp;</span><span></span></li>
+<li><span>Search for a specific file type in your search query. In Google it’s “filetype:” (eg “ICO annual report filetype:pdf”).</span></li>
+</ul>
+</li>
+<li><span> </span><strong>Previous website versions</strong>. Viewing historic snapshots of an organisation’s website may help you retrieve information which is no longer current. You can search for previous website versions using:
+<ul>
+<li><a rel="noopener" href="https://www.nationalarchives.gov.uk/webarchive/find-a-website/" target="_blank">UK Government Web Archive</a>.</li>
+<li><span>Not-for-profit organisation the Internet Archive’s <a rel="noopener" href="https://web.archive.org/" target="_blank">Wayback Machine</a>.</span></li>
+</ul>
+</li>
+<li><span> </span><strong>National regulators or other bodies. </strong>These organisations are likely to publish information they collect about the bodies they oversee. For example:
+<ul>
+<li><a rel="noopener" href="https://www.ons.gov.uk/" target="_blank">Office of National Statistics</a> website.</li>
+<li>Resources available through <a rel="noopener" href="https://www.gov.uk/search/research-and-statistics" target="_blank">gov.uk</a>, including <a rel="noopener" href="https://eur03.safelinks.protection.outlook.com/?url=http%3A%2F%2Fwww.data.gov.uk%2F&amp;data=05%7C02%7CAiden.Clarkson%40ico.org.uk%7Cdc7c2512718a4b1612d108dc7b5a9119%7C501293238fab4000adc1c4cfebfa21e6%7C0%7C0%7C638520876120012999%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=cjk3ijsZwueEF3mO2bVMI7LQQIwPndPlPMUVepCgCWc%3D&amp;reserved=0" target="_blank" data-anchor="?url=http%3A%2F%2Fwww.data.gov.uk%2F&amp;data=05%7C02%7CAiden.Clarkson%40ico.org.uk%7Cdc7c2512718a4b1612d108dc7b5a9119%7C501293238fab4000adc1c4cfebfa21e6%7C0%7C0%7C638520876120012999%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C0%7C%7C%7C&amp;sdata=cjk3ijsZwueEF3mO2bVMI7LQQIwPndPlPMUVepCgCWc%3D&amp;reserved=0">www.data.gov.uk</a>.</li>
+</ul>
+</li>
+<li><span> </span><span><strong>Academic journals, reports or articles</strong></span><span>. These might require a subscription, but may also be available through a local library, employer, professional body or education institution.<strong> &nbsp;</strong></span></li>
+<li><span><strong>Civil society organisations, expert researchers and journalists. </strong>Expert organisations and individuals publish research and opinion, and share information on social media</span></li>
+</ul>
+</div>
+<h2>Protect public money</h2>
+<p>Gaining access to public information is your right and public bodies must respect that.</p>
+<p>However, requests do cost public bodies time and money to respond to. This is public money and we need to make sure it’s spent responsibly.&nbsp;</p>
+<p>It is important that you don’t submit frivolous or trivial requests.</p>
+<p>You should not make requests for the same information more than once, unless the information has changed a lot.</p>
+<p>You should not make requests as a way of ‘punishing’ a public body if you think they have done something wrong. If you do any of the above, the public body could consider your request vexatious and refuse to action it.</p>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+            </div>
+
+        
+
+    <nav class="print:hidden inline-flex flex-col items-start gap-5">
+
+
+            <a href="/for-the-public/official-information/preparing-and-submitting-your-information-request/" class="group text-primary">
+                <div class="flex items-center">
+                    <i class="icon icon-arrow-right"></i>
+                    <span class="pl-3 flex flex-col">
+                        <span class="text-lg font-semibold">Next</span>
+                        <span class="text-sm underline underline-offset-4 decoration-dotted decoration-1 group-hover:decoration-solid">How to write an effective request for information</span>
+                    </span>
+                </div>
+            </a>
+
+    </nav>
+
+    </div>
+</div>
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c3001158ef83df',t:'MTc5NzY0NzU4Mg==',u:'01a28c25478774a4bac853ea69e2a2b1',ut:'ClQJ2fo4_FVvJ_QuGU0BGcA9Mc9txcsNBpbZSdo1OBi3772tC5C-qjG22knv-ATfk4Z7Ldxl5zlFdgufnUby4gCYyHachttb8xPgflHtt3jwWCTnB_6xEQMIdOtO6HvpYAW7ZuFK0vYPDA-cjScj3dfLILr4F3qMhmBHIxG3vE3Go9XKol5p9q-f74f6ZSZM0Q',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c3001158ef83df',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

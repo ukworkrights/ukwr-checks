@@ -1,0 +1,730 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>The right to object to the use of your information | ICO</title>
+    
+
+<meta name="DC.Subject" content="The right to object to the use of your information" />
+<meta name="DC.Date" content="Wednesday, September 30, 2026" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="The right to object to the use of your information" />
+<meta name="DC.PageID" content="1305" />
+
+<meta property="og:title" content="The right to object to the use of your information" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-the-public/the-right-to-object-to-the-use-of-your-information/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="The right to object to the use of your information" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-the-public/the-right-to-object-to-the-use-of-your-information/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-the-public/the-right-to-object-to-the-use-of-your-information/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green bg-primary md:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-the-public/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For the public</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">The right to object to the use of your information</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-green">The right to object to the use of your information</h1>
+                    </div>
+                </div>
+            
+
+            
+
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="detailsBlock"
+             data-content-element-type-key="86269f89-de24-4579-bb82-a384f2ebac89"
+             data-element-udi="6a1edd73-1f15-4623-af4a-522d0b20b913"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<span class="hidden" id="f989066c-7619-4b86-aeac-8f7a132aa6c3">Click to toggle details</span>
+
+<div class="prose prose-theme-green">
+    <details>
+        <summary aria-describedby="f989066c-7619-4b86-aeac-8f7a132aa6c3">Latest updates - last updated 23 July 2026</summary>
+        <div>
+            <p><strong>23 July 2026 -</strong> Guidance updated in line with the changes made in the Data (Use and Access) Act 2025.</p>
+        </div>
+    </details>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="9ae3a6c3-71e5-457e-a9fc-0b54c463d7f2"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>What is the right to object and when can I use it?</h2>
+<p>You can ask organisations to stop using your personal information. This is known as the ‘right to object’.</p>
+<p>If you’ve previously consented to an organisation using your personal information and now want to withdraw that consent, the organisation must stop using it. You don’t need to submit a right to object request for this, you can just make it clear that you want to withdraw your consent. (Read our <a href="/for-the-public/does-an-organisation-need-my-consent/" title="Does an organisation need my consent?">consent guidance</a> for more information.)</p>
+<p>Organisations can sometimes use your information without your consent, but this doesn’t mean you lose all control over it. You can submit a right to object request at any time to show that you want the organisation to stop using your personal information. However, it only needs to comply with your request in certain circumstances.</p>
+<p>You have the right to object to organisations using your personal information if it’s for:</p>
+<ul>
+<li>sending advertising or marketing via any form of communication (eg emails, post, and calls) targeted at you specifically. Organisations cannot refuse if you object to this. This doesn’t apply to market research or routine customer service messages;</li>
+<li>exercising their official authority. This covers public functions and powers which are set out in law (eg government departments and local authorities);&nbsp;</li>
+<li>a task carried out in the public interest. This can be by both private and public sector organisations;</li>
+<li>scientific or historical research, or statistical purposes (unless this is necessary to carry a task out in the public interest);</li>
+<li>their ‘legitimate interest’, which is a term used in data protection law. This can cover a wide range of scenarios, but organisations cannot simply decide that something is a legitimate interest. They must still be able to:
+<ul>
+<li>identify what their purpose is and why it’s legitimate;</li>
+<li>justify why it’s necessary to use your personal information to achieve this purpose; and</li>
+<li>balance their interests against yours, and ensure you are not unfairly disadvantaged by the use of your personal information to achieve this purpose; or</li>
+</ul>
+</li>
+<li>a ‘recognised legitimate interest’. These are interests considered legitimate by default under data protection law. Organisations can use your information without assessing the impact on you if it’s necessary to achieve these purposes. But you can still object to this. These are:
+<ul>
+<li>prevention of crime;</li>
+<li>protecting public security;</li>
+<li>national security or defence;</li>
+<li>safeguarding vulnerable people;</li>
+<li>responding to emergencies; and</li>
+<li>sharing personal information to help other organisations perform their public tasks or official functions.</li>
+</ul>
+</li>
+</ul>
+<p>You can’t object if the information is needed:</p>
+<ul>
+<li>for a contractual obligation between you and the organisation;</li>
+<li>for a legal obligation; or</li>
+<li>to protect your life or someone else’s life.</li>
+</ul>
+<p>In practice, you may not know exactly why an organisation is using your personal information. You should be able to find this information in the privacy policy or privacy notice on its website.&nbsp;</p>
+<div class="rt-example">
+<p><strong>Example</strong></p>
+<p>A holidaymaker books a hotel room for a city break online. Later, when looking through social media, they start to see adverts for hotels in the same city appearing on their feed.</p>
+<p>After looking at the privacy notice of the website they booked the hotel room with, they notice it shares personal information with social media platforms for advertising. This includes information about their visit to the website and interest in booking accommodation.</p>
+<p>The person sends a right to object request to the organisation to stop using their information as they don’t like it being shared. The organisation agrees to stop sharing their information with the social media platforms.&nbsp;<br>However, it explains it needs to continue to use their personal information for other reasons, such as to communicate with them about their upcoming booking.</p>
+</div>
+<p>You may use the right to object if you want to stop an organisation from using your personal information for certain purposes, but not delete it altogether. If you want an organisation to delete your information instead, read our <a href="/for-the-public/your-right-to-get-your-data-deleted/" title="Your right to get your data deleted">get your data deleted guidance</a>.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="196c3786-1cf3-4ff1-ac8d-55291bf37604"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>Can I object to receiving advertising or promotional messages?</h2>
+<p>Yes. This is known as ‘direct marketing’ and organisations can’t continue to send you these messages if you object to them. This means they can’t carry on using your information to try to sell or promote things to you.</p>
+<p>However, this doesn’t automatically mean that organisations need to erase all your personal information. It’s likely that organisations will put you on their ‘suppression list’. This is a list of people who’ve said they don’t want their information used for direct marketing.</p>
+<p>Organisations can keep your name on a suppression list even if you have objected to direct marketing. This is to ensure they can comply with your request and won’t mistakenly send you direct marketing again.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="7446247e-840f-4f8e-8783-e88b984ded22"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>How do I object?</h2>
+<p>To use your right to object, you should:</p>
+<ul>
+<li>contact the organisation directly;</li>
+<li>tell them what use of your information you’re objecting to; and</li>
+<li>explain why you’re objecting.</li>
+</ul>
+<p>It’s important to be clear about what use of your information you’re objecting to and the reasons for objecting. Organisations may decide whether to comply with your request based on the information you give.</p>
+<p>If you’re not sure how to get in touch with an organisation, you should be able to find its contact details in the privacy policy or privacy notice on its website.</p>
+<p>You can make your request verbally or in writing at any time. We recommend you follow up any verbal request in writing because this allows you to:</p>
+<ul>
+<li>explain your request;</li>
+<li>provide evidence;</li>
+<li>explain what you want to happen; and</li>
+<li>prove what you’ve asked for, if you want to challenge the organisation’s response.</li>
+</ul>
+<p>There are no specific words that you must use, but you may find it useful to use the template below to help you use your right to object.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="c921ad2d-a346-4000-91fc-feada2e991d4"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <div class="rt-block rt-letter">
+<p>[Date]</p>
+<p>[Name of the organisation]</p>
+<p>[Address of the organisation (if known)]</p>
+<p>[Reference number (if applicable)]</p>
+<p>Dear [name of team / department / the person you’ve been in contact with],</p>
+<p><strong>Right to object</strong></p>
+<p>[Your name and any other details to help identify you]</p>
+<p>I would like to exercise my right under data protection law to object to the use of my personal information.</p>
+<p>[Give details of what use of your personal information you are objecting to, explaining clearly and simply the specific reasons why you are objecting.]</p>
+<p>You can find guidance on your obligations under information rights legislation on the <a rel="noopener" href="https://ico.org.uk" target="_blank">Information Commission’s Office website</a>.</p>
+<p>Please send a full response within one calendar month confirming if you will comply with my request. If you cannot respond within that time, please tell me when you will be able to respond.</p>
+<p>If there is anything you would like to discuss, please contact me on [provide preferred contact method].</p>
+<p>Yours sincerely</p>
+<p>[Signature]</p>
+</div>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="7ee0ad82-d9e2-4704-9029-643a6eb33291"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <p>You can ask someone else to submit the request for you, but they’ll need to send the organisation proof that they’re authorised to act on your behalf. An organisation may ask for:</p>
+<ul>
+<li>written permission from you that you have authorised the other person to act on your behalf; or</li>
+<li>a power of attorney document.</li>
+</ul>
+<p>An organisation doesn’t have to comply with requests submitted on your behalf if it’s not satisfied that the other person has permission to act for you.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="bd6100cd-4195-45fa-808e-d75784640d43"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>What response should I expect from organisations?</h2>
+<p>Organisations need to:</p>
+<ul>
+<li>deal with and respond to your objection within one calendar month;</li>
+<li>tell you if they need more time (they can extend up to two months for complex requests – for more on this see our <a href="/for-the-public/time-limits-for-responding-to-data-protection-rights-requests/" title="Time limits for responding to data protection rights requests">guidance on time limits</a>);&nbsp;and</li>
+<li>explain why they need extra time, if applicable.</li>
+</ul>
+<p>Organisations may ask you to clarify the scope of your request or the outcome you’re looking for.&nbsp;</p>
+<p>Organisations might ask you for ID before dealing with your request.&nbsp;They shouldn’t ask for ID if your identity is obvious to them, and they should only ask for what’s reasonable and proportionate. The one-month time limit to respond starts once the organisation has received your ID.</p>
+<p>If they ask you to provide further information or ID, you should provide it so they can deal with your request.</p>
+<p>If your request is successful, organisations must stop or not begin using your personal information for the purpose you have objected to.&nbsp;However, they may still be able to continue using your information for other purposes. Organisations can’t refuse your request if you’re objecting to direct marketing.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="921acc38-33ad-4b15-a1ed-c965e78967d5"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>When can organisations refuse my request?</h2>
+<p>Organisations may refuse your request if they:</p>
+<ul>
+<li>can demonstrate they have a strong reason to continue using your information;</li>
+<li>need your information for legal reasons or for a legal claim;</li>
+<li>need your information to comply with a contract between you and the organisation;</li>
+<li>need your information to save your life or someone else’s life;</li>
+<li>can rely on an exemption within data protection law. If an exemption applies, the organisation can either fully or partly refuse to comply with your request. Organisations don’t always have to tell you that they have used an exemption. (To find out more, read our <a href="/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/" title="A guide to the data protection exemptions">guidance on exemptions</a>, but please be aware it is written for organisations);</li>
+<li>believe your request is ‘manifestly unfounded’, which means they believe your request was made with no real purpose except to cause harassment or disruption; or</li>
+<li>believe your request is ‘excessive’, which means they believe the request overlaps or repeats the substance of a previous request that they have already dealt with appropriately.&nbsp;</li>
+</ul>
+<p>If they believe your request is manifestly unfounded or excessive, they should explain their reasoning to you.&nbsp;</p>
+<p>They should tell you the outcome of your request. If they’ve decided to continue using your information despite your objection, they should explain why.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="05212c43-d869-4a90-bb78-25071c545190"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>Can organisations charge a fee for this?</h2>
+<p>Organisations can only charge a fee if the objection is ‘manifestly unfounded or excessive’. They may then ask for a reasonable fee to cover administrative costs associated with your request.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="935d7a76-4298-439e-a426-f3ae454f8a92"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2>What should I do if an organisation doesn’t respond or I’m unhappy with the outcome?</h2>
+<p>If you’re unhappy with how an organisation has handled your request, you should first <a href="/for-the-public/how-to-make-a-data-protection-complaint/" title="How to make a data protection complaint">make a data protection complaint to it</a> and give it the opportunity to resolve the matter. Organisations must:</p>
+<ul>
+<li>acknowledge your complaint within 30 days;</li>
+<li>inform you on the progress of your complaint; and</li>
+<li>give you an outcome without an unjustifiable or excessive delay.</li>
+</ul>
+<p>If you remain dissatisfied, you can <a href="/make-a-complaint/data-protection-complaints/" title="Data complaints complaints">make a complaint to the ICO</a>.</p>
+<p>You can complain to us at any point, but we recommend giving the organisation a chance to complete its complaint handling process first. This gives it the opportunity to put things right.</p>
+<p>You can also seek to enforce your rights through the courts. If you decide to do this, we strongly advise you to seek independent legal advice first.</p>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c300f9cd2993f0',t:'MTc5NzY0NzYyMA==',u:'01a28c25d8397579af8981c9ad930c1f',ut:'ClnCXONG9ErKozqWktZEPMWluQiVqkenn1x2UCGtW84d5DQa7HH0b3qFZsAHb348fIcNwyMm8jsuWmUX5Lb4XP5bcZ1E6vf4HiLqPHLaztDy33Wa9BLvEz70H4JAMhh_k1a-Aa_llHMca21kobbKNU5L6_NrUvqqhyErF_mPm3MDbYMWwc9h7EayRAkYHDVebQ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c300f9cd2993f0',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

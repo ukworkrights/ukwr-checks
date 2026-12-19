@@ -1,0 +1,825 @@
+<!doctype html>
+<!--[if lte IE 8 ]><html lang="en" class="ie8"><![endif]-->
+<!--[if lte IE 9 ]><html lang="en" class="ie9"><![endif]-->
+<!--[if (gt IE 9)|!(IE)]><!-->
+<html lang="en">
+<head prefix="og: http://ogp.me/ns#">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="initial-scale=1.0, width=device-width">
+    <title>Credit | ICO</title>
+    
+
+<meta name="DC.Subject" content="Credit" />
+<meta name="DC.Date" content="Wednesday, July 08, 2026" />
+<meta name="DC.Creator" content="" />
+<meta name="DC.Publisher" content="ICO" />
+<meta name="DC.Title" content="Credit" />
+<meta name="DC.PageID" content="1315" />
+
+<meta property="og:title" content="Credit" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ico.org.uk/for-the-public/credit/" />
+<meta property="og:description" content="" />
+<meta property="og:image" content="" />
+
+<meta name="twitter:title" content="Credit" />
+<meta name="twitter:description" content="" />
+
+<meta name="description" content="" />
+
+
+    
+
+<meta name="robots" content="index" />
+
+    <link rel="shortcut icon" type="image/x-icon" href="/media2/lhphq55z/favicon.ico" />
+    <link rel="stylesheet" type="text/css" href="/css/site.css?v=2tzswgBDimbPs9jy5Ft_hZqc5sK48_WdWOeFNaEmbpM" />
+    
+    
+</head>
+<body id="top" class="bg-white min-h-screen ">
+    <a class="flex items-center justify-center px-3 py-2 bg-secondary text-white text-xl sr-only focus:relative focus:w-full focus:h-fit" href="#main-content">
+        <span class="font-serif text-serif-base pr-2">Skip to main content</span>
+        <span class="icon icon-arrow-down"></span>
+    </a>
+    
+
+    <header class="sticky top-0 md:static z-10 md:z-auto print:hidden">
+        <div class="bg-primary">
+            <div class="lg:container px-4 py-3.5 md:flex">
+                <div class="md:pr-8">
+                    
+    <a href="/">
+            <img src="/media2/qkcg1rdf/logo-small.svg?width=80&amp;height=32&amp;v=1db03b006faf8c0" width="80" height="32" alt="" class="inline-block md:hidden" />
+            <img src="/media2/0usjoz4z/ico-header-logo-2026.svg?width=160&amp;height=96&amp;v=1dd421098242b00" width="160" height="96" alt="" class="hidden md:inline-block" />
+        <span class="sr-only">Home</span>
+    </a>
+
+                </div>
+                <div class="grow items-stretch hidden md:flex">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+                <div class="flex flex-col items-end md:pl-8">
+                    
+
+
+
+    <script type="application/json" id="language-settings">
+        {"cookieDomain":"ico.org.uk","options":[{"text":"English","href":"https://ico.org.uk/for-the-public/credit/","icon":"icon-lang-en","value":"English"},{"text":"Cymraeg","href":"https://cy.ico.org.uk/for-the-public/credit/","icon":"icon-lang-cy","value":"Welsh"}]}
+    </script>
+    <div id="language-toggle"></div>
+
+                    <div class="grow flex items-end">
+                        
+
+
+<button type="button" id="search-toggle" class="absolute rounded-sm p-2 top-3 right-12 md:hidden hover:bg-secondary" aria-controls="search">
+    <span id="search-icon" class="block icon icon-search text-white text-xl"></span>
+    <span class="sr-only">Search</span>
+</button>
+
+<div id="search" class="motion-safe:transition-all motion-safe:duration-200 hidden md:block w-full sm:w-fit max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+    <form action="https://icosearch.ico.org.uk/s/search.html" method="GET" id="search-form" class="pt-3.5 md:pt-0">
+
+                <input type="hidden" name="collection" value="ico~sp-search" />
+                <input type="hidden" name="profile" value="_default" />
+
+        <div class="flex">
+            <label for="search-query" aria-hidden="false" class="sr-only">Search</label>
+            <input type="search"
+                   name="query"
+                   id="search-query"
+                   class="grow min-w-0 px-2 py-1 border-t border-b border-l border-r-0 border-white/50 focus:border-white focus:ring-0 rounded-l bg-secondary motion-safe:transition-colors hocus:bg-white text-white hocus:text-black sm:w-60 md:w-48" />
+            <button type="submit" class="text-transparent bg-secondary rounded-r p-2 border-t border-b border-r border-white/50">
+                <span class="block text-white text-xl icon icon-search"></span>
+                <span class="sr-only">Search</span>
+            </button>
+        </div>
+    </form>
+</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container md:px-4">
+                
+
+    <button type="button" id="navbar-toggle" class="absolute rounded-sm p-2 top-3 right-3 md:hidden hover:bg-secondary" aria-controls="navbar">
+        <span class="block icon icon-menu text-white text-xl"></span>
+        <span class="sr-only">Menu</span>
+    </button>
+    <nav id="navbar" class="bg-secondary motion-safe:transition-all motion-safe:duration-200 hidden md:block max-h-0 md:max-h-fit overflow-hidden md:overflow-auto">
+        <ul class="border-primary border-dotted border-t-2 md:border-t-0 md:flex md:flex-wrap">
+                    <li class="md:flex">
+                        <a href="/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-grey md:hover:border-t-theme-grey">
+                            <span>Home</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-the-public/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-green md:hover:border-t-theme-green bg-primary md:border-t-theme-green">
+                            <span>For the public</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/for-organisations/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-yellow md:hover:border-t-theme-yellow">
+                            <span>For organisations</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/make-a-complaint/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-orange md:hover:border-t-theme-orange">
+                            <span>Make a complaint</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/action-weve-taken/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-red md:hover:border-t-theme-red">
+                            <span>Action we&#x27;ve taken</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+                    <li class="md:flex">
+                        <a href="/about-the-ico/"
+                           class="relative flex justify-between items-center text-white text-serif-lg md:text-base whitespace-nowrap md:whitespace-normal pl-9 md:pl-3 pr-4 md:pr-3 py-2 md:py-1 font-serif md:font-sans before:absolute before:w-2.5 before:top-2 before:bottom-2 before:left-4 md:before:hidden md:border-y-5 md:border-transparent before:bg-theme-blue md:hover:border-t-theme-blue">
+                            <span>About the ICO</span>
+                            <span class="icon icon-arrow-right text-xl md:hidden"></span>
+                        </a>
+                    </li>
+        </ul>
+    </nav>
+
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="pt-20 md:pt-0 md:mt-7 mb-3 md:mb-4">
+            <div class="lg:container px-4 mb-4 print:hidden">
+                
+    <nav aria-label="breadcrumb">
+        <ul class="flex flex-wrap text-sm gap-1">
+                <li>
+                        <span class="after:content-['/'] after:mx-1">
+                            <a href="/for-the-public/" class="my-[-0.5em] py-[0.5em] text-link hover:underline">For the public</a>
+                        </span>
+                </li>
+                <li>
+                        <span class="my-[-0.5em] py-[0.5em]">Credit</span>
+                </li>
+        </ul>
+    </nav>
+
+            </div>
+        <div class="lg:container px-4">
+                <div class="border-dotted border-b-2 border-neutral-200 pb-2 sm:pb-3.5 md:pb-6 mb-2 sm:mb-3.5 md:mb-5">
+                    <div class="md:flex md:items-center md:justify-between md:gap-10">
+                        <h1 class="py-0.5 font-serif leading-none sm:border-l-10 sm:pl-3 text-serif-2xl sm:text-serif-3xl border-theme-green">Credit</h1>
+                    </div>
+                </div>
+            
+
+<ul class="mb-2 sm:mb-3.5 md:mb-5">
+        <li class="mt-2 sm:mt-3.5 md:mt-5">
+            
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="1a12aa84-6600-476b-8c3a-fcb1ab01f9b6"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <div class="rt-block rt-amber">
+<p>Due to changes made by the Data (Use and Access) Act, this guidance is under review and may be subject to change. The&nbsp;<a href="/about-the-ico/what-we-do/our-plans-for-new-and-updated-guidance/" title="Our plans for new and updated guidance">Plans for new and updated guidance page</a> will tell you about which guidance will be updated and when this will happen.&nbsp;</p>
+</div>
+    </div>
+</div>
+        </div>
+</div>
+
+</div>
+
+        </li>
+</ul>
+
+            
+
+<div class="umb-block-grid"
+     data-grid-columns="12;"
+     style="--umb-block-grid--grid-columns: 12;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="rightAsideLayout"
+             data-content-element-type-key="7ca5bc32-4d2c-4fe0-90a2-b8a3541e892f"
+             data-element-udi="63aea6be-5128-440d-b723-bfab6241c178"
+             data-col-span="12"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 12; --umb-block-grid--item-row-span: 1; ">
+
+
+<div class="umb-block-grid__area-container"
+     style="--umb-block-grid--area-grid-columns: 12;">
+
+<div class="umb-block-grid__area"
+     data-area-col-span="9"
+     data-area-row-span="1"
+     data-area-alias="left"
+     style="--umb-block-grid--grid-columns: 9;--umb-block-grid--area-column-span: 9; --umb-block-grid--area-row-span: 1;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="c8b79d14-6d3b-4b09-aaf1-34508d9e6119"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <p>Nobody has the right to credit. Before giving you credit, lenders such as banks, loan companies and shops want to be confident that you can repay the money they lend. To help them do this, they may look at the information held by companies called credit reference agencies.</p>
+<p>If personal information held about you is incorrect or out of date, it could lead to you being unfairly refused credit.​</p>
+<ul>
+<li><a href="#cra">What are credit reference agencies?</a></li>
+<li><a href="#refused">Refused credit?</a></li>
+<li><a href="#access">How do I get access to information on my credit reference file?</a></li>
+<li><a href="#report">Do I have to get my credit report from all three CRAs?</a></li>
+<li><a href="#subscription">Why do I have to sign up to a monthly subscription service to see information about me?</a></li>
+<li><a href="#consent">Do the CRAs need my consent to hold all this information on me?</a><span><span>&nbsp;</span></span></li>
+<li><a href="#personaldata">What else do the CRAs do with personal data?</a></li>
+<li><a href="#file">What should I do if my credit file is inaccurate?</a></li>
+<li><a href="#responsible">Who is responsible for the information on my credit file?</a></li>
+<li><a href="#bank">If the bank is responsible for this data why can’t they just update the entry on my credit file?</a></li>
+<li><a href="#creditsearch">Do organisations need my consent to carry out a credit search?</a></li>
+<li><a href="#faqs">FAQs - different scenarios that might apply</a></li>
+</ul>
+<h2><a id="cra"></a>What are credit reference agencies?</h2>
+<p>Credit reference agencies (CRAs) give lenders a range of information about potential borrowers, which lenders use to make decisions about whether they will offer you credit or not. They hold certain information about most adults in the UK.</p>
+<p>The three main consumer CRAs in the UK are Equifax, Experian and TransUnion.</p>
+<p>Most of the information held by the CRAs relates to how you have maintained your credit and service/utility accounts. It also includes details of your previous addresses and information from public sources such as the electoral roll, public records including county court judgments, and bankruptcy and insolvency data.</p>
+<p>The information held by the CRAs is also used to verify the identity, age and residency of individuals, to identify and track fraud, to combat money laundering and to help recover payment of debts. Government bodies may also access this credit data to check that individuals are entitled to certain benefits and to recover unpaid taxes and similar debts.</p>
+<p><span>CRAs</span> are licensed by the Financial Conduct Authority.</p>
+<h2><a id="refused"></a>Refused credit?</h2>
+<p>If you think you have been refused credit unfairly, you can ask the lender to explain the main reason why and review their decision. Even if the lender reviews their decision, they may still turn you down. You can request a copy of the information about your financial standing on&nbsp;your credit reference file from any of the three main <span>CRAs</span> in the UK.</p>
+<h2><a id="access"></a>How do I get&nbsp;access to information on my credit reference file?</h2>
+<p>You have the right to request a copy of the information held about your financial standing from any of the CRAs.&nbsp;Making this request is free of charge. You can make a request verbally or in writing. The CRAs also usually provide an online form you can use to apply. If you make your request verbally, we recommend you follow it up in writing to provide a clear trail of correspondence. It will also provide clear evidence of your actions.</p>
+<p>If you make your request in writing, your letter should include:</p>
+<ul>
+<li>your full name;</li>
+<li>any other names you have used or been known by in the last six years eg your maiden name;</li>
+<li>your full address including postcode;</li>
+<li>any other addresses you have lived at in the last six years; and</li>
+<li>your date of birth.</li>
+</ul>
+<p>You should keep a copy of your letter and you may want to send it by recorded delivery<span>&nbsp;to demonstrate that </span><span>your</span><span> request has been sent and received</span>. Unless the&nbsp;CRA needs more information, they have <span>one month</span> from receiving your <span>request</span> to respond.&nbsp;In certain circumstances they may need extra time to consider your request and can take up to an extra two months. If they are going to do this, the CRA should let you know within one month that it needs more time and why.&nbsp;&nbsp;</p>
+<p>Sometimes the CRAs need more <span>details </span> from you before they can send you&nbsp;<span>the information held on</span> your file. For example, they may need proof of your name and address from a utility bill or bank statement. This is important to make sure that no one else gets your <span>information</span> by mistake or to check that no one else has fraudulently applied for your credit reference file. The <span>CRAs</span> do not have to send you your file until they get this information.</p>
+<p>The addresses of the <span>CRAs</span> are:</p>
+<p>Equifax Ltd<br>Customer Service Centre<br>PO Box 10036<br>Leicester<br>LE3 4FS<br>0800 014 2955</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="9ad47ab4-3969-4ede-b5e8-9aa193ff1952"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="http://www.equifax.co.uk/"
+                 x-target="_blank"
+                 x-title="Equifax Ltd"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="e6709137-ee81-449b-a062-7a5dc825e9a9"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <p>Experian Ltd<br>Customer Support Centre<br>PO Box 9000<br>Nottingham<br>NG80 7WF</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="0cd7d9cf-606b-40a3-9870-fc3bdc27f207"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.experian.co.uk/"
+                 x-target="_blank"
+                 x-title="Experian"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="341e3170-7cfd-4ab2-af11-be288ba211c2"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <p>TransUnion<br>Consumer Services Team<br>PO Box 647<br>Unit 4<br>Hull<br>HU9 9QZ&nbsp;<br>0330 024 7574</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="6fad0895-60b5-4412-a100-1985c65f655a"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="https://www.transunion.co.uk/"
+                 x-target="_blank"
+                 x-title="TransUnion"
+                 x-location="External link"></further-Reading>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="18252ee9-e1d3-4ece-a758-ae778aa7039a"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2><a id="report"></a>Do I have to get my credit report from all three CRAs?</h2>
+<p>As there is no requirement&nbsp;under data protection law for lenders to report such data to all the CRAs, it is up to the lender to decide which&nbsp;CRA they wish to use, if any.</p>
+<p>While we appreciate it is frustrating you may have to&nbsp;obtain three copies of your credit reference file. You may want to consider obtaining one report first as it&nbsp;could be that all accounts appear on there and you won’t have to obtain the other two. You could ask your lenders which CRAs they use to help narrow this down. You may find that they all use one, or even all of, the CRAs.</p>
+<h2><a id="subscription"></a>Why do I have to sign up to a monthly subscription service to see information about me? Surely I should be allowed to access this for free.</h2>
+<p>While all three CRAs offer products which allow an individual instant access to their credit report via a monthly subscription service, there is no obligation on anyone to have to sign up to any of these products in order to get a copy of&nbsp;the information about their&nbsp;financial standing on their credit file.</p>
+<p>If you want to request information about your financial standing, look for the phrase ‘statutory report’ on the CRAs’ websites.&nbsp;You don’t need to pay a fee for obtaining a statutory report.</p>
+<h2><a id="consent"></a>Do&nbsp;the CRAs&nbsp;need my consent to hold all this information on me?&nbsp;</h2>
+<p>No. Data protection law doesn’t actually require the CRAs, or any other organisation, to have your consent before they are allowed to process your personal data.&nbsp;They can use it without consent if they have a valid reason and as long as you have been told what is going to happen to your data. These reasons are known in the law as a <a data-id="44153ed6-948f-4e1a-9917-a0a7be505e65" href="/for-the-public/does-an-organisation-need-my-consent/" title="Does an organisation need my consent?">‘lawful basis’</a>, and there are seven lawful bases organisations can use. If you have taken out a loan or credit card you will probably find details of this in the original terms and conditions that you signed.</p>
+<h2><a id="personaldata"></a>What else do the CRAs do with personal data?</h2>
+<p>All of the CRAs have different business functions running through them.</p>
+<p>As well as credit referencing, CRAs also operate other activities such as direct marketing and lead generating functions. The data they sell in this area of their business may include information which the CRAs have bought from local authorities about individuals who had not previously opted-out of the full or ‘open’ electoral register and information from other sources, such as lifestyle questionnaires and competition entries.</p>
+<h2><a id="file"></a>What should I do if my credit file is inaccurate?</h2>
+<p>If your credit file is inaccurate, you can raise your complaints with the relevant CRA you obtained your file from. However, the problem may lie with the original lender or organisation that supplied the&nbsp;CRA with the information so you will need to contact them instead.</p>
+<p>If you have contacted the&nbsp;CRA and the original lender and there is an obvious inaccuracy which they are unwilling to correct then you may wish to <a href="/make-a-complaint/" title="Make a complaint">make a complaint</a> to the ICO. Please note that it's not our role to decide on financial disputes.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="f63197ab-69ed-4888-8866-70bda82bec3e"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h2><a id="responsible"></a>Who is responsible for the information on my credit file?</h2>
+<p>It is easy to see why people assume the CRAs are responsible for all the information that appears on their credit file. However, in reality, the lenders and telecoms and utility companies who passed the information to the CRA in the first place also have responsibilities for the information that appears on your credit file.</p>
+<p>As a general rule, if the entry you are looking at has the name of a company on it, it’s likely to be that company who is responsible for that entry. The CRAs cannot amend this data without the permission of that company.</p>
+<p>Having said this, we still expect the CRAs to take reasonable measures to ensure the information that is reported by lenders via their credit files is accurate.</p>
+<p>The information that is generated by the CRAs and for which they <strong>are</strong> responsible, includes financial links, linked addresses and alias information.</p>
+<h2><a id="bank"></a>If the bank is responsible for this data why can’t they just update the entry on my credit file? It seems like it would be quicker.</h2>
+<p>They can. Each of the CRAs provides lenders with the facilities to make their own changes to the information you see on your credit file. So if your bank needs to make an urgent update they can do this without requesting that the CRA makes the changes for them.</p>
+<h2><a id="creditsearch"></a>Do organisations need my consent to carry out a credit search?</h2>
+<p>Data protection law doesn’t actually require these organisations to have gained your consent before they can carry out a search of your credit file as long as they have a lawful basis for doing so and you have been told that this search is going to take place. If you have taken out a loan or credit card you will probably find this in the original terms and conditions that you signed.</p>
+<h2><a id="faqs"></a>FAQs - different scenarios that might apply</h2>
+<h3>The bank didn’t send me a default notice under the Consumer Credit Act 2006; can they still list a default on my credit file?</h3>
+<p>In most cases, the answer is likely to be yes, provided that the default recorded is an accurate reflection of events and that when you opened the account you were told (probably in the terms and conditions of the credit agreement) that this may happen. It is unlikely that recording the default, even if you don’t recall receiving a default notice, would breach data protection law.</p>
+<p>A ’default‘ on your credit file simply means that the lender considers that the relationship between you has broken down. Therefore, while it may be a requirement of the Consumer Credit Act to issue a default notice, there is no data protection obligation on a lender to issue a default notice to individuals before marking an account as being in default on their credit file.</p>
+<p>Further information on filing defaults with the CRAs can be found in the <a href="https://www.cigb.co.uk/resources/principles-of-reciprocity/" title="Principles of Reciprocity">Principles for the reporting of arrears, arrangements and defaults at credit reference agencies</a>. The principles in this document have been drawn up by the credit industry in collaboration with the ICO.</p>
+<h3>I was discharged from my bankruptcy last year but the CRAs have not amended the accounts on my credit file to show this. What should I do?</h3>
+<p>Once you have been discharged you will have to notify each of the lenders whose accounts were included in this bankruptcy as they will not automatically be told. You should send them the evidence of this and ask them to amend their entry on your credit file to reflect this. The specifics of how it will look vary depending on the CRA but the entries should be marked in such a way that any lender searching your credit file can clearly see that this debt is no longer outstanding and you are not being pursued for it. Most accounts that have been discharged from bankruptcy will show as settled/satisfied or partially settled/satisfied with a zero balance outstanding.</p>
+<p>If any of the lenders respond refusing to amend their entry or fail to amend their entry within <span>one month&nbsp;</span>of receiving your proof of discharge you may wish to&nbsp;<a href="/make-a-complaint/" title="Make a complaint">make a complaint</a>&nbsp;to the ICO. Please note, in this instance it is the lender who is the subject of any complaint you raise with us, not the CRA.</p>
+<h3>I took out a mobile phone contract for my ex-partner and he has stopped paying the bills. I have never used the phone so it’s nothing to do with me. Shouldn’t the default be on his file instead of mine?</h3>
+<p>When you take out any type of credit for another person, if that credit agreement is in your name unfortunately the default will appear on your file. This is because it is you who the organisation has a relationship with, not your partner/child, etc.</p>
+<p>This is why you have to be very careful about taking out credit for other people and always bear in mind that this may reflect badly on your credit status, not theirs, if they fail to make the agreed payments.</p>
+<h3>My credit file is showing information about someone else who has the same name as me but a different date of birth, what can I do?</h3>
+<p>In most cases this will simply be a mix up as most of these cases are caused by people with the same name living at the same address, but it could also be a case of identity fraud.</p>
+<p>The first thing you should do is notify the CRA you obtained your credit file from of this error. They should be able to carry out further checks to understand what has gone wrong and take action to put it right. In some cases they may need you to provide evidence of your correct address, and should ask you to provide any information they need. If they respond refusing to amend this information you may wish to <a href="/make-a-complaint/" title="Make a complaint">make a complaint</a>&nbsp;to us.</p>
+<h3>Someone else has used my details to try to get credit fraudulently and there have been lots of searches carried out in my name. Can I get these removed from my credit file?</h3>
+<p>Searches on your credit file should not have a negative impact on your credit history. Lots of searches in a short space of time however can imply that you are having problems getting credit which, in itself, can impact an organisations decision about whether it will give you credit or not.</p>
+<p>If you believe you have been a victim of fraud you should report it to the relevant fraud departments of the organisations involved. As fraud is a crime, you should consider reporting this issue to the police if they are not already aware. You can do this by contacting <a href="https://www.reportfraud.police.uk/reporting-a-fraud/" title="Report Fraud">Report Fraud</a> about fraud <strong>in England, Wales,</strong> or <strong>Northern Ireland</strong>. If you live in <strong>Scotland</strong> or the fraud happened there, contact Police Scotland on 101.</p>
+<p>The ICO cannot investigate matters of fraud as this falls outside of our remit, and we do not have the power to make a decision on whether or not an account has been opened and/or operated fraudulently.</p>
+<p>However, if a lender has acknowledged that an entry on your credit file relates to a fraudulently operated account, but refused to remove the entry we may be able to look into a complaint about the fairness and relevance of this entry remaining. If you are able to provide us with evidence from the lender(s) concerned demonstrating that they have acknowledged the account was operated fraudulently but have failed or refused to remove the corresponding entries from your credit file you may wish to&nbsp;<a href="/make-a-complaint/" title="Make a complaint">make a complaint</a>&nbsp;to us. Each of the CRAs also has their own Victim of Fraud Teams who work together to help resolve issues which relate to fraudulent activity. The CRAs have a special agreement in place which enables them to share information with each other about victims of fraud. This means that once you have notified one of the CRAs that you have been the victim of fraud you should not need to notify the other two. They will do this for you.</p>
+<h3>My partner and I are financially ‘linked’ because we have a joint account and are both named on the mortgage. If he applies for credit will the lender look at my credit file as well as his? Will I be notified of this?</h3>
+<p>In short, yes, the lender can have full access to your credit file in the same way it could if it were you applying for credit. This is because your financial situation may have a bearing on whether your partner is offered credit or not. Because you are financially linked they are, effectively, looking at your credit history and ability to repay the loan as a couple rather than as an individual.</p>
+<p>You should only be linked to someone who you have a joint account with or in some situations, have agreed to act as a guarantor for (or vice versa). You should not be linked to anyone just because you live at the same address.</p>
+<p>When a joint account is closed you can write to the CRAs to request a disassociation from that individual.</p>
+<p>If you find a financial link to someone you don’t know, or you believe to be inaccurate you should raise this with the CRA and ask that they investigate this for you.</p>
+<h3>One of my defaulted accounts has been sold on to a debt collection company. This debt is now appearing twice on my credit file. Is this right?</h3>
+<p>If it is clear from looking at the two entries that they relate to the same account, with the same default date and balances and the original debt is clearly showing as settled then it is likely that we would consider this to be fair in terms of the data protection law. However, if the entries are recorded on your credit file in a way that may look like they are two different debts, or that could make the debt remain on your credit file for longer than six years from the date of the original default it is unlikely that we would consider this to be fair.</p>
+<h3>There is a CCJ on my credit file that has nothing to do with me. What can I do?</h3>
+<p>Because information relating to county court judgments (CCJs) is often received from the courts without the individual’s date of birth this can sometimes lead to mix ups – particularly where people with the same name live at the same address.</p>
+<p>If this has happened to you, you should raise this as a dispute with the CRA who you obtained your credit file from. They can, in the first instance, try and match you to the correct information. There are ‘easy’ mistakes to identify such as an obvious mis-keying of a house number or misspelling of a name and in these cases the correct information can be merged, or separated as appropriate. The CRA should reply to let you know that they have resolved the issue or, if they are unable to, explaining why.</p>
+<p>If, after raising a dispute with the CRA they have failed to resolve the issue you may want to <a href="/make-a-complaint/" title="Make a complaint">make a complaint</a>&nbsp;to the ICO. You can find more information about how to make a complaint and the evidence we require can be found in Section 5 of our&nbsp;<a rel="noopener" data-id="f82ede2e-5c4d-45ce-b339-1990ffa095cb" href="/media2/migrated/1282/credit-explained-dp-guidance.pdf" target="_blank" title="Credit explained">Credit explained</a> guidance.</p>
+<h3>I received a copy of my credit file and there is no electoral roll information on there. I am definitely registered to vote and this has caused my credit score to drop. What can I do about this?</h3>
+<p>If you find that your electoral roll information is inaccurate, or missing, from your credit file the first thing you should do is raise this as a dispute with the CRA that you obtained your credit file from. They can, in the first instance, try and match you to the correct information. There are ‘easy’ mistakes to identify such as an obvious mis-keying of a house number or misspelling of a name and in these cases the correct information can be merged, or separated as appropriate. The CRA should reply to let you know that they have resolved the issue or, if they are unable to, explaining why.</p>
+<p>If, after raising a dispute with the CRA they have failed to resolve the issue you may want to <a data-id="ab9e48b8-fcd3-472b-b798-c3c4cfcb43d3" href="/make-a-complaint/" title="Make a complaint">make a complaint</a>&nbsp;to the ICO. You can find more information about how to make a complaint and the evidence we require in section 5 of our <a rel="noopener" href="/media2/migrated/1282/credit-explained-dp-guidance.pdf" target="_blank" title="Credit explained">Credit explained </a>guidance.</p>
+<p>You may also wish to contact your local authority as well to ensure that the information regarding your address is correct, for example, the right postcode, flat number, etc.&nbsp;&nbsp;</p>
+<h3>I started receiving debt collection letters for a debt I know nothing about. I got a copy of my credit file and noticed that I have been linked to an address I have never lived at. What should I do?</h3>
+<p>Address links are typically created by the CRAs from the information given by individuals in credit agreements. However, errors can occur when information is provided inaccurately or when a ‘mis-trace’ has occurred.</p>
+<p>Aside from their credit referencing function each of the CRAs operates a separate ‘tracing’ facility which is used by lenders and debt collection companies who are trying to find a client who has stopped making payments and appears to have moved without telling them. A ‘mis-trace’ occurs when an organisation is searching for an individual but mistakenly traces someone with the same or similar name. When the results of a trace are provided to a lender they are expected to make ‘tentative’ approaches only and carry out further checks to confirm the identity of the individual as per the terms of their user agreement with the CRA.</p>
+<p>Being linked to a debt that is not yours is not acceptable. You should contact the CRA you got your report from to tell them about this error. Each time a linked address is created, the CRA records the source of this link so they should be able to see exactly when and why this address link was created and ‘break’ any inaccurate links.</p>
+<p>If you complain to the CRA and remain unhappy with their response or they refuse to remove the inaccurate address link you may wish to <a href="/make-a-complaint/" title="Make a complaint">make a complaint</a> to the ICO.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="richTextBlock"
+             data-content-element-type-key="d7ec1d8a-2a00-439e-95b4-9f3537f5ece4"
+             data-element-udi="e19c098b-5331-4a4a-9657-8af0bd6e6275"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+<div class="rich-text">
+    <div class="prose prose-theme-green">
+        <h3>There is an entry on my credit file that I think is wrong. My broadband provider says I owe them money but I have made it clear that I am not going to pay for the month last year when their service was down. Can I have this entry amended because it is inaccurate to show that I owe them this money for a time when their service wasn’t being delivered?</h3>
+<p>The ICO cannot decide on issues outside of data protection law. In this instance, while you may consider the data to be ‘inaccurate’ because you don’t think you should have to pay for service you haven’t received, this is a service complaint which needs to be resolved before we could determine whether this information is accurately recorded on your credit file.</p>
+<p>We may be able to look into cases where a repayment agreement is in dispute if:</p>
+<ul>
+<li>You have raised a complaint with the company and have received written confirmation that they agreed not to charge you for the period in question due to poor service.</li>
+<li>You are able to produce substantive evidence the company has acted wrongly. Unfortunately we cannot look into a complaint based on opinion alone.</li>
+<li>You have raised the issue of the dispute with the appropriate regulatory body, such as OFCOM, the Financial Ombudsman Service, or the courts, and they have upheld your complaint.</li>
+</ul>
+<p>In the meantime you may wish to request that a Notice of Correction be added to the entry on your credit file. You can find more information about Notices of Correction in our&nbsp;<a href="/media2/migrated/1282/credit-explained-dp-guidance.pdf" title="Credit explained">Credit explained guidance</a>.</p>
+<h3>I owed money to my credit card company and stopped making repayments because I lost my job. Because I was able to demonstrate financial hardship and the stress this was causing me, the credit card company agreed that they would stop pursuing me for this debt. However, they have refused to remove the default from my credit file. Can they do this?</h3>
+<p>Data protection law requires that the information on your credit file is an accurate reflection of your credit history. While we appreciate you may want this debt removed, the fact that this debt was accrued and defaulted on is accurate. The fact that this default remains on your credit file is likely to comply with data protection requirements.</p>
+<p>In situations like this, whether the entry should be recorded in some way to indicate that a debt has been settled relies heavily upon the specific agreement between you and the lender and can vary on a case-by-case basis.</p>
+<p>If the lender agrees to accept a lower payment from you in settlement of an account we would expect them to mark the entry in a way which indicates that you are no longer being pursued for a debt. However, if a debt has not been paid off in full we do understand that the lender may be reluctant to mark a credit file as ‘satisfied’. However, where an organisation has decided to stop pursuing a debtor for payment, it would appear unfair to show that money is still owed under the account.<br><br>In these circumstances, we would generally expect an organisation to indicate the situation on an individual’s credit file, in some way. Organisations will usually mark an account as ‘partially settled’ or ‘partially satisfied’. This shows any lenders searching your file that you are no longer being pursued for the debt but also that the debt was not fully repaid.</p>
+<p>You may also wish to add a Notice of Correction to the entry on your credit file. This allows you to write a statement explaining your situation which will be seen by anyone who looks at the entry on your credit reference file and should be taken into consideration if you apply for credit. You can find more information about how to request a Notice of Correction can in our&nbsp;<a rel="noopener" href="/media2/migrated/1282/credit-explained-dp-guidance.pdf" target="_blank" title="Credit explained">Credit explained</a> guidance.</p>
+    </div>
+</div>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="ca9c6616-14a0-4c8a-bbc2-dcce3c49f5fd"
+             data-col-span="9"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 9; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="/media2/migrated/1282/credit-explained-dp-guidance.pdf"
+                 x-target="_blank"
+                 x-title="Credit explained"
+                 x-location="For the public"
+                 x-size="1518605"></further-Reading>
+        </div>
+</div>
+
+</div>
+
+<div class="umb-block-grid__area"
+     data-area-col-span="3"
+     data-area-row-span="1"
+     data-area-alias="right"
+     style="--umb-block-grid--grid-columns: 3;--umb-block-grid--area-column-span: 3; --umb-block-grid--area-row-span: 1;">
+    
+
+<div class="umb-block-grid__layout-container">
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="headingBlock"
+             data-content-element-type-key="6791e4e8-9a8f-4052-ac61-a19b1d400d6c"
+             data-element-udi="b6077ef7-5bc6-4cd0-83af-ae7a435956d4"
+             data-col-span="3"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 3; --umb-block-grid--item-row-span: 1; ">
+
+<heading-text x-text="Further reading"
+              x-level="h2"></heading-text>
+        </div>
+        <div class="umb-block-grid__layout-item"
+             data-content-element-type-alias="furtherReadingBlock"
+             data-content-element-type-key="349dc532-9e3f-4f24-9fa4-2e5b86aa0eda"
+             data-element-udi="e8bc10b8-9a90-423e-95b2-e610dbd0f97d"
+             data-col-span="3"
+             data-row-span="1"
+             style=" --umb-block-grid--item-column-span: 3; --umb-block-grid--item-row-span: 1; ">
+
+
+
+<further-Reading x-href="/media2/migrated/1282/credit-explained-dp-guidance.pdf"
+                 x-target="_blank"
+                 x-title="Credit explained"
+                 x-location="For the public"
+                 x-size="1518605"></further-Reading>
+        </div>
+</div>
+
+</div>
+</div>
+
+        </div>
+</div>
+
+</div>
+
+
+        </div>
+    </main>
+    
+<a href="#top"
+   id="button-top"
+   class="transition-opacity duration-500 flex items-center justify-center fixed right-4 bottom-4 z-10 rounded-full outline outline-white w-8 h-8 bg-primary opacity-0 hidden print:hidden">
+    <span class="icon icon-arrow-up text-white"></span>
+    <span class="sr-only">Back to top</span>
+</a>
+
+    <footer class="sticky top-[100vh] print:hidden">
+        
+<div class="lg:container px-4 border-t-2 border-dotted border-neutral-200 mt-6">
+    <div class="py-3">
+        <button type="button"
+                class="flex items-center group"
+                onClick="window.print()">
+            <i class="icon icon-printer text-lg text-white rounded-full p-1 bg-neutral-400"></i>
+            <span class="ml-2 text-sm text-link group-hover:underline">Print this page</span>
+        </button>
+    </div>
+</div>
+
+        <div class="bg-neutral-100">
+            <div class="lg:container px-4">
+                <div class="py-5 flex">
+                    <div class="hidden md:block flex-auto">
+                        
+    <ul class="grid gap-4 grid-cols-4">
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-the-public/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For the public</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-the-public/official-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Official information</a>
+                            </li>
+                            <li>
+                                <a href="/for-the-public/nuisance-calls/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Nuisance calls</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/for-organisations/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">For organisations</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/for-organisations/uk-gdpr-guidance-and-resources/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">UK GDPR guidance and resources</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/foi/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Freedom of information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/eir-and-access-to-information/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">EIR and access to information</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/direct-marketing-and-privacy-and-electronic-communications/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Direct marketing</a>
+                            </li>
+                            <li>
+                                <a href="/for-organisations/advice-and-services/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Advice and services</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/action-weve-taken/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">Action we&#x27;ve taken</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/action-weve-taken/enforcement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Enforcement action</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/decision-notices/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Decision notices</a>
+                            </li>
+                            <li>
+                                <a href="/action-weve-taken/audits-and-overview-reports/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Audits and overview reports</a>
+                            </li>
+                    </ul>
+            </li>
+            <li>
+                    <div class="mb-3">
+                        <a href="/about-the-ico/"
+                           class="font-serif text-serif-base text-link py-[0.2em] inline-block hover:underline">About the ICO</a>
+                    </div>
+                    <ul class="text-sm text-neutral-600 -mt-1">
+                            <li>
+                                <a href="/about-the-ico/what-we-do/register-of-fee-payers/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Download registration certificate</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/who-we-are/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Who we are</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/what-we-do/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">What we do</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/media-centre/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Media centre</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/jobs/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Careers</a>
+                            </li>
+                            <li>
+                                <a href="/about-the-ico/modern-slavery-statement/"
+                                   class="hover:underline min-h-[22px] mb-[5px] inline-block">Modern slavery statement</a>
+                            </li>
+                    </ul>
+            </li>
+    </ul>
+
+                    </div>
+                    <div class="hidden md:block flex-auto mx-8 border-l-2 border-dotted border-neutral-400">
+                    </div>
+                    <div class="flex-auto">
+                        
+        <div class="font-serif text-serif-base text-link mb-3">Follow us</div>
+    <ul class="flex flex-col sm:flex-row md:flex-col sm:flex-wrap sm:gap-x-4 gap-y-2 text-sm text-neutral-600">
+
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://www.linkedin.com/company/information-commissions-office-ico"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/cgdpvn4n/linkedin.svg?width=24&amp;height=24&amp;v=1db042251193fd0" width="24" height="24" alt="Icon for the LinkedIn social link" loading="lazy" />
+
+                        <span>LinkedIn</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://facebook.com/ICOnews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/g2nhkyjv/facebook.svg?width=24&amp;height=24&amp;v=1db03b00986fad0" width="24" height="24" alt="Icon for the Facebook social link" loading="lazy" />
+
+                        <span>Facebook</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="https://x.com/iconews"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/3e3molj2/x-logo-1.svg?width=24&amp;height=24&amp;v=1db7d782a8d9170" width="24" height="24" alt="Icon for the X social link" loading="lazy" />
+
+                        <span>X</span>
+
+                    </a>
+                </li>
+                <li class="sm:flex-auto md:flex-none">
+
+                    <a class="flex items-center hover:underline"
+                       href="http://www.youtube.com/user/icocomms"
+                       target="_blank">
+
+                            <img class="rounded-full mr-2" src="/media2/z3vdkkxj/youtube.svg?width=24&amp;height=24&amp;v=1db0422516786e0" width="24" height="24" alt="Icon for the YouTube social link" loading="lazy" />
+
+                        <span>YouTube</span>
+
+                    </a>
+                </li>
+
+    </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-secondary">
+            <div class="lg:container px-4">
+                <div class="py-3 md:hidden">
+                    
+    <div class="font-serif text-center md:text-left text-white text-serif-base md:flex items-end md:pl-8 border-secondary border-dotted md:border-l-2">
+        <span>The ICO exists to empower you through information.</span>
+    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="bg-primary">
+            <div class="lg:container px-4">
+                <div class="pt-2">
+                    
+    <ul class="-mx-3 flex flex-wrap text-white text-sm md:text-base">
+                <li class="mx-3 my-1">
+                    <a href="/global/contact-us/"
+                       class="hover:underline">Contact us</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/privacy-notice/"
+                       class="hover:underline">Privacy notice</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/cookies/"
+                       class="hover:underline">Cookies</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/accessibility/"
+                       class="hover:underline">Accessibility</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/about-the-ico/who-we-are/wales-office/"
+                       class="hover:underline">Cymraeg</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/disclaimer/"
+                       class="hover:underline">Disclaimer</a>
+                </li>
+                <li class="mx-3 my-1">
+                    <a href="/global/copyright-and-re-use-of-materials/"
+                       class="hover:underline">&#xA9; Copyright</a>
+                </li>
+    </ul>
+
+                </div>
+                <div class="py-5">
+                        <div class="md:flex md:items-center">
+
+            <div class="pr-4 mb-2 md:mb-0">
+                <img class="w-10" src="/media2/r34b3hma/ogl.png?width=40&amp;height=16&amp;v=1dc6f3b2af11af0" width="40" height="16" alt="OGL logo" loading="lazy" />
+            </div>
+        
+        <div class="prose footer-rich-text">
+            <p>All text content is available under the <a href="http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>, except where otherwise stated.</p>
+        </div>
+    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cc.cdn.civiccomputing.com/9/cookieControl-9.11.min.js" type="text/javascript" defer></script>
+    <script type="application/json" id="cookie-settings">
+        {"apiKey":"dbf86e044f3ab8c4df852af5c7c6ceb2dd7678dd","necessaryCookies":[".AspNetCore.Antiforgery.*","banner.*","language"],"statement":{"description":"For more detailed information, see our","name":"Cookies page","url":"/global/cookies/","updated":"17/12/2024"},"text":{"title":"Cookies on the ICO website","intro":"We use some essential cookies to make this site work. We also set analytics cookies to understand how you use this site. We may use services from Vimeo and YouTube that may also use cookies.","acceptSettings":"Accept non-essential cookies","rejectSettings":"Reject non-essential cookies","necessaryTitle":"Essential cookies","necessaryDescription":"These cookies are necessary for core functionality, such as security and network management. They always need to be on.","closeLabel":"Save and close","cornerButton":"Cookie options","on":"On","off":"Off"},"optionalCookies":[{"name":"analytics","label":"Analytics cookies","description":"We use Silktide to measure how you use the ICO website. These cookies collect information about how you got to the site, the pages you visit and how long you spend on each page, and what you click on.","lawfulBasis":"legitimate interest"},{"name":"videoPlayer","label":"Video player cookies","description":"Some pages of the ICO website include videos hosted on Vimeo and YouTube. If you enable this setting, this may result in the video sharing platform collecting information about your viewing for analytics and advertising purposes. If you don\u2019t enable this setting, the pages will include external links instead."}]}
+    </script>
+
+    
+<script type="text/plain" id="silktide-settings">12d0c703744ea255b679f823daf1645f</script>
+    <script type="module" src="/js/index.js?v=bXpUBTx8NBmTdi-FdBc2daF5uJiNcW3NGiH4vRN9CqY"></script>
+    
+    
+
+    
+<script>window.__CF$cv$params={r:'a6c2fdf64d89ba87',t:'MTc5NzY0NzQ5Ng==',u:'01a28c23f626740ab46df03bd5552084',ut:'Cmf1mgf3KfmDNMawffp2N44JjUCvyrnCH7XxmbNWI7Jiql74RBQZea9etmps6XrLw7-DKVF724l_6lrRnLBm8rb780rL6zmmPe4kho_FqRnsyOrEswIhdXzmKChj0dpQ8DzCoPrBvcjZgopJ3mqAKUCNIC5_sAIzgqYlq5uxrUyYaUmrkdhE3Mu03WSb8BurFw',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6c2fdf64d89ba87',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
