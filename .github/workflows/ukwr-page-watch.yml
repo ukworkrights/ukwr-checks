@@ -17,15 +17,21 @@ concurrency:
   group: ukwr-page-watch
   cancel-in-progress: false
 
+# 19 Dec 2026 (the owner's yes, after run 71 was cut off at 6 hours on 18 Dec and saved nothing): the reading is split into four
+# parts that run side by side, each with its own 6 hours: govuk, ni (nidirect asks for 10 seconds a page), scot (mygov.scot and
+# gov.scot, which turn GitHub away on some days) and rest. A slow site can only hold up its own part. Each part gives up on a site
+# that times out again and again, and stops reading at 5 hours and saves what it has. The join step makes the one report and row.
+
 jobs:
-  watch:
+  prep:
     runs-on: ubuntu-latest
-    timeout-minutes: 360   # 9 Dec 2026: up to 150 minutes waiting for another reader, then the read itself
+    timeout-minutes: 170   # up to 150 minutes waiting for another reader
+    outputs:
+      skip: ${{ steps.guard.outputs.skip }}
+      fp: ${{ steps.fp.outputs.fp }}
     env:
-      EXPECTED_FINGERPRINT: '0930591780dc'   # 10 Dec 2026: home reads (a fresh copy read from the owner's home connection when GitHub gets 202 or 403). Was 42ee2890b033
+      EXPECTED_FINGERPRINT: 'e10c78e2c4a1'   # 19 Dec 2026: four parts, give up on a site that stops answering, 5-hour budget. Was 0930591780dc
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)
       ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
       ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
     steps:
@@ -35,19 +41,11 @@ jobs:
 
       - name: Slot guard (5 Dec 2026, fix plan 11c; a timetabled run that repeats one that already finished is skipped, hand and watcher runs always run)
         id: guard
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/ukwr-slot-guard.py page-watch 13
 
       - name: One reader at a time (9 Dec 2026; waits while the page watch, quote check or library is already reading the official sites)
         if: steps.guard.outputs.skip != 'true'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 tools/ukwr-reader-wait.py 150
-
-      - name: PDF reader
-        if: steps.guard.outputs.skip != 'true'
-        run: sudo apt-get install -y -qq poppler-utils >/dev/null || echo "pdftotext missing, PDF sources will show as unread"
 
       - name: Script fingerprint
         if: steps.guard.outputs.skip != 'true'
@@ -73,28 +71,103 @@ jobs:
              && [ -f /tmp/prev-status/page-watch/fingerprints.json.gz ]; then
             cp /tmp/prev-status/page-watch/fingerprints.json.gz /tmp/pw/prev.json.gz; echo "compare run"
           else
-            echo "no fingerprints yet: this run is the baseline"
+            echo "no fingerprints yet: this run is the baseline"; echo '{}' | gzip > /tmp/pw/prev.json.gz; touch /tmp/pw/baseline
           fi
 
-      - name: Page watch (30 to 60 minutes)
+      - name: Hand the fingerprints to the parts
         if: steps.guard.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: page-watch-prev
+          path: /tmp/pw/
+          retention-days: 2
+
+  read:
+    needs: prep
+    if: needs.prep.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340   # the script stops reading at 5 hours (PART_BUDGET) and saves; this is only the backstop
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [govuk, ni, scot, rest]
+    env:
+      PART_BUDGET: '18000'
+      PART_GIVE_UP: '5'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: page-watch-prev
+          path: /tmp/pw
+
+      - name: PDF reader
+        run: sudo apt-get install -y -qq poppler-utils >/dev/null || echo "pdftotext missing, PDF sources will show as unread"
+
+      - name: Page watch, part ${{ matrix.part }} (up to 5 hours)
+        run: |
+          set +e
+          OUT=/tmp/out/page-watch-${{ matrix.part }}; mkdir -p $OUT
+          PREV=/tmp/pw/prev.json.gz; [ -f /tmp/pw/baseline ] && PREV=""
+          START=$(date +%s)
+          python3 -u tools/ukwr-page-watch.py live $OUT $PREV --part=${{ matrix.part }} 2>&1 | tee $OUT/run.log
+          RC=${PIPESTATUS[0]}
+          # a quick failure (the guides could not be downloaded) gets one more try; a long run never does (it would pass 6 hours)
+          if { [ $RC -ne 0 ] || ! grep -q '^pages [0-9]' $OUT/run.log; } && [ $(( $(date +%s) - START )) -lt 1200 ]; then
+            echo "first try failed quickly, once more"; rm -f $OUT/report.json
+            python3 -u tools/ukwr-page-watch.py live $OUT $PREV --part=${{ matrix.part }} 2>&1 | tee -a $OUT/run.log
+          fi
+          exit 0
+
+      - name: Hand this part to the join
+        if: ${{ always() && needs.prep.outputs.skip != 'true' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: page-watch-${{ matrix.part }}
+          path: /tmp/out/page-watch-${{ matrix.part }}/
+          retention-days: 7
+
+  join:
+    needs: [prep, read]
+    if: ${{ always() && needs.prep.result == 'success' && needs.prep.outputs.skip != 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # 5 Dec 2026: free model shadow run (comparison only)
+      ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+      ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: page-watch-*
+          path: /tmp/in
+
+      - name: Join the four parts
         id: run
         run: |
           set +e
-          ARGS="live /tmp/pw/out"; [ -f /tmp/pw/prev.json.gz ] && ARGS="$ARGS /tmp/pw/prev.json.gz"
-          python3 tools/ukwr-page-watch.py $ARGS > /tmp/pw/run.log 2>&1
-          RC=$?
-          if [ $RC -ne 0 ] || ! grep -q '^pages [0-9]' /tmp/pw/run.log; then
-            echo "first try failed, once more"; python3 tools/ukwr-page-watch.py $ARGS >> /tmp/pw/run.log 2>&1; RC=$?
-          fi
-          tail -n 3 /tmp/pw/run.log
+          PREV=/tmp/in/page-watch-prev/prev.json.gz; [ -f /tmp/in/page-watch-prev/baseline ] && PREV=-
+          python3 tools/ukwr-page-watch-join.py /tmp/pw/out $PREV /tmp/in/page-watch-govuk /tmp/in/page-watch-ni /tmp/in/page-watch-scot /tmp/in/page-watch-rest | tee /tmp/pw-join.log
+          RC=${PIPESTATUS[0]}
           echo "rc=$RC" >> "$GITHUB_OUTPUT"
+          [ -f /tmp/pw/out/why.txt ] && { echo "why<<EOF"; cat /tmp/pw/out/why.txt; echo; echo "EOF"; } >> "$GITHUB_OUTPUT"
+          exit 0
 
       - name: Save to the status branch (never main)
-        if: (always() && steps.fp.outcome == 'success') && steps.guard.outputs.skip != 'true'
-        run: bash tools/ukwr-status-save.sh page-watch /tmp/pw/out "${{ steps.run.outputs.rc || 1 }}" 1 "${{ steps.fp.outputs.fp }}"
+        env:
+          UKWR_FAIL_WHY: ${{ steps.run.outputs.why }}
+        run: bash tools/ukwr-status-save.sh page-watch /tmp/pw/out "${{ steps.run.outputs.rc || 1 }}" 1 "${{ needs.prep.outputs.fp }}"
 
       - name: Summary
-        if: (always()) && steps.guard.outputs.skip != 'true'
+        if: ${{ always() && needs.prep.outputs.skip != 'true' }}
         run: |
-          { echo "### UKWR page watch"; echo '```'; tail -n 3 /tmp/pw/run.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "### UKWR page watch"; echo '```'; cat /tmp/pw-join.log 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
