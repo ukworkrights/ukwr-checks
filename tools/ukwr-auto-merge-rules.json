@@ -35,7 +35,8 @@
  "held_title": {"pattern": "\\bHELD\\b|do not merge", "ignore_case": true},
  "urgent_title": {"pattern": "\\bURGENT\\b", "ignore_case": false},
  "undo_title": {"pattern": "^v\\d+: undo of ", "ignore_case": true},
- "publish_hour": 18,
+ "publish_hour": 20,
+ "publish_hours": [8, 20],
  "publish_zone": "Europe/London",
  "gates": {
   "site": {"status_context": "^netlify/[^/]+/deploy-preview$"},
@@ -48,6 +49,7 @@
   "8 Dec 2026 (v932, the owner: \"1 deployment goes out at like 6pm\"): site pull requests wait for 18:00 London; URGENT and Undo go straight out; the checks repo never waits.",
   "10 Dec 2026 (single source plan step 8): the rules move here from 3 copies; this file and the site's copy of it join the protected lists.",
   "10 Dec 2026 (single source plan step 9, the owner's pick \"Move it to a small protected file\"): netlify/lib/ukwr-auto-store.js (the switch and the saved look, read by ukwr-auto-state.js instead of the whole Checks tab code) and netlify/lib/ukwr-redis.js (the one store helper it reads through) join the site list, so a site change that merges itself cannot change the on/paused answer.",
-  "10 Dec 2026 (home reader, independent review): tools/ukwr-home-reader.py and tools/ukwr-home-launcher.py join the checks list: they run on the owner's PC, so a change always waits for his Merge. The site copy (netlify/lib/ukwr-auto-merge-rules.json) is remade in the next site build."
+  "10 Dec 2026 (home reader, independent review): tools/ukwr-home-reader.py and tools/ukwr-home-launcher.py join the checks list: they run on the owner's PC, so a change always waits for his Merge. The site copy (netlify/lib/ukwr-auto-merge-rules.json) is remade in the next site build.",
+  "19 Dec 2026 (the owner: \"one at 8am and the other at 8pm\"): site pull requests publish themselves twice a day, in the hours from 08:00 and from 20:00 London (publish_hours; the watcher looks every 15 minutes). URGENT and Undo still go straight out. publish_hour stays (20) for the site copy until the site build that reads publish_hours."
  ]
 }
