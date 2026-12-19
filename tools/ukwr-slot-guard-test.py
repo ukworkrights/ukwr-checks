@@ -113,7 +113,13 @@ try:
             weekly = cr[4] not in ('*',) and ',' not in cr[4]
             check('%s: window is %s hours' % (n, '24' if weekly else '13'), hrs is not None and int(hrs) == (24 if weekly else 13), hrs)
             if j: continue
-        steps = re.split(r'(?m)^(?=      - )', s.split('\n    steps:\n', 1)[1])
+        # 19 Dec 2026: a workflow split into jobs (page watch: prep, then four read parts, then join) is checked job by job: the
+        # guard's own job step by step, and every later job must wait on the guard as a whole (needs.prep.outputs.skip).
+        jobs_ = re.split(r'(?m)^(?=  [a-z][a-z0-9_-]*:\s*$)', s.split('\njobs:\n', 1)[1])
+        gj = [x for x in jobs_ if 'id: guard' in x][0]
+        later = jobs_[jobs_.index(gj) + 1:]
+        check('%s: every later job waits on the guard' % n, all("needs.prep.outputs.skip != 'true'" in x.split('\n    steps:\n', 1)[0] for x in later), [x.split(':', 1)[0].strip() for x in later])
+        steps = re.split(r'(?m)^(?=      - )', gj.split('\n    steps:\n', 1)[1])
         after = steps[[i for i, b in enumerate(steps) if 'id: guard' in b][0] + 1:]
         bare = [b.split('\n', 1)[0] for b in after if "steps.guard.outputs.skip != 'true'" not in b and 'steps.fp.outcome' not in b]
         check('%s: every step after the guard waits on it (a skipped run saves no row)' % n, not bare, bare)

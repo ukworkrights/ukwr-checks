@@ -16,10 +16,26 @@ report for the monthly help line check to read. Never an alert, never a wake.
 Footnote numbers and list letters between words are allowed, as in the quote check. A piece only counts as gone if it was on
 the page at the last run, so a piece that never matched here (the quote check owns those) cannot raise a false alert.
 Writes OUT_DIR/fingerprints.json.gz (keep it for next week) and OUT_DIR/report.json. Prints counts only.
---list: only collect and print the source pages (no fetching)."""
+--list: only collect and print the source pages (no fetching).
+--part=NAME (19 Dec 2026, the owner's yes): read only one part of the sites (govuk, ni, scot, rest), so the four parts run
+side by side, each with its own 6 hours, and a slow site can only hold up its own part. tools/ukwr-page-watch-join.py then
+joins the parts into one report. Two safety rules in every part: a site that times out PART_GIVE_UP times in a row is given up
+for the rest of the run (its pages unread, or the copy read at home), and at PART_BUDGET seconds the part stops reading and
+saves what it has (the rest unread, status 'time'), so a part never ends with no report. Progress is printed as it goes."""
 import re,sys,os,glob,html,json,gzip,hashlib,subprocess,time,unicodedata,concurrent.futures as cf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 args=[a for a in sys.argv[1:] if not a.startswith('--')]; LIST='--list' in sys.argv
+PART=next((a.split('=',1)[1] for a in sys.argv[1:] if a.startswith('--part=')),'')
+T0=time.monotonic(); BUDGET=float(os.environ.get('PART_BUDGET','18000')); GIVE_UP=int(os.environ.get('PART_GIVE_UP','5'))
+import threading; _gl=threading.Lock(); _fails={}; given_up=set()
+def part_of(u):
+    """19 Dec 2026: which of the four parts reads this page (by its site)."""
+    h=re.sub(r'^https?://','',u).split('/')[0].split(':')[0].lower()
+    if h in('gov.uk','www.gov.uk','assets.publishing.service.gov.uk'): return 'govuk'
+    if 'nidirect' in h or re.search(r'-ni\.gov\.uk$|(^|\.)ni\.gov\.uk$|niassembly|nihe\.gov\.uk|nicourts|justice-ni|lra\.org\.uk',h): return 'ni'
+    if h.endswith('.scot') or 'spso.org.uk' in h or h.endswith('scotland.gov.uk') or 'scotcourts' in h or 'sssc.uk.com' in h: return 'scot'
+    return 'rest'
+def site_of(u): return re.sub(r'^https?://','',u).split('/')[0].lower()
 P,O=args[0],args[1]; PREV=args[2] if len(args)>2 else None
 os.makedirs(O,exist_ok=True)
 UA='UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
@@ -43,6 +59,9 @@ def paras(text):
     return out
 def get(url):
     code='000'; body=''
+    if site_of(url) in given_up:   # 19 Dec 2026: this site stopped answering this run; the home copy or unread, no more waiting
+        hb=polite.home_copy(url)
+        return ('200',hb) if hb is not None else ('gave-up',b'')
     if not polite.allowed(url):   # 9 Dec 2026: the site's robots.txt says no: listed as unread
         hb=polite.home_copy(url) if polite.closed(url) else None   # 10 Dec 2026: robots.txt unreadable from GitHub only (read again at home)
         return ('200',hb) if hb is not None else ('robots',b'')
@@ -52,6 +71,12 @@ def get(url):
         if r.returncode!=0 and code=='200': code='000'   # v3: a cut-off download (timeout) is not a read page
         if code in('200','202','403','404','410'): break
         time.sleep(4*(a+1))
+    with _gl:   # 19 Dec 2026: count timeouts in a row per site
+        k=site_of(url)
+        if code=='000':
+            _fails[k]=_fails.get(k,0)+1
+            if _fails[k]>=GIVE_UP and k not in given_up: given_up.add(k); print('gave up on',k,'after',_fails[k],'timeouts in a row',flush=True)
+        else: _fails[k]=0
     if code in('202','403','000'):   # 10 Dec 2026: GitHub was turned away; use the copy read from the owner's home connection if it is fresh
         hb=polite.home_copy(url)
         if hb is not None: code,body='200',hb
@@ -175,6 +200,7 @@ print('help pages',len(helpsrc),'(watched, no boxes)')
 if LIST: sys.exit(0)
 # 3. fingerprints
 def fp(u):
+    if time.monotonic()-T0>BUDGET: return u,{'status':'time'}   # 19 Dec 2026: out of time, saved as unread
     try:
         upd=''; text=''
         m=re.match(r'https?://(?:www\.)?gov\.uk(/[^?]*)',u)
@@ -200,7 +226,7 @@ def fp(u):
                 # v3 (28 Nov 2026): the PDF goes in through stdin. v2 wrote every PDF to one shared t.pdf from 6 threads at
                 # once, so a page could be read as another page's PDF (47 false 'box gone' alerts on 28 Nov). No -layout:
                 # columns came out interleaved and boxes could not be found.
-                text=subprocess.run(['pdftotext','-','-'],input=b,capture_output=True).stdout.decode('utf-8','ignore')
+                text=subprocess.run(['pdftotext','-','-'],input=b,capture_output=True,timeout=180).stdout.decode('utf-8','ignore')   # 19 Dec 2026: a bad PDF can no longer hang the run
             elif u.lower().split('?')[0].endswith('.docx') and b[:2]==b'PK':
                 # 5 Dec 2026 (owner's card #229): a box can quote an official Word download (Acas templates). Read its words,
                 # one line per paragraph, as the quote check and the library already do. The download watch watches the file too.
@@ -212,13 +238,25 @@ def fp(u):
         if len(ps)<3: return u,{'status':'empty'}
         return u,{'status':'200','updated':upd,'txt':norm(text+'\n'+(nofoot(text) if u.lower().endswith('.pdf') or '\f' in text else '')),'paras':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:p[:600] for p in ps},'full':{hashlib.sha1(norm(p).encode()).hexdigest()[:10]:norm(p) for p in ps}}
     except Exception as e: return u,{'status':'error'}
+if PART:
+    src={u:v for u,v in src.items() if part_of(u)==PART}; helpsrc={u:v for u,v in helpsrc.items() if u in src}
+    print('part',PART,'source pages',len(src)-len(helpsrc),'help pages',len(helpsrc),flush=True)
 urls=sorted(src)
-with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp,polite.spread(urls)))   # 9 Dec 2026: sites mixed, one page at a time per site
+json.dump(urls,open(O+'/urls.json','w'))   # 19 Dec 2026: written first, so the join knows this part's pages even if it is stopped
+_done=[0]
+def fp_count(u):
+    r=fp(u)
+    with _gl:
+        _done[0]+=1
+        if _done[0]%250==0: print('progress',_done[0],'of',len(urls),'after %.0f minutes'%((time.monotonic()-T0)/60),'gave up on:',', '.join(sorted(given_up)) or 'none',flush=True)
+    return r
+with cf.ThreadPoolExecutor(6) as ex: now=dict(ex.map(fp_count,polite.spread(urls)))   # 9 Dec 2026: sites mixed, one page at a time per site
 # v2 (28 Nov 2026): pages a site asked us to slow down on (429), or that timed out, get a second try one at a time with a
 # pause, as the quote check already does (nidirect answered 300 pages with 429 on the first GitHub run). Robot checks (202,
 # 403) are never retried: they stay unread.
-slow=[u for u in urls if now[u]['status'] in ('429','000','503','error')]
+slow=[u for u in urls if now[u]['status'] in ('429','000','503','error') and site_of(u) not in given_up and time.monotonic()-T0<BUDGET]
 for u in slow:
+    if time.monotonic()-T0>BUDGET or site_of(u) in given_up: continue
     time.sleep(3); now[u]=fp(u)[1]
 if slow: print('second try one at a time',len(slow),'read now',sum(1 for u in slow if now[u]['status']=='200'))
 old={}
@@ -264,9 +302,11 @@ for u in urls:
     changed.append({'url':u,'updated':v['updated'],'updated_before':o.get('updated',''),'added':added[:40],'added_count':len(added),'removed_count':removed,'boxes_no_longer_on_page':lost,'guides':sorted({b[0] for b in src[u]})})
 rep={'baseline':not old,'pages':len(urls)-len(helpsrc),'read':sum(1 for u,v in now.items() if v['status']=='200' and u not in helpsrc),'changed':changed,'gone':gone,'unread':[x for x in unread if x['url'] not in helpsrc],'new_pages':[u for u in new_pages if u not in helpsrc],
      'help_pages':len(helpsrc),'help_read':sum(1 for u in helpsrc if now[u]['status']=='200'),'help_changed':help_changed,'help_gone':help_gone}   # 5 Dec 2026: help pages reported apart
+rep['part']=PART or 'all'; rep['gave_up']=sorted(given_up); rep['out_of_time']=sum(1 for v in now.values() if v['status']=='time')
+rep['minutes']=round((time.monotonic()-T0)/60)
 # 10 Dec 2026 (single source plan step 4): the check says what it found. Its notice block (the issue's words and what the
-# findings mark is made from, moved here from ukwr-notify.py, same words) goes into report.json; the reporter only posts
-# it (tools/ukwr_notice.py). Numbers in {braces} are filled from the status row when the issue is written (after carried findings and the waiting list are sorted).
+# findings mark is made from) goes into report.json. 19 Dec 2026: when the run is split into parts, the join
+# (tools/ukwr-page-watch-join.py) reads notice_for from here, without running this script, and adds it once for the whole run.
 import ukwr_notice
 
 
@@ -279,6 +319,6 @@ def notice_for(job, rep):
         summary={'from': 'changed?boxes_no_longer_on_page', 'pick': {'page': 'url', 'boxes_gone': 'boxes_no_longer_on_page:3', 'new_lines': 'added:5'}, 'limit': 10})
 
 
-ukwr_notice.attach(rep, 'page-watch', notice_for)
+if not PART: ukwr_notice.attach(rep, 'page-watch', notice_for)
 json.dump(rep,open(O+'/report.json','w'),ensure_ascii=False,indent=1)
 print('pages',len(urls),'read',rep['read'],'baseline' if not old else 'compared','changed',len(changed),'with lost boxes',sum(1 for c in changed if c['boxes_no_longer_on_page']),'gone',len(gone),'unread',len(unread),'new',len(new_pages))
