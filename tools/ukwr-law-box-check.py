@@ -47,6 +47,10 @@ import ukwr_knock_on as knock   # 15 Dec 2026: knock-on changes in a new law's o
 P, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]
 MAXR = int(sys.argv[4]) if len(sys.argv) > 4 else 300
 PAUSE = float(os.environ.get('UKWR_PAUSE', '2.0'))
+# 20 Dec 2026 (owner's yes): stop reading at a time budget and save, so a slow night is never cut off by the job's
+# 4-hour limit with nothing saved (19 Dec 21:30 run). Counted from the script's start, guide downloads included.
+T0 = time.monotonic(); BUDGET = float(os.environ.get('UKWR_BUDGET', '11700'))   # 3 hours 15 minutes
+TIME_STOP = 'stopped at the 3 hours 15 minutes time budget: carries on from here next run'
 os.makedirs(O, exist_ok=True)
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
@@ -343,6 +347,7 @@ by_url = {}
 for b in boxes: by_url.setdefault(b['url'], []).append(b)
 for u in todo:
     if requests >= MAXR or stopped: break
+    if time.monotonic() - T0 > BUDGET: stopped = TIME_STOP; break
     code, x = get(u + '/data.xml')
     if code in ('404', '410'):
         code2, _ = get(u)                                   # the page itself, once more, before calling it dead
@@ -451,7 +456,7 @@ kinds = {}
 for f_ in found: kinds[f_['kind']] = kinds.get(f_['kind'], 0) + 1
 rep = {'at': now.isoformat(), 'boxes': len(boxes), 'links': len(urls), 'checked_tonight': len(checked), 'requests': requests,
        'left_this_round': len([u for u in urls if u > state['after']]) if state['after'] else 0, 'stopped': stopped,
-       'kinds': kinds, 'read_first_for_dates': len(soon),
+       'kinds': kinds, 'read_first_for_dates': len(soon), 'minutes': round((time.monotonic() - T0) / 60),
        'law_updates': {'days': feed_days, 'feed_done': feed_done, 'feed_pages': feed_pages, 'laws_updated_quoted': sorted(updated),
                        'links_read_first': len([u for u in upd if u in done]), 'left_for_tomorrow': len(upd_left), 'note': feed_note},
        'knock_on': {'laws_read': kn_read, 'laws_waiting': len(kn['queue']), 'laws_read_in_all': len(kn['read']), 'matches': len(kn['hits']), 'day': kn['day'], 'note': kn_note},
