@@ -33,11 +33,11 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 240   # the script stops reading at 3 hours 15 minutes (UKWR_BUDGET) and saves; this is only the backstop
     env:
       ROUTINE_C_URL: ${{ secrets.ROUTINE_C_URL }}
       ROUTINE_C_TOKEN: ${{ secrets.ROUTINE_C_TOKEN }}
-      EXPECTED_FINGERPRINT: '182c46b7185b'   # 16 Dec 2026: knock-on scan stricter, laws already read are read once more. Was a3e24472ea6a
+      EXPECTED_FINGERPRINT: '7f0cc02f5c9d'   # 20 Dec 2026: stops reading at 3 hours 15 minutes and saves (UKWR_BUDGET). Was 182c46b7185b
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UKWR_PAUSE: '6'   # 9 Dec 2026: legislation.gov.uk robots.txt asks for Crawl-delay: 5 (the script default of 2 was too fast)
     steps:
