@@ -1,15 +1,10 @@
 {
 "url": "https://www.gov.uk/contact-hmrc",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk answer",
 "title": "Contact HMRC",
 "blocks": [
-[
-"p",
-null,
-"Due to industrial action on 17 December 2026, it may take longer than usual for HMRC to answer by phone or webchat. Online services are unaffected."
-],
 [
 "p",
 null,
@@ -121,5 +116,5 @@ null,
 "reporting serious misconduct by HMRC staff"
 ]
 ],
-"sha": "66e66b7d1608"
+"sha": "3f49ab9933aa"
 }

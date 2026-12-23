@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/evisa/report-error-evisa",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "eVisas: access and use your online immigration status",
@@ -26,9 +26,9 @@ null,
 "you can view your eVisa but you cannot use it to get a share code"
 ],
 [
-"li",
-1,
-"the Home Office set up your UKVI account and you’ve never been able to sign in to it"
+"p",
+null,
+"You should not use this service if you’re still waiting for a decision on your visa application."
 ],
 [
 "h",
@@ -191,5 +191,5 @@ null,
 "You’ll get an email if it is likely to take longer than 15 days to fix or if you need to give more information."
 ]
 ],
-"sha": "7d04a83e6a17"
+"sha": "4295f6bfef11"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/check-when-to-appeal-a-self-assessment-penalty-for-late-filing-or-late-payment",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Appeal a Self Assessment penalty for late filing or late payment",
@@ -8,17 +8,17 @@
 [
 "h",
 null,
-"When you will be issued with a penalty"
+"When you can appeal against a penalty"
 ],
 [
 "p",
 null,
-"HMRC will send you a penalty notice if you miss the deadline for either:"
+"If you have a reasonable excuse , you can appeal against a penalty from HMRC for missing the deadline for either:"
 ],
 [
 "li",
 1,
-"sending in your tax return"
+"sending your tax return"
 ],
 [
 "li",
@@ -28,57 +28,27 @@ null,
 [
 "p",
 null,
-"If you do not agree that a penalty is due, you can appeal against it to HMRC."
+"You should consider paying the penalty if you appeal. If you do not and your appeal is rejected, you’ll have to pay interest on the penalty from the date it was due until you pay it."
 ],
 [
 "p",
 null,
-"You should consider paying the penalty if you appeal. If you do not, and your appeal is rejected, you’ll have to pay interest on the penalty from the date it was due to the date you paid it."
+"If we agree with your appeal, we’ll either:"
+],
+[
+"li",
+2,
+"repay what you’ve paid, with interest from the date you paid it, if you do not owe any other tax"
+],
+[
+"li",
+2,
+"use what you’ve paid to reduce the other tax you owe"
 ],
 [
 "p",
 null,
-"If we agree your appeal, we’ll repay what you’ve paid with interest from the date you paid it (if you do not have any other outstanding tax to pay)."
-],
-[
-"h",
-null,
-"If you do not need to submit a tax return"
-],
-[
-"p",
-null,
-"You can ask us to cancel a penalty if you do not need to send us a Self Assessment tax return ."
-],
-[
-"h",
-null,
-"Before you start"
-],
-[
-"p",
-null,
-"You’ll need:"
-],
-[
-"li",
-2,
-"the date the penalty was issued"
-],
-[
-"li",
-2,
-"the date you filed your Self Assessment tax return (if you have submitted it)"
-],
-[
-"li",
-2,
-"the date you paid your tax (if you have paid it)"
-],
-[
-"li",
-2,
-"details of your reasonable excuse for filing your return late, or not making your payment on time"
+"Find out what to do if you no longer need to send a tax return . If HMRC agrees that you do not need to send one, they will cancel your penalty."
 ],
 [
 "h",
@@ -88,22 +58,32 @@ null,
 [
 "p",
 null,
-"Use this tool to check how to appeal an individual or partnership Self Assessment penalty."
+"You can appeal against your own penalty online or by post."
 ],
 [
 "p",
 null,
-"You will be able to either:"
+"You must send your appeal by post if you’re appealing against a penalty for:"
 ],
 [
 "li",
 3,
-"make your appeal online"
+"a partnership"
 ],
 [
 "li",
 3,
-"download form SA370 or SA371 to appeal by post"
+"a client if you’re an agent"
+],
+[
+"h",
+null,
+"Send your appeal online"
+],
+[
+"p",
+null,
+"You’ll need to sign in to use this service. If you do not already have sign in details, you’ll be able to create them."
 ],
 [
 "p",
@@ -113,23 +93,98 @@ null,
 [
 "h",
 null,
-"After you submit your appeal"
+"Send your appeal by post"
 ],
 [
 "p",
 null,
-"Find out when you can expect to receive a reply from HMRC after submitting your appeal ."
+"You’ll need:"
+],
+[
+"li",
+4,
+"the date the penalty was issued"
+],
+[
+"li",
+4,
+"the date you filed your Self Assessment tax return (if you have submitted it)"
+],
+[
+"li",
+4,
+"the date you paid your tax (if you have paid it)"
+],
+[
+"li",
+4,
+"details of your reasonable excuse for filing your return late or not making your payment on time"
+],
+[
+"h",
+null,
+"Appeal for an individual"
+],
+[
+"p",
+null,
+"Complete form SA370 Appeal if you’re appealing against a penalty for an individual and send it to the address shown on the form."
+],
+[
+"h",
+null,
+"Appeal by post for an individual (SA370 Appeal)"
+],
+[
+"p",
+null,
+"PDF , 272 KB , 2 pages"
+],
+[
+"p",
+null,
+"This file may not be suitable for users of assistive technology."
+],
+[
+"h",
+null,
+"Appeal for a partnership"
+],
+[
+"p",
+null,
+"Complete form SA371 Appeal if you’re appealing against a penalty for a partnership and send it to the HMRC office shown on your penalty notice."
+],
+[
+"h",
+null,
+"Appeal by post for a partnership (SA371 Appeal)"
+],
+[
+"p",
+null,
+"PDF , 236 KB , 2 pages"
+],
+[
+"p",
+null,
+"This file may not be suitable for users of assistive technology."
+],
+[
+"h",
+null,
+"After you send your appeal"
+],
+[
+"p",
+null,
+"Find out when you can expect to receive a reply from HMRC after sending your appeal ."
 ],
 [
 "p",
 null,
 "You can ask HMRC to review the decision if you disagree with the outcome."
-],
-[
-"p",
-null,
-"Check how to pay a Self Assessment Penalty."
 ]
 ],
-"sha": "4fbbd22e8db9"
+"sha": "2bb64cdf1e74"
 }

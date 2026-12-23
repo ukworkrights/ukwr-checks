@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/parental-leave",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Ordinary parental leave - Acas",
@@ -488,12 +488,17 @@ null,
 [
 "h",
 null,
-"Contact the Acas helpline"
+"Get more advice and support"
 ],
 [
 "p",
 null,
 "If you have any questions about parental leave, you can contact the Acas helpline ."
+],
+[
+"p",
+null,
+"Acas also offers free e-learning on family leave and making the right workplace decision ."
 ],
 [
 "li",
@@ -511,5 +516,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "0aacddd5875e"
+"sha": "927c4f508204"
 }

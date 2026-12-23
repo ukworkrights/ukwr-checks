@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/armed-forces-compensation-scheme-afcs",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Armed Forces Compensation Scheme (AFCS)",
@@ -193,6 +193,66 @@ null,
 [
 "h",
 null,
+"Communicating with you"
+],
+[
+"p",
+null,
+"Egress is one of the secure ways we communicate with you."
+],
+[
+"h",
+null,
+"What is Egress?"
+],
+[
+"p",
+null,
+"Egress is a secure way for Armed Forces and Veterans Services (AFVS) to send you emails and documents. It helps protect your personal and sensitive information when we send it electronically."
+],
+[
+"p",
+null,
+"If you have agreed to receive emails from us, we may use Egress to send you information or documents about your claim, application or query."
+],
+[
+"h",
+null,
+"Why we use Egress"
+],
+[
+"p",
+null,
+"We use Egress to send information and documents securely, rather than by post or standard email."
+],
+[
+"h",
+null,
+"We can use Egress to:"
+],
+[
+"li",
+3,
+"send documents containing personal or sensitive information"
+],
+[
+"li",
+3,
+"send multiple documents or large files"
+],
+[
+"li",
+3,
+"help reduce delays by giving you quicker access to your documents"
+],
+[
+"li",
+3,
+"allow you to send completed documents back to us securely, if this option is available"
+],
+[
+"h",
+null,
 "What to do if you disagree with our decision"
 ],
 [
@@ -258,21 +318,21 @@ null,
 [
 "p",
 null,
-"The payment (currently £61,800) can be paid early in the person’s treatment and recovery. A fast payment can be made if:"
+"The payment (currently £64,148) can be paid early in the person’s treatment and recovery. A fast payment can be made if:"
 ],
 [
 "li",
-3,
+4,
 "you are still serving in HM Armed Forces"
 ],
 [
 "li",
-3,
+4,
 "you have injuries which occurred on or after 9 May 2011 and"
 ],
 [
 "li",
-3,
+4,
 "one or more of these injuries would, upon claiming, give rise to an award between tariff levels 1 to 8."
 ],
 [
@@ -331,5 +391,5 @@ null,
 "This guidance provides general information only. Every effort has been made to ensure that the information is accurate, but it is not a full and authoritative statement of the law. The Scheme rules are the authoritative document and can be found in the Armed Forces Compensation Scheme legislation."
 ]
 ],
-"sha": "30f1da4dedb3"
+"sha": "71904df27207"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/eta",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Get an electronic travel authorisation (ETA) to visit the UK",
@@ -98,17 +98,12 @@ null,
 [
 "h",
 null,
-"If you’re transiting through a UK airport ‘landside’"
+"If you’re transiting through a UK airport"
 ],
 [
 "p",
 null,
-"You need an ETA if you’re passing through border control at a UK airport before continuing your onward journey."
-],
-[
-"p",
-null,
-"You can check with your airline if you are not sure."
+"You need an ETA if you’re passing through passport control at a UK airport before continuing your onward journey."
 ],
 [
 "h",
@@ -151,5 +146,5 @@ null,
 "when your ETA expires"
 ]
 ],
-"sha": "8a41d1663bed"
+"sha": "40a6a426e5f3"
 }

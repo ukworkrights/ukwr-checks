@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/benefit-overpayments/how-to-make-a-repayment",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Benefit overpayments",
@@ -158,33 +158,23 @@ null,
 [
 "p",
 null,
-"If you do not contact the team or if you do not follow your repayment plan, the team will submit a claim against you to HM Courts and Tribunals Service ( HMCTS ). The team will add extra costs to the money you owe."
-],
-[
-"p",
-null,
-"You’ll then need to repay all the money you owe within 6 months or the team will apply for a county court judgment ."
-],
-[
-"p",
-null,
-"If you get a county court judgment:"
+"If you do not contact the team or if you do not follow your repayment plan, the Debt Management team may take further action. This could include:"
 ],
 [
 "li",
 4,
-"the court will add more costs to the money you owe"
+"recovering the money you owe directly from your bank or building society account - this can be done without your permission"
 ],
 [
 "li",
 4,
-"your credit score will be affected for up to 6 years"
+"applying to the court to disqualify you from driving"
 ],
 [
-"p",
-null,
-"The DWP Debt Enforcement Team may also take further action, like taking money directly from your wages."
+"li",
+4,
+"recovering the money from future benefits or State Pension you get"
 ]
 ],
-"sha": "1e924c1a8c8b"
+"sha": "b483c01fbd89"
 }

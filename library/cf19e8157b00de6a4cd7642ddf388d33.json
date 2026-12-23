@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/universal-credit/what-youll-get",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Universal Credit",
@@ -578,31 +578,6 @@ null,
 [
 "h",
 null,
-"Moving to Universal Credit from other benefits"
-],
-[
-"p",
-null,
-"If you’ve applied for Universal Credit, you’ll keep getting your current benefit paid for 2 more weeks. You must still be eligible for your current benefit."
-],
-[
-"p",
-null,
-"This only applies if you’re getting income-related Employment and Support Allowance or Housing Benefit."
-],
-[
-"p",
-null,
-"You will not need to pay back the extra payments and they will not affect the Universal Credit you might get."
-],
-[
-"p",
-null,
-"If you’ve received a Migration Notice letter telling you to claim Universal Credit, you might also get a ‘transitional protection’ payment ."
-],
-[
-"h",
-null,
 "Other support you could get"
 ],
 [
@@ -621,5 +596,5 @@ null,
 "Your claim might be reviewed to make sure you’re getting the right payment and support. Find out more about Universal Credit reviews ."
 ]
 ],
-"sha": "6bc30e5af510"
+"sha": "bf7bceea05ca"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/neonatal-care-leave-and-pay/managing-leave",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Managing leave - Neonatal care leave and pay - Acas",
@@ -198,12 +198,17 @@ null,
 [
 "h",
 null,
-"Contact the Acas helpline"
+"Get more advice and support"
 ],
 [
 "p",
 null,
 "If you have questions about neonatal care leave, contact the Acas helpline ."
+],
+[
+"p",
+null,
+"Acas also offers free e-learning on family leave and making the right workplace decision ."
 ],
 [
 "li",
@@ -221,5 +226,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "81b0c29f5eb9"
+"sha": "57d2751c3c71"
 }

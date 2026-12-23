@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/amend-a-redundancy-claim",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Amend a redundancy claim",
@@ -63,6 +63,31 @@ null,
 [
 "p",
 null,
+"You’ll need details of:"
+],
+[
+"li",
+3,
+"the type of wages owed, for example, salary, overtime or commission"
+],
+[
+"li",
+3,
+"dates worked and not paid"
+],
+[
+"li",
+3,
+"your payslip"
+],
+[
+"li",
+3,
+"attachments"
+],
+[
+"p",
+null,
 "If you cannot use the online service, complete a paper form and return it using our general enquiry form . It may take us longer to process forms received this way."
 ],
 [
@@ -92,22 +117,22 @@ null,
 ],
 [
 "li",
-3,
+4,
 "holiday leave year start"
 ],
 [
 "li",
-3,
+4,
 "number of days you were entitled to take during your whole leave year"
 ],
 [
 "li",
-3,
+4,
 "number of days you took between the start of your leave year and the date you were made redundant"
 ],
 [
 "li",
-3,
+4,
 "number of days you carried over from your last leave year allowance"
 ],
 [
@@ -142,17 +167,17 @@ null,
 ],
 [
 "li",
-4,
+5,
 "holiday leave year start"
 ],
 [
 "li",
-4,
+5,
 "number of days you were entitled to take during your whole leave year"
 ],
 [
 "li",
-4,
+5,
 "dates you took holidays but did not receive pay for"
 ],
 [
@@ -182,17 +207,17 @@ null,
 ],
 [
 "li",
-5,
+6,
 "your gross weekly pay"
 ],
 [
 "li",
-5,
+6,
 "employment start and end date"
 ],
 [
 "li",
-5,
+6,
 "the date your notice was given"
 ],
 [
@@ -222,32 +247,32 @@ null,
 ],
 [
 "li",
-6,
+7,
 "name"
 ],
 [
 "li",
-6,
+7,
 "National Insurance number"
 ],
 [
 "li",
-6,
+7,
 "date of birth"
 ],
 [
 "li",
-6,
+7,
 "email address"
 ],
 [
 "li",
-6,
+7,
 "home address"
 ],
 [
 "li",
-6,
+7,
 "mobile number"
 ],
 [
@@ -263,8 +288,43 @@ null,
 [
 "p",
 null,
-"Complete the bank details amendment form and return it to us using our general enquiry form ."
+"Download and complete the bank details amendment form ( ODT , 18.1 KB ) ."
+],
+[
+"p",
+null,
+"You’ll need details of:"
+],
+[
+"li",
+8,
+"the name of the company"
+],
+[
+"li",
+8,
+"bank name"
+],
+[
+"li",
+8,
+"sort code"
+],
+[
+"li",
+8,
+"account number"
+],
+[
+"li",
+8,
+"account holder name"
+],
+[
+"p",
+null,
+"Once completed, upload it using the amend my bank details upload form ."
 ]
 ],
-"sha": "c43881010fe7"
+"sha": "d670f970d82a"
 }

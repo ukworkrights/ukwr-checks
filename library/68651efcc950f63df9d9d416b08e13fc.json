@@ -1,6 +1,6 @@
 {
 "url": "https://www.scotcourts.gov.uk/coming-to-court/jurors/excusal-from-jury-service",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Excusal from jury service | Scottish Courts and Tribunals Service",
@@ -406,11 +406,6 @@ null,
 "List C - People excusable as of right"
 ],
 [
-"p",
-null,
-"People who fall into a category below, or are aged 71 or over, can apply to the court to be excused as of right. This can only be done if you apply within 7 days of receiving your citation. If you apply after this period, your application will be considered under requests for other special reasons. This does not apply if you are 71 or over- you can apply for excusal until the day you attend court."
-],
-[
 "li",
 14,
 "Peers and peeresses entitled to receive writs of summons to attend the House of Lords"
@@ -606,5 +601,5 @@ null,
 "If you have a preferred way you would like the court to contact you regarding your application, please include this information."
 ]
 ],
-"sha": "674e8acae660"
+"sha": "e032b839847d"
 }

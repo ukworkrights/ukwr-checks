@@ -1,6 +1,6 @@
 {
 "url": "https://www.mygov.scot/liquidate-limited-company",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Liquidate your limited company - mygov.scot",
@@ -18,17 +18,17 @@ null,
 [
 "p",
 null,
-"This is a general guide only. You should get advice from a solicitor , your accountant or an insolvency practitioner before taking action to liquidate your company."
+"This is a general guide only. You should get professional advice from a solicitor , your accountant or an insolvency practitioner before taking action to liquidate your company."
 ],
 [
 "p",
 null,
-"After liquidation, your company will stop doing business and employing people. Once the liquidation is complete, Companies House will remove (strike off) your company from the companies register . After this, your company will no longer exist."
+"After liquidation, your company will stop doing business and employing people. Once the liquidation is complete your company will be removed (struck off) the companies register at Companies House . After this, your company will no longer exist."
 ],
 [
 "p",
 null,
-"The liquidator will realise a company’s assets and use them to pay off its debts. Any money left goes to shareholders."
+"The liquidator will realise or sell a company’s assets (what it owns) and use them to pay off its debts. Any money left goes to shareholders."
 ],
 [
 "p",
@@ -38,17 +38,17 @@ null,
 [
 "li",
 1,
-"creditors' voluntary liquidation - you and your shareholders choose to liquidate your company because it cannot pay its debts"
+"creditors' voluntary liquidation – you and your shareholders choose to liquidate your company because it cannot pay its debts"
 ],
 [
 "li",
 1,
-"compulsory liquidation - your company cannot pay its debts and you apply to court to liquidate it"
+"compulsory liquidation – your company cannot pay its debts and you apply to court to liquidate it"
 ],
 [
 "li",
 1,
-"members' voluntary liquidation - your company can pay its debts in full, but you want to close it"
+"members' voluntary liquidation – your company can pay its debts in full, but you want to close it"
 ],
 [
 "p",
@@ -56,5 +56,5 @@ null,
 "Only compulsory liquidation is a court appointed liquidation process. Your company may be forced into compulsory liquidation if it cannot pay its debts."
 ]
 ],
-"sha": "17071d204e74"
+"sha": "9a0f73d76f2c"
 }

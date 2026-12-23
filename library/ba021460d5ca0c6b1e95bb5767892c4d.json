@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/council-tax/working-out-your-council-tax",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "How Council Tax works",
@@ -18,7 +18,7 @@ null,
 [
 "li",
 1,
-"the valuation band for your home in England and Wales or in Scotland"
+"the Council Tax band for your home in England and Wales or the band for your home in Scotland"
 ],
 [
 "li",
@@ -38,7 +38,17 @@ null,
 [
 "p",
 null,
-"You can challenge your Council Tax band if you think your home is in the wrong valuation band."
+"Contact your local council to register for Council Tax, for example if you move to a new home. They’ll then send you a Council Tax bill ."
+],
+[
+"h",
+null,
+"If you think your home is in the wrong Council Tax band"
+],
+[
+"p",
+null,
+"You can challenge your Council Tax band ."
 ],
 [
 "h",
@@ -96,5 +106,5 @@ null,
 "Ask the Valuation Office ( VO ) if you want to know if changes to your property will affect your Council Tax band."
 ]
 ],
-"sha": "e112e582ea25"
+"sha": "8852f9c3b958"
 }

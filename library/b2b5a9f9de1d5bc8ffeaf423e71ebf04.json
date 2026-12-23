@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/armed-forces-service-complaints-process",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Armed Forces Service Complaints process",
@@ -23,7 +23,7 @@ null,
 [
 "p",
 null,
-"To make a Service Complaint, you should complete a Service Complaint Form on the My Complaint application (accessible via Defence Gateway ). Alternatively you can submit a Service Complaint in writing using the form found at Annex F of JSP 831 Part 2."
+"To make a Service Complaint, you should complete a Service Complaint Form on the My Complaint application (accessible via Defence Gateway ). Alternatively you can submit a Service Complaint in writing using the Service Complaint form."
 ],
 [
 "h",
@@ -58,12 +58,12 @@ null,
 [
 "p",
 null,
-"For Service Complaint Admissibility (Annex F): NAVYPEOPLE-SCLSUBMITCOMPLAINT@mod.gov.uk"
+"For Service Complaint Admissibiliy: NAVYPEOPLE-SCLSUBMITCOMPLAINT@mod.gov.uk"
 ],
 [
 "p",
 null,
-"For Submission of Appeals (Annex G): NAVYPEOPLE-SCLAPPEALS@mod.gov.uk"
+"For Submission of Appeals: NAVYPEOPLE-SCLAPPEALS@mod.gov.uk"
 ],
 [
 "h",
@@ -78,12 +78,12 @@ null,
 [
 "p",
 null,
-"For Service Complaint Admissibility (Annex F): APSG-ArmySCSec-Group@mod.gov.uk"
+"For Service Complaint Admissibility: APSG-ArmySCSec-Group@mod.gov.uk"
 ],
 [
 "p",
 null,
-"For Submission of Appeals (Annex G): APSG-ArmySCSec-Appeals-0Mailbox@mod.gov.uk"
+"For Submission of Appeals: APSG-ArmySCSec-Appeals-0Mailbox@mod.gov.uk"
 ],
 [
 "h",
@@ -98,12 +98,12 @@ null,
 [
 "p",
 null,
-"For Service Complaint Admissibility (Annex F): air-people-services-sctcat@mod.gov.uk"
+"For Service Complaint Admissibility: air-people-services-sctcat@mod.gov.uk"
 ],
 [
 "p",
 null,
-"For Submission of Appeals (Annex G): Details of the Case Manager to who a Complainant should submit an Appeal will be provided in the Decision Letter."
+"For Submission of Appeals: Details of the Case Manager to who a Complainant should submit an Appeal will be provided in the Decision Letter."
 ],
 [
 "h",
@@ -156,5 +156,5 @@ null,
 "Access more information about The Armed Forces Commissioner ."
 ]
 ],
-"sha": "178311ae71af"
+"sha": "cda506f61f0d"
 }

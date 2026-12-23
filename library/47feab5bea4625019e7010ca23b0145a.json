@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/winter-fuel-payment/opt-out-of-winter-fuel-payment",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Winter Fuel Payment",
@@ -13,17 +13,67 @@ null,
 [
 "p",
 null,
-"You can no longer opt out of the Winter Fuel Payment for 2026 to 2027."
+"You can choose to opt out of receiving the Winter Fuel Payment for 2027."
 ],
 [
 "p",
 null,
-"You’ll be able to opt out of the Winter Fuel Payment for 2027 to 2028 from 21 December 2026."
+"You do not need to opt out every year. For example, you will not receive the Winter Fuel Payment for 2027 if you opted out for 2026. You can opt in again if your circumstances change ."
 ],
 [
 "p",
 null,
 "If you do not opt out and your total income is over £35,000 , you’ll receive the Winter Fuel Payment but HMRC will take it back."
+],
+[
+"h",
+null,
+"How to opt out"
+],
+[
+"p",
+null,
+"To opt out of getting the Winter Fuel Payment, you can use one of the following options:"
+],
+[
+"li",
+1,
+"use the Manage your State Pension service before 11:59pm on 19 September 2027 (if you get the State Pension)"
+],
+[
+"li",
+1,
+"complete the opt out form before 11:59pm on 19 September 2027"
+],
+[
+"li",
+1,
+"call the helpline before 6pm on 17 September 2027"
+],
+[
+"li",
+1,
+"send a letter by post to the Winter Fuel Payment Centre on or before 17 September 2027"
+],
+[
+"p",
+null,
+"You’ll need to provide your National Insurance number if you use the opt out form, call the helpline or send a letter by post."
+],
+[
+"p",
+null,
+"You’ll need to sign in to use the Manage your State Pension service. If you do not already have sign in details, you’ll be able to create them."
+],
+[
+"p",
+null,
+"Opting out will not affect your State Pension."
+],
+[
+"p",
+null,
+"You will not receive the Winter Fuel Payment in future years unless you opt in again."
 ],
 [
 "h",
@@ -47,22 +97,22 @@ null,
 ],
 [
 "li",
-1,
+2,
 "your name"
 ],
 [
 "li",
-1,
+2,
 "your address"
 ],
 [
 "li",
-1,
+2,
 "your date of birth"
 ],
 [
 "li",
-1,
+2,
 "your National Insurance number"
 ],
 [
@@ -73,7 +123,7 @@ null,
 [
 "p",
 null,
-"Email enquiry form Telephone: 0800 731 0160 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 731 0160 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 8am to 6pm Find out about call charges"
+"Telephone: 0800 731 0160 Relay UK (if you cannot hear or speak on the phone): 18001 then 0800 731 0160 British Sign Language (BSL) video relay service if you’re on a computer - find out how to use the service on mobile or tablet Monday to Friday, 8am to 6pm Find out about call charges"
 ],
 [
 "p",
@@ -206,5 +256,5 @@ null,
 "Open 8am to 6pm"
 ]
 ],
-"sha": "483a2489b578"
+"sha": "dc15832f4694"
 }

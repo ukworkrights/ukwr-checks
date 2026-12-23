@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/non-disclosure-agreements",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Using non-disclosure agreements - Non-disclosure agreements - Acas",
@@ -24,6 +24,11 @@
 "li",
 1,
 "Using agreements fairly"
+],
+[
+"p",
+null,
+"Important: The law on non-disclosure agreements is changing. From 31 January 2027, non-disclosure agreements cannot stop workers sharing work-related harassment or discrimination. We’re reviewing our advice."
 ],
 [
 "p",
@@ -516,5 +521,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "25fd29ec9e33"
+"sha": "ebcf69bf3d36"
 }

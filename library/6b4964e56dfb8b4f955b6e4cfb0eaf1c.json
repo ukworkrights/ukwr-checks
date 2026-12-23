@@ -1,9 +1,150 @@
 {
 "url": "https://www.spso.org.uk/",
-"read_at": "2026-12-16T09:46:42+00:00",
-"status": "403",
+"read_at": "2026-12-23T07:15:58+00:00",
+"status": "200",
 "kind": "web",
-"title": "",
-"blocks": [],
-"sha": "97d170e1550e"
+"title": "Home | SPSO",
+"blocks": [
+[
+"h",
+null,
+"The Scottish Public Services Ombudsman (SPSO) covers three functions. All of our services are free and independent."
+],
+[
+"h",
+null,
+"Please select which of our services you need below."
+],
+[
+"h",
+null,
+"Scottish Public Services Ombudsman"
+],
+[
+"p",
+null,
+"The SPSO is the final stage for complaints about public service organisations in Scotland."
+],
+[
+"p",
+null,
+"Follow the link below if"
+],
+[
+"li",
+1,
+"you would like to find out more about making a complaint"
+],
+[
+"li",
+1,
+"you want to submit a complaint online"
+],
+[
+"li",
+1,
+"you are a looking for information relating to complaints handling standards or require guidance or support as a public service organisation"
+],
+[
+"li",
+1,
+"you are looking for corporate information about our organisation."
+],
+[
+"p",
+null,
+"Access the SPSO website"
+],
+[
+"h",
+null,
+"Scottish Welfare Fund Independent Review"
+],
+[
+"p",
+null,
+"We carry out independent reviews of decisions that councils make on community care and crisis grant applications."
+],
+[
+"p",
+null,
+"Follow the link below if"
+],
+[
+"li",
+2,
+"you would like to ask us for a review of a council decision about a community care grant or a crisis grant application"
+],
+[
+"li",
+2,
+"you would like to find out more about the review process"
+],
+[
+"li",
+2,
+"you are an adviser helping an applicant who is unsatisfied with a council’s decision."
+],
+[
+"p",
+null,
+"Access the SWF website"
+],
+[
+"h",
+null,
+"Independent National Whistleblowing Officer"
+],
+[
+"p",
+null,
+"The Independent National Whistleblowing Officer (INWO) is the final stage of the process for NHS workers raising concerns about the health services they deliver in Scotland."
+],
+[
+"p",
+null,
+"Follow the link below if"
+],
+[
+"li",
+3,
+"you would like to find out more about raising a whistleblowing concern"
+],
+[
+"li",
+3,
+"you want to submit a whistleblowing complaint online"
+],
+[
+"li",
+3,
+"you are looking for information about the National Whistleblowing Standards or require guidance or support as an NHS organisation."
+],
+[
+"p",
+null,
+"Access the INWO website"
+],
+[
+"p",
+null,
+"Please be aware that the Scottish Public Services Ombudsman operates only through the following official websites"
+],
+[
+"li",
+4,
+"https://www.spso.org.uk/spso"
+],
+[
+"li",
+4,
+"https://swf.spso.org.uk/"
+],
+[
+"li",
+4,
+"https://inwo.spso.org.uk/"
+]
+],
+"sha": "2e5056089093"
 }

@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/send-an-income-tax-relief-claim-for-job-expenses-by-post-or-phone",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Claim tax relief for your job expenses by post",
@@ -63,7 +63,7 @@ null,
 [
 "p",
 null,
-"You cannot claim tax relief on job expenses if your employer or any other person paid back all of your work-related expenses."
+"You cannot claim tax relief on job expenses if your employer or any other person has paid back, or will pay back, all your work-related expenses."
 ],
 [
 "h",
@@ -261,5 +261,5 @@ null,
 "We only accept postal claims using HMRC form P87."
 ]
 ],
-"sha": "d5f32c86de89"
+"sha": "588f76452773"
 }

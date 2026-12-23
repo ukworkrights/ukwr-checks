@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/winter-fuel-payment/if-your-income-is-over-35000",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Winter Fuel Payment",
@@ -23,7 +23,17 @@ null,
 [
 "p",
 null,
-"You can check if your income is over the threshold . You’ll need to provide the total amount of income you expect to receive in the tax year before any deductions."
+"You can check if your income is over the threshold and whether HMRC will take back your payment. You’ll need to provide:"
+],
+[
+"li",
+1,
+"the total amount of income you expect to receive in the tax year before deductions"
+],
+[
+"li",
+1,
+"which payment year you want to check"
 ],
 [
 "p",
@@ -33,7 +43,7 @@ null,
 [
 "p",
 null,
-"You can opt out of receiving Winter Fuel Payment if your income is over £35,000 or you do not want to receive it."
+"Check how to opt out of receiving the Winter Fuel Payment if your income is over £35,000 or you do not want to receive it."
 ],
 [
 "h",
@@ -73,7 +83,7 @@ null,
 [
 "p",
 null,
-"If you do not opt out of receiving Winter Fuel Payment , HMRC will change your tax code again in April 2027 to continue collecting your 2026 payment and start collecting your 2027 payment in advance."
+"If you do not opt out of receiving the Winter Fuel Payment , HMRC will change your tax code again in April 2027 to continue collecting your 2026 payment and start collecting your 2027 payment in advance."
 ],
 [
 "h",
@@ -107,12 +117,12 @@ null,
 ],
 [
 "li",
-1,
+2,
 "how much you need to pay"
 ],
 [
 "li",
-1,
+2,
 "how and when to make the payment using HMRC ’s online payment services"
 ],
 [
@@ -131,5 +141,5 @@ null,
 "If the person who died received a Winter Fuel Payment and their income was over £35,000, the payment is usually paid back when you’re settling their estate. Find out how to settle debts and taxes for someone who has died ."
 ]
 ],
-"sha": "72a31374d75b"
+"sha": "c97f3aca1dbb"
 }

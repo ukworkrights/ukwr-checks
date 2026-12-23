@@ -1,6 +1,6 @@
 {
 "url": "https://www.infrastructure-ni.gov.uk/articles/guidance-recording-other-work",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Guidance – Recording of other work | Department for Infrastructure",
@@ -43,7 +43,7 @@ null,
 [
 "p",
 null,
-"In conjunction with other parts of the regulations in place before August 2020, the changes mean that all drivers (including occasional drivers) must keep a full set of records of their activities for the current day and the previous 28 days. The records must cover their driving, other work, periods of availability, breaks, rest, annual leave, and sick leave."
+"In conjunction with other parts of the regulations in place before August 2020, the changes mean that all drivers (including occasional drivers) must keep a full set of records of their activities for the current day and the previous 28 days (56 days for international journeys). The records must cover their driving, other work, periods of availability, breaks, rest, annual leave, and sick leave."
 ],
 [
 "p",
@@ -163,7 +163,7 @@ null,
 [
 "p",
 null,
-"Enforcement agencies in other countries may take a different view to that of the UK on how to record activities for the previous 28 days. It is recommended that any drivers undertaking international journeys to, from, and through the EU keep full daily records for the previous 28 days. This reflects the potential for different interpretations of the rules and the inability of enforcement authorities to check the home premises of UK-based operators."
+"Enforcement agencies in other countries may take a different view to that of the UK on how to record activities for the previous 56 days. It is recommended that any drivers undertaking international journeys to, from, and through the EU keep full daily records for the previous 56 days. This reflects the potential for different interpretations of the rules and the inability of enforcement authorities to check the home premises of UK-based operators."
 ],
 [
 "p",
@@ -196,5 +196,5 @@ null,
 "[1] Regulation (EC) 561/2006 and Regulation (EU) 165/2014 (as amended by Regulation (EU) 2020/1054) and retained as UK law by Section 3 of the European Union (Withdrawal) Act 2018."
 ]
 ],
-"sha": "2f55df7d504a"
+"sha": "de021b3ab653"
 }

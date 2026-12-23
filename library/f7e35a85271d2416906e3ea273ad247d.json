@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/government/publications/appeal-to-the-tax-chamber-of-the-first-tier-tribunal-t242/how-to-appeal-to-the-first-tier-tax-tribunal",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk html_publication",
 "title": "How to appeal to the First-tier Tax Tribunal (T242)",
@@ -238,7 +238,7 @@ null,
 [
 "p",
 null,
-"The time limit for an eligibility verification notice is 14 days. The time limits which apply will be stated in the decision letter issued to you. The time runs from the date printed on the letter or assessment, not from the date you receive it."
+"The time runs from the date printed on the letter or assessment, not from the date you receive it."
 ],
 [
 "p",
@@ -1256,5 +1256,5 @@ null,
 "an application by HMRC for certain penalties to be imposed on a taxpayer"
 ]
 ],
-"sha": "6c0080abe7a9"
+"sha": "f24504630ce1"
 }

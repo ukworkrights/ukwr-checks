@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/injunction-domestic-violence/how-to-apply",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Get an injunction if you've been the victim of domestic abuse",
@@ -13,77 +13,22 @@ null,
 [
 "p",
 null,
-"You can apply for a non-molestation or occupation order:"
+"Before you apply, check if you’re eligible for:"
 ],
 [
 "li",
 1,
-"online"
+"a domestic abuse protection order ( DAPO )"
 ],
 [
 "li",
 1,
-"by email or post"
+"a non-molestation order"
 ],
 [
 "li",
 1,
-"in person"
-],
-[
-"p",
-null,
-"Before you apply, check if you’re eligible for a non-molestation order or an occupation order ."
-],
-[
-"p",
-null,
-"You can only apply for a domestic abuse protection order ( DAPO ) if the person you need protection from lives in Greater Manchester, Croydon, Bromley, Sutton, Hartlepool, Middlesbrough, Redcar, Cleveland, Stockton-on-Tees or North Wales. Find out how to apply for a DAPO ."
-],
-[
-"h",
-null,
-"Apply online"
-],
-[
-"p",
-null,
-"You can use the RCJ Citizens Advice CourtNav service to prepare an injunction application online ."
-],
-[
-"p",
-null,
-"You’ll need to:"
-],
-[
-"li",
-2,
-"create an online account"
-],
-[
-"li",
-2,
-"explain what happened to you"
-],
-[
-"li",
-2,
-"include the name and address of the person who’s abused you"
-],
-[
-"p",
-null,
-"As part of your application, you can choose a law firm to review it."
-],
-[
-"p",
-null,
-"If you’re unable to get legal aid or pay for legal advice, your application can be sent back to a legal adviser at RCJ Citizens Advice to check for free."
-],
-[
-"p",
-null,
-"The legal adviser will tell you if you need to make a court application and how to submit one."
+"an occupation order"
 ],
 [
 "p",
@@ -97,22 +42,22 @@ null,
 ],
 [
 "li",
-3,
-"Download and fill in the application form ."
+2,
+"Download and fill in form DA1 for a DAPO or form FL401 for a non-molestation or occupation order ."
 ],
 [
 "li",
-3,
+2,
 "Write a supporting statement that explains what happened to you. You can either use the template included with the application form, or you can write your own. If you write your own, follow the guidance below under ‘If you write your own supporting statement without the template’."
 ],
 [
 "li",
-3,
+2,
 "Download and fill in form C8 if you want to keep your address and telephone number private."
 ],
 [
 "li",
-3,
+2,
 "Email, post or hand in the documents to a court which deals with domestic abuse cases . If you fill in your application form and supporting statement by hand, you may need to submit multiple copies of each. Check the last page of the application form to see how many copies you need."
 ],
 [
@@ -134,6 +79,51 @@ null,
 "p",
 null,
 "You must sign and date your statement of truth."
+],
+[
+"h",
+null,
+"Apply online for a non-molestation or occupation order"
+],
+[
+"p",
+null,
+"You can use the RCJ Citizens Advice CourtNav service to apply for a non-molestation or occupation order online . You cannot apply for a DAPO using the online service."
+],
+[
+"p",
+null,
+"You’ll need to:"
+],
+[
+"li",
+3,
+"create an online account"
+],
+[
+"li",
+3,
+"explain what happened to you"
+],
+[
+"li",
+3,
+"include the name and address of the person who’s abused you"
+],
+[
+"p",
+null,
+"As part of your application, you can choose a law firm to review it."
+],
+[
+"p",
+null,
+"If you’re unable to get legal aid or pay for legal advice, your application can be sent back to a legal adviser at RCJ Citizens Advice to check for free."
+],
+[
+"p",
+null,
+"The legal adviser will tell you if you need to make a court application and how to submit one."
 ],
 [
 "h",
@@ -163,17 +153,27 @@ null,
 [
 "h",
 null,
-"If you’re 17 or under"
+"Get help with your application"
 ],
 [
 "p",
 null,
-"If you’re under 16 you’ll need permission to apply from the High Court ."
+"If you need help completing your application you can contact RCJ Advice . This is a free service."
+],
+[
+"h",
+null,
+"If you’re applying for a DAPO on someone else’s behalf"
 ],
 [
 "p",
 null,
-"If you’re 16 or 17 you’ll need to appoint a ‘ litigation friend ’ to represent you in court – this is usually a parent, family member or close friend."
+"You’ll need to ask the court for permission to apply on someone else’s behalf ."
+],
+[
+"p",
+null,
+"You’ll also need to download and fill in form DA1 for a DAPO ."
 ],
 [
 "h",
@@ -186,5 +186,5 @@ null,
 "After you’ve applied you must arrange for the person you’re applying to get an injunction against to be told about your application ."
 ]
 ],
-"sha": "cd083e1b3edc"
+"sha": "d86c2eccb32a"
 }

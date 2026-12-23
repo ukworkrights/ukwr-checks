@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/evisa/update-ukvi-account",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "eVisas: access and use your online immigration status",
@@ -183,17 +183,7 @@ null,
 [
 "p",
 null,
-"You should report an error with your eVisa if:"
-],
-[
-"li",
-5,
-"the details on your eVisa are wrong - for example it’s showing the wrong name or immigration status"
-],
-[
-"li",
-5,
-"the Home Office set up your UKVI account and you’ve never been able to access it"
+"You should report an error with your eVisa if the details on your eVisa are wrong - for example it’s showing the wrong name or immigration status."
 ],
 [
 "h",
@@ -207,12 +197,12 @@ null,
 ],
 [
 "li",
-6,
+5,
 "they become able to manage their own account"
 ],
 [
 "li",
-6,
+5,
 "they reach 18 years old"
 ],
 [
@@ -241,5 +231,5 @@ null,
 "You can also watch eVisa support videos ."
 ]
 ],
-"sha": "2e75d56df1a5"
+"sha": "68a95b566a38"
 }

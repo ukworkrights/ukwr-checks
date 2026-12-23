@@ -1,6 +1,6 @@
 {
 "url": "https://ico.org.uk/for-the-public/what-rights-do-i-have-over-my-personal-information/",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "What rights do I have over my personal information? | ICO",
@@ -128,36 +128,6 @@ null,
 [
 "p",
 null,
-"You have the right to be told about the use of your personal information. An organisation should tell you:"
-],
-[
-"p",
-null,
-"To fully know your rights, read:"
-],
-[
-"li",
-13,
-"what they’re doing with information about you;"
-],
-[
-"li",
-13,
-"why they have it; and"
-],
-[
-"li",
-13,
-"how you can contact them."
-],
-[
-"li",
-14,
-"Your right to be informed if your information is being used"
-],
-[
-"p",
-null,
 "If an organisation makes a significant decision about you based solely on automated processing (with no human involvement), you’re able to:"
 ],
 [
@@ -167,17 +137,17 @@ null,
 ],
 [
 "li",
-15,
+13,
 "make representations about these decisions;"
 ],
 [
 "li",
-15,
+13,
 "contest these decisions; and"
 ],
 [
 "li",
-15,
+13,
 "ask for a human to review these decisions."
 ],
 [
@@ -192,7 +162,7 @@ null,
 ],
 [
 "li",
-16,
+14,
 "Automated decision making, including profiling"
 ],
 [
@@ -203,7 +173,7 @@ null,
 [
 "p",
 null,
-"If you’re not happy with the outcome of your request, or about the way an organisation is handling personal information in general, you can:"
+"You have the right to be told about the use of your personal information. An organisation should tell you:"
 ],
 [
 "p",
@@ -212,13 +182,23 @@ null,
 ],
 [
 "li",
-17,
-"complain to the organisation. They must have a complaints process."
+15,
+"what they’re doing with information about you;"
 ],
 [
 "li",
-18,
-"How to make a complaint to an organisation"
+15,
+"why they have it; and"
+],
+[
+"li",
+15,
+"how you can contact them."
+],
+[
+"li",
+16,
+"Your right to be informed if your information is being used"
 ],
 [
 "p",
@@ -232,14 +212,34 @@ null,
 ],
 [
 "li",
-19,
+17,
 "complain to the ICO."
 ],
 [
 "li",
-20,
+18,
 "Make a complaint about how an organisation has used your personal information"
+],
+[
+"p",
+null,
+"If you’re not happy with the outcome of your request, or about the way an organisation is handling personal information in general, you can:"
+],
+[
+"p",
+null,
+"To fully know your rights, read:"
+],
+[
+"li",
+19,
+"complain to the organisation. They must have a complaints process."
+],
+[
+"li",
+20,
+"How to make a complaint to an organisation"
 ]
 ],
-"sha": "ebb1d2883d7c"
+"sha": "dcc6ffb1a31d"
 }

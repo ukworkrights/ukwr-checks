@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/government/publications/fees-in-the-civil-and-family-courts-main-fees-ex50/family-court-fees-ex50",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk html_publication",
 "title": "Family court fees (EX50)",
@@ -208,12 +208,32 @@ null,
 [
 "p",
 null,
-"Applications made by local authorities under Section 10B of the Children Act (inserted by section 18 of the Victims and Prisoners Act 2024)"
+"Application by the relevant local authority (as defined in section 10B(7) of the Children Act 1989) to review a prohibited steps order made under section 10A(3) of the Act"
 ],
 [
 "p",
 null,
 "No fee"
+],
+[
+"p",
+null,
+"Application by a convicted parent to vary or discharge a prohibited steps order made under section 10A(3) of the Children Act 1989, where the family court has not yet reviewed, varied or discharged the order made by the Crown court"
+],
+[
+"p",
+null,
+"£270"
+],
+[
+"p",
+null,
+"Application by a person other than the convicted parent to vary or discharge a prohibited steps order made under section 10A(3) of the Children Act 1989, where the family court has not yet reviewed, varied or discharged the order made by the Crown court"
+],
+[
+"p",
+null,
+"£270"
 ],
 [
 "h",
@@ -1166,5 +1186,5 @@ null,
 "The fee includes a copy of the agreement, if appropriate."
 ]
 ],
-"sha": "5acb7310f6d1"
+"sha": "5d1af00d6e96"
 }

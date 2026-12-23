@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/universal-credit/how-to-claim",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Universal Credit",
@@ -33,41 +33,6 @@ null,
 [
 "h",
 null,
-"Check if you’re better off on Universal Credit before you apply"
-],
-[
-"p",
-null,
-"If you already get benefits, you should work out if you’ll be better off before you or your partner claim Universal Credit."
-],
-[
-"p",
-null,
-"If you apply for Universal Credit those benefits might end and you will not be able to apply for them again, even if your application is not approved."
-],
-[
-"p",
-null,
-"To check if you’re better off, you can:"
-],
-[
-"li",
-1,
-"use a benefits calculator"
-],
-[
-"li",
-1,
-"contact the Citizens Advice Help to Claim service"
-],
-[
-"li",
-1,
-"ask a local benefits adviser"
-],
-[
-"h",
-null,
 "What you need to apply"
 ],
 [
@@ -77,17 +42,17 @@ null,
 ],
 [
 "li",
-2,
+1,
 "your bank, building society or credit union account details"
 ],
 [
 "li",
-2,
+1,
 "an email address"
 ],
 [
 "li",
-2,
+1,
 "access to a phone"
 ],
 [
@@ -102,22 +67,22 @@ null,
 ],
 [
 "li",
-3,
+2,
 "driving licence"
 ],
 [
 "li",
-3,
+2,
 "passport"
 ],
 [
 "li",
-3,
+2,
 "debit or credit card"
 ],
 [
 "li",
-3,
+2,
 "payslip or P60"
 ],
 [
@@ -127,37 +92,37 @@ null,
 ],
 [
 "li",
-4,
+3,
 "your housing , for example how much rent you pay"
 ],
 [
 "li",
-4,
+3,
 "your earnings, for example payslips"
 ],
 [
 "li",
-4,
+3,
 "your National Insurance number , if you have one"
 ],
 [
 "li",
-4,
+3,
 "other benefits you get"
 ],
 [
 "li",
-4,
+3,
 "any disability or health condition that affects your work"
 ],
 [
 "li",
-4,
+3,
 "how much you pay for childcare if you want help with childcare costs"
 ],
 [
 "li",
-4,
+3,
 "your savings and any investments , like shares or a property that you rent out"
 ],
 [
@@ -167,12 +132,12 @@ null,
 ],
 [
 "li",
-5,
+4,
 "they need more information"
 ],
 [
 "li",
-5,
+4,
 "you cannot verify your identity online"
 ],
 [
@@ -242,12 +207,12 @@ null,
 ],
 [
 "li",
-6,
+5,
 "Get Help to Claim if you live in England or Wales"
 ],
 [
 "li",
-6,
+5,
 "Get Help to Claim if you live in Scotland"
 ],
 [
@@ -277,27 +242,27 @@ null,
 ],
 [
 "li",
-7,
+6,
 "you have a disability"
 ],
 [
 "li",
-7,
+6,
 "you’ve had health problems that stopped you from claiming earlier"
 ],
 [
 "li",
-7,
+6,
 "the online service was not working and you claimed as soon as it was working again"
 ],
 [
 "li",
-7,
+6,
 "you were getting a different benefit before and you were not told it was going to stop"
 ],
 [
 "li",
-7,
+6,
 "you started a claim with a partner, but they did not complete their claim and now you’re claiming as a single person"
 ],
 [
@@ -322,12 +287,12 @@ null,
 ],
 [
 "li",
-8,
+7,
 "a case manager who will check your claim and help you manage your Universal Credit"
 ],
 [
 "li",
-8,
+7,
 "a work coach if you need to look for work as part of your claimant commitment"
 ],
 [
@@ -366,5 +331,5 @@ null,
 "You can challenge a decision about your claim. This is called asking for mandatory reconsideration."
 ]
 ],
-"sha": "282dcb95c00f"
+"sha": "779b296c1ac8"
 }

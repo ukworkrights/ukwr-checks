@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/expenses-benefits-meals-employees-directors/what-to-report-and-pay",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Expenses and benefits: meals for employees and directors",
@@ -44,6 +44,11 @@ null,
 "li",
 1,
 "provided under salary sacrifice or flexible remuneration arrangements (also known as ‘flexible benefit plans’)"
+],
+[
+"p",
+null,
+"Find out more about flexible remuneration arrangements in the Employment Income Manual (EIM21676) on the National Archives website ."
 ],
 [
 "p",
@@ -131,5 +136,5 @@ null,
 "If the cost of the meals is less than the amount of salary given up, report the salary amount instead."
 ]
 ],
-"sha": "d92a3416d30a"
+"sha": "8ac9ff0de79a"
 }

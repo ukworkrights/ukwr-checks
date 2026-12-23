@@ -1,6 +1,6 @@
 {
 "url": "https://www.acas.org.uk/time-off-for-dependants",
-"read_at": "2026-12-16T09:46:42+00:00",
+"read_at": "2026-12-23T07:15:58+00:00",
 "status": "200",
 "kind": "web",
 "title": "Time off for dependants - Acas",
@@ -338,12 +338,17 @@ null,
 [
 "h",
 null,
-"Contact the Acas helpline"
+"Get more advice and support"
 ],
 [
 "p",
 null,
 "If you have a question about time off for dependants or other types of leave, you can contact the Acas helpline ."
+],
+[
+"p",
+null,
+"Acas also offers free e-learning on family leave and making the right workplace decision ."
 ],
 [
 "li",
@@ -361,5 +366,5 @@ null,
 "Share on Facebook"
 ]
 ],
-"sha": "fbaaacfbf4c4"
+"sha": "94eb289d8ffe"
 }
