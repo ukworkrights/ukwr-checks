@@ -5,6 +5,7 @@
 # new document is there to update from. A change opens one alert issue with the lines added and taken out and a link to the
 # new document. Task A (UKWR build from GitHub finding (API), secrets ROUTINE_FIRE_URL and ROUTINE_FIRE_TOKEN) is woken only
 # for a file a page on the site quotes ("pages" in the table), and only once per change.
+# 24 Dec 2026: it also reads the web pages that link 34 Northern Ireland files (never the files: robots.txt says no) and says when a link, size or date moves.
 # It only LOOKS: it cannot edit, build or publish the website.
 name: UKWR download watch
 

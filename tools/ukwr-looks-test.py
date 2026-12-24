@@ -188,6 +188,27 @@ try:
     rc, log = run([sys.executable, os.path.join(HERE, 'ukwr-status-write.py'), 'download-watch', out, stw2, '0', 'local', '1', 'test'])
     row = json.load(open(os.path.join(stw2, 'status', 'download-watch.json')))
     check('status writer: download watch row is findings and the files are on the status branch', row['result'] == 'findings' and os.path.exists(os.path.join(stw2, 'download-watch', 'files', 'letter.docx')), log[-200:])
+    # 24 Dec 2026: listing items (files a site's robots.txt says not to open): only the page is read, the file never
+    tb = os.path.join(dt, 'ukwr-download-watch.json'); keep = open(tb).read()
+    def ni(size, date, name='Fees%20list.pdf'): put('pub', '<p>Date published: 1 March 2026</p><p>Last updated: %s</p><a href="https://ni.gov/sites/default/files/2026-03/%s" class="file-link">Fees list<span class="meta">Adobe PDF (%s)</span></a>' % (date, name, size))
+    json.dump({'items': [{'id': 'ni-fees', 'kind': 'listing', 'name': '', 'page': 'https://ni.gov/pub', 'file': 'https://ni.gov/sites/default/files/2026-03/Fees%20list.pdf', 'boxes': 3, 'pages': ['guide-x.html']}]}, open(tb, 'w'))
+    def look():
+        rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
+        rep = json.load(open(os.path.join(out, 'report.json'))); return rep, rep['items'][0]
+    ni('10 KB', '2 March 2026')
+    rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), '--rebase', 'all'], env=denv)
+    b = json.load(open(tb))['items'][0]
+    check('download watch: --rebase of a listing item keeps the link words, size and dates', (b['name'], b['size_shown'], b['dates']) == ('Fees list', 'Adobe PDF (10 KB)', '1 March 2026 / 2 March 2026'), json.dumps(b))
+    rep, x = look()
+    check('download watch: a listing item that has not moved is the same, with the file never fetched', rep['result'] == 'ok' and x['state'] == 'same' and rep['counts']['requests'] == 1, json.dumps(x))
+    ni('11 KB', '2 March 2026'); rep, x = look()
+    check('download watch: a new size at the same address is a finding, and nobody is woken', x['state'] == 'changed' and '11 KB' in x['detail'] and rep['woken'] == ['dry run: 0 for task A, nobody woken'], json.dumps(x))
+    check('download watch: its issue asks a person to open the file', any('may not open' in str(l) for l in rep['notice']['lines']) and any('3 boxes' in str(l) for l in rep['notice']['lines']), json.dumps(rep['notice'])[:400])
+    ni('10 KB', '9 April 2026'); rep, x = look()
+    check('download watch: a new date on the page is a finding', x['state'] == 'changed' and '9 April 2026' in x['detail'], json.dumps(x))
+    ni('10 KB', '2 March 2026', 'Fees-new.pdf'); rep, x = look()
+    check('download watch: a page that links another file instead is link_gone', x['state'] == 'link_gone', json.dumps(x))
+    open(tb, 'w').write(keep)
     shutil.rmtree(dp); os.makedirs(dp)
     rc, log = run([sys.executable, os.path.join(dt, 'ukwr-download-watch.py'), out, st, '--dry-run'], env=denv)
     rep = json.load(open(os.path.join(out, 'report.json')))

@@ -10,7 +10,7 @@
    "stem": "redundancyappealtemplateletter",
    "words_sha256": "079808052c4bc2ac92f46d0b2f24f58c03e3c467c34d3a9860cae174bdbec366",
    "size": 25938,
-   "read_on": "2026-12-05",
+   "read_on": "2026-12-24",
    "pages": [
     "letter-redundancy-appeal.html"
    ]
@@ -23,7 +23,7 @@
    "stem": "sharedparentalleaveformsformaternity",
    "words_sha256": "24650e6cf1c866f6b4d49a740099aabafb30fa929ba3e4eab99088c7a170744a",
    "size": 42046,
-   "read_on": "2026-12-05",
+   "read_on": "2026-12-24",
    "pages": []
   },
   {
@@ -34,7 +34,7 @@
    "stem": "sharedparentalleaveformforadoption",
    "words_sha256": "a7523fc84d11664ad7b4b36ed36c2aa89f6279980d7efd7f56c20a9b29b00e01",
    "size": 31976,
-   "read_on": "2026-12-05",
+   "read_on": "2026-12-24",
    "pages": []
   },
   {
@@ -45,7 +45,7 @@
    "stem": "sharedparentalleaveformsforparentalorder",
    "words_sha256": "8b6f30bce82ef0130039845a3fc66c96577ea75ba7406c16f0d0ccdb788c21a5",
    "size": 31905,
-   "read_on": "2026-12-05",
+   "read_on": "2026-12-24",
    "pages": []
   },
   {
@@ -56,7 +56,7 @@
    "stem": "noticestobookspl",
    "words_sha256": "ea31c69b8fa315152918736ffd28686fc90a7f2384e060f65f52677a5d7f7aaf",
    "size": 24286,
-   "read_on": "2026-12-05",
+   "read_on": "2026-12-24",
    "pages": [
     "letter-spl-notification.html"
    ]
@@ -69,10 +69,490 @@
    "stem": "noticetocancelorvaryleave",
    "words_sha256": "9a5ede4ac801370a8a52dc9d23ff6acf1ba5ecfac0cb371f956e031656c15aae",
    "size": 21447,
-   "read_on": "2026-12-05",
+   "read_on": "2026-12-24",
    "pages": [
     "letter-spl-notification.html"
    ]
+  },
+  {
+   "id": "ni-apprenticeship-programmes-august-2026",
+   "kind": "listing",
+   "name": "Apprenticeship Programmes Information Leaflet",
+   "page": "https://www.economy-ni.gov.uk/publications/apprenticeship-programmes-information-leaflet",
+   "file": "https://www.economy-ni.gov.uk/sites/default/files/2026-08/Apprenticeship%20Programmes%20-%20August%202026.pdf",
+   "boxes": 18,
+   "pages": [
+    "guide-apprentices-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (2.74 MB)",
+   "dates": "5 August 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-court-of-judicature-fee-schedule-1-april-2026",
+   "kind": "listing",
+   "name": "Court of Judicature Fee Schedule",
+   "page": "https://www.justice-ni.gov.uk/publications/court-fees-1-april-2026",
+   "file": "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-fee-schedule-1-april-2026.pdf",
+   "boxes": 2,
+   "pages": [
+    "guide-bankruptcy-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (208.26 KB)",
+   "dates": "12 March 2026 / 18 June 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-doh-guide-healthcare-ni-18-may-2022",
+   "kind": "listing",
+   "name": "Guidance - Continuing Healthcare in Northern Ireland - 18 May 2022",
+   "page": "https://www.health-ni.gov.uk/publications/guidance-charging-residential-accommodation",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-guide-healthcare-ni-18-may-2022.pdf",
+   "boxes": 27,
+   "pages": [
+    "guide-care-needs-assessment-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (406.24 KB)",
+   "dates": "19 March 2019 / 11 March 2025",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-hsc-eccu-1-2010",
+   "kind": "listing",
+   "name": "Care Management,Provision of Services and Charging Guidance - This circular provides guidance on the process of assessing complex needs,arranging and monitoring appropriate care and the relevant charging policy",
+   "page": "https://www.health-ni.gov.uk/publications/guidance-charging-residential-accommodation",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/publications/dhssps/hsc-eccu-1-2010.pdf",
+   "boxes": 2,
+   "pages": [
+    "guide-care-needs-assessment-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (1.06 MB)",
+   "dates": "19 March 2019 / 11 March 2025",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-circular-hsc-chu-1-2026-charges-for-residential",
+   "kind": "listing",
+   "name": "Circular HSC (CHU) 1/2026 Charges for Residential Accommodation 2026/27",
+   "page": "https://www.health-ni.gov.uk/publications/guidance-charging-residential-accommodation",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/2026-03/Circular%20HSC%20%28CHU%29%201%202026%20Charges%20for%20Residential%20Accommodation%202026%2027.pdf",
+   "boxes": 2,
+   "pages": [
+    "guide-care-needs-assessment-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (186.59 KB)",
+   "dates": "19 March 2019 / 11 March 2025",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-f1-notes-for-uidance",
+   "kind": "listing",
+   "name": "F1 - notes for guidance",
+   "page": "https://www.justice-ni.gov.uk/publications/useful-forms-non-molestation-occupation-order",
+   "file": "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/f1-notes-for-uidance.pdf",
+   "boxes": 22,
+   "pages": [
+    "guide-domestic-abuse-court-orders-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (43.71 KB)",
+   "dates": "11 June 2021 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-factsheet-what-to-do-when-you-have-been-made-red",
+   "kind": "listing",
+   "name": "Factsheet - what to do when you have been made redundant in an insolvency situation",
+   "page": "https://www.economy-ni.gov.uk/publications/redundancy-payments-online-forms-and-advice",
+   "file": "https://www.economy-ni.gov.uk/sites/default/files/2026-06/Factsheet%20-%20what%20to%20do%20when%20you%20have%20been%20made%20redundant%20in%20an%20insolvency%20situation.docx",
+   "boxes": 14,
+   "pages": [
+    "guide-employer-insolvency-northern-ireland.html"
+   ],
+   "size_shown": "Microsoft Word (40.44 KB)",
+   "dates": "31 May 2017 / 18 June 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-calculate-redundancy-entitlement-table",
+   "kind": "listing",
+   "name": "Table used to calculate Redundancy Entitlement",
+   "page": "https://www.economy-ni.gov.uk/publications/redundancy-payments-online-forms-and-advice",
+   "file": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Calculate-redundancy-entitlement-table.pdf",
+   "boxes": 2,
+   "pages": [
+    "guide-employer-insolvency-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (139.84 KB)",
+   "dates": "31 May 2017 / 18 June 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-payment-in-lieu-of-notice-explained",
+   "kind": "listing",
+   "name": "Factsheet - payment in lieu of notice",
+   "page": "https://www.economy-ni.gov.uk/publications/redundancy-payments-online-forms-and-advice",
+   "file": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/payment-in-lieu-of-notice-explained.pdf",
+   "boxes": 8,
+   "pages": [
+    "guide-employer-insolvency-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (136.18 KB)",
+   "dates": "31 May 2017 / 18 June 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-agricultural-wages-amendment-order-2026",
+   "kind": "listing",
+   "name": "Agricultural Wages (Amendment) Order 2026",
+   "page": "https://www.daera-ni.gov.uk/publications/awb-legislation-orders",
+   "file": "https://www.daera-ni.gov.uk/sites/default/files/2026-03/Agricultural%20Wages%20%28Amendment%29%20Order%202026.pdf",
+   "boxes": 16,
+   "pages": [
+    "guide-farm-workers-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (207.63 KB)",
+   "dates": "9 July 2019 / 19 March 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-foster-care-allowances-2026-27",
+   "kind": "listing",
+   "name": "Foster care allowances 2026-27",
+   "page": "https://www.health-ni.gov.uk/publications/foster-care-allowances",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/2026-05/Foster%20care%20allowances%202026-27.pdf",
+   "boxes": 52,
+   "pages": [
+    "guide-foster-carer-pay.html",
+    "guide-foster-carers-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (155.85 KB)",
+   "dates": "21 October 2021 / 29 August 2023",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-doh-kinship-care-standards-amended-jan-2019",
+   "kind": "listing",
+   "name": "Minimum Kinship Care Standards Northern Ireland",
+   "page": "https://www.health-ni.gov.uk/publications/minimum-kinship-care-standards-northern-ireland",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-kinship-care-standards-amended-jan-2019.pdf",
+   "boxes": 26,
+   "pages": [
+    "guide-foster-carers-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (432 KB)",
+   "dates": "3 January 2019 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-he1-25-379860-hsc-afc-6-2025-agenda-for-change-p",
+   "kind": "listing",
+   "name": "HSC (AfC) (6) 2025 - Agenda for Change Pay Arrangements 2025-26",
+   "page": "https://www.health-ni.gov.uk/publications/workforce-policy-guidance-2025",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/2025-12/HE1%2025%20379860%20%20HSC%20%28AfC%29%20%286%29%202025%20-%20Agenda%20for%20Change%20Pay%20Arrangements%202025-26.pdf",
+   "boxes": 4,
+   "pages": [
+    "guide-health-social-care-staff-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (230.38 KB)",
+   "dates": "27 January 2025 / 2 January 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-letter-to-employers-uplift-to-national-living-wa",
+   "kind": "listing",
+   "name": "Letter to Employers - Uplift to National Living Wage 2026/27 - May 2026",
+   "page": "https://www.health-ni.gov.uk/publications/workforce-policy-guidance-2026",
+   "file": "https://www.health-ni.gov.uk/sites/default/files/2026-11/Letter%20to%20Employers%20-%20Uplift%20to%20National%20Living%20Wage%202026%2027_0.pdf",
+   "boxes": 1,
+   "pages": [
+    "guide-health-social-care-staff-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (162.71 KB)",
+   "dates": "29 January 2026 / 4 November 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-industrial-injuries-disablement-benefit-claim-fo",
+   "kind": "listing",
+   "name": "Industrial Injuries Disablement Benefit claim form guidance notes (BI 100 PD)",
+   "page": "https://www.nidirect.gov.uk/publications/industrial-injuries-disablement-benefit-forms-and-guidance-notes",
+   "file": "https://www.nidirect.gov.uk/sites/default/files/2026-05/industrial-injuries-disablement-benefit-claim-form-bi100pd-guidance-notes.pdf",
+   "boxes": 20,
+   "pages": [
+    "guide-industrial-injuries-benefit-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (90 KB)",
+   "dates": "06 July 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-industrial-injuries-disablement-bi100a-guidance",
+   "kind": "listing",
+   "name": "Industrial Injuries Disablement BI100A guidance notes",
+   "page": "https://www.nidirect.gov.uk/publications/industrial-injuries-disablement-benefit-forms-and-guidance-notes",
+   "file": "https://www.nidirect.gov.uk/sites/default/files/2026-07/industrial-injuries-disablement-bi100a-guidance-notes.pdf",
+   "boxes": 6,
+   "pages": [
+    "guide-industrial-injuries-benefit-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (118 KB)",
+   "dates": "06 July 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-list-diseases-bi100pd",
+   "kind": "listing",
+   "name": "List of diseases (BI 100 PD)",
+   "page": "https://www.nidirect.gov.uk/publications/industrial-injuries-disablement-benefit-forms-and-guidance-notes",
+   "file": "https://www.nidirect.gov.uk/sites/default/files/2026-05/list-diseases-bi100pd.pdf",
+   "boxes": 5,
+   "pages": [
+    "guide-industrial-injuries-benefit-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (145 KB)",
+   "dates": "06 July 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-notes-on-completing-form-gr1",
+   "kind": "listing",
+   "name": "Notes on completing form GR1",
+   "page": "https://www.finance-ni.gov.uk/publications/redemption-ground-rent-forms",
+   "file": "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1.pdf",
+   "boxes": 6,
+   "pages": [
+    "guide-leasehold-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (121.12 KB)",
+   "dates": "7 December 2017 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-notes-on-completing-form-gr1-n",
+   "kind": "listing",
+   "name": "Notes on completing form GR1(N)",
+   "page": "https://www.finance-ni.gov.uk/publications/redemption-ground-rent-forms",
+   "file": "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1%28N%29.pdf",
+   "boxes": 1,
+   "pages": [
+    "guide-leasehold-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (117.12 KB)",
+   "dates": "7 December 2017 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-epa-notes-for-guidance",
+   "kind": "listing",
+   "name": "EPA notes for guidance",
+   "page": "https://www.justice-ni.gov.uk/publications/epa-notes-and-forms",
+   "file": "https://www.justice-ni.gov.uk/sites/default/files/2026-01/epa-notes-for-guidance.pdf",
+   "boxes": 39,
+   "pages": [
+    "guide-power-of-attorney-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (304.18 KB)",
+   "dates": "28 December 2017 / 28 January 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-rules-on-drivers-hours-and-tachographs-goods-veh",
+   "kind": "listing",
+   "name": "Goods vehicles - Rules on Drivers' Hours and Tachographs",
+   "page": "https://www.infrastructure-ni.gov.uk/publications/goods-vehicles-rules-drivers-hours-and-tachographs",
+   "file": "https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/rules-on-drivers-hours-and-tachographs-goods-vehicles-nov20-v2.pdf",
+   "boxes": 25,
+   "pages": [
+    "guide-professional-drivers-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (2.73 MB)",
+   "dates": "2 March 2017 / 23 December 2025",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-circular-2026-20-open-enrolment-in-primary-schoo",
+   "kind": "listing",
+   "name": "Circular 2026/20 - Open Enrolment in Primary Schools",
+   "page": "https://www.education-ni.gov.uk/publications/circular-202620-open-enrolment-primary-schools",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/2026-10/Circular%202026%2020%20-%20Open%20Enrolment%20in%20Primary%20Schools%20.pdf",
+   "boxes": 5,
+   "pages": [
+    "guide-school-admissions-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (433.17 KB)",
+   "dates": "8 October 2025 / 13 October 2026",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-advice-for-p6-parents-january-2026",
+   "kind": "listing",
+   "name": "Advice for P6 Parents - January 2026",
+   "page": "https://www.education-ni.gov.uk/publications/transfer-process-post-primary-school-advice-parents-children-primary-six",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/2026-01/Advice%20for%20P6%20Parents%20-%20January%202026.pdf",
+   "boxes": 6,
+   "pages": [
+    "guide-school-admissions-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (364.87 KB)",
+   "dates": "6 January 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-circular-201210-waiting-list-guidance-english",
+   "kind": "listing",
+   "name": "Circular 2012/10 - Waiting list guidance",
+   "page": "https://www.education-ni.gov.uk/publications/waiting-list-guidance",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%20-201210-waiting-list-guidance-english.pdf",
+   "boxes": 2,
+   "pages": [
+    "guide-school-admissions-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (60.44 KB)",
+   "dates": "4 August 2016 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-frequently-asked-questions-pupil-attendance-and",
+   "kind": "listing",
+   "name": "Frequently asked questions - Attendance and absence recording 2026/27",
+   "page": "https://www.education-ni.gov.uk/publications/frequently-asked-questions-attendance-and-absence-recording-202627",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/2026-08/Frequently%20asked%20questions%20-%20Pupil%20attendance%20and%20absence%20recording%202026%2027%20academic%20year.pdf",
+   "boxes": 6,
+   "pages": [
+    "guide-school-attendance-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (355.89 KB)",
+   "dates": "21 August 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-circular-2021-04-suspensions-and-expulsions-arra",
+   "kind": "listing",
+   "name": "Circular 2021-04 -Suspensions and Expulsions Arrangements for pupils in grant-aided schools in Northern Ireland",
+   "page": "https://www.education-ni.gov.uk/publications/de-circular-202104-suspensions-and-expulsions-arrangements-pupils-grant-aided-schools-northern-ireland",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%202021-04%20-Suspensions%20and%20Expulsions%20Arrangements%20for%20pupils%20in%20grant-aided%20schools%20in%20Northern%20Ireland_0.pdf",
+   "boxes": 34,
+   "pages": [
+    "guide-school-exclusions-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (205.47 KB)",
+   "dates": "5 March 2021 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-public-interest-disclosure-pid-guidance",
+   "kind": "listing",
+   "name": "Public Interest Disclosure guidance",
+   "page": "https://www.economy-ni.gov.uk/publications/public-interest-disclosure-guidance",
+   "file": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Public-Interest-Disclosure-PID-guidance.pdf",
+   "boxes": 25,
+   "pages": [
+    "guide-settlement-agreements-northern-ireland.html",
+    "guide-whistleblowing-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (1.07 MB)",
+   "dates": "1 October 2017 / 6 February 2023",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-small-claims-guide-8th-september-2022",
+   "kind": "listing",
+   "name": "Small Claims Guide",
+   "page": "https://www.justice-ni.gov.uk/publications/small-claims-forms",
+   "file": "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/small-claims-guide-8th-september-2022.pdf",
+   "boxes": 63,
+   "pages": [
+    "guide-statute-barred-debt-northern-ireland.html",
+    "guide-small-claims-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (1.03 MB)",
+   "dates": "4 January 2018 / 3 October 2022",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-teachers-pay-and-allowances-from-1-september-202",
+   "kind": "listing",
+   "name": "Teacher Pay and Allowances from 1 September 2025",
+   "page": "https://www.education-ni.gov.uk/publications/circular-202607-teachers-pay-and-allowances-1-september-2025",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/2026-01/Teachers%20Pay%20and%20Allowances%20from%201%20September%202025.pdf",
+   "boxes": 7,
+   "pages": [
+    "guide-teachers-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (212.45 KB)",
+   "dates": "14 January 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-method-of-calculation-of-additional-days-and-hou",
+   "kind": "listing",
+   "name": "Circular 2023/10 - Method of Calculation of Additional Days and Hours for Part-Time Teachers",
+   "page": "https://www.education-ni.gov.uk/publications/circular-202310-method-calculation-additional-days-and-hours-part-time-teachers",
+   "file": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Method%20of%20Calculation%20of%20Additional%20Days%20and%20Hours%20for%20Part-Time%20Teachers.pdf",
+   "boxes": 1,
+   "pages": [
+    "guide-teachers-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (145.89 KB)",
+   "dates": "26 June 2023 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-code-practice-picketing",
+   "kind": "listing",
+   "name": "Code of practice on picketing",
+   "page": "https://www.economy-ni.gov.uk/publications/code-practice-picketing",
+   "file": "https://www.economy-ni.gov.uk/sites/default/files/publications/del/code-practice-picketing.pdf",
+   "boxes": 5,
+   "pages": [
+    "guide-trade-unions-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (764.36 KB)",
+   "dates": "27 May 2004 / 16 January 2024",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-mandatory-reconsideration-guidance-notes-mr2ni",
+   "kind": "listing",
+   "name": "Mandatory Reconsideration guidance notes",
+   "page": "https://www.nidirect.gov.uk/publications/mandatory-reconsideration-request-form-mr2ni",
+   "file": "https://www.nidirect.gov.uk/sites/default/files/2026-04/mandatory-reconsideration-guidance-notes-mr2ni.pdf",
+   "boxes": 19,
+   "pages": [
+    "guide-universal-credit-appeals-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (82 KB)",
+   "dates": "14 April 2026 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-appeals-service-information-booklet",
+   "kind": "listing",
+   "name": "The Appeals Service information booklet",
+   "page": "https://www.communities-ni.gov.uk/publications/appeals-service-information-booklet",
+   "file": "https://www.communities-ni.gov.uk/sites/default/files/publications/communities/appeals-service-information-booklet.pdf",
+   "boxes": 6,
+   "pages": [
+    "guide-universal-credit-appeals-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (412.37 KB)",
+   "dates": "15 May 2019 / -",
+   "read_on": "2026-12-24"
+  },
+  {
+   "id": "ni-court-of-judicature-non-contentious-probate-fee",
+   "kind": "listing",
+   "name": "Court of Judicature (Non Contentious Probate) Fee Schedule",
+   "page": "https://www.justice-ni.gov.uk/publications/court-fees-1-april-2026",
+   "file": "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-non-contentious-probate-fee-schedule-1-april-2026.pdf",
+   "boxes": 5,
+   "pages": [
+    "guide-wills-probate-northern-ireland.html"
+   ],
+   "size_shown": "Adobe PDF (116.11 KB)",
+   "dates": "12 March 2026 / 18 June 2026",
+   "read_on": "2026-12-24"
   }
- ]
+ ],
+ "why_listing": "24 Dec 2026 (owner's yes: 'Yes, add it'). Items with kind 'listing' are Northern Ireland department and nidirect files. Those sites' robots.txt tells automated readers not to open their PDF and Word files, so this check NEVER fetches 'file': it only reads the ordinary web page that links it ('page', allowed) and compares the link, the size shown beside it and the page's dates with what we last saw. 'boxes' = quote boxes on 'pages' that quote the file. After a person has opened a changed file and the boxes have been compared: --rebase ID writes today's link, size and dates."
 }

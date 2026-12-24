@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""UKWR download watch v1 (5 Dec 2026, owner's answer to card #229: "Track file changes and when one is triggered we get the new
+"""UKWR download watch v2 (5 Dec 2026, owner's answer to card #229: "Track file changes and when one is triggered we get the new
 document to update it"). Runs daily on GitHub, free. It only LOOKS: it never changes the site.
 
 Some official templates are only given as Word downloads, not as words on a web page (Acas: the redundancy appeal letter and the
@@ -14,6 +14,13 @@ finding (API)") is woken only for a file that a page on the site quotes ("pages"
 gets the issue. When the change has been dealt with, the table's sha256 and the words file are updated in the same checks pull
 request (tools/ukwr-download-watch.py --rebase ID writes them from today's file), and the finding goes.
 
+v2 (24 Dec 2026, owner's "Yes, add it"): items with "kind": "listing" are files a site's robots.txt tells automated readers not
+to open (Northern Ireland departments and nidirect: PDF and Word files). Their file is NEVER fetched. Only the ordinary web page
+that links the file is read, and three things on it are compared with what we last saw: the link, the size shown beside it, and
+the page's dates (dates only when the page lists 3 files or fewer: on a longer list a date moves when any file is added).
+States: same, changed (link, size or date moved), link_gone, unread. A change opens the alert issue and wakes nobody: a person
+opens the file and a chat compares the boxes, then --rebase ID.
+
 Usage: ukwr-download-watch.py OUT_DIR STATUS_DIR [--dry-run]
        ukwr-download-watch.py --rebase ID|all      (writes today's words and sha256 into the table; for a checks pull request)
 States per file: same, changed (words differ), moved (the page links a different file, words the same), link_gone (the page no
@@ -22,7 +29,7 @@ Result: "findings" when any file is changed, moved or link_gone; "ok" otherwise;
 import sys, os, re, json, html, time, datetime, subprocess, hashlib, zipfile, io, difflib, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ukwr_polite as polite   # 9 Dec 2026: every site's robots.txt rules
 
-VERSION = 'download-watch v1 (5 Dec 2026)'
+VERSION = 'download-watch v2 (24 Dec 2026)'
 UA = 'UKWorkRightsChecker/1.0 (+https://ukworkrights.co.uk/our-sources-and-checks.html; hello@ukworkrights.co.uk)'
 PAUSE = float(os.environ.get('UKWR_PAUSE', '2.0'))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -44,6 +51,7 @@ def words_sha(lines):
     return hashlib.sha256(re.sub(r'\s+', ' ', s).strip().encode('utf-8')).hexdigest()
 
 requests = 0; stopped = ''
+listing_pages = {x['page'] for x in json.load(open(TABLE, encoding='utf-8'))['items'] if x.get('kind') == 'listing'}
 def get(url, binary=False):
     global requests, stopped
     if stopped: return '000', b''
@@ -52,6 +60,8 @@ def get(url, binary=False):
     with polite.slot(url): r = subprocess.run(['curl', '-sL', '--compressed', '-m', '60', '-A', UA, '-w', '\n%{http_code}', url], capture_output=True)
     b = r.stdout; i = b.rfind(b'\n'); code = b[i + 1:].decode(errors='ignore').strip()
     code = '000' if r.returncode != 0 else code
+    if code in ('429', '503', '403') and url in listing_pages:   # one refused listing page: that file is unread, the rest go on
+        return code, b''
     if code in ('429', '503', '403'):
         stopped = '%s answered %s: stopped for today' % (url.split('/')[2], code)
     return code, b[:i]
@@ -68,6 +78,26 @@ def links(page_url, body):
         if u not in out: out.append(u)
     return out
 
+def key_of(u):
+    """A file's address as one spelling (some pages write %20 as a space, or link without the site name)."""
+    return urllib.parse.unquote(u.split('?')[0]).lower().split('/sites/')[-1]
+def look_listing(page, body):
+    """What an ordinary web page says about the files it links: {key: (address, link words, size shown)}, its dates, how many."""
+    t = body.decode('utf-8', 'ignore')
+    files = {}
+    for h, inner in re.findall(r'(?s)<a\b[^>]*?href="([^"]*/sites/[^"]*\.(?:pdf|docx?|odt|xlsx?))(?:\?[^"]*)?"[^>]*>(.*?)</a>', t, flags=re.I):
+        m = re.search(r'(?s)<span class="meta">(.*?)</span>', inner)
+        clean = lambda x: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', x))).strip()
+        u = urllib.parse.urljoin(page, html.unescape(h))
+        files.setdefault(key_of(u), (u, clean(inner[:m.start()] if m else inner), clean(m.group(1)) if m else ''))
+    words = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t)))
+    d = [re.search(k + r':\s*(\d{1,2} \w+ \d{4})', words) for k in ('Date published', 'Last updated')]
+    return files, ' / '.join(x.group(1) if x else '-' for x in d)
+pages_read = {}
+def get_page(u):
+    if u not in pages_read: pages_read[u] = get(u)   # several files share one page: read it once
+    return pages_read[u]
+
 table = json.load(open(TABLE, encoding='utf-8'))
 
 if '--rebase' in sys.argv:
@@ -75,6 +105,13 @@ if '--rebase' in sys.argv:
     os.makedirs(WORDS, exist_ok=True)
     for it in table['items']:
         if which not in ('all', it['id']): continue
+        if it.get('kind') == 'listing':   # the page only, never the file
+            code, body = get_page(it['page'])
+            files, dates = look_listing(it['page'], body) if code == '200' else ({}, '')
+            f = files.get(key_of(it['file']))
+            if not f: print('could not rebase', it['id'], code, '- put the new address in "file" first'); continue
+            it['name'] = f[1] or it['name']; it['size_shown'] = f[2]; it['dates'] = dates; it['read_on'] = datetime.date.today().isoformat()
+            print('rebased', it['id'], f[2], dates); continue
         code, body = get(it['page'])
         cur = [u for u in links(it['page'], body.decode('utf-8', 'ignore')) if stem(u) == it['stem']] if code == '200' else []
         url = cur[0] if cur else it['file']
@@ -101,6 +138,24 @@ prev_keys = {x.get('key') for x in prev.get('new', [])}
 items = []
 for it in table['items']:
     row = {'id': it['id'], 'name': it['name'], 'page': it['page'], 'file': it['file'], 'pages': it.get('pages', []), 'state': 'unread', 'detail': ''}
+    if it.get('kind') == 'listing':
+        row['kind'] = 'listing'; row['boxes'] = it.get('boxes', 0)
+        code, body = get_page(it['page'])
+        if code != '200':
+            row['detail'] = 'the official page answered %s' % code; items.append(row); continue
+        files, dates = look_listing(it['page'], body)
+        f = files.get(key_of(it['file']))
+        row['words_sha256'] = hashlib.sha256(json.dumps([bool(f), f[2] if f else sorted(files), dates]).encode()).hexdigest()   # a further change is a new finding
+        moved = []
+        if f and f[2] != it.get('size_shown', ''): moved.append('the size shown beside it was "%s" and is now "%s"' % (it.get('size_shown', ''), f[2]))
+        if f and dates != it.get('dates', '') and len(files) <= 3: moved.append('the page\'s dates (published / last updated) were %s and are now %s' % (it.get('dates', ''), dates))
+        if not f:
+            row['state'] = 'link_gone'; row['detail'] = 'the official page no longer links the file we quote (it links %d other file%s now)' % (len(files), '' if len(files) == 1 else 's')
+        elif moved:
+            row['state'] = 'changed'; row['detail'] = '; '.join(moved)
+        else:
+            row['state'] = 'same'; row['detail'] = 'same link, size and dates as on %s' % it.get('read_on', '?')
+        items.append(row); continue
     code, body = get(it['page'])
     cur = []
     if code == '200':
@@ -152,12 +207,12 @@ elif findings:
     rep['why'] = '; '.join('%s: %s' % (x['name'], x['state'].replace('_', ' ')) for x in findings)[:300]
 else:
     rep['result'] = 'ok'
-    rep['why'] = '%d of %d files have the same words%s' % (counts['same'], len(items), ', %d could not be read' % counts['unread'] if counts['unread'] else '')
+    rep['why'] = '%d of %d files are the same as when we last looked%s' % (counts['same'], len(items), ', %d could not be read' % counts['unread'] if counts['unread'] else '')
     if stopped: rep['why'] += ' (' + stopped + ')'
 
 # wake task A only for a NEW finding on a file a page on the site quotes. One try: the endpoint has no idempotency key.
 rep['woken'] = []
-a_items = [x for x in new_findings if x.get('pages')]
+a_items = [x for x in new_findings if x.get('pages') and x.get('kind') != 'listing']   # nobody is woken for a file we may not open
 repo = os.environ.get('GITHUB_REPOSITORY', 'ukworkrights/ukwr-checks')
 run_url = '%s/%s/actions/runs/%s' % (os.environ.get('GITHUB_SERVER_URL', 'https://github.com'), repo, os.environ.get('GITHUB_RUN_ID', ''))
 import ukwr_wake   # 10 Dec 2026: single source plan step 2 (tools/ is already on the path for ukwr_polite)
@@ -179,13 +234,20 @@ import ukwr_notice
 
 def notice_for(job, rep):
     # 5 Dec 2026 (owner's answer to card #229): the new document is saved on the status branch so the page that quotes it can be updated from it.
-    lines = ['An official template that is only given as a Word download is not the same as when we last read it.']
-    for x in (rep.get('new') or [])[:6]:
+    new = rep.get('new') or []
+    word, ni = [x for x in new if x.get('kind') != 'listing'], [x for x in new if x.get('kind') == 'listing']
+    lines = ['An official template that is only given as a Word download is not the same as when we last read it.'] if word or not ni else []
+    if ni:
+        lines.append('An official Northern Ireland file quoted on the site may have changed. Our checker may not open these files, so a person has to: open the official page, download the file, and send it to a UKWR chat with the words "compare the boxes". Nobody has been woken for these.')
+        for x in ni[:10]:
+            lines.append(ukwr_notice.text('- %s: %s. Official page: %s. Quoted in %d box%s on: %s.' % (
+                x.get('name', ''), x.get('detail', ''), x.get('page', ''), x.get('boxes', 0), '' if x.get('boxes') == 1 else 'es', ', '.join(x.get('pages') or []))))
+    for x in word[:6]:
         lines.append(ukwr_notice.text('- %s: %s. Official page: %s. New document: %s (its words: %s). Quoted on: %s.' % (
             x.get('name', ''), x.get('detail', ''), x.get('page', ''), x.get('new_document', ''), x.get('new_words', ''), ', '.join(x.get('pages') or []) or 'no page yet')))
         if x.get('taken_out'): lines.append(ukwr_notice.text('  Taken out: ' + ' | '.join(x['taken_out'][:6])))
         if x.get('added'): lines.append(ukwr_notice.text('  Added: ' + ' | '.join(x['added'][:6])))
-    lines.append(ukwr_notice.text('Woken by the check itself: ' + '; '.join(rep.get('woken') or ['nobody (no page quotes these files yet)'])))
+    if word or not ni: lines.append(ukwr_notice.text('Woken by the check itself: ' + '; '.join(rep.get('woken') or ['nobody (no page quotes these files yet)'])))
     return ukwr_notice.make('{changed} official download{s:changed} changed', lines, mark={'first': ['new']})
 
 
