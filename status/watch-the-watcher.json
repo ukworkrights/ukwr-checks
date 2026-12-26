@@ -1,0 +1,10 @@
+{
+ "job": "watch-the-watcher",
+ "ran_at": "2026-12-26T13:47:32+00:00",
+ "result": "ok",
+ "counts": {
+  "site_up_age_hours": 0.3
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/51956554661",
+ "due_again_by": "2026-12-26T20:47:32+00:00"
+}

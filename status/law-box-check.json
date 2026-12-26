@@ -1,0 +1,27 @@
+{
+ "job": "law-box-check",
+ "ran_at": "2026-12-26T06:01:09+00:00",
+ "ran_at_london": "2026-12-26 06:01",
+ "result": "ok",
+ "why": "legislation.gov.uk answered 202 at https://www.legislation.gov.uk/uksi/2020/3/regulation/4: stopped for tonight",
+ "counts": {
+  "boxes": 18498,
+  "links": 7812,
+  "checked_tonight": 471,
+  "requests": 482,
+  "left_this_round": 703,
+  "open": 4152,
+  "changed": 0,
+  "kinds": {
+   "made_link": 26,
+   "outstanding": 8,
+   "part_quote": 72,
+   "not_in_law": 6
+  },
+  "baseline": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/51900120721",
+ "script_fingerprint": "7f0cc02f5c9d",
+ "due_again_by": "2026-12-27T12:01:09+00:00",
+ "report": "law-box-check/reports/2026-12-26.json"
+}

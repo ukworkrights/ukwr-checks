@@ -1,0 +1,91 @@
+{
+ "version": "law-applied v1 (5 Dec 2026)",
+ "at": "2026-12-05T10:30:47+00:00",
+ "items": [
+  {
+   "id": "awaab-law-reg3",
+   "name": "Hazards in Social Housing (Prescribed Requirements) (England) Regulations 2025, regulation 3 (Awaab's Law)",
+   "guides": [
+    "guide-repairs-damp-mould-england.html"
+   ],
+   "state": "not_yet",
+   "detail": "SI 2026/1195 still listed as yet to be applied (6 effects on this provision)",
+   "plan": "Re-quote the regulation 3(1) box on guide-repairs-damp-mould-england from today's legislation.gov.uk text word for word and take the amending box (SI 2026/1195 regulation 3) off in the same change; rebuild the guide's PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)",
+   "url": "https://www.legislation.gov.uk/uksi/2025/1042/regulation/3",
+   "amending": "uksi/2026/1195",
+   "effects_outstanding": 6,
+   "words_as_amended": false,
+   "legislation_modified": "2026-03-30"
+  },
+  {
+   "id": "electrical-safety-reg3",
+   "name": "Electrical Safety Standards in the Private Rented Sector (England) Regulations 2020, regulation 3",
+   "guides": [
+    "guide-repairs-damp-mould-england.html",
+    "guide-landlord-obligations-england.html"
+   ],
+   "state": "not_yet",
+   "detail": "SI 2026/1196 still listed as yet to be applied (14 effects on this provision)",
+   "plan": "Re-quote the regulation 3(4) and 3(5) boxes on guide-repairs-damp-mould-england and the regulation 3(2) box on guide-landlord-obligations-england from today's legislation.gov.uk text word for word and take the amending box (SI 2026/1196 regulation 4, one per guide) off in the same change; rebuild the guides' PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)",
+   "url": "https://www.legislation.gov.uk/uksi/2020/312/regulation/3",
+   "amending": "uksi/2026/1196",
+   "effects_outstanding": 14,
+   "words_as_amended": false,
+   "legislation_modified": "2026-05-08"
+  },
+  {
+   "id": "gas-safety-ni-reg36",
+   "name": "Gas Safety (Installation and Use) Regulations (Northern Ireland) 2004, regulation 36",
+   "guides": [
+    "guide-landlord-obligations-northern-ireland.html"
+   ],
+   "state": "not_yet",
+   "detail": "SR 2026/178 still listed as yet to be applied (7 effects on this provision)",
+   "plan": "Re-quote the regulation 36(3)(c) box on guide-landlord-obligations-northern-ireland from today's legislation.gov.uk text word for word and take the amending box (SR 2026/178 regulation 2(4)) off in the same change; rebuild the guide's PDFs and search indexes, update tools/ukwr-v804-test.js, rerun tools/ukwr-v704-build-law-watch.py, put it in the waiting preview; never merge.",
+   "wakes": "task A (UKWR build from GitHub finding (API), builds the plan as a preview)",
+   "url": "https://www.legislation.gov.uk/nisr/2004/63/regulation/36",
+   "amending": "nisr/2026/178",
+   "effects_outstanding": 7,
+   "words_as_amended": false,
+   "legislation_modified": "2025-05-07"
+  },
+  {
+   "id": "small-claims-ni-nidirect",
+   "name": "nidirect, small claims process: the claim limit line",
+   "guides": [
+    "guide-small-claims-northern-ireland.html"
+   ],
+   "state": "still_says",
+   "detail": "nidirect still says \"up to £30,000\"",
+   "plan": "ASK item: tell the owner with today's nidirect words (a wording file); the Official sources differ block (SR 2026/187 articles 2 and 5, then nidirect) is never changed in a preview.",
+   "wakes": "task C (UKWR site and law findings (API), a wording file)",
+   "url": "https://www.nidirect.gov.uk/articles/small-claims-process"
+  }
+ ],
+ "new": [],
+ "counts": {
+  "watched": 4,
+  "not_yet": 3,
+  "applied_todo": 0,
+  "done": 0,
+  "still_says": 1,
+  "changed_pages": 0,
+  "unread": 0,
+  "changed": 0,
+  "new_this_run": 0,
+  "requests": 4,
+  "states": {
+   "awaab-law-reg3": "not_yet",
+   "electrical-safety-reg3": "not_yet",
+   "gas-safety-ni-reg36": "not_yet",
+   "small-claims-ni-nidirect": "still_says"
+  }
+ },
+ "stopped": "",
+ "dry_run": false,
+ "result": "ok",
+ "why": "3 not yet applied, 0 done; nidirect unchanged",
+ "woken": []
+}

@@ -1,0 +1,3588 @@
+{
+ "at": "2026-12-21T07:01:03+00:00",
+ "items": [
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1373/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) (Information) and (Fees) (Amendment) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1373/made",
+   "date": "2026-12-18",
+   "matched": [
+    "consumers"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "consumer-rights",
+    "faulty-goods",
+    "tribunals-disputes"
+   ],
+   "why": "Amends consumer alternative dispute resolution rules under DMCC Act, affecting consumer complaint routes."
+  },
+  {
+   "id": "bill:4331:Committee stage (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Commons)",
+   "title": "Commonhold and Leasehold Reform Bill",
+   "url": "https://bills.parliament.uk/bills/4331",
+   "date": "2026-12-18",
+   "matched": [
+    "leasehold"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "leasehold",
+    "leasehold-england-wales",
+    "leasehold-northern-ireland"
+   ],
+   "why": "Commonhold and Leasehold Reform Bill could change leasehold rules in England and Wales."
+  },
+  {
+   "id": "bill:4125:Consideration of Commons amendments and / or reasons (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Consideration of Commons amendments and / or reasons (Lords)",
+   "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4125",
+   "date": "2026-12-18",
+   "matched": [
+    "consumer"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "flight-delay-compensation",
+    "consumer-rights",
+    "package-holiday-refunds"
+   ],
+   "why": "Civil aviation consumer protection bill could change passenger compensation and refund rules."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/smart-secure-electricity-systems-sses-programme-first-phase-energy-smart-appliances-regulations",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Smart Secure Electricity Systems (SSES) Programme: first phase energy smart appliances regulations",
+   "url": "https://www.gov.uk/government/consultations/smart-secure-electricity-systems-sses-programme-first-phase-energy-smart-appliances-regulations",
+   "date": "2026-12-18",
+   "matched": [
+    "electricity",
+    "energy"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "energy-bill-disputes-gb",
+    "energy-bill-disputes-northern-ireland",
+    "money-tax"
+   ],
+   "why": "Energy smart appliance rules affect consumer energy bills and tariffs covered by these guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1361/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Education (Information About Individual Pupils) (England) (Amendment) (No. 2) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1361/made",
+   "date": "2026-12-17",
+   "matched": [
+    "education",
+    "pupils"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "school-attendance-england",
+    "school-exclusions-england",
+    "school-admissions-england"
+   ],
+   "why": "Amends England pupil information regulations, which govern school data sharing relevant to attendance, exclusions and admissions."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1367/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Housing (Tenancy Deposit Schemes) Order 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1367/made",
+   "date": "2026-12-17",
+   "matched": [
+    "deposit",
+    "housing",
+    "tenancy"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "landlord-obligations-england",
+    "housing-tenancy",
+    "eviction-rights"
+   ],
+   "why": "Tenancy deposit scheme rules affect landlord obligations and tenant deposit recovery"
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1365/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 4) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1365/made",
+   "date": "2026-12-17",
+   "matched": [
+    "consumers"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "consumer-rights",
+    "faulty-goods",
+    "flight-delay-compensation"
+   ],
+   "why": "DMCC Act consumer enforcement and unfair practices provisions affect consumer rights and refund guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1363/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Designation of Rural Primary Schools (England) Order 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1363/made",
+   "date": "2026-12-17",
+   "matched": [
+    "schools"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "school-admissions-england",
+    "school-attendance-england",
+    "school-exclusions-england"
+   ],
+   "why": "Designating rural primary schools in England likely affects admissions, attendance, and exclusions rules."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1345/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Landlord and Tenant (Litigation Costs) (England) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1345/made",
+   "date": "2026-12-17",
+   "matched": [
+    "landlord",
+    "tenant"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "eviction-england",
+    "possession-claims-england",
+    "landlord-obligations-england"
+   ],
+   "why": "Litigation costs regulations for England landlords and tenants would affect possession claim cost rules."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/373/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Care Reform (Scotland) Act 2025 (Commencement No. 2) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/373/made",
+   "date": "2026-12-17",
+   "matched": [
+    "care"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "care-needs-assessment-scotland",
+    "social-care",
+    "reporting-care-concerns-scotland"
+   ],
+   "why": "Scottish care reform commencement may alter care assessment and concern-reporting rules."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/377/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Victims and Witnesses (Registered Medical Practitioners) (Scotland) Order 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/377/made",
+   "date": "2026-12-17",
+   "matched": [
+    "medical",
+    "victims"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "victims-of-crime-scotland",
+    "crime-justice-scotland",
+    "medical-standards-driving"
+   ],
+   "why": "Scottish victims and witnesses rules for registered medical practitioners could affect victim-support and related Scottish guides."
+  },
+  {
+   "id": "bill:4124:Report stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Report stage (Lords)",
+   "title": "Health Bill",
+   "url": "https://bills.parliament.uk/bills/4124",
+   "date": "2026-12-17",
+   "matched": [
+    "health"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "nhs-staff-england-wales",
+    "nhs-complaints-england",
+    "health-social-care-staff-northern-ireland"
+   ],
+   "why": "Health Bill at Lords Report stage could alter NHS staff and complaints rules."
+  },
+  {
+   "id": "bill:4350:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "National Register of Asylum Accommodation Bill",
+   "url": "https://bills.parliament.uk/bills/4350",
+   "date": "2026-12-17",
+   "matched": [
+    "asylum",
+    "register"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "asylum-support",
+    "housing-tenancy",
+    "no-recourse-public-funds"
+   ],
+   "why": "Bill creates register of asylum accommodation, affecting asylum support and housing provisions for asylum seekers."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/extending-awaabs-law-to-private-rented-tenancies-and-to-licences",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Extending Awaab's Law to private rented tenancies and to licences",
+   "url": "https://www.gov.uk/government/consultations/extending-awaabs-law-to-private-rented-tenancies-and-to-licences",
+   "date": "2026-12-17",
+   "matched": [
+    "private",
+    "rented",
+    "tenancies"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "repairs-damp-mould-england",
+    "landlord-obligations-england",
+    "hmo-england"
+   ],
+   "why": "Extends Awaab's Law damp and mould timescales to private rentals and licences, affecting landlord duties."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Provisional Local Government Finance Settlement 2027 to 2028: consultation",
+   "url": "https://www.gov.uk/government/consultations/provisional-local-government-finance-settlement-2027-to-2028-consultation",
+   "date": "2026-12-17",
+   "matched": [
+    "settlement"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "council-tax",
+    "council-tax-discounts-england",
+    "council-tax-discounts-wales"
+   ],
+   "why": "Local government finance settlement may affect council tax levels and discounts."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ukpga/2026/31/enacted",
+   "source": "legislation.gov.uk",
+   "kind": "new Act",
+   "title": "Armed Forces Act 2026",
+   "url": "http://www.legislation.gov.uk/ukpga/2026/31/enacted",
+   "date": "2026-12-16",
+   "matched": [
+    "armed",
+    "forces"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "armed-forces",
+    "service-complaints",
+    "armed-forces-compensation"
+   ],
+   "why": "Armed Forces Act 2026 may change service personnel rights, complaints, and compensation provisions."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/376/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Deposit and Return Scheme for Scotland (Designation of Scheme Administrator) Amendment Order 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/376/made",
+   "date": "2026-12-16",
+   "matched": [
+    "deposit"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "consumer-rights",
+    "faulty-goods",
+    "landlord-obligations-scotland"
+   ],
+   "why": "Deposit return scheme affects consumer drinks purchases and refunds in Scotland."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/374/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Deposit and Return Scheme for Scotland Amendment Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/374/made",
+   "date": "2026-12-16",
+   "matched": [
+    "deposit"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "housing-tenancy",
+    "landlord-obligations-scotland",
+    "epc-renting-scotland"
+   ],
+   "why": "Deposit return scheme rules affect Scottish tenancy deposit and landlord obligations."
+  },
+  {
+   "id": "bill:3523:Royal Assent (Unassigned)",
+   "source": "UK Parliament",
+   "kind": "bill: Royal Assent (Unassigned)",
+   "title": "Leasehold and Freehold Reform Act 2024",
+   "url": "https://bills.parliament.uk/bills/3523",
+   "date": "2026-12-16",
+   "matched": [
+    "freehold",
+    "leasehold"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "leasehold",
+    "leasehold-england-wales",
+    "leasehold-northern-ireland"
+   ],
+   "why": "Act reforms leasehold and freehold law, affecting leasehold guides."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/defined-benefit-pension-scheme-sponsor-swaps",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Defined Benefit Pension Scheme Sponsor Swaps",
+   "url": "https://www.gov.uk/government/consultations/defined-benefit-pension-scheme-sponsor-swaps",
+   "date": "2026-12-16",
+   "matched": [
+    "benefit",
+    "pension",
+    "sponsor"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "pension-protection-fund",
+    "state-pension-gb"
+   ],
+   "why": "Consultation on defined benefit scheme sponsor changes affects member protections and pension guidance."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/reforms-to-community-infrastructure-levy-exemptions-for-householder-developers-self-builders-and-residential-annexesextensions",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Reforms to Community Infrastructure Levy exemptions for householder developers (self-builders and residential annexes/extensions)",
+   "url": "https://www.gov.uk/government/consultations/reforms-to-community-infrastructure-levy-exemptions-for-householder-developers-self-builders-and-residential-annexesextensions",
+   "date": "2026-12-16",
+   "matched": [
+    "levy",
+    "self"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "housing-tenancy",
+    "planning-permission-homes-england",
+    "planning-permission-homes-wales"
+   ],
+   "why": "Changes to CIL householder exemptions affect self-builders and home extensions, touching planning permission homeowner guidance."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/reforms-to-the-employment-tribunal",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Reforms to the Employment Tribunal",
+   "url": "https://www.gov.uk/government/consultations/reforms-to-the-employment-tribunal",
+   "date": "2026-12-16",
+   "matched": [
+    "employment",
+    "tribunal"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "tribunals-disputes",
+    "employment-tribunal-gb",
+    "employment-appeal-tribunal-gb"
+   ],
+   "why": "Consultation proposes changes to employment tribunal procedure, affecting these guides' claims processes."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/home-energy-model-energy-performance-certificates",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Home Energy Model: Energy Performance Certificates",
+   "url": "https://www.gov.uk/government/consultations/home-energy-model-energy-performance-certificates",
+   "date": "2026-12-16",
+   "matched": [
+    "energy",
+    "home",
+    "performance"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "epc-renting-england-wales",
+    "epc-renting-scotland",
+    "epc-renting-northern-ireland"
+   ],
+   "why": "Consultation on Energy Performance Certificate methodology could change rental EPC rules and minimum standards."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Reforms to the Energy Performance of Buildings regime",
+   "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+   "date": "2026-12-16",
+   "matched": [
+    "energy",
+    "performance"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "epc-renting-england-wales",
+    "epc-renting-scotland",
+    "epc-renting-northern-ireland"
+   ],
+   "why": "Reforms to EPC rules affect minimum energy efficiency standards for rented properties, altering these guides."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/makework-pay-employment-status-reform-and-protections-for-the-self-employed",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Make Work Pay: employment status reform and protections for the self-employed",
+   "url": "https://www.gov.uk/government/consultations/makework-pay-employment-status-reform-and-protections-for-the-self-employed",
+   "date": "2026-12-15",
+   "matched": [
+    "employment",
+    "pay",
+    "self",
+    "status",
+    "work"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "self-employment",
+    "worker-status-gb",
+    "ir35"
+   ],
+   "why": "Consultation on employment status reform could change self-employed and worker status rules."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Local transport authorities and the licensing of taxis and private hire vehicles",
+   "url": "https://www.gov.uk/government/consultations/local-transport-authorities-and-the-licensing-of-taxis-and-private-hire-vehicles",
+   "date": "2026-12-15",
+   "matched": [
+    "private",
+    "vehicles"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "vehicles-driving",
+    "employment-pay",
+    "gig-economy"
+   ],
+   "why": "Licensing rules for taxis and private hire vehicles affect drivers' working conditions and pay."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/372/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Amendment Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/372/made",
+   "date": "2026-12-14",
+   "matched": [
+    "legal"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "legal-aid-scotland",
+    "small-claims-scotland",
+    "bankruptcy-scotland"
+   ],
+   "why": "Scottish legal services regulation affects legal aid, advice and court-related guidance for Scotland."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/371/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/371/made",
+   "date": "2026-12-14",
+   "matched": [
+    "council",
+    "enforcement",
+    "tax"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "council-tax",
+    "council-tax-discounts-scotland",
+    "debt-help-scotland"
+   ],
+   "why": "Scottish council tax administration and enforcement rules changed, affecting these guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/221/2026-12-10",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Pension Protection Fund (Pension Compensation) (Amendment) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/221/2026-12-10",
+   "date": "2026-12-14",
+   "matched": [
+    "compensation",
+    "fund",
+    "pension"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "pension-protection-fund",
+    "pensions",
+    "employer-insolvency-northern-ireland"
+   ],
+   "why": "Amends Northern Irish pension compensation rules, affecting PPF guidance for NI scheme members."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/222/2026-12-10",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Occupational Pensions (Revaluation) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/222/2026-12-10",
+   "date": "2026-12-14",
+   "matched": [
+    "pensions"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "state-pension-northern-ireland",
+    "workplace-pension-opt-out"
+   ],
+   "why": "Revalues occupational pensions in Northern Ireland, affecting pension guidance for NI workers."
+  },
+  {
+   "id": "bill:4148:Committee stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Lords)",
+   "title": "Regulated Professions (Freedom of Speech) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4148",
+   "date": "2026-12-14",
+   "matched": [
+    "freedom",
+    "regulated"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "employee-rights-gb",
+    "employer-obligations-gb",
+    "whistleblowing-gb"
+   ],
+   "why": "Freedom of speech bill for regulated professions could alter employee speech protections and employer disciplinary obligations."
+  },
+  {
+   "id": "bill:4150:Committee stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Lords)",
+   "title": "Health and Disability Benefits Reform Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4150",
+   "date": "2026-12-14",
+   "matched": [
+    "benefits",
+    "disability",
+    "health"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "benefits-england-wales",
+    "benefits-scotland",
+    "pip-appeals"
+   ],
+   "why": "Health and disability benefits reform bill could change PIP, benefit rules, and appeals"
+  },
+  {
+   "id": "bill:4149:Committee stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Lords)",
+   "title": "Mental Health Support (Sentence of Detention and Imprisonment for Public Protection) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4149",
+   "date": "2026-12-14",
+   "matched": [
+    "health",
+    "mental"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "crime-justice",
+    "mental-health-work",
+    "crime-justice-scotland"
+   ],
+   "why": "Bill concerns mental health support for IPP sentence prisoners, affecting criminal justice and mental health guidance."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/local-government-pensions-scheme-technical-consultation-on-draft-regulations",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Local Government Pensions Scheme: technical consultation on draft regulations",
+   "url": "https://www.gov.uk/government/consultations/local-government-pensions-scheme-technical-consultation-on-draft-regulations",
+   "date": "2026-12-14",
+   "matched": [
+    "pensions"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "state-pension-gb",
+    "pension-protection-fund"
+   ],
+   "why": "Draft LGPS regulations consultation could alter public-sector pension rules described in the pensions guide."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/interim-contribution-reviews-in-the-local-government-pension-scheme",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Interim contribution reviews in the Local Government Pension Scheme",
+   "url": "https://www.gov.uk/government/consultations/interim-contribution-reviews-in-the-local-government-pension-scheme",
+   "date": "2026-12-14",
+   "matched": [
+    "pension"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "state-pension-gb",
+    "employer-obligations-gb"
+   ],
+   "why": "Local Government Pension Scheme contribution rules affect pension guidance for employees and employers"
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/local-government-pension-scheme-in-england-and-wales-scheme-improvements-access-and-protections",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Local Government Pension Scheme in England and Wales: Scheme improvements (access and protections)",
+   "url": "https://www.gov.uk/government/consultations/local-government-pension-scheme-in-england-and-wales-scheme-improvements-access-and-protections",
+   "date": "2026-12-14",
+   "matched": [
+    "access",
+    "pension"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "pension-protection-fund",
+    "workplace-pension-opt-out"
+   ],
+   "why": "Consultation on Local Government Pension Scheme access and protections may change pension access rules."
+  },
+  {
+   "id": "govuk:closed_consultation:/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement",
+   "source": "GOV.UK",
+   "kind": "consultation closed",
+   "title": "Make Work Pay: revised code of practice on dismissal and re-engagement",
+   "url": "https://www.gov.uk/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement",
+   "date": "2026-12-11",
+   "matched": [
+    "dismissal",
+    "pay",
+    "work"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "fire-and-rehire-gb",
+    "fire-and-rehire-northern-ireland",
+    "employee-rights-gb"
+   ],
+   "why": "Consultation on dismissal and re-engagement code directly affects fire-and-rehire guidance."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/criminal-legal-aid-proposals-for-advocates-graduated-fee-scheme-reform",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Criminal legal aid: Proposals for Advocates’ Graduated Fee Scheme reform",
+   "url": "https://www.gov.uk/government/consultations/criminal-legal-aid-proposals-for-advocates-graduated-fee-scheme-reform",
+   "date": "2026-12-08",
+   "matched": [
+    "aid",
+    "criminal",
+    "legal"
+   ],
+   "first_seen": "2026-12-21",
+   "ai": true,
+   "guides": [
+    "crime-justice-scotland",
+    "legal-aid-scotland",
+    "crime-justice"
+   ],
+   "why": "Scottish advocate fee reform changes criminal legal aid rules that these guides describe."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/221/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Pension Protection Fund (Pension Compensation) (Amendment) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/221/made",
+   "date": "2026-12-14",
+   "matched": [
+    "compensation",
+    "fund",
+    "pension"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "pension-protection-fund",
+    "employer-insolvency-northern-ireland",
+    "pensions"
+   ],
+   "why": "Amends Northern Ireland PPF compensation rules, affecting pension protection guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/222/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Occupational Pensions (Revaluation) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/222/made",
+   "date": "2026-12-14",
+   "matched": [
+    "pensions"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "workplace-pension-opt-out",
+    "pension-protection-fund"
+   ],
+   "why": "Revaluation order changes occupational pension revaluation rules for Northern Ireland schemes"
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1312/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Independent Educational Provision in England (Inspection Fees and Savings Provision) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1312/made",
+   "date": "2026-12-11",
+   "matched": [
+    "educational"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "school-attendance-england",
+    "school-exclusions-england",
+    "send-appeals-england"
+   ],
+   "why": "Independent educational provision regulations in England could affect special educational needs and school placement guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1313/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Care Standards Act 2000 (Extension of the Application of Part 2 to Supported Accommodation and Holiday Schemes for Disabled Children) (England) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1313/made",
+   "date": "2026-12-11",
+   "matched": [
+    "care",
+    "children",
+    "disabled",
+    "holiday",
+    "part"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "reporting-care-concerns-england",
+    "care-workers-england",
+    "cqc-compliance-england"
+   ],
+   "why": "Extends Care Standards Act Part 2 registration to supported accommodation and disabled children's holiday schemes in England."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1315/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Magistrates’ Courts (Amendment) Rules 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1315/made",
+   "date": "2026-12-11",
+   "matched": [
+    "courts"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "crime-justice",
+    "domestic-abuse-court-orders-england-wales",
+    "small-claims-england-wales"
+   ],
+   "why": "Magistrates' court procedure changes could affect criminal, protection order, and civil claim guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1320/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The AWE Pension Scheme (Transfer of Assets) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1320/made",
+   "date": "2026-12-11",
+   "matched": [
+    "pension"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "workplace-pension-opt-out",
+    "pension-protection-fund"
+   ],
+   "why": "Regulations on transferring AWE pension scheme assets could affect pension scheme rules and member entitlements."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1293/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Employment Rights Act 2025 (Commencement No. 7) (Amendment) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1293/made",
+   "date": "2026-12-11",
+   "matched": [
+    "employment"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "employment-pay",
+    "unfair-dismissal",
+    "zero-hours"
+   ],
+   "why": "Employment Rights Act 2025 commencement changes unfair dismissal, zero-hours and related employee protections."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
+   "url": "https://www.gov.uk/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
+   "date": "2026-12-11",
+   "matched": [
+    "private",
+    "vehicle"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "vehicles-driving",
+    "tax-rental-income-holiday-lets",
+    "limited-company-tax-accounts-closing"
+   ],
+   "why": "VAT treatment of taxi and private hire operators may affect driver tax and business obligations"
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Make Work Pay: revised code of practice on dismissal and re-engagement",
+   "url": "https://www.gov.uk/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement",
+   "date": "2026-12-11",
+   "matched": [
+    "dismissal",
+    "pay",
+    "work"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "fire-and-rehire-gb",
+    "fire-and-rehire-northern-ireland",
+    "unfair-dismissal"
+   ],
+   "why": "Revised code on dismissal and re-engagement directly affects fire-and-rehire and dismissal guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1294/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) (Amendment) (No. 2) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1294/made",
+   "date": "2026-12-10",
+   "matched": [
+    "employment",
+    "tribunals"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "employment-tribunal-gb",
+    "employment-tribunal-northern-ireland",
+    "tribunals-disputes"
+   ],
+   "why": "Amends early conciliation exemptions and tribunal procedure rules, affecting tribunal claim guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/370/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Private Residential Tenancies (Joint Tenancies) (Scotland) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/370/made",
+   "date": "2026-12-10",
+   "matched": [
+    "private",
+    "tenancies"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "eviction-scotland",
+    "older-tenancies-scotland",
+    "housing-tenancy"
+   ],
+   "why": "Scottish joint tenancy regulations directly affect Scottish tenancy and eviction rights content."
+  },
+  {
+   "id": "bill:4209:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Tax Reliefs Bill",
+   "url": "https://bills.parliament.uk/bills/4209",
+   "date": "2026-12-10",
+   "matched": [
+    "tax"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "tax-rental-income-holiday-lets",
+    "tax-relief-work-expenses",
+    "money-tax"
+   ],
+   "why": "Tax Reliefs Bill could change tax reliefs covered by these guides."
+  },
+  {
+   "id": "bill:4313:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Social Security (Marriage) Bill",
+   "url": "https://bills.parliament.uk/bills/4313",
+   "date": "2026-12-10",
+   "matched": [
+    "social"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "benefits-unemployed",
+    "universal-credit-appeals-gb",
+    "family-elderly-benefits"
+   ],
+   "why": "Bill concerns social security and marriage, likely affecting benefit rules tied to couples."
+  },
+  {
+   "id": "bill:4161:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Homes and Planning Bill",
+   "url": "https://bills.parliament.uk/bills/4161",
+   "date": "2026-12-10",
+   "matched": [
+    "homes",
+    "planning"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "planning-permission-homes-england",
+    "housing-tenancy",
+    "landlord-obligations-england"
+   ],
+   "why": "Homes and Planning Bill second reading could change planning and housing rules affecting these guides."
+  },
+  {
+   "id": "bill:4174:2nd reading (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Lords)",
+   "title": "Short-term Leases (Disclosure of Information) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4174",
+   "date": "2026-12-10",
+   "matched": [
+    "short",
+    "term"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "leasehold-england-wales",
+    "leasehold",
+    "landlord-obligations-england"
+   ],
+   "why": "Bill concerns disclosure of information on short-term leases, affecting leasehold rules."
+  },
+  {
+   "id": "bill:4345:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Incitement to Sexual Violence (Prohibition) Bill",
+   "url": "https://bills.parliament.uk/bills/4345",
+   "date": "2026-12-10",
+   "matched": [
+    "sexual"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "domestic-abuse",
+    "crime-justice",
+    "victims-of-crime-england-wales"
+   ],
+   "why": "Bill criminalises incitement to sexual violence, affecting criminal law and victims' guidance."
+  },
+  {
+   "id": "bill:4171:Committee stage (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Commons)",
+   "title": "Relationships and Sex Education (Further Education Sector) Bill",
+   "url": "https://bills.parliament.uk/bills/4171",
+   "date": "2026-12-09",
+   "matched": [
+    "education",
+    "sex"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "children-send",
+    "school-attendance-england",
+    "employer-obligations-gb"
+   ],
+   "why": "Bill would extend relationships and sex education duties to further education providers, affecting education and student-welfare guidance."
+  },
+  {
+   "id": "bill:4083:Consideration of Lords amendments (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Consideration of Lords amendments (Commons)",
+   "title": "Courts and Tribunals Bill",
+   "url": "https://bills.parliament.uk/bills/4083",
+   "date": "2026-12-09",
+   "matched": [
+    "courts",
+    "tribunals"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "tribunals-disputes",
+    "employment-tribunal-gb",
+    "employment-appeal-tribunal-gb"
+   ],
+   "why": "Courts and Tribunals Bill may change tribunal procedures and jurisdiction, affecting these guides."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/offshore-penalties-reform",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Offshore penalties reform",
+   "url": "https://www.gov.uk/government/consultations/offshore-penalties-reform",
+   "date": "2026-12-09",
+   "matched": [
+    "penalties"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "tax-rental-income-holiday-lets",
+    "tax-moving-to-from-uk",
+    "money-tax"
+   ],
+   "why": "Offshore penalties reform could alter tax penalty rules affecting these guides."
+  },
+  {
+   "id": "bill:4164:Committee stage (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Commons)",
+   "title": "Domestic Abuse Protection Orders (Amendment) Bill",
+   "url": "https://bills.parliament.uk/bills/4164",
+   "date": "2026-12-08",
+   "matched": [
+    "abuse"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "domestic-abuse-court-orders-england-wales",
+    "domestic-abuse",
+    "domestic-abuse-work-gb"
+   ],
+   "why": "Amends domestic abuse protection orders, which the England and Wales court orders guide covers."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/civil-legal-aid-eligibility-consultation",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Civil Legal Aid eligibility consultation",
+   "url": "https://www.gov.uk/government/consultations/civil-legal-aid-eligibility-consultation",
+   "date": "2026-12-08",
+   "matched": [
+    "aid",
+    "legal"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "legal-aid-england-wales",
+    "legal-aid-scotland",
+    "legal-aid-northern-ireland"
+   ],
+   "why": "Consultation on civil legal aid eligibility could change legal aid guides' eligibility rules."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "AI Chatbots: Closing gaps and updating the Online Safety Act’s Illegal Content Duties",
+   "url": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+   "date": "2026-12-08",
+   "matched": [
+    "closing",
+    "duties"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "data-protection",
+    "consumer-rights",
+    "crime-justice"
+   ],
+   "why": "Online Safety Act illegal content duties could affect AI chatbot rules touching data, consumers, and crime."
+  },
+  {
+   "id": "bill:4206:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Sporting and Physical Education Services (Value Added Tax Exemption) Bill",
+   "url": "https://bills.parliament.uk/bills/4206",
+   "date": "2026-12-07",
+   "matched": [
+    "education",
+    "tax"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "tax-rental-income-holiday-lets",
+    "money-tax",
+    "limited-company-tax-accounts-closing"
+   ],
+   "why": "VAT exemption bill for sporting services could affect VAT-related tax guidance, though only tangentially."
+  },
+  {
+   "id": "bill:4205:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Hospitality Services (Value Added Tax Exemption) Bill",
+   "url": "https://bills.parliament.uk/bills/4205",
+   "date": "2026-12-07",
+   "matched": [
+    "tax"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "money-tax",
+    "tax-rental-income-holiday-lets",
+    "limited-company-tax-accounts-closing"
+   ],
+   "why": "Bill proposes VAT exemption for hospitality services, affecting business tax rules and pricing."
+  },
+  {
+   "id": "bill:4222:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "BBC Licence Fee Non-Payment (Decriminalisation for Over-75s) Bill",
+   "url": "https://bills.parliament.uk/bills/4222",
+   "date": "2026-12-07",
+   "matched": [
+    "licence"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "money-tax",
+    "benefits-unemployed",
+    "crime-justice"
+   ],
+   "why": "Bill would change criminal enforcement of TV licence non-payment for over-75s, affecting crime and money guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/210/2026-12-01",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The State Pension Revaluation for Transitional Pensions Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/210/2026-12-01",
+   "date": "2026-12-03",
+   "matched": [
+    "pension",
+    "pensions"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "state-pension-northern-ireland",
+    "pensions",
+    "benefits-northern-ireland"
+   ],
+   "why": "Revalues transitional state pensions in Northern Ireland, affecting NI pension amounts stated in guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/209/2026-12-01",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The State Pension Debits and Credits (Revaluation) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/209/2026-12-01",
+   "date": "2026-12-03",
+   "matched": [
+    "pension"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "state-pension-northern-ireland",
+    "benefits-northern-ireland",
+    "pensions"
+   ],
+   "why": "Revalues Northern Ireland state pension debits and credits, affecting pension guidance."
+  },
+  {
+   "id": "bill:4342:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Water Company Executives (Repeat Environmental Offences) Bill",
+   "url": "https://bills.parliament.uk/bills/4342",
+   "date": "2026-12-03",
+   "matched": [
+    "company",
+    "water"
+   ],
+   "first_seen": "2026-12-14",
+   "ai": true,
+   "guides": [
+    "employer-obligations",
+    "crime-justice",
+    "employer-insolvency-gb"
+   ],
+   "why": "Bill targets repeat environmental offences by company executives; could affect corporate director liability guidance."
+  },
+  {
+   "id": "bill:4340:1st reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 1st reading (Commons)",
+   "title": "Water Company Executives (Repeat Environmental Offences) Bill",
+   "url": "https://bills.parliament.uk/bills/4340",
+   "date": "2026-12-01",
+   "matched": [
+    "company",
+    "water"
+   ],
+   "first_seen": "2026-12-07",
+   "ai": true,
+   "guides": [
+    "employer-obligations",
+    "health-safety",
+    "consumer-rights"
+   ],
+   "why": "Bill targets water company executives over repeat environmental offences; guides on corporate obligations could be affected."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1272/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Data (Use and Access) Act 2025 (Commencement No. 11) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1272/made",
+   "date": "2026-12-04",
+   "matched": [
+    "access",
+    "data"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "data-protection",
+    "subject-access-requests",
+    "freedom-of-information-uk"
+   ],
+   "why": "Data (Use and Access) Act commencement changes UK GDPR data rights and subject access request rules."
+  },
+  {
+   "id": "bill:4319:Committee stage (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Commons)",
+   "title": "Energy Independence Bill",
+   "url": "https://bills.parliament.uk/bills/4319",
+   "date": "2026-12-04",
+   "matched": [
+    "energy"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "energy-bill-disputes-gb",
+    "energy-bill-disputes-northern-ireland",
+    "epc-renting-england-wales"
+   ],
+   "why": "Energy bill legislation could alter energy supplier rules and tenant efficiency standards."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/make-work-pay-modernising-the-agency-work-regulatory-framework",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Make Work Pay: modernising the Agency Work Regulatory Framework",
+   "url": "https://www.gov.uk/government/consultations/make-work-pay-modernising-the-agency-work-regulatory-framework",
+   "date": "2026-12-04",
+   "matched": [
+    "agency",
+    "pay",
+    "work"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "agency-workers-gb",
+    "agency-workers-northern-ireland",
+    "employment-pay"
+   ],
+   "why": "Consultation on modernising agency work rules could change agency worker rights."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1268/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Care and Support (Charging and Assessment of Resources) (Amendment) (No. 3) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1268/made",
+   "date": "2026-12-03",
+   "matched": [
+    "assessment",
+    "care"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "care-needs-assessment-england",
+    "social-care",
+    "care-needs-assessment-wales"
+   ],
+   "why": "Amends care charging and assessment rules, affecting social care funding guidance across nations."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/360/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The National Health Service Superannuation and Pension Schemes (Miscellaneous Amendment) (Scotland) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/360/made",
+   "date": "2026-12-03",
+   "matched": [
+    "health",
+    "pension"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "nhs-staff-scotland",
+    "pensions",
+    "nhs-complaints-scotland"
+   ],
+   "why": "Amends NHS Scotland superannuation and pension scheme rules affecting NHS staff pension entitlements."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/358/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "Act of Adjournal (Criminal Procedure Rules 1996 Amendment) (Criminal Justice Modernisation and Abusive Domestic Behaviour Reviews (Scotland) Act 2025) (Amendment) 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/358/made",
+   "date": "2026-12-03",
+   "matched": [
+    "criminal",
+    "justice"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "crime-justice-scotland",
+    "domestic-abuse-court-orders-scotland",
+    "domestic-abuse"
+   ],
+   "why": "Scottish criminal procedure rules amendment affects domestic abuse court orders and criminal justice processes."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/357/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/357/made",
+   "date": "2026-12-03",
+   "matched": [
+    "legal"
+   ],
+   "first_seen": "2026-12-05",
+   "ai": true,
+   "guides": [
+    "legal-aid-scotland",
+    "crime-justice-scotland",
+    "bankruptcy-scotland"
+   ],
+   "why": "Scottish legal services regulation changes could affect legal aid, advice and court-related guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/210/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The State Pension Revaluation for Transitional Pensions Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/210/made",
+   "date": "2026-12-03",
+   "matched": [
+    "pension",
+    "pensions"
+   ],
+   "first_seen": "2026-12-03",
+   "ai": true,
+   "guides": [
+    "state-pension-northern-ireland",
+    "pensions",
+    "benefits-northern-ireland"
+   ],
+   "why": "Revalues transitional pensions in Northern Ireland, affecting state pension amounts described in these guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/209/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The State Pension Debits and Credits (Revaluation) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/209/made",
+   "date": "2026-12-03",
+   "matched": [
+    "pension"
+   ],
+   "first_seen": "2026-12-03",
+   "ai": true,
+   "guides": [
+    "state-pension-northern-ireland",
+    "benefits-northern-ireland",
+    "pensions"
+   ],
+   "why": "Revaluation order changes Northern Ireland state pension debits and credits amounts"
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1263/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Requirements for School Food and Drink Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1263/made",
+   "date": "2026-12-02",
+   "matched": [
+    "school"
+   ],
+   "first_seen": "2026-12-03",
+   "ai": true,
+   "guides": [
+    "school-admissions-england",
+    "school-attendance-england",
+    "children-send"
+   ],
+   "why": "School food and drink requirements affect school operations, plausibly touching children's school-related rights guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/361/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Qualifications Scotland and His Majesty’s Chief Inspector of Education in Scotland (Miscellaneous Listings) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/361/made",
+   "date": "2026-12-02",
+   "matched": [
+    "education"
+   ],
+   "first_seen": "2026-12-03",
+   "ai": true,
+   "guides": [
+    "school-exclusions-scotland",
+    "school-attendance-scotland",
+    "send-appeals-scotland"
+   ],
+   "why": "Scottish education regulations on qualifications and inspection may affect school processes covered by these Scottish guides."
+  },
+  {
+   "id": "bill:4208:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Employment Bill",
+   "url": "https://bills.parliament.uk/bills/4208",
+   "date": "2026-12-02",
+   "matched": [
+    "employment"
+   ],
+   "first_seen": "2026-12-03",
+   "ai": true,
+   "guides": [
+    "employment-pay",
+    "unfair-dismissal",
+    "zero-hours-gb"
+   ],
+   "why": "Second reading of an Employment Bill could change employment rights like unfair dismissal, pay, and zero-hours rules."
+  },
+  {
+   "id": "bill:4065:Royal Assent (Unassigned)",
+   "source": "UK Parliament",
+   "kind": "bill: Royal Assent (Unassigned)",
+   "title": "Armed Forces Bill",
+   "url": "https://bills.parliament.uk/bills/4065",
+   "date": "2026-12-02",
+   "matched": [
+    "armed",
+    "forces"
+   ],
+   "first_seen": "2026-12-02",
+   "ai": true,
+   "guides": [
+    "armed-forces",
+    "service-complaints",
+    "veterans"
+   ],
+   "why": "Royal Assent to Armed Forces Bill changes service law, complaints, and veterans' rights."
+  },
+  {
+   "id": "bill:4083:3rd reading (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: 3rd reading (Lords)",
+   "title": "Courts and Tribunals Bill",
+   "url": "https://bills.parliament.uk/bills/4083",
+   "date": "2026-12-02",
+   "matched": [
+    "courts",
+    "tribunals"
+   ],
+   "first_seen": "2026-12-02",
+   "ai": true,
+   "guides": [
+    "tribunals-disputes",
+    "employment-tribunal-gb",
+    "employment-appeal-tribunal-gb"
+   ],
+   "why": "Courts and Tribunals Bill reforms tribunal structure and procedure, affecting tribunal guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1251/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Social Security Contributions (Payment for Cancelled, Moved or Curtailed Shift) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1251/made",
+   "date": "2026-12-01",
+   "matched": [
+    "social"
+   ],
+   "first_seen": "2026-12-02",
+   "ai": true,
+   "guides": [
+    "zero-hours",
+    "employment-pay",
+    "national-insurance-uk"
+   ],
+   "why": "Regulations on payment for cancelled or curtailed shifts affect pay rights and National Insurance treatment of shift payments."
+  },
+  {
+   "id": "bill:4202:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "National Police Chiefs' Council (Guidance) Bill",
+   "url": "https://bills.parliament.uk/bills/4202",
+   "date": "2026-12-01",
+   "matched": [
+    "council",
+    "police"
+   ],
+   "first_seen": "2026-12-02",
+   "ai": true,
+   "guides": [
+    "police-officers",
+    "police-misconduct-performance-england-wales",
+    "police-misconduct-performance-northern-ireland"
+   ],
+   "why": "Bill on police guidance may alter police officer rights and misconduct procedures."
+  },
+  {
+   "id": "bill:4179:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Work Experience (Schools) Bill",
+   "url": "https://bills.parliament.uk/bills/4179",
+   "date": "2026-11-30",
+   "matched": [
+    "experience",
+    "schools",
+    "work"
+   ],
+   "first_seen": "2026-12-01",
+   "ai": true,
+   "guides": [
+    "interns-work-experience",
+    "children-send",
+    "employment-pay"
+   ],
+   "why": "Bill on school work experience could alter rules for pupils' placements and pay."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1246/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Private Rented Sector Database Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1246/made",
+   "date": "2026-11-30",
+   "matched": [
+    "private",
+    "rented"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "rental-property-register-england",
+    "landlord-obligations-england",
+    "epc-renting-england-wales"
+   ],
+   "why": "Private rented sector database regulations affect landlord registration duties in England."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1248/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Crime and Policing Act 2026 (Youth Diversion Orders: Statutory Guidance) (England and Wales) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1248/made",
+   "date": "2026-11-30",
+   "matched": [
+    "crime",
+    "policing"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "crime-justice",
+    "victims-of-crime-england-wales",
+    "crime-justice-scotland"
+   ],
+   "why": "Youth diversion orders affect England and Wales criminal justice procedures for young people."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Education for all: a national curriculum with ambition for every child",
+   "url": "https://www.gov.uk/government/consultations/education-for-all-a-national-curriculum-with-ambition-for-every-child",
+   "date": "2026-11-30",
+   "matched": [
+    "child",
+    "education"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "school-attendance-england",
+    "school-admissions-england",
+    "school-exclusions-england"
+   ],
+   "why": "National curriculum consultation could affect England school rules guides, possibly including attendance, admissions or exclusions"
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/updating-foster-care-standards-and-guidance",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Updating foster care standards and guidance",
+   "url": "https://www.gov.uk/government/consultations/updating-foster-care-standards-and-guidance",
+   "date": "2026-11-30",
+   "matched": [
+    "care",
+    "foster"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "foster-carers-england",
+    "foster-carer-pay",
+    "foster-carers-wales"
+   ],
+   "why": "Foster care standards and guidance changes would affect foster carer guides."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/improving-help-and-child-protection-revised-framework",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Improving help and child protection: revised framework",
+   "url": "https://www.gov.uk/government/consultations/improving-help-and-child-protection-revised-framework",
+   "date": "2026-11-30",
+   "matched": [
+    "child"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "send-appeals-england",
+    "school-exclusions-england",
+    "reporting-care-concerns-england"
+   ],
+   "why": "Child protection and help framework revisions could affect SEND, exclusions, and care concern guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/187/2026-11-30",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The County Courts (Financial Limits) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/187/2026-11-30",
+   "date": "2026-11-11",
+   "matched": [
+    "courts"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "small-claims-northern-ireland",
+    "debt-help-northern-ireland",
+    "statute-barred-debt-northern-ireland"
+   ],
+   "why": "County Courts financial limits govern small claims and debt recovery thresholds in Northern Ireland."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/188/2026-11-30",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The County Court (Amendment) Rules (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/188/2026-11-30",
+   "date": "2026-11-11",
+   "matched": [
+    "court"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "eviction-northern-ireland",
+    "small-claims-northern-ireland",
+    "debt-insolvency"
+   ],
+   "why": "County Court rules in Northern Ireland affect possession and small claims procedure."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/186/2026-11-30",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Universal Credit, Personal Independence Payment, Jobseeker’s Allowance and Employment and Support Allowance (Claims and Payments) (Amendment No. 2) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/186/2026-11-30",
+   "date": "2026-11-11",
+   "matched": [
+    "allowance",
+    "credit",
+    "employment",
+    "universal"
+   ],
+   "first_seen": "2026-11-30",
+   "ai": true,
+   "guides": [
+    "benefits-northern-ireland",
+    "universal-credit-appeals-northern-ireland",
+    "pip-appeals"
+   ],
+   "why": "Amends Universal Credit, PIP, JSA and ESA claims and payments rules in Northern Ireland."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1252/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Children (Prescribed Orders - Jersey) (England) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1252/made",
+   "date": "2026-11-27",
+   "matched": [
+    "children",
+    "orders"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "foster-adoption-surrogacy",
+    "family-rights-england-wales",
+    "children-send"
+   ],
+   "why": "Prescribed orders for children, likely touching care arrangements and family law in England."
+  },
+  {
+   "id": "bill:4254:2nd reading (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Lords)",
+   "title": "Immigration and Asylum Bill",
+   "url": "https://bills.parliament.uk/bills/4254",
+   "date": "2026-11-27",
+   "matched": [
+    "asylum",
+    "bill",
+    "immigration"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "asylum-support",
+    "right-to-work-checks",
+    "work-visas-sponsorship"
+   ],
+   "why": "Bill could change asylum support, right-to-work checks and work visa sponsorship rules."
+  },
+  {
+   "id": "bill:4083:Report stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Report stage (Lords)",
+   "title": "Courts and Tribunals Bill",
+   "url": "https://bills.parliament.uk/bills/4083",
+   "date": "2026-11-27",
+   "matched": [
+    "bill",
+    "courts",
+    "tribunals"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "tribunals-disputes",
+    "employment-tribunal-gb",
+    "employment-tribunal-northern-ireland"
+   ],
+   "why": "Bill reforms tribunal structure and procedure, which could alter tribunal guidance."
+  },
+  {
+   "id": "bill:4065:Consideration of Commons amendments and / or reasons (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Consideration of Commons amendments and / or reasons (Lords)",
+   "title": "Armed Forces Bill",
+   "url": "https://bills.parliament.uk/bills/4065",
+   "date": "2026-11-27",
+   "matched": [
+    "armed",
+    "bill",
+    "forces"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "armed-forces",
+    "service-complaints",
+    "armed-forces-compensation"
+   ],
+   "why": "Armed Forces Bill amendments may change service rights, complaints and compensation rules."
+  },
+  {
+   "id": "bill:4229:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Domestic Energy (Value Added Tax) Bill",
+   "url": "https://bills.parliament.uk/bills/4229",
+   "date": "2026-11-27",
+   "matched": [
+    "bill",
+    "domestic",
+    "energy",
+    "tax"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "energy-bill-disputes-gb",
+    "energy-bill-disputes-northern-ireland",
+    "money-tax"
+   ],
+   "why": "Could change VAT treatment of domestic energy bills, affecting energy bill disputes guidance."
+  },
+  {
+   "id": "bill:4230:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Exemption from Value Added Tax (Listed Places of Worship) Bill",
+   "url": "https://bills.parliament.uk/bills/4230",
+   "date": "2026-11-27",
+   "matched": [
+    "bill",
+    "tax"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "money-tax",
+    "council-tax-discounts-england",
+    "tax-moving-to-from-uk"
+   ],
+   "why": "Bill changes VAT exemption for listed places of worship, affecting tax guidance."
+  },
+  {
+   "id": "bill:4150:2nd reading (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Lords)",
+   "title": "Health and Disability Benefits Reform Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4150",
+   "date": "2026-11-27",
+   "matched": [
+    "benefits",
+    "bill",
+    "disability",
+    "health"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "pip-appeals",
+    "disability-illness",
+    "benefits-unemployed"
+   ],
+   "why": "Lords second reading of a health and disability benefits reform bill could change PIP and disability benefit rules."
+  },
+  {
+   "id": "bill:4171:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Relationships and Sex Education (Further Education Sector) Bill",
+   "url": "https://bills.parliament.uk/bills/4171",
+   "date": "2026-11-27",
+   "matched": [
+    "education",
+    "sex"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "children-send",
+    "employer-obligations"
+   ],
+   "why": "Bill would extend relationships and sex education duties to further education providers, affecting education-related obligations."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1239/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Greater London Authority (Consolidated Council Tax Requirement Procedure) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1239/made",
+   "date": "2026-11-26",
+   "matched": [
+    "council",
+    "tax"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "council-tax"
+   ],
+   "why": "Changes GLA council tax requirement procedure, affecting London precept details in the council tax guide."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1240/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Civil and Criminal Legal Aid (Remuneration) and Prohibition of Cross-Examination in Person (Fees of Court-Appointed Qualified Legal Representatives) (Amendment) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1240/made",
+   "date": "2026-11-26",
+   "matched": [
+    "aid",
+    "court",
+    "criminal",
+    "fees",
+    "legal"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "legal-aid-england-wales",
+    "legal-aid-scotland",
+    "legal-aid-northern-ireland"
+   ],
+   "why": "Amends legal aid remuneration and cross-examination fee rules for court-appointed representatives."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1243/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Occupational Pensions (Revaluation) Order 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1243/made",
+   "date": "2026-11-26",
+   "matched": [
+    "pensions"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "pension-protection-fund"
+   ],
+   "why": "Revaluation order may change how occupational pension benefits are increased and reported."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1238/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Pension Protection Fund (Pension Compensation) (Amendment) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1238/made",
+   "date": "2026-11-26",
+   "matched": [
+    "compensation",
+    "fund",
+    "pension",
+    "protection"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "pension-protection-fund",
+    "pensions",
+    "employer-insolvency-gb"
+   ],
+   "why": "Amends PPF pension compensation rules, which the pension-protection-fund guide's compensation details rely on."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1247/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Sandwell and West Birmingham Hospitals National Health Service Trust (Establishment) and the City Hospital National Health Service Trust and Sandwell Healthcare National Health Service Trust (Dissolution) (Amendment) Order 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1247/made",
+   "date": "2026-11-26",
+   "matched": [
+    "health",
+    "national",
+    "service"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "nhs-staff-england-wales",
+    "nhs-complaints-england"
+   ],
+   "why": "Changes NHS trust establishment and dissolution in Sandwell and Birmingham; affects employer and complaints details."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1231/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Renters’ Rights Act 2025 (Commencement No. 4) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1231/made",
+   "date": "2026-11-26",
+   "matched": [
+    "renters"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "eviction-england",
+    "landlord-obligations-england",
+    "possession-claims-england"
+   ],
+   "why": "Commencement regulations set when Renters' Rights Act tenancy and possession changes take effect in England."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1241/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Pension Schemes Act 2026 (Commencement No. 2 and Transitional Provisions) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1241/made",
+   "date": "2026-11-26",
+   "matched": [
+    "pension"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "workplace-pension-opt-out",
+    "pensions",
+    "nest-pension"
+   ],
+   "why": "Commencement regulations bring Pension Schemes Act 2026 provisions into force, affecting workplace pension rules."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1232/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Care Planning, Placement and Case Review (England) (Amendment and Transitional Provision) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1232/made",
+   "date": "2026-11-26",
+   "matched": [
+    "care",
+    "planning"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "foster-carers-england",
+    "foster-carers-wales",
+    "reporting-care-concerns-england"
+   ],
+   "why": "Amends England care planning and placement rules, likely affecting foster carer and looked-after child guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/356/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Bankruptcy and Attachment (Miscellaneous Amendment) (Scotland) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/356/made",
+   "date": "2026-11-26",
+   "matched": [
+    "bankruptcy"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "bankruptcy-scotland",
+    "debt-help-england-wales",
+    "debt-deductions-from-wages-gb"
+   ],
+   "why": "Scottish bankruptcy and attachment rules may change debt, bankruptcy and wage-deduction guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/354/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Crime and Policing Act 2026 (Commencement No. 1) (Scotland) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/354/made",
+   "date": "2026-11-26",
+   "matched": [
+    "crime",
+    "policing"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "crime-justice-scotland",
+    "crime-justice",
+    "police-misconduct-performance-england-wales"
+   ],
+   "why": "Scottish commencement of Crime and Policing Act 2026 may alter Scottish criminal justice and policing rules."
+  },
+  {
+   "id": "bill:4164:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Domestic Abuse Protection Orders (Amendment) Bill",
+   "url": "https://bills.parliament.uk/bills/4164",
+   "date": "2026-11-26",
+   "matched": [
+    "abuse",
+    "bill",
+    "domestic",
+    "orders",
+    "protection"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "domestic-abuse-court-orders-england-wales",
+    "domestic-abuse",
+    "domestic-abuse-work-gb"
+   ],
+   "why": "Amends Domestic Abuse Protection Orders, which the England and Wales court orders guide covers."
+  },
+  {
+   "id": "bill:4319:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Energy Independence Bill",
+   "url": "https://bills.parliament.uk/bills/4319",
+   "date": "2026-11-26",
+   "matched": [
+    "bill",
+    "energy"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "energy-bill-disputes-gb",
+    "energy-bill-disputes-northern-ireland"
+   ],
+   "why": "Energy bill that may change supplier rules and bill dispute processes."
+  },
+  {
+   "id": "bill:4124:Committee stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Lords)",
+   "title": "Health Bill",
+   "url": "https://bills.parliament.uk/bills/4124",
+   "date": "2026-11-26",
+   "matched": [
+    "bill",
+    "health"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "nhs-staff-england-wales",
+    "nhs-complaints-england",
+    "social-care"
+   ],
+   "why": "Lords committee stage Health Bill could change NHS staff, complaints and social care rules."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/legal-framework-for-using-facial-recognition-in-law-enforcement",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Legal framework for using facial recognition in law enforcement",
+   "url": "https://www.gov.uk/government/consultations/legal-framework-for-using-facial-recognition-in-law-enforcement",
+   "date": "2026-11-26",
+   "matched": [
+    "enforcement",
+    "legal",
+    "recognition"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "crime-justice",
+    "data-protection",
+    "police-officers-england-wales"
+   ],
+   "why": "Consultation on police facial recognition law could change police powers and data protection rules."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/updating-general-consents-on-council-land",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Updating general consents on council land",
+   "url": "https://www.gov.uk/government/consultations/updating-general-consents-on-council-land",
+   "date": "2026-11-26",
+   "matched": [
+    "council"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "housing-tenancy",
+    "planning-permission-homes-england",
+    "homelessness-england"
+   ],
+   "why": "Council land consents may affect housing and planning rules on council property"
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1237/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Water Supply and Sewerage Services (Customer Service Standards) (Amendment) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1237/made",
+   "date": "2026-11-25",
+   "matched": [
+    "service",
+    "standards",
+    "water"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "complaints-public",
+    "housing-complaints-england",
+    "energy-bill-disputes-gb"
+   ],
+   "why": "Water customer service standards govern complaints and billing disputes with water companies, affecting consumer complaint guidance."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1226/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The State Pension Debits and Credits (Revaluation) Order 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1226/made",
+   "date": "2026-11-25",
+   "matched": [
+    "pension",
+    "state"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "state-pension-gb",
+    "state-pension-northern-ireland",
+    "national-insurance-uk"
+   ],
+   "why": "Revalues state pension debits and credits, which may change amounts stated in these pension guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1225/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The State Pension Revaluation for Transitional Pensions Order 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1225/made",
+   "date": "2026-11-25",
+   "matched": [
+    "pension",
+    "pensions",
+    "state"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "state-pension-gb",
+    "state-pension-northern-ireland",
+    "pensions"
+   ],
+   "why": "Revalues transitional state pensions, which affects the state pension rates these guides explain."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/uksi/2026/1212/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Domestic Abuse Act 2021 (Commencement No. 10) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/uksi/2026/1212/made",
+   "date": "2026-11-25",
+   "matched": [
+    "abuse",
+    "domestic"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "domestic-abuse",
+    "domestic-abuse-work-gb",
+    "domestic-abuse-court-orders-england-wales"
+   ],
+   "why": "Commencement of Domestic Abuse Act 2021 provisions likely alters domestic abuse rights and court orders."
+  },
+  {
+   "id": "bill:4125:Report stage (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Report stage (Commons)",
+   "title": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4125",
+   "date": "2026-11-25",
+   "matched": [
+    "bill",
+    "consumer",
+    "protection"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "flight-delay-compensation",
+    "consumer-rights"
+   ],
+   "why": "Aviation consumer protection bill could change passenger delay and compensation rights."
+  },
+  {
+   "id": "bill:4148:2nd reading (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Lords)",
+   "title": "Regulated Professions (Freedom of Speech) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4148",
+   "date": "2026-11-25",
+   "matched": [
+    "bill",
+    "freedom",
+    "regulated"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "employer-obligations",
+    "whistleblowing-gb",
+    "discrimination-at-work-gb"
+   ],
+   "why": "Freedom of speech bill for regulated professions could affect employee speech rights and employer duties."
+  },
+  {
+   "id": "bill:4251:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Domestic Abuse (Pets etc) Bill",
+   "url": "https://bills.parliament.uk/bills/4251",
+   "date": "2026-11-25",
+   "matched": [
+    "abuse",
+    "bill",
+    "domestic"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "domestic-abuse",
+    "domestic-abuse-court-orders-england-wales",
+    "victims-of-crime-england-wales"
+   ],
+   "why": "Bill could add pet protections to domestic abuse orders, affecting England and Wales guidance."
+  },
+  {
+   "id": "bill:4332:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Powers of Attorney Bill",
+   "url": "https://bills.parliament.uk/bills/4332",
+   "date": "2026-11-24",
+   "matched": [
+    "attorney",
+    "bill"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "power-of-attorney-england-wales",
+    "power-of-attorney-scotland",
+    "power-of-attorney-northern-ireland"
+   ],
+   "why": "Bill reforms powers of attorney law, affecting these guides' content."
+  },
+  {
+   "id": "bill:4126:Report stage (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: Report stage (Commons)",
+   "title": "Social Housing Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4126",
+   "date": "2026-11-24",
+   "matched": [
+    "bill",
+    "housing",
+    "social"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "housing-complaints-england",
+    "repairs-damp-mould-england",
+    "housing-tenancy"
+   ],
+   "why": "Could change social housing tenants' complaints, repairs and tenancy rights in England."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/post-16-level-2-and-3-qualifications-2028-health-and-care",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Post-16 level 2 and 3 qualifications 2028: health and care",
+   "url": "https://www.gov.uk/government/consultations/post-16-level-2-and-3-qualifications-2028-health-and-care",
+   "date": "2026-11-24",
+   "matched": [
+    "care",
+    "health"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "care-workers-england",
+    "apprentices-england",
+    "social-care"
+   ],
+   "why": "Consultation on post-16 health and care qualifications could affect care worker and apprenticeship pathways."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/potential-uk-thailand-free-trade-agreement",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Potential UK-Thailand free trade agreement",
+   "url": "https://www.gov.uk/government/consultations/potential-uk-thailand-free-trade-agreement",
+   "date": "2026-11-24",
+   "matched": [
+    "trade"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "work-visas-sponsorship"
+   ],
+   "why": "Trade deal could include temporary worker mobility and visa provisions affecting sponsorship rules."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Legislative proposals to address broadband rollout in leasehold flats",
+   "url": "https://www.gov.uk/government/consultations/legislative-proposals-to-address-broadband-rollout-in-leasehold-flats",
+   "date": "2026-11-24",
+   "matched": [
+    "broadband",
+    "leasehold"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "leasehold",
+    "leasehold-england-wales",
+    "flat-owners-scotland"
+   ],
+   "why": "Broadband rollout legislation could change leaseholder rights and landlord access to flats."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/surplus-flexibilities-for-defined-benefit-pension-schemes-unlocking-value-for-employers-and-scheme-members",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Surplus Flexibilities for Defined Benefit Pension Schemes: Unlocking Value for Employers and Scheme Members",
+   "url": "https://www.gov.uk/government/consultations/surplus-flexibilities-for-defined-benefit-pension-schemes-unlocking-value-for-employers-and-scheme-members",
+   "date": "2026-11-24",
+   "matched": [
+    "benefit",
+    "employers",
+    "pension",
+    "scheme"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "pensions",
+    "pension-protection-fund"
+   ],
+   "why": "Consultation on defined benefit surplus rules could change scheme member and employer pension rights."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/198/2026-11-18",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Health and Safety (Miscellaneous Repeals, Revocations and Amendments) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/198/2026-11-18",
+   "date": "2026-11-23",
+   "matched": [
+    "health",
+    "safety"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "health-safety-at-work-gb",
+    "health-safety-at-work-northern-ireland",
+    "health-safety"
+   ],
+   "why": "Northern Ireland health and safety regulations amended or repealed, affecting relevant guides"
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/199/2026-11-18",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Gas Safety (Management) (Amendment) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/199/2026-11-18",
+   "date": "2026-11-23",
+   "matched": [
+    "gas",
+    "safety"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "housing-complaints-northern-ireland",
+    "landlord-obligations-northern-ireland",
+    "repairs-damp-mould-northern-ireland"
+   ],
+   "why": "Gas safety regulations for Northern Ireland affect landlord duties and tenant repair rights there."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/194/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Insolvency (Amendment) (2026 Act) (Commencement No. 1 and Transitional Provisions) (Amendment) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/194/made",
+   "date": "2026-11-23",
+   "matched": [
+    "insolvency"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "bankruptcy-northern-ireland",
+    "employer-insolvency-northern-ireland",
+    "debt-help-northern-ireland"
+   ],
+   "why": "Northern Ireland insolvency commencement order may change bankruptcy, employer insolvency and debt rules."
+  },
+  {
+   "id": "bill:4308:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Armed Forces Compensation Scheme and War Pension Scheme (Report) Bill",
+   "url": "https://bills.parliament.uk/bills/4308",
+   "date": "2026-11-23",
+   "matched": [
+    "armed",
+    "bill",
+    "compensation",
+    "forces",
+    "pension",
+    "scheme"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "armed-forces-compensation",
+    "veterans",
+    "armed-forces"
+   ],
+   "why": "Bill would amend Armed Forces Compensation and War Pension schemes, affecting claims guidance."
+  },
+  {
+   "id": "bill:4134:Committee stage (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: Committee stage (Lords)",
+   "title": "European Union (Withdrawal Arrangements) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4134",
+   "date": "2026-11-23",
+   "matched": [
+    "bill",
+    "union"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "eu-settlement-scheme",
+    "settlement-evisas",
+    "right-to-work-checks"
+   ],
+   "why": "Withdrawal arrangements bill could alter EU citizens' settlement and immigration status rules."
+  },
+  {
+   "id": "bill:4295:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Personal Data (Digital Twins) Bill",
+   "url": "https://bills.parliament.uk/bills/4295",
+   "date": "2026-11-23",
+   "matched": [
+    "bill",
+    "data"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "data-protection",
+    "subject-access-requests"
+   ],
+   "why": "Bill would regulate personal data processing, including digital twins, affecting data rights guidance."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/iaa-consultation-on-new-financial-penalty-powers",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "IAA consultation on new financial penalty powers",
+   "url": "https://www.gov.uk/government/consultations/iaa-consultation-on-new-financial-penalty-powers",
+   "date": "2026-11-23",
+   "matched": [
+    "penalty"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "regulated-immigration-advice"
+   ],
+   "why": "Immigration Advice Authority consultation on financial penalties could change how regulated immigration advisers are policed and sanctioned."
+  },
+  {
+   "id": "bill:4261:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Mental Capacity (Duty to Assess) Bill",
+   "url": "https://bills.parliament.uk/bills/4261",
+   "date": "2026-11-20",
+   "matched": [
+    "bill",
+    "capacity",
+    "mental"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "power-of-attorney-england-wales",
+    "care-needs-assessment-england",
+    "care-needs-assessment-wales"
+   ],
+   "why": "Bill concerns mental capacity assessment duties, which affect England and Wales capacity and care guidance."
+  },
+  {
+   "id": "bill:4331:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Commonhold and Leasehold Reform Bill",
+   "url": "https://bills.parliament.uk/bills/4331",
+   "date": "2026-11-20",
+   "matched": [
+    "bill",
+    "leasehold"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "leasehold-england-wales",
+    "leasehold"
+   ],
+   "why": "Bill reforms commonhold and leasehold law, affecting England and Wales leasehold rights and obligations."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/345/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "Act of Adjournal (Criminal Procedure Rules 1996 Amendment) (Criminal Justice Modernisation and Abusive Domestic Behaviour Reviews (Scotland) Act 2025) 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/345/made",
+   "date": "2026-11-19",
+   "matched": [
+    "criminal",
+    "domestic",
+    "justice"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "crime-justice-scotland",
+    "domestic-abuse-court-orders-scotland",
+    "victims-of-crime-scotland"
+   ],
+   "why": "Scottish criminal procedure rules amended for domestic abuse; affects criminal justice and protective orders guidance."
+  },
+  {
+   "id": "bill:4334:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Park Homes Bill",
+   "url": "https://bills.parliament.uk/bills/4334",
+   "date": "2026-11-19",
+   "matched": [
+    "bill",
+    "homes",
+    "park"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "park-homes-england"
+   ],
+   "why": "Park Homes Bill could change park home residents' rights and site owner obligations in England."
+  },
+  {
+   "id": "bill:4149:2nd reading (Lords)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Lords)",
+   "title": "Mental Health Support (Sentence of Detention and Imprisonment for Public Protection) Bill [HL]",
+   "url": "https://bills.parliament.uk/bills/4149",
+   "date": "2026-11-19",
+   "matched": [
+    "bill",
+    "health",
+    "mental",
+    "protection",
+    "public",
+    "support"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "crime-justice",
+    "spent-convictions-england-wales",
+    "mental-health-work"
+   ],
+   "why": "Bill concerns mental health support for people on IPP sentences, touching criminal justice and mental health provisions."
+  },
+  {
+   "id": "bill:4312:2nd reading (Commons)",
+   "source": "UK Parliament",
+   "kind": "bill: 2nd reading (Commons)",
+   "title": "Perinatal Mental Health Assessments Bill",
+   "url": "https://bills.parliament.uk/bills/4312",
+   "date": "2026-11-19",
+   "matched": [
+    "bill",
+    "health",
+    "mental"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "mental-health-work",
+    "mental-health-at-work-gb",
+    "disability-illness"
+   ],
+   "why": "Perinatal mental health assessments bill may affect workplace mental health support and disability-related entitlements."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/nhs-pension-scheme-proposed-changes-for-april-2027",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "NHS Pension Scheme: proposed changes for April 2027",
+   "url": "https://www.gov.uk/government/consultations/nhs-pension-scheme-proposed-changes-for-april-2027",
+   "date": "2026-11-19",
+   "matched": [
+    "nhs",
+    "pension",
+    "scheme"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "nhs-staff-england-wales",
+    "nhs-staff-scotland",
+    "health-social-care-staff-northern-ireland"
+   ],
+   "why": "Proposed NHS Pension Scheme changes from April 2027 could affect NHS staff pension guidance."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/upfront-funding-for-mainstream-schools-creating-a-local-send-inclusion-formula",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Upfront funding for mainstream schools: creating a ‘local SEND inclusion formula’",
+   "url": "https://www.gov.uk/government/consultations/upfront-funding-for-mainstream-schools-creating-a-local-send-inclusion-formula",
+   "date": "2026-11-19",
+   "matched": [
+    "schools",
+    "send"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "children-send",
+    "send-appeals-england"
+   ],
+   "why": "Consultation on school SEND funding formula could change England SEND support and appeals information."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/moving-to-commonhold-banning-leasehold-for-new-flats",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Moving to commonhold: banning leasehold for new flats",
+   "url": "https://www.gov.uk/government/consultations/moving-to-commonhold-banning-leasehold-for-new-flats",
+   "date": "2026-11-19",
+   "matched": [
+    "leasehold",
+    "moving"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "leasehold",
+    "leasehold-england-wales"
+   ],
+   "why": "Proposed ban on new leasehold flats would change future leasehold rights and commonhold options in England and Wales."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/343/made",
+   "source": "legislation.gov.uk",
+   "kind": "commencement order",
+   "title": "The Air Departure Tax (Scotland) Act 2017 (Commencement No. 2) Regulations 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/343/made",
+   "date": "2026-11-19",
+   "matched": [
+    "tax"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "flight-delay-compensation",
+    "money-tax",
+    "tax-moving-to-from-uk"
+   ],
+   "why": "Scottish air departure tax commencement may affect travel-related tax explanations and passenger costs."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/190/2026-11-16",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Police Act 1997 (Criminal Records) (Amendment No. 2) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/190/2026-11-16",
+   "date": "2026-11-18",
+   "matched": [
+    "criminal",
+    "police"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "criminal-record-checks-northern-ireland",
+    "spent-convictions-northern-ireland",
+    "right-to-work-checks"
+   ],
+   "why": "Amends Northern Ireland criminal records check regulations under Police Act 1997."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/data-standard-for-planning-applications",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Data standard for planning applications",
+   "url": "https://www.gov.uk/government/consultations/data-standard-for-planning-applications",
+   "date": "2026-11-18",
+   "matched": [
+    "data",
+    "planning"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "planning-permission-homes-england"
+   ],
+   "why": "Planning application data standard may change how England planning permission is applied for."
+  },
+  {
+   "id": "govuk:consultation_outcome:/government/consultations/make-work-pay-revised-tipping-code-of-practice",
+   "source": "GOV.UK",
+   "kind": "consultation answered",
+   "title": "Make Work Pay: revised tipping code of practice",
+   "url": "https://www.gov.uk/government/consultations/make-work-pay-revised-tipping-code-of-practice",
+   "date": "2026-11-17",
+   "matched": [
+    "pay",
+    "work"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "minimum-wage",
+    "employment-pay",
+    "employer-obligations-gb"
+   ],
+   "why": "Government consultation response on tipping code could change guidance on tips and pay."
+  },
+  {
+   "id": "govuk:open_consultation:/government/consultations/consultation-on-proposed-merchant-shipping-and-fishing-vessels-provision-and-use-of-work-equipment-amendment-regulations-2027",
+   "source": "GOV.UK",
+   "kind": "consultation opened",
+   "title": "Consultation on Proposed Merchant Shipping and Fishing Vessels (Provision and Use of Work Equipment) (Amendment) Regulations 2027",
+   "url": "https://www.gov.uk/government/consultations/consultation-on-proposed-merchant-shipping-and-fishing-vessels-provision-and-use-of-work-equipment-amendment-regulations-2027",
+   "date": "2026-11-17",
+   "matched": [
+    "work"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "health-safety-at-work-gb",
+    "health-safety",
+    "employer-obligations-gb"
+   ],
+   "why": "Work equipment regulations for vessels could alter workplace health and safety duties."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/ssi/2026/341/made",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Mental Health (Care and Treatment) (Scotland) Act 2003 Remedial Order 2026",
+   "url": "http://www.legislation.gov.uk/ssi/2026/341/made",
+   "date": "2026-11-13",
+   "matched": [
+    "care",
+    "health",
+    "mental"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "mental-health-work",
+    "reporting-care-concerns-scotland",
+    "care-needs-assessment-scotland"
+   ],
+   "why": "Scottish mental health detention and treatment law change could affect mental health and care guides."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/187/2026-11-09",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The County Courts (Financial Limits) Order (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/187/2026-11-09",
+   "date": "2026-11-11",
+   "matched": [
+    "courts"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "small-claims-northern-ireland",
+    "debt-help-northern-ireland",
+    "statute-barred-debt-northern-ireland"
+   ],
+   "why": "Changes county court financial limits in Northern Ireland, affecting small claims and debt recovery thresholds."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/188/2026-11-09",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The County Court (Amendment) Rules (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/188/2026-11-09",
+   "date": "2026-11-11",
+   "matched": [
+    "court"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "small-claims-northern-ireland",
+    "eviction-northern-ireland",
+    "possession-claims-england"
+   ],
+   "why": "County Court rules changes affect Northern Ireland court procedures, touching claims and possession processes."
+  },
+  {
+   "id": "leg:http://www.legislation.gov.uk/nisr/2026/186/2026-11-09",
+   "source": "legislation.gov.uk",
+   "kind": "new regulations",
+   "title": "The Universal Credit, Personal Independence Payment, Jobseeker’s Allowance and Employment and Support Allowance (Claims and Payments) (Amendment No. 2) Regulations (Northern Ireland) 2026",
+   "url": "http://www.legislation.gov.uk/nisr/2026/186/2026-11-09",
+   "date": "2026-11-11",
+   "matched": [
+    "allowance",
+    "claims",
+    "credit",
+    "employment",
+    "support",
+    "universal"
+   ],
+   "first_seen": "2026-11-28",
+   "ai": true,
+   "guides": [
+    "benefits-northern-ireland",
+    "universal-credit-appeals-northern-ireland",
+    "unemployed-claims-northern-ireland"
+   ],
+   "why": "Changes Northern Ireland claims and payments rules for UC, PIP, JSA and ESA."
+  }
+ ],
+ "added_today": 38,
+ "new_7d": 38,
+ "sources": {
+  "legislation.gov.uk ukpga": "ok (20)",
+  "legislation.gov.uk uksi": "ok (20)",
+  "legislation.gov.uk asp": "ok (20)",
+  "legislation.gov.uk ssi": "ok (20)",
+  "legislation.gov.uk asc": "ok (20)",
+  "legislation.gov.uk anaw": "ok (20)",
+  "legislation.gov.uk wsi": "ok (20)",
+  "legislation.gov.uk nia": "ok (20)",
+  "legislation.gov.uk nisr": "ok (20)",
+  "UK Parliament bills": "ok (76)",
+  "GOV.UK consultation opened": "ok (25)",
+  "GOV.UK consultation closed": "ok (3)",
+  "GOV.UK consultation answered": "ok (24)",
+  "GOV.UK draft legislation": "ok (0)"
+ },
+ "sources_failed": 0,
+ "sources_total": 14,
+ "ai_checked": 48,
+ "ai_dropped": 10,
+ "ai_usage": {
+  "calls": 48,
+  "input_tokens": 199638,
+  "output_tokens": 3737,
+  "credit_low": false,
+  "errors": 0
+ },
+ "ai_shadow": {
+  "free_model": "openai/gpt-oss-120b",
+  "questions": 48,
+  "free_answered": 40,
+  "free_not_used": 8,
+  "waited_secs": 325,
+  "compared_on": "relevant",
+  "agreed": 32,
+  "disagreed": 8,
+  "free_answer_unreadable": 0,
+  "rows": [
+   {
+    "tag": "Armed Forces Act 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"armed-forces\", \"service-complaints\", \"armed-forces-compensation\"], \"why\": \"Armed Forces Act 2026 may change service personnel rights, complaints, and compensation provisions.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"armed-forces\",\"armed-forces-compensation\"],\"why\":\"Updates service duties, benefits, and compensation rules\"}",
+    "not_used": "",
+    "secs": 0.8,
+    "agree": true
+   },
+   {
+    "tag": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) (Information) and (Fees) (Amendment) Regulatio",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"consumer-rights\", \"faulty-goods\", \"tribunals-disputes\"], \"why\": \"Amends consumer alternative dispute resolution rules under DMCC Act, affecting consumer complaint routes.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"consumer-rights\",\"complaints-public\",\"small-claims-england-wales\"],\"why\":\"ADR fee changes alter consumer dispute handling and small‑claims processes\"}",
+    "not_used": "",
+    "secs": 0.8,
+    "agree": true
+   },
+   {
+    "tag": "The Education (Information About Individual Pupils) (England) (Amendment) (No. 2) Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"school-attendance-england\", \"school-exclusions-england\", \"school-admissions-england\"], \"why\": \"Amends England pupil information regulations, which govern school data sharing relevant to attendance, exclusions and admissions.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"children-send\", \"data-protection\", \"school-exclusions-england\"], \"why\": \"Regulations alter pupil data sharing, impacting SEND and school data handling\"}",
+    "not_used": "",
+    "secs": 8.9,
+    "agree": true
+   },
+   {
+    "tag": "The Medicines (Pharmacies) (Responsible Pharmacist) Rules Order of Council 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Pharmacy responsible pharmacist rules concern medicines regulation, which no listed rights guide covers.\"}",
+    "free": null,
+    "not_used": "over the free limit",
+    "secs": 21.2
+   },
+   {
+    "tag": "The Housing (Tenancy Deposit Schemes) Order 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"landlord-obligations-england\", \"housing-tenancy\", \"eviction-rights\"], \"why\": \"Tenancy deposit scheme rules affect landlord obligations and tenant deposit recovery\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"housing-tenancy\",\"landlord-obligations-england\",\"landlord-obligations-wales\"],\"why\":\"2026 order updates tenancy deposit protection requirements in housing guides\"}",
+    "not_used": "",
+    "secs": 0.9,
+    "agree": true
+   },
+   {
+    "tag": "The Digital Markets, Competition and Consumers Act 2024 (Commencement No. 4) Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"consumer-rights\", \"faulty-goods\", \"flight-delay-compensation\"], \"why\": \"DMCC Act consumer enforcement and unfair practices provisions affect consumer rights and refund guidance.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"consumer-rights\", \"complaints-public\"], \"why\": \"Act introduces new digital consumer competition rules affecting consumer rights and complaints\"}",
+    "not_used": "",
+    "secs": 29.1,
+    "agree": true
+   },
+   {
+    "tag": "The Designation of Rural Primary Schools (England) Order 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"school-admissions-england\", \"school-attendance-england\", \"school-exclusions-england\"], \"why\": \"Designating rural primary schools in England likely affects admissions, attendance, and exclusions rules.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"school-admissions-england\",\"school-exclusions-england\",\"school-attendance-england\"],\"why\":\"Rural designation can alter admissions criteria and related exclusion/attendance rules\"}",
+    "not_used": "",
+    "secs": 22.8,
+    "agree": true
+   },
+   {
+    "tag": "The Landlord and Tenant (Litigation Costs) (England) Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"eviction-england\", \"possession-claims-england\", \"landlord-obligations-england\"], \"why\": \"Litigation costs regulations for England landlords and tenants would affect possession claim cost rules.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"eviction-rights\",\"landlord-obligations-england\",\"eviction-england\"],\"why\":\"Regulations alter landlord‑tenant litigation cost rules affecting evictions and obligations\"}",
+    "not_used": "",
+    "secs": 21.8,
+    "agree": true
+   },
+   {
+    "tag": "The Care Reform (Scotland) Act 2025 (Commencement No. 2) Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"care-needs-assessment-scotland\", \"social-care\", \"reporting-care-concerns-scotland\"], \"why\": \"Scottish care reform commencement may alter care assessment and concern-reporting rules.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"care-workers-scotland\",\"care-needs-assessment-scotland\",\"social-care\"],\"why\":\"Commencement activates new care duties in Scotland affecting workers and assessments\"}",
+    "not_used": "",
+    "secs": 0.7,
+    "agree": true
+   },
+   {
+    "tag": "The Victims and Witnesses (Registered Medical Practitioners) (Scotland) Order 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"victims-of-crime-scotland\", \"crime-justice-scotland\", \"medical-standards-driving\"], \"why\": \"Scottish victims and witnesses rules for registered medical practitioners could affect victim-support and related Scottish guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"victims-of-crime-scotland\",\"crime-justice-scotland\"],\"why\":\"Updates rights for medical practitioner victims/witnesses affecting Scotland crime and victim guides.\"}",
+    "not_used": "",
+    "secs": 16.1,
+    "agree": true
+   },
+   {
+    "tag": "The Deposit and Return Scheme for Scotland (Designation of Scheme Administrator) Amendment Order 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"consumer-rights\", \"faulty-goods\", \"landlord-obligations-scotland\"], \"why\": \"Deposit return scheme affects consumer drinks purchases and refunds in Scotland.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"consumer-rights\"], \"why\": \"Deposit scheme alters consumer refund rights for containers\"}",
+    "not_used": "",
+    "secs": 22.8,
+    "agree": true
+   },
+   {
+    "tag": "The Deposit and Return Scheme for Scotland Amendment Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"housing-tenancy\", \"landlord-obligations-scotland\", \"epc-renting-scotland\"], \"why\": \"Deposit return scheme rules affect Scottish tenancy deposit and landlord obligations.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"consumer-rights\"],\"why\":\"Amends container deposit rules affecting consumer purchase refunds\"}",
+    "not_used": "",
+    "secs": 3.8,
+    "agree": true
+   },
+   {
+    "tag": "The Regulation of Legal Services (Scotland) Act 2025 (Commencement No. 2 and Transitional Provisions) Amendment Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"legal-aid-scotland\", \"small-claims-scotland\", \"bankruptcy-scotland\"], \"why\": \"Scottish legal services regulation affects legal aid, advice and court-related guidance for Scotland.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"legal-aid-scotland\"],\"why\":\"Amends regulation of legal services, potentially affecting legal aid rules in Scotland\"}",
+    "not_used": "",
+    "secs": 22.1,
+    "agree": true
+   },
+   {
+    "tag": "The Council Tax (Administration and Enforcement) (Scotland) Amendment Regulations 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"council-tax\", \"council-tax-discounts-scotland\", \"debt-help-scotland\"], \"why\": \"Scottish council tax administration and enforcement rules changed, affecting these guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"council-tax\",\"council-tax-discounts-scotland\"],\"why\":\"Amends Scottish council tax enforcement rules affecting tax guide.\"}",
+    "not_used": "",
+    "secs": 2.6,
+    "agree": true
+   },
+   {
+    "tag": "The Agricultural Schemes (Data Publication) Regulations (Northern Ireland) 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Agricultural data publication regulations for Northern Ireland don't bear on any listed rights guide.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"farm-workers-northern-ireland\",\"data-protection\",\"farm-workers-england\"],\"why\":\"Regulations affect data handling for agricultural schemes impacting farm workers' privacy.\"}",
+    "not_used": "",
+    "secs": 2.7,
+    "agree": false
+   },
+   {
+    "tag": "The Pension Protection Fund (Pension Compensation) (Amendment) Regulations (Northern Ireland) 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"pension-protection-fund\", \"pensions\", \"employer-insolvency-northern-ireland\"], \"why\": \"Amends Northern Irish pension compensation rules, affecting PPF guidance for NI scheme members.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"pensions\", \"employer-obligations-northern-ireland\", \"employee-rights-northern-ireland\"], \"why\": \"Amended PPF rules affect NI pension entitlements and employer duties\"}",
+    "not_used": "",
+    "secs": 2.8,
+    "agree": true
+   },
+   {
+    "tag": "The Occupational Pensions (Revaluation) Order (Northern Ireland) 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"pensions\", \"state-pension-northern-ireland\", \"workplace-pension-opt-out\"], \"why\": \"Revalues occupational pensions in Northern Ireland, affecting pension guidance for NI workers.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"pensions\",\"workplace-pension-opt-out\",\"nest-pension\"],\"why\":\"NI revaluation changes occupational pension benefit calculations\"}",
+    "not_used": "",
+    "secs": 2.8,
+    "agree": true
+   },
+   {
+    "tag": "The Greenhouse Gas Emissions Trading Scheme (Amendment) Regulations (Northern Ireland) 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Greenhouse gas emissions trading regulations target carbon trading for industry, not individual employment, benefits, housing or consumer rights covered by these guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"energy-bill-disputes-northern-ireland\",\"energy-bill-disputes-gb\"],\"why\":\"Regulations may alter energy costs, impacting billing disputes guidance\"}",
+    "not_used": "",
+    "secs": 3.9,
+    "agree": false
+   },
+   {
+    "tag": "The Tobacco and Vapes Act 2026 (Age of Sale Notices and Consequential Amendments) Regulations (Northern Ireland) 2026",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Tobacco and vape age-of-sale notice rules; no listed guide covers this topic.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"consumer-rights\",\"young-workers-northern-ireland\",\"health-safety-at-work-northern-ireland\"],\"why\":\"New age‑sale notices affect consumer and youth employment guidance\"}",
+    "not_used": "",
+    "secs": 3.9,
+    "agree": false
+   },
+   {
+    "tag": "Arup Employee Trust Bill",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Arup Employee Trust Bill concerns a private employee trust arrangement, not a change to UK rights law covered by these guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"employee-rights-gb\",\"employer-obligations-gb\",\"worker-status-gb\"],\"why\":\"May affect employee trust rules, impacting employee rights and employer obligations\"}",
+    "not_used": "",
+    "secs": 2.7,
+    "agree": false
+   },
+   {
+    "tag": "Commonhold and Leasehold Reform Bill",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"leasehold\", \"leasehold-england-wales\", \"leasehold-northern-ireland\"], \"why\": \"Commonhold and Leasehold Reform Bill could change leasehold rules in England and Wales.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"leasehold\", \"leasehold-england-wales\", \"leasehold-northern-ireland\"], \"why\": \"Bill reforms leasehold/commonhold, impacting leasehold guidance now or later\"}",
+    "not_used": "",
+    "secs": 3.7,
+    "agree": true
+   },
+   {
+    "tag": "Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL]",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"flight-delay-compensation\", \"consumer-rights\", \"package-holiday-refunds\"], \"why\": \"Civil aviation consumer protection bill could change passenger compensation and refund rules.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"flight-delay-compensation\",\"package-holiday-refunds\",\"consumer-rights\"],\"why\":\"Bill updates airline passenger rights and compensation rules\"}",
+    "not_used": "",
+    "secs": 3.7,
+    "agree": true
+   },
+   {
+    "tag": "Health Bill",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"nhs-staff-england-wales\", \"nhs-complaints-england\", \"health-social-care-staff-northern-ireland\"], \"why\": \"Health Bill at Lords Report stage could alter NHS staff and complaints rules.\"}",
+    "free": null,
+    "not_used": "over the free limit",
+    "secs": 7.2
+   },
+   {
+    "tag": "National Register of Asylum Accommodation Bill",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"asylum-support\", \"housing-tenancy\", \"no-recourse-public-funds\"], \"why\": \"Bill creates register of asylum accommodation, affecting asylum support and housing provisions for asylum seekers.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"no-recourse-public-funds\",\"regulated-immigration-advice\",\"housing-tenancy\"],\"why\":\"Bill creates register affecting asylum seekers' accommodation and related rights\"}",
+    "not_used": "",
+    "secs": 12.1,
+    "agree": true
+   },
+   {
+    "tag": "Leasehold and Freehold Reform Act 2024",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"leasehold\", \"leasehold-england-wales\", \"leasehold-northern-ireland\"], \"why\": \"Act reforms leasehold and freehold law, affecting leasehold guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"leasehold-england-wales\",\"leasehold-northern-ireland\",\"leasehold\"],\"why\":\"Act reforms leasehold terms, impacting leasehold guidance now or later\"}",
+    "not_used": "",
+    "secs": 3.7,
+    "agree": true
+   },
+   {
+    "tag": "Regulated Professions (Freedom of Speech) Bill [HL]",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"employee-rights-gb\", \"employer-obligations-gb\", \"whistleblowing-gb\"], \"why\": \"Freedom of speech bill for regulated professions could alter employee speech protections and employer disciplinary obligations.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"teachers-england\",\"whistleblowing-gb\",\"professional-drivers-gb\"],\"why\":\"Bill may protect speech rights of regulated professionals like teachers, drivers, whistleblowers\"}",
+    "not_used": "",
+    "secs": 4.2,
+    "agree": true
+   },
+   {
+    "tag": "Health and Disability Benefits Reform Bill [HL]",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"benefits-england-wales\", \"benefits-scotland\", \"pip-appeals\"], \"why\": \"Health and disability benefits reform bill could change PIP, benefit rules, and appeals\"}",
+    "free": null,
+    "not_used": "over the free limit",
+    "secs": 7.2
+   },
+   {
+    "tag": "Mental Health Support (Sentence of Detention and Imprisonment for Public Protection) Bill [HL]",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"crime-justice\", \"mental-health-work\", \"crime-justice-scotland\"], \"why\": \"Bill concerns mental health support for IPP sentence prisoners, affecting criminal justice and mental health guidance.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"crime-justice\",\"mental-health-work\",\"mental-health-at-work-gb\"],\"why\":\"Bill adds mental health support duties for detained offenders\"}",
+    "not_used": "",
+    "secs": 15.0,
+    "agree": true
+   },
+   {
+    "tag": "Citizenship Education Bill [HL]",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Citizenship education bill concerns school curriculum, not employment, benefits, housing or other rights covered by these guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"school-admissions-england\",\"school-exclusions-england\",\"school-attendance-england\"],\"why\":\"Bill mandates citizenship curriculum, affecting school policies and guidance\"}",
+    "not_used": "",
+    "secs": 22.8,
+    "agree": false
+   },
+   {
+    "tag": "Extending Awaab's Law to private rented tenancies and to licences",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"repairs-damp-mould-england\", \"landlord-obligations-england\", \"hmo-england\"], \"why\": \"Extends Awaab's Law damp and mould timescales to private rentals and licences, affecting landlord duties.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"repairs-damp-mould-england\",\"landlord-obligations-england\",\"housing-tenancy\"],\"why\":\"Extends landlord duty to fix damp/mould in private rentals, affecting those guides\"}",
+    "not_used": "",
+    "secs": 21.7,
+    "agree": true
+   },
+   {
+    "tag": "Provisional Local Government Finance Settlement 2027 to 2028: consultation",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"council-tax\", \"council-tax-discounts-england\", \"council-tax-discounts-wales\"], \"why\": \"Local government finance settlement may affect council tax levels and discounts.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"council-tax\",\"council-tax-discounts-england\",\"council-tax-discounts-wales\"],\"why\":\"Settlement determines council tax rates and discount eligibility\"}",
+    "not_used": "",
+    "secs": 2.7,
+    "agree": true
+   },
+   {
+    "tag": "Defined Benefit Pension Scheme Sponsor Swaps",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"pensions\", \"pension-protection-fund\", \"state-pension-gb\"], \"why\": \"Consultation on defined benefit scheme sponsor changes affects member protections and pension guidance.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"pensions\",\"employer-obligations\",\"pension-protection-fund\"],\"why\":\"Sponsor swaps affect pension rules and employer duties\"}",
+    "not_used": "",
+    "secs": 3.8,
+    "agree": true
+   },
+   {
+    "tag": "Reforms to Community Infrastructure Levy exemptions for householder developers (self-builders and residential annexes/extensions)",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"housing-tenancy\", \"planning-permission-homes-england\", \"planning-permission-homes-wales\"], \"why\": \"Changes to CIL householder exemptions affect self-builders and home extensions, touching planning permission homeowner guidance.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"planning-permission-homes-england\",\"planning-permission-homes-wales\",\"planning-permission-homes-scotland\"],\"why\":\"CIL changes alter householder development planning advice\"}",
+    "not_used": "",
+    "secs": 20.7,
+    "agree": true
+   },
+   {
+    "tag": "Reforms to the Employment Tribunal",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"tribunals-disputes\", \"employment-tribunal-gb\", \"employment-appeal-tribunal-gb\"], \"why\": \"Consultation proposes changes to employment tribunal procedure, affecting these guides' claims processes.\"}",
+    "free": null,
+    "not_used": "over the free limit",
+    "secs": 3.2
+   },
+   {
+    "tag": "Make Work Pay: employment status reform and protections for the self-employed",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"self-employment\", \"worker-status-gb\", \"ir35\"], \"why\": \"Consultation on employment status reform could change self-employed and worker status rules.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"self-employment\", \"worker-status-gb\", \"gig-economy\"], \"why\": \"potentially alters self‑employment definition and worker status protections\"}",
+    "not_used": "",
+    "secs": 0.7,
+    "agree": true
+   },
+   {
+    "tag": "National Standards for taxi and private hire vehicle licensing",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Taxi and private hire licensing standards are not covered by any listed guide's subject matter.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"vehicles-driving\",\"professional-drivers-gb\",\"professional-drivers-northern-ireland\"],\"why\":\"Updates licensing standards affecting professional driver guidance\"}",
+    "not_used": "",
+    "secs": 3.6,
+    "agree": false
+   },
+   {
+    "tag": "Local Government Pensions Scheme: technical consultation on draft regulations",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"pensions\", \"state-pension-gb\", \"pension-protection-fund\"], \"why\": \"Draft LGPS regulations consultation could alter public-sector pension rules described in the pensions guide.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"pensions\",\"employer-obligations-gb\",\"employer-obligations\"],\"why\":\"draft rules could modify local government pension guidance\"}",
+    "not_used": "",
+    "secs": 0.8,
+    "agree": true
+   },
+   {
+    "tag": "Interim contribution reviews in the Local Government Pension Scheme",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"pensions\", \"state-pension-gb\", \"employer-obligations-gb\"], \"why\": \"Local Government Pension Scheme contribution rules affect pension guidance for employees and employers\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"pensions\",\"pension-protection-fund\",\"workplace-pension-opt-out\"],\"why\":\"LGPS contribution review could modify pension contribution guidance\"}",
+    "not_used": "",
+    "secs": 11.6,
+    "agree": true
+   },
+   {
+    "tag": "Minimum standards for telecoms operators' handling of complaints from landowners",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"Telecoms operators' complaint handling for landowners is not covered by any listed guide's subject matter.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"consumer-rights\",\"complaints-public\",\"housing-complaints-england\"],\"why\":\"Sets telecom complaint standards, impacting consumer and public complaint guidance.\"}",
+    "not_used": "",
+    "secs": 0.8,
+    "agree": false
+   },
+   {
+    "tag": "Make Work Pay: revised code of practice on dismissal and re-engagement",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"fire-and-rehire-gb\", \"fire-and-rehire-northern-ireland\", \"employee-rights-gb\"], \"why\": \"Consultation on dismissal and re-engagement code directly affects fire-and-rehire guidance.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"unfair-dismissal\",\"fire-and-rehire-gb\",\"employee-rights-gb\"],\"why\":\"New dismissal code may affect unfair dismissal and fire‑and‑rehire guidance\"}",
+    "not_used": "",
+    "secs": 0.7,
+    "agree": true
+   },
+   {
+    "tag": "Smart Secure Electricity Systems (SSES) Programme: first phase energy smart appliances regulations",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"energy-bill-disputes-gb\", \"energy-bill-disputes-northern-ireland\", \"money-tax\"], \"why\": \"Energy smart appliance rules affect consumer energy bills and tariffs covered by these guides.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"energy-bill-disputes-gb\",\"energy-bill-disputes-northern-ireland\",\"consumer-rights\"],\"why\":\"Regulation alters appliance energy use, impacting billing disputes and consumer protection\"}",
+    "not_used": "",
+    "secs": 0.9,
+    "agree": true
+   },
+   {
+    "tag": "Banning the sale of high-caffeine energy drinks to children",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"A ban on selling high-caffeine energy drinks to children concerns consumer product sales, not any listed rights guide topic.\"}",
+    "free": "{\"relevant\": true, \"guides\": [\"consumer-rights\"], \"why\": \"sale ban impacts consumer protection rights for children\"}",
+    "not_used": "",
+    "secs": 22.1,
+    "agree": false
+   },
+   {
+    "tag": "Home Energy Model: Energy Performance Certificates",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"epc-renting-england-wales\", \"epc-renting-scotland\", \"epc-renting-northern-ireland\"], \"why\": \"Consultation on Energy Performance Certificate methodology could change rental EPC rules and minimum standards.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"epc-renting-england-wales\",\"epc-renting-scotland\",\"epc-renting-northern-ireland\"],\"why\":\"New model may alter EPC calculations affecting renting guidance\"}",
+    "not_used": "",
+    "secs": 5.0,
+    "agree": true
+   },
+   {
+    "tag": "Reforms to the Energy Performance of Buildings regime",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"epc-renting-england-wales\", \"epc-renting-scotland\", \"epc-renting-northern-ireland\"], \"why\": \"Reforms to EPC rules affect minimum energy efficiency standards for rented properties, altering these guides.\"}",
+    "free": null,
+    "not_used": "over the free limit",
+    "secs": 22.2
+   },
+   {
+    "tag": "Local transport authorities and the licensing of taxis and private hire vehicles",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"vehicles-driving\", \"employment-pay\", \"gig-economy\"], \"why\": \"Licensing rules for taxis and private hire vehicles affect drivers' working conditions and pay.\"}",
+    "free": "{\"relevant\":true,\"guides\":[\"vehicles-driving\",\"professional-drivers-gb\",\"professional-drivers-northern-ireland\"],\"why\":\"Consultation may alter taxi/private hire licensing, affecting vehicle and professional driver guidance\"}",
+    "not_used": "",
+    "secs": 0.6,
+    "agree": true
+   },
+   {
+    "tag": "Local Government Pension Scheme in England and Wales: Scheme improvements (access and protections)",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"pensions\", \"pension-protection-fund\", \"workplace-pension-opt-out\"], \"why\": \"Consultation on Local Government Pension Scheme access and protections may change pension access rules.\"}",
+    "free": null,
+    "not_used": "run limit reached",
+    "secs": 0.0
+   },
+   {
+    "tag": "MHRA guideline on the use of external control arms based on real-world data to support regulatory decisions",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": false, \"guides\": [], \"why\": \"MHRA guidance on external control arms for drug regulatory decisions does not touch any UK employment, benefits, housing, or consumer rights guide.\"}",
+    "free": null,
+    "not_used": "run limit reached",
+    "secs": 0.0
+   },
+   {
+    "tag": "Criminal legal aid: Proposals for Advocates’ Graduated Fee Scheme reform",
+    "paid_model": "claude-haiku-5-5",
+    "free_model": "openai/gpt-oss-120b",
+    "paid": "{\"relevant\": true, \"guides\": [\"crime-justice-scotland\", \"legal-aid-scotland\", \"crime-justice\"], \"why\": \"Scottish advocate fee reform changes criminal legal aid rules that these guides describe.\"}",
+    "free": null,
+    "not_used": "run limit reached",
+    "secs": 0.0
+   }
+  ]
+ },
+ "result": "heads-up",
+ "why": "",
+ "counts": {
+  "items": 153,
+  "new_7d": 38,
+  "added_today": 38,
+  "sources_failed": 0,
+  "sources_total": 14,
+  "ai_calls": 48,
+  "ai_input_tokens": 199638,
+  "ai_output_tokens": 3737,
+  "ai_dropped": 10,
+  "ai_credit_low": false
+ }
+}

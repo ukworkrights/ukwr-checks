@@ -1,0 +1,2014 @@
+{
+ "boxes": 48457,
+ "urls": 4935,
+ "checked": 45888,
+ "ok": 45888,
+ "changed": [],
+ "gone": [],
+ "unread": [
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/2026-08/Apprenticeship%20Programmes%20-%20August%202026.pdf",
+   "why": "HTTP robots",
+   "boxes": 18
+  },
+  {
+   "url": "https://www.mygov.scot/primary-school-meals",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/free-eye-tests",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/refugees-support",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-fee-schedule-1-april-2026.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/register-of-insolvencies",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/who-can-get-trust-deed",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/other-types-of-debt-solution",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/debts",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/costs-of-trust-deed",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/assets-and-income",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/how-trust-deed-could-affect-you",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/if-circumstances-change",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-trust-deed/end-of-trust-deed",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-disability-payment",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-disability-payment/applicants",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-disability-payment/payments",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-disability-payment/how-to-apply",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-disability-payment/applied",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-disability-payment/decision",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/carer-support-payment/if-you-study",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/carer-support-payment/if-you-work",
+   "why": "HTTP 202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.mygov.scot/carer-support-payment/effect-on-other-benefits",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/who-should-apply",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/how-to-apply",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-child-payment/after-you-apply",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/winter-heating-payment",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/winter-heating-payment/eligibility",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-winter-heating-payment",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-winter-heating-payment/check-if-youre-eligible",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-winter-heating-payment/how-much-you-might-be-paid",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-welfare-fund",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-welfare-fund/crisis-grants",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/scottish-welfare-fund/community-care-grants",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-guide-healthcare-ni-18-may-2022.pdf",
+   "why": "HTTP robots",
+   "boxes": 27
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/publications/dhssps/hsc-eccu-1-2010.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2026-03/Circular%20HSC%20%28CHU%29%201%202026%20Charges%20for%20Residential%20Accommodation%202026%2027.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/personal-nursing-care/how-to-get-it",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/self-directed-support",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/personal-nursing-care/costs",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/personal-nursing-care",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.spso.org.uk/how-to-complain-about-public-service",
+   "why": "HTTP 403",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.spso.org.uk/time-limit-for-making-complaints-to-spso",
+   "why": "HTTP 403",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/statutory-guidance-accompany-social-care-self-directed-support-scotland-act-2013-updated-2025/pages/11/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.sssc.uk.com/registration/who-should-register-and-why/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/what-is-fitness-to-practise/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/raising-a-concern-with-us/",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/our-investigation-process/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.sssc.uk.com/dealing-with-concerns/hearings/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/articles/unfair-trading",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/police-stop-search",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/young-people-police",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/police-record",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/police-warning-fines",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/victim-witness-rights",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/spent-and-unspent-convictions",
+   "why": "HTTP 202",
+   "boxes": 17
+  },
+  {
+   "url": "https://www.mygov.scot/police-complaints",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/get-disclosure-verified",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme/application-types",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme/how-to-apply",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme/five-year-pvg",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/manage-pvg",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/manage-pvg/leave",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/list-of-regulated-roles",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme/regulated-roles",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/list-of-regulated-roles/education",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/list-of-regulated-roles/general",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme-lists",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme-lists/consideration-for-listing",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme-lists/consideration-assessment",
+   "why": "HTTP 202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme-lists/appeal-against-listing-decision",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-scheme-lists/apply-for-removal",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/pvg-referrals",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/what-is-personal-information/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/what-rights-do-i-have-over-my-personal-information/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/does-an-organisation-need-my-consent/",
+   "why": "HTTP 403",
+   "boxes": 6
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/your-right-to-be-informed-if-your-personal-data-is-being-used/",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/your-right-to-get-your-data-corrected/",
+   "why": "HTTP 403",
+   "boxes": 9
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/",
+   "why": "HTTP 403",
+   "boxes": 12
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/your-right-to-limit-what-an-organisation-does-with-your-information/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/your-right-to-data-portability/",
+   "why": "HTTP 403",
+   "boxes": 8
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/the-right-to-object-to-the-use-of-your-information/",
+   "why": "HTTP 403",
+   "boxes": 13
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/nuisance-calls/",
+   "why": "HTTP 403",
+   "boxes": 12
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/texts/",
+   "why": "HTTP 403",
+   "boxes": 19
+  },
+  {
+   "url": "https://ico.org.uk/make-a-complaint/nuisance-calls-and-messages/spam-texts-and-nuisance-calls/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-is-a-personal-data-breach-and-how-will-i-know-if-i-ve-been-affected-by-one/",
+   "why": "HTTP 403",
+   "boxes": 11
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-i-ve-been-affected-by-a-personal-data-breach/",
+   "why": "HTTP 403",
+   "boxes": 8
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/how-to-make-a-data-protection-complaint/",
+   "why": "HTTP 403",
+   "boxes": 10
+  },
+  {
+   "url": "https://ico.org.uk/make-a-complaint/data-protection-complaints/",
+   "why": "HTTP 403",
+   "boxes": 17
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/can-i-take-legal-action-against-the-organisation/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/data-protection-and-journalism/taking-your-case-to-court-and-claiming-compensation/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/make-a-complaint/data-protection-complaints/check-if-you-can-complain/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/summary-warrants",
+   "why": "HTTP 202",
+   "boxes": 17
+  },
+  {
+   "url": "https://www.mygov.scot/time-to-pay-debt",
+   "why": "HTTP 202",
+   "boxes": 37
+  },
+  {
+   "url": "https://www.mygov.scot/time-to-pay-debt/missed-payments",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/time-to-pay-debt/how-to-apply-for-time-to-pay",
+   "why": "HTTP 202",
+   "boxes": 22
+  },
+  {
+   "url": "https://www.mygov.scot/time-to-pay-debt/after-you-apply",
+   "why": "HTTP 202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.mygov.scot/sheriff-officer-powers-rights",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/sheriff-officer-powers-rights/entering-your-home-work",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/sheriff-officer-powers-rights/taking-things-you-own",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/sheriff-officer-powers-rights/complain-about-sheriff-officer",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/sheriff-officer-powers-rights/proof-of-identity",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/support-money-debt",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/who-can-apply-for-das",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/debts-you-can-include-with-das",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/how-to-apply-for-das",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/set-up-debt-payment-programme-through-das",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/apply-for-credit-during-das",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/change-of-circumstances",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/what-is-das/when-your-das-ends",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/report-loan-shark",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/f1-notes-for-uidance.pdf",
+   "why": "HTTP robots",
+   "boxes": 22
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/interdicts",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/interdict-against-spouse-civil-partner-or-someone-you-live-with",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/interdict-with-power-of-arrest",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/domestic-abuse-interdict",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/exclusion-order",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/social-housing-eviction/victim-survivor",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/social-housing-eviction/eviction-grounds",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/non-harassment-order",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/how-to-apply-for-an-order",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/if-someone-takes-an-order-against-you",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/legal-protection-against-abuse-and-harassment/legal-advice-and-other-support",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/2026-06/Factsheet%20-%20what%20to%20do%20when%20you%20have%20been%20made%20redundant%20in%20an%20insolvency%20situation.docx",
+   "why": "HTTP robots",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Calculate-redundancy-entitlement-table.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/payment-in-lieu-of-notice-explained.pdf",
+   "why": "HTTP robots",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/wrongful-termination",
+   "why": "HTTP 202",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-residential-tenancy-model-agreement/",
+   "why": "HTTP 202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/private-residential-tenancy",
+   "why": "HTTP 202",
+   "boxes": 38
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/tribunal-eviction",
+   "why": "HTTP 202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-give-notice",
+   "why": "HTTP 202",
+   "boxes": 18
+  },
+  {
+   "url": "https://www.mygov.scot/create-rent-increase-referral",
+   "why": "HTTP 202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/move-out",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-deposits/get-deposit-back",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-deposits/protection",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-deposits/deposit-not-protected",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-repairs",
+   "why": "HTTP 202",
+   "boxes": 25
+  },
+  {
+   "url": "https://www.mygov.scot/social-housing-eviction",
+   "why": "HTTP 202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.mygov.scot/carer-support-payment/additional-people-you-care-for",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/young-carer-grant",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/young-carer-grant/who-should-apply",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-winter-heating-payment/check-if-you-need-to-apply",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/pension-age-winter-heating-payment/when-youll-be-paid",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/parenting-plan/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.daera-ni.gov.uk/sites/default/files/2026-03/Agricultural%20Wages%20%28Amendment%29%20Order%202026.pdf",
+   "why": "HTTP robots",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.mygov.scot/tenement-repairs-common-areas",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/tenement-repairs-common-areas/tenement-management-scheme",
+   "why": "HTTP 202",
+   "boxes": 23
+  },
+  {
+   "url": "https://www.mygov.scot/tenement-repairs-common-areas/responsibility",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/title-deeds",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/tenement-repairs-common-areas/insurance",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/property-factors",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/property-factors/responsibilities",
+   "why": "HTTP 202",
+   "boxes": 14
+  },
+  {
+   "url": "https://www.mygov.scot/property-factors/fees",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/property-factors-scotland-act-2011-code-conduct-property-factors-2/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/property-factors/change-remove",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/property-factors/complaints",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2026-05/Foster%20care%20allowances%202026-27.pdf",
+   "why": "HTTP robots",
+   "boxes": 52
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-kinship-care-standards-amended-jan-2019.pdf",
+   "why": "HTTP robots",
+   "boxes": 26
+  },
+  {
+   "url": "https://www.mygov.scot/kinship-care",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/kinship-care/responsibilities-rights",
+   "why": "HTTP 202",
+   "boxes": 17
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/2",
+   "why": "HTTP 202",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/3",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/6",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/4",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/part-13-children-young-people-scotland-act-2014-support-kinship-care-kinship-care-assistance-scotland-order-2016-updated-guidance-2024/pages/5",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/kinship-care/help",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/kinship-care/in-kinship-care",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/private-foster-care",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/private-foster-care/private-foster-carer",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/private-foster-care/childs-parent",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/7/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-fostering-scotland-practice-guidance-local-authority-childrens-services/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/private-foster-care/in-private-foster-care",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/official-information/",
+   "why": "HTTP 403",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/organisations/scottish-information-commissioner",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/official-information/what-to-expect-after-making-an-information-request/",
+   "why": "HTTP 403",
+   "boxes": 13
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/official-information/preparing-and-submitting-your-information-request/",
+   "why": "HTTP 403",
+   "boxes": 5
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/official-information/what-to-do-if-you-are-dissatisfied-with-the-response/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/what-to-expect-from-the-ico-when-making-an-foi-or-eir-complaint/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/foi-and-eir-complaints/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2025-12/HE1%2025%20379860%20%20HSC%20%28AfC%29%20%286%29%202025%20-%20Agenda%20for%20Change%20Pay%20Arrangements%202025-26.pdf",
+   "why": "HTTP robots",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.health-ni.gov.uk/sites/default/files/2026-11/Letter%20to%20Employers%20-%20Uplift%20to%20National%20Living%20Wage%202026%2027_0.pdf",
+   "why": "HTTP robots",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-new-tenancy",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/repossession",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/sheriff-officer-powers-rights/eviction",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/10/",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/13/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/14/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/social-housing-allocations-scotland-practice-guide/pages/11/",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/social-housing-rights",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.spso.org.uk/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/scottish-social-housing-charter-november-2022/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/social-housing-rights/complaints",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/social-housing-rights/repairs",
+   "why": "HTTP 202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.spso.org.uk/complaintsprinciples",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.spso.org.uk/the-model-complaints-handling-procedures",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/difficulties-and-delays-the-complaints-process",
+   "why": "HTTP 403",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.spso.org.uk/how-we-handle-complaints",
+   "why": "HTTP 403",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/letting-agent-code-practice/pages/1/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/letting-agent-code-practice/pages/7/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/regulation-letting-agents-monitoring-compliance-enforcement-framework-updated-2021/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/letting-agent-code-practice/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-05/industrial-injuries-disablement-benefit-claim-form-bi100pd-guidance-notes.pdf",
+   "why": "HTTP robots",
+   "boxes": 20
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-07/industrial-injuries-disablement-bi100a-guidance-notes.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-05/list-diseases-bi100pd.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/private-residential-tenancies-landlords-guide/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/rental-discrimination-guidance-for-scotland/",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/tenancy-deposits-landlords",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1%28N%29.pdf",
+   "why": "HTTP robots",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/legal-aid/how-to-apply",
+   "why": "HTTP 202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.mygov.scot/legal-aid/pay-costs",
+   "why": "HTTP 202",
+   "boxes": 15
+  },
+  {
+   "url": "https://www.mygov.scot/report-legal-aid-fraud",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/liquidate-limited-company",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/home-cctv-systems/",
+   "why": "HTTP 403",
+   "boxes": 44
+  },
+  {
+   "url": "https://www.mygov.scot/make-noise-complaint",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/report-antisocial-behaviour",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/report-business-noise",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.ros.gov.uk/services/order-deeds/how-to-search-and-order-copies-of-documents-in-our-registers/property-boundaries",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/non-native-species-code-practice/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/non-native-species-code-practice/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.spso.org.uk/sites/spso/files/csa/NHSPublicFacingGuideJan2021.pdf",
+   "why": "HTTP 403",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.mygov.scot/nhs-complaints",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/nhs-staff-pay/pages/agenda-for-change-staff/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://inwo.spso.org.uk/national-whistleblowing-standards",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-1-early-resolution",
+   "why": "HTTP 403",
+   "boxes": 14
+  },
+  {
+   "url": "https://inwo.spso.org.uk/stage-2-investigation",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://inwo.spso.org.uk/node/262",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://inwo.spso.org.uk/your-complaint-ready-inwo",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/short-assured",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/tenant-information-pack-revised-december-2016/pages/3",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-rent-increase/assured",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-rent-increase/short-assured",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-rent-increase/regulated",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/assured",
+   "why": "HTTP 202",
+   "boxes": 24
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-eviction/regulated",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-disputes",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/parking-bus-lane-fine/penalty-charge-notice",
+   "why": "HTTP 202",
+   "boxes": 11
+  },
+  {
+   "url": "https://www.mygov.scot/parking-bus-lane-fine",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/low-emission-zones",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/low-emission-zones/vehicles",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/low-emission-zones/exemptions",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/parking-bus-lane-fine/bus-lane-charge-notice",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/parking-bus-lane-fine/excess-charge-notice",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/planning-circular-10-2009-planning-enforcement/pages/1/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-01-federated-ranks-pay/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-02-superintending-ranks-pay/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-03-senior-officers-pay/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-circular-2022-01-double-lock-rest-day-compensation/pages/1/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2023-07-short-notice-rest-day-working-allowance/pages/1/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/pnbs-circular-2026-06-carry-over-annual-leave/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/pnbs-circular-2026-05-maternity-adoption-pay/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/pnbs-circular-2026-05-maternity-adoption-pay/pages/1/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-07-maternity-adoption-support-leave/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-08-family-friendly-provisions/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2025-06-parental-bereavement-leave/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-04-allowances/pages/1/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/police-negotiating-board-scotland-circular-2026-04-allowances/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/2026-01/epa-notes-for-guidance.pdf",
+   "why": "HTTP robots",
+   "boxes": 39
+  },
+  {
+   "url": "https://www.mygov.scot/power-of-attorney",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/power-of-attorney/set-up-power-of-attorney",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.mygov.scot/power-of-attorney/as-attorney",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/guardianship",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/guardianship/cost-set-up-guardianship",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/rules-on-drivers-hours-and-tachographs-goods-vehicles-nov20-v2.pdf",
+   "why": "HTTP robots",
+   "boxes": 25
+  },
+  {
+   "url": "https://www.communities-ni.gov.uk/sites/default/files/publications/dsd/repairs-whose-job-is-it.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/10/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/16/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/15/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-repairs/landlord-access",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.mygov.scot/tenant-repairs/problems",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/7/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/right-repair/",
+   "why": "HTTP 202",
+   "boxes": 12
+  },
+  {
+   "url": "https://www.gov.scot/publications/repairing-standard-statutory-guidance-private-landlords/pages/11/",
+   "why": "HTTP 202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.mygov.scot/report-child-protection-concern",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/rights-mental-disorder",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/whistleblowing",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://inwo.spso.org.uk/what-whistleblowing",
+   "why": "HTTP 403",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-10/Circular%202026%2020%20-%20Open%20Enrolment%20in%20Primary%20Schools%20.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-01/Advice%20for%20P6%20Parents%20-%20January%202026.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%20-201210-waiting-list-guidance-english.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-08/Circular%202026%2015%20-%20Attendance%20and%20absence%20recording%2026%2027.pdf",
+   "why": "HTTP robots",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-08/Frequently%20asked%20questions%20-%20Pupil%20attendance%20and%20absence%20recording%202026%2027%20academic%20year.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 10
+  },
+  {
+   "url": "https://www.mygov.scot/free-school-transport",
+   "why": "HTTP 202",
+   "boxes": 13
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/school-transport-guidance-2025/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%202021-04%20-Suspensions%20and%20Expulsions%20Arrangements%20for%20pupils%20in%20grant-aided%20schools%20in%20Northern%20Ireland_0.pdf",
+   "why": "HTTP robots",
+   "boxes": 34
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 28
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/10/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.gov.scot/publications/respect-national-approach-anti-bullying/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/respect-national-approach-anti-bullying/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 16
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/9/",
+   "why": "HTTP 202",
+   "boxes": 34
+  },
+  {
+   "url": "https://www.gov.scot/publications/supporting-childrens-learning-statutory-guidance-education-additional-support-learning-scotland/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Public-Interest-Disclosure-PID-guidance.pdf",
+   "why": "HTTP robots",
+   "boxes": 25
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/small-claims-guide-8th-september-2022.pdf",
+   "why": "HTTP robots",
+   "boxes": 63
+  },
+  {
+   "url": "https://www.mygov.scot/respond-court-money",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-is-the-right-of-access/",
+   "why": "HTTP 403",
+   "boxes": 5
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-recognise-a-subject-access-request-sar/",
+   "why": "HTTP 403",
+   "boxes": 11
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/what-to-expect-after-making-a-subject-access-request/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/",
+   "why": "HTTP 403",
+   "boxes": 12
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/why-organisations-might-partially-or-fully-refuse-a-subject-access-request/",
+   "why": "HTTP 403",
+   "boxes": 5
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-find-and-retrieve-the-relevant-information/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/",
+   "why": "HTTP 403",
+   "boxes": 3
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/schools/pupils-info/",
+   "why": "HTTP 403",
+   "boxes": 15
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/",
+   "why": "HTTP 403",
+   "boxes": 6
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/health-information/",
+   "why": "HTTP 403",
+   "boxes": 10
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/social-work-information/",
+   "why": "HTTP 403",
+   "boxes": 4
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/are-there-any-special-cases/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/credit/",
+   "why": "HTTP 403",
+   "boxes": 7
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/",
+   "why": "HTTP 403",
+   "boxes": 2
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/getting-a-response-to-your-subject-access-request/",
+   "why": "HTTP 403",
+   "boxes": 6
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-we-force-a-person-to-make-a-sar/",
+   "why": "HTTP 403",
+   "boxes": 11
+  },
+  {
+   "url": "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/what-to-do-if-you-dont-get-a-response-or-youre-unhappy-with-it/",
+   "why": "HTTP 403",
+   "boxes": 5
+  },
+  {
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-the-right-of-access-be-enforced/",
+   "why": "HTTP 403",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/2026-01/Teachers%20Pay%20and%20Allowances%20from%201%20September%202025.pdf",
+   "why": "HTTP robots",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/de/1987-59-teachers-conditions-of-service.pdf",
+   "why": "HTTP robots",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.education-ni.gov.uk/sites/default/files/publications/education/Method%20of%20Calculation%20of%20Additional%20Days%20and%20Hours%20for%20Part-Time%20Teachers.pdf",
+   "why": "HTTP robots",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.economy-ni.gov.uk/sites/default/files/publications/del/code-practice-picketing.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.nidirect.gov.uk/sites/default/files/2026-04/mandatory-reconsideration-guidance-notes-mr2ni.pdf",
+   "why": "HTTP robots",
+   "boxes": 19
+  },
+  {
+   "url": "https://www.communities-ni.gov.uk/sites/default/files/publications/communities/appeals-service-information-booklet.pdf",
+   "why": "HTTP robots",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/report-crime",
+   "why": "HTTP 202",
+   "boxes": 9
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/3/",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/rape-assault",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/victim-support-stalking",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/2/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/victim-witness-rights/service-standards",
+   "why": "HTTP 202",
+   "boxes": 6
+  },
+  {
+   "url": "https://www.mygov.scot/victim-witness-support",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/6/",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.mygov.scot/victim-witness-rights/support-report-crime",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/4/",
+   "why": "HTTP 202",
+   "boxes": 5
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/5/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/police-investigation/ask-for-information",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/victim-witness-rights/go-to-court",
+   "why": "HTTP 202",
+   "boxes": 3
+  },
+  {
+   "url": "https://www.mygov.scot/victim-witness-rights/at-court",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/police-investigation/decision-to-take-case-to-court",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/witness/help-support",
+   "why": "HTTP 202",
+   "boxes": 7
+  },
+  {
+   "url": "https://www.mygov.scot/witness/give-evidence",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/victim-statement",
+   "why": "HTTP 202",
+   "boxes": 8
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/7/",
+   "why": "HTTP 202",
+   "boxes": 4
+  },
+  {
+   "url": "https://www.gov.scot/publications/victims-code-scotland/pages/8/",
+   "why": "HTTP 202",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.mygov.scot/carer-support-payment/how-to-apply",
+   "why": "HTTP 202",
+   "boxes": 2
+  },
+  {
+   "url": "https://inwo.spso.org.uk/",
+   "why": "HTTP 403",
+   "boxes": 1
+  },
+  {
+   "url": "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-non-contentious-probate-fee-schedule-1-april-2026.pdf",
+   "why": "HTTP robots",
+   "boxes": 5
+  }
+ ],
+ "not_on_linked_page": [
+  {
+   "guide": "guide-employee-rights-gb.html",
+   "heading": "Can I ask for written reasons for my dismissal?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "You have the right to ask for a written statement from your employer giving the reasons why you’ve been dismissed if you’re an employee and have completed 2 years’ service."
+  },
+  {
+   "guide": "guide-employee-rights-gb.html",
+   "heading": "Can I ask for written reasons for my dismissal?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "Your employer must supply the statement within 14 days of you asking for it."
+  },
+  {
+   "guide": "guide-employer-obligations-gb.html",
+   "heading": "What are the rules on notice and written reasons?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "You have the right to ask for a written statement from your employer giving the reasons why you’ve been dismissed if you’re an employee and have completed 2 years’ service."
+  },
+  {
+   "guide": "guide-employer-obligations-gb.html",
+   "heading": "What are the rules on notice and written reasons?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "Your employer must supply the statement within 14 days of you asking for it."
+  },
+  {
+   "guide": "guide-mental-health-at-work-gb.html",
+   "heading": "Can they dismiss me for being off sick?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "You have the right to ask for a written statement from your employer giving the reasons why you’ve been dismissed if you’re an employee and have completed 2 years’ service."
+  },
+  {
+   "guide": "guide-mental-health-at-work-gb.html",
+   "heading": "Can they dismiss me for being off sick?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "Your employer must supply the statement within 14 days of you asking for it."
+  },
+  {
+   "guide": "guide-unfair-dismissal.html",
+   "heading": "Can I get the reasons for my dismissal in writing?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "You have the right to ask for a written statement from your employer giving the reasons why you’ve been dismissed if you’re an employee and have completed 2 years’ service."
+  },
+  {
+   "guide": "guide-unfair-dismissal.html",
+   "heading": "Can I get the reasons for my dismissal in writing?",
+   "url": "https://www.gov.uk/dismissal",
+   "ours": "Your employer must supply the statement within 14 days of you asking for it."
+  }
+ ],
+ "only_in_child_page": [
+  {
+   "guide": "guide-consumer-rights.html",
+   "heading": "What are my rights when I pay a deposit?",
+   "url": "https://www.gov.uk/government/publications/unfair-contract-terms-cma37",
+   "ours": "Terms that allow traders to retain consumer prepayments when they cancel are more likely to be fair if:"
+  },
+  {
+   "guide": "guide-consumer-rights.html",
+   "heading": "What are my rights when I pay a deposit?",
+   "url": "https://www.gov.uk/government/publications/unfair-contract-terms-cma37",
+   "ours": "Generally, where a contract is frustrated, the consumer should be entitled to a swift, full refund of any prepayments and not required to make any further payments. This should include a refund of deposits or fees described as ‘non-refundable’."
+  }
+ ],
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} boxes no longer match, {gone} sources gone",
+  "lines": [
+   "{checked} boxes checked, {ok} matched.",
+   "{changed} boxes on {changed_pages} pages no longer match, {gone} source pages gone, {unread} pages could not be read ({unread_boxes} boxes)."
+  ],
+  "mark": {
+   "all": [
+    "changed",
+    "gone",
+    "not_on_linked_page",
+    "only_in_child_page"
+   ]
+  },
+  "summary": {
+   "from": "changed",
+   "pick": {
+    "guide": "guide",
+    "ours": "ours",
+    "page_now": "now"
+   },
+   "limit": 10
+  },
+  "variants": [
+   {
+    "if": {
+     "result": "heads-up"
+    },
+    "title": "some official sites have not been read for 14 days",
+    "lines": [
+     "{row:why}",
+     "Nothing changed on the site. These boxes are simply not being checked until the site lets the checker read it."
+    ]
+   },
+   {
+    "if": {
+     "zero": [
+      "changed",
+      "gone"
+     ],
+     "nonzero": [
+      "new_not_on_linked_page"
+     ]
+    },
+    "title": "{new_not_on_linked_page} boxes whose words are not on the page they link",
+    "lines": [
+     "{new_not_on_linked_page} boxes newly found whose words are in GOV.UK data or a child page, not on the linked page as a visitor sees it. A link may need moving to the right part (a chat job, never automatic)."
+    ]
+   }
+  ]
+ },
+ "waiting": [],
+ "turned_down": []
+}

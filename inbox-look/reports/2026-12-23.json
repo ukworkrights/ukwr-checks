@@ -1,0 +1,12 @@
+{
+ "version": "inbox-look v2 (19 Dec 2026)",
+ "at": "2026-12-23T19:38:07+00:00",
+ "result": "failed",
+ "why": "mailbox could not be read: Invalid IPv6 URL",
+ "counts": {
+  "last_look": "2026-12-23T14:01:13+00:00",
+  "newest_uid": 0,
+  "box": "[Gmail]/All Mail"
+ },
+ "dry_run": false
+}

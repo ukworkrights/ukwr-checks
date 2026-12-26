@@ -1,0 +1,30 @@
+{
+ "job": "law-applied",
+ "ran_at": "2026-12-21T09:32:21+00:00",
+ "ran_at_london": "2026-12-21 09:32",
+ "result": "findings",
+ "why": "Hazards in Social Housing (Prescribed Requirements) (England) Regulations 2025, regulation 3 (Awaab's Law): applied todo",
+ "counts": {
+  "watched": 5,
+  "not_yet": 1,
+  "applied_todo": 1,
+  "done": 1,
+  "still_says": 1,
+  "changed_pages": 0,
+  "unread": 1,
+  "changed": 1,
+  "new_this_run": 1,
+  "requests": 8,
+  "states": {
+   "awaab-law-reg3": "applied_todo",
+   "electrical-safety-reg3": "done",
+   "gas-safety-ni-reg36": "unread",
+   "criminal-records-ni-reg9": "not_yet",
+   "small-claims-ni-nidirect": "still_says"
+  }
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/50770555070",
+ "script_fingerprint": "none",
+ "due_again_by": "2026-12-28T15:32:21+00:00",
+ "report": "law-applied/reports/2026-12-21.json"
+}

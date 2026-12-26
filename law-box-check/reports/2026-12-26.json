@@ -1,0 +1,1745 @@
+{
+ "at": "2026-12-26T05:01:05+00:00",
+ "boxes": 18498,
+ "links": 7812,
+ "checked_tonight": 471,
+ "requests": 482,
+ "left_this_round": 703,
+ "stopped": "legislation.gov.uk answered 202 at https://www.legislation.gov.uk/uksi/2020/3/regulation/4: stopped for tonight",
+ "kinds": {
+  "made_link": 26,
+  "outstanding": 8,
+  "part_quote": 72,
+  "not_in_law": 6
+ },
+ "read_first_for_dates": 0,
+ "minutes": 60,
+ "law_updates": {
+  "days": [],
+  "feed_done": "2026-12-25",
+  "feed_pages": 0,
+  "laws_updated_quoted": [],
+  "links_read_first": 0,
+  "left_for_tomorrow": 0,
+  "note": ""
+ },
+ "knock_on": {
+  "laws_read": 0,
+  "laws_waiting": 0,
+  "laws_read_in_all": 849,
+  "matches": 110,
+  "day": "2026-12-25",
+  "note": ""
+ },
+ "resorting": 0,
+ "open": 4152,
+ "baseline": false,
+ "new": [],
+ "new_count": 0,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, regulation 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/schedule/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/schedule/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, schedule",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "outstanding|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/6|httpwwwlegislationgovukiduksi20261294sch",
+   "kind": "outstanding",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is Acas early conciliation?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/6",
+   "name": "Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) Regulations 2014, Schedule, rule 6",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1294",
+    "provision": "Sch. rule 6(1)",
+    "reaches": "E+S+W",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": true
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "key": "outstanding|guide-tribunals-disputes.html|https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/6|httpwwwlegislationgovukiduksi20261294sch",
+   "kind": "outstanding",
+   "guide": "guide-tribunals-disputes.html",
+   "heading": "What is Acas early conciliation?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/6",
+   "name": "Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) Regulations 2014, Schedule, rule 6(1)",
+   "detail": {
+    "change": "word substituted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1294",
+    "provision": "Sch. rule 6(1)",
+    "reaches": "E+S+W",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": true
+   },
+   "first_seen": "2026-12-17"
+  },
+  {
+   "key": "part_quote|guide-employment-tribunal-gb.html|https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/7|unit1ifatanypointduringtheperiodforearly",
+   "kind": "part_quote",
+   "guide": "guide-employment-tribunal-gb.html",
+   "heading": "What is Acas early conciliation?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/7",
+   "name": "Employment Tribunals (Early Conciliation: Exemptions and Rules of Procedure) Regulations 2014, Schedule, rule 7",
+   "detail": {
+    "ours": "(1) If at any point during the period for early conciliation",
+    "missing_letters": 122,
+    "unit_letters": 170,
+    "missing_starts": "theconciliationofficerconcludesthatasettlementofadisputeorpa"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-tribunals-disputes.html|https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/7|unit1ifatanypointduringtheperiodforearly",
+   "kind": "part_quote",
+   "guide": "guide-tribunals-disputes.html",
+   "heading": "What is Acas early conciliation?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/254/schedule/paragraph/7",
+   "name": "2014 Regulations, Schedule, rule 7",
+   "detail": {
+    "ours": "(1) If at any point during the period for early conciliation",
+    "missing_letters": 122,
+    "unit_letters": 170,
+    "missing_starts": "theconciliationofficerconcludesthatasettlementofadisputeorpa"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-social-care.html|https://www.legislation.gov.uk/uksi/2014/2670/regulation/2|unit1whereaalocalauthorityisgoingtomeetn",
+   "kind": "part_quote",
+   "guide": "guide-social-care.html",
+   "heading": "Can I choose my care home?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2670/regulation/2",
+   "name": "Care and Support and After-care (Choice of Accommodation) Regulations 2014, regulation 2",
+   "detail": {
+    "ours": "(c) the conditions in regulation 3 are met,",
+    "missing_letters": 111,
+    "unit_letters": 444,
+    "missing_starts": "thelocalauthoritymustprovideorarrangefortheprovisionofthepre"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/regulation/2|unit1intheseregulationstheactmeansthecar",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "What about less common situations?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/regulation/2",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, regulation 2",
+   "detail": {
+    "ours": "“short-term resident” means a person who is provided with accommodation in a care home under the Act for a period not exceeding 8 weeks",
+    "missing_letters": 2591,
+    "unit_letters": 2895,
+    "missing_starts": "1intheseregulationstheactmeansthecareact2014the1992actmeanst"
+   },
+   "first_seen": "2026-12-10"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/regulation/3|unit3inthisregulationcommunityequipmenta",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "Will I have to pay?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/regulation/3",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, regulation 3",
+   "detail": {
+    "ours": "In this regulation - “community equipment (aids and minor adaptations)” means an aid, or a minor adaptation to property, for the purpose of assisting with nursi",
+    "missing_letters": 365,
+    "unit_letters": 615,
+    "missing_starts": "intermediatecareandreablementsupportservicesmeanscareandsupp"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/schedule/1|httpwwwlegislationgovukiduksi20261268sch",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "How is my income counted?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/schedule/1",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, Schedule 1, paragraph 9",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1268",
+    "provision": "Sch. 1 para. 44B",
+    "reaches": "E+W",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/schedule/2|httpwwwlegislationgovukiduksi20261268sch",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "What about less common situations?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/schedule/2",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, Schedule 2, paragraph 3",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1268",
+    "provision": "Sch. 2 para. 45",
+    "reaches": "E+W",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2672/schedule/2|unit5inthisparagraphchildistobeconstrued",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "Will I have to sell my home to pay for a care home?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2672/schedule/2",
+   "name": "The Care and Support (Charging and Assessment of Resources) Regulations 2014, Schedule 2, paragraph 4",
+   "detail": {
+    "ours": "“qualifying relative” means the adult’s - partner; other family member or relative who is aged 60 or over or who is incapacitated; or child who is under 18.",
+    "missing_letters": 87,
+    "unit_letters": 209,
+    "missing_starts": "5inthisparagraphchildistobeconstruedinaccordancewithsection1"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2871/regulation/3|unit3thepersonsreferredtoinparagraph1are",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "Can I get direct payments?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2871/regulation/3",
+   "name": "The Care and Support (Direct Payments) Regulations 2014, regulation 3",
+   "detail": {
+    "ours": "(e) a person who lives with any person specified in sub-paragraph (c) as if that person’s spouse or civil partner.",
+    "missing_letters": 45,
+    "unit_letters": 498,
+    "missing_starts": "vbrotherorsisterviauntoruncleorviigrandparentdthespouseorciv"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-england.html|https://www.legislation.gov.uk/uksi/2014/2871/regulation/7|unit1alocalauthoritymustconductareviewfo",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-england.html",
+   "heading": "Can I get direct payments?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2871/regulation/7",
+   "name": "The Care and Support (Direct Payments) Regulations 2014, regulation 7",
+   "detail": {
+    "ours": "(a) at least once within the first 6 months of the direct payment being made and at intervals not exceeding 12 months thereafter",
+    "missing_letters": 958,
+    "unit_letters": 1193,
+    "missing_starts": "bifitconsidersthattherehasbeenabreachofaconditionandthatitma"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-surrogacy-leave-pay-gb.html|https://www.legislation.gov.uk/uksi/2014/2934/regulation/9|unit9inregulation11conditionsofentitleme",
+   "kind": "part_quote",
+   "guide": "guide-surrogacy-leave-pay-gb.html",
+   "heading": "What paternity leave and pay is there for the other parent?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2934/regulation/9",
+   "name": "The Statutory Paternity Pay and Statutory Adoption Pay (Parental Orders and Prospective Adopters) Regulations 2014, regulation 9",
+   "detail": {
+    "ours": "In regulation 11 (conditions of entitlement) of the Pay Regulations as they apply to a section 54 parental order parent — (a) paragraph (1) shall apply as if su",
+    "missing_letters": 171,
+    "unit_letters": 541,
+    "missing_starts": "bparagraph2shallreadasifthewordstheadopterinbothplaceswheret"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-cqc-compliance-england.html|https://www.legislation.gov.uk/uksi/2014/2936/regulation/20|unit7inthisregulationapologymeansanexpre",
+   "kind": "part_quote",
+   "guide": "guide-cqc-compliance-england.html",
+   "heading": "What is the duty of candour?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2936/regulation/20",
+   "name": "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, regulation 20(7)",
+   "detail": {
+    "ours": "“severe harm” means a permanent lessening of bodily, sensory, motor, physiologic or intellectual functions, including removal of the wrong limb or organ or brai",
+    "missing_letters": 163,
+    "unit_letters": 1230,
+    "missing_starts": "onthedeathoftheserviceuserwheretheserviceuserisunder16andnot"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-cqc-compliance-england.html|https://www.legislation.gov.uk/uksi/2014/2936/regulation/22|unit1itisanoffenceforaregisteredpersonto",
+   "kind": "part_quote",
+   "guide": "guide-cqc-compliance-england.html",
+   "heading": "Can the CQC prosecute us?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2936/regulation/22",
+   "name": "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, regulation 22(1)",
+   "detail": {
+    "ours": "(d) regulation 20(2)(a) and (3), or",
+    "missing_letters": 41,
+    "unit_letters": 194,
+    "missing_starts": "aregulation11bregulation163cregulation173dregulation202aand3"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-shared-parental-leave-gb.html|https://www.legislation.gov.uk/uksi/2014/3050/regulation/3|unit1intheseregulations1992actmeanstheso",
+   "kind": "part_quote",
+   "guide": "guide-shared-parental-leave-gb.html",
+   "heading": "Who can I share Shared Parental Leave with?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/3050/regulation/3",
+   "name": "The Shared Parental Leave Regulations 2014, regulation 3",
+   "detail": {
+    "ours": "“statutory shared parental pay” means any pay payable in accordance with the provisions of Part 12ZC of the 1992 Act.",
+    "missing_letters": 323,
+    "unit_letters": 3488,
+    "missing_starts": "returnedundersections31to35oftheadoptionandchildrenact2002in"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-shared-parental-leave-gb.html|https://www.legislation.gov.uk/uksi/2014/3050/regulation/35|unit3inthisregulationrelevantweekmeanswh",
+   "kind": "part_quote",
+   "guide": "guide-shared-parental-leave-gb.html",
+   "heading": "What are the continuity of employment and employment and earnings tests?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/3050/regulation/35",
+   "name": "The Shared Parental Leave Regulations 2014, regulation 35",
+   "detail": {
+    "ours": "(3) In this regulation— “relevant week” means—",
+    "missing_letters": 161,
+    "unit_letters": 195,
+    "missing_starts": "wherepart2appliestheweekimmediatelyprecedingthe14thweekbefor"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-surrogacy-leave-pay-gb.html|https://www.legislation.gov.uk/uksi/2014/3096/regulation/10|unit10inregulation9optionsinrespectoflea",
+   "kind": "part_quote",
+   "guide": "guide-surrogacy-leave-pay-gb.html",
+   "heading": "What paternity leave and pay is there for the other parent?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/3096/regulation/10",
+   "name": "The Paternity, Adoption and Shared Parental Leave (Parental Order Cases) Regulations 2014, regulation 10",
+   "detail": {
+    "ours": "(b) in a case where the child is born before the first day of the expected week of its birth, 52 weeks after that day.",
+    "missing_letters": 386,
+    "unit_letters": 791,
+    "missing_starts": "bparagraph3shallreadasifthewordsofthatparagraphweresubjectto"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-surrogacy-leave-pay-gb.html|https://www.legislation.gov.uk/uksi/2014/3096/regulation/14|14regulations16optionsinrespectofordinar",
+   "kind": "not_in_law",
+   "guide": "guide-surrogacy-leave-pay-gb.html",
+   "heading": "How do I tell my employer?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/3096/regulation/14",
+   "name": "The Paternity, Adoption and Shared Parental Leave (Parental Order Cases) Regulations 2014, regulation 14",
+   "detail": {
+    "ours": "14. Regulations 16 (options in respect of ordinary adoption leave) and 17 (notice and evidential requirements for ordinary adoption leave) of the Leave Regulations as they apply to section 54 parental order parents and section 54A parental order parents shall read as if the wording of those regulati",
+    "as_made": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-surrogacy-leave-pay-gb.html|https://www.legislation.gov.uk/uksi/2014/3096/regulation/2|unit2intheseregulationscurtailmentregula",
+   "kind": "part_quote",
+   "guide": "guide-surrogacy-leave-pay-gb.html",
+   "heading": "How do I become the legal parent?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/3096/regulation/2",
+   "name": "The Paternity, Adoption and Shared Parental Leave (Parental Order Cases) Regulations 2014, regulation 2",
+   "detail": {
+    "ours": "“intended parent”, in relation to a child, means a person who, on the day of the child’s birth—",
+    "missing_letters": 1129,
+    "unit_letters": 1324,
+    "missing_starts": "appliesorintendstoapplyduringtheperiodof6monthsbeginningwith"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-debt-deductions-from-wages-gb.html|https://www.legislation.gov.uk/uksi/2014/612/regulation/10|unit10anenforcementfeeofanamountsetoutin",
+   "kind": "part_quote",
+   "guide": "guide-debt-deductions-from-wages-gb.html",
+   "heading": "Is there a charge for a child maintenance deduction from earnings order?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/612/regulation/10",
+   "name": "Child Support Fees Regulations 2014, regulation 10",
+   "detail": {
+    "ours": "(iv) Making an application for a liability order",
+    "missing_letters": 41,
+    "unit_letters": 424,
+    "missing_starts": "column1column2enforcementactionfeepayableimakingadeductionfr"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/10|unit101whenevercircumstancesarisetowhich",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What must my supplier pay if it misses a guaranteed standard?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/10",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 10",
+   "detail": {
+    "ours": "(5) The statement must be in plain and intelligible language and have a form and content that a supplier could reasonably expect to be within the understanding ",
+    "missing_letters": 894,
+    "unit_letters": 2068,
+    "missing_starts": "8anelectricitysuppliermustatleastonceinanyperiodof12monthsse"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/10|unit2asuppliermustprepareandfromtimetoti",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What must my supplier pay if it misses a guaranteed standard?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/10",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 10",
+   "detail": {
+    "ours": "(b) the matters set out in paragraphs (3) and (4), as applicable.",
+    "missing_letters": 64,
+    "unit_letters": 146,
+    "missing_starts": "2asuppliermustprepareandfromtimetotimereviseastatementdescri"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/5A|unit5inthisregulationcustomerincludesami",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What if I have a smart meter?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/5A",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 5A",
+   "detail": {
+    "ours": "“ customer ” includes a micro-business customer, except for the purposes of paragraph (c) of the definition of “not operating as intended”; and “not operating a",
+    "missing_letters": 505,
+    "unit_letters": 684,
+    "missing_starts": "thesupplierisnotreceivingremotemeterreadingsfromthesmartmete"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/8|unit81asuppliermustmeeteachindividualsta",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What must my supplier pay if it misses a guaranteed standard?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/8",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 8",
+   "detail": {
+    "ours": "it must, for each such failure, make a payment of £40 (an “additional standard payment”) to the customer who is affected by the failure within 10 working days o",
+    "missing_letters": 618,
+    "unit_letters": 1995,
+    "missing_starts": "8thisregulationissubjecttoregulation9exemptionsandlimitation"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/8|unit3ifasupplierafailstomakeastandardpay",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What must my supplier pay if it misses a guaranteed standard?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/8",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 8",
+   "detail": {
+    "ours": "(b) fails to relay a distributed payment in accordance with regulation 7(1),",
+    "missing_letters": 138,
+    "unit_letters": 266,
+    "missing_starts": "itmustforeachsuchfailuremakeapaymentof£40anadditionalstandar"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/9|unit3asupplierisnotobligedtomakeastandar",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What must my supplier pay if it misses a guaranteed standard?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/9",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 9",
+   "detail": {
+    "ours": "and the supplier has complied with the requirements set out in paragraph (4).",
+    "missing_letters": 121,
+    "unit_letters": 1914,
+    "missing_starts": "3asupplierisnotobligedtomakeastandardpaymentunderregulation8"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-energy-bill-disputes-gb.html|https://www.legislation.gov.uk/uksi/2015/1544/regulation/9|unit7aasupplierisnotobligedtomakeastanda",
+   "kind": "part_quote",
+   "guide": "guide-energy-bill-disputes-gb.html",
+   "heading": "What must my supplier pay if it misses a guaranteed standard?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1544/regulation/9",
+   "name": "Electricity and Gas (Standards of Performance) (Suppliers) Regulations 2015, regulation 9",
+   "detail": {
+    "ours": "(b) the customer provided the supplier with incomplete or inaccurate details for receipt where the written confirmation or written statement is to be sent by el",
+    "missing_letters": 271,
+    "unit_letters": 560,
+    "missing_starts": "7aasupplierisnotobligedtomakeastandardpaymentfollowingfailur"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-consumer-rights.html|https://www.legislation.gov.uk/uksi/2015/1630/article/6|unit1theprovisionsbroughtintoforcebysubp",
+   "kind": "part_quote",
+   "guide": "guide-consumer-rights.html",
+   "heading": "Share Your Feedback",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1630/article/6",
+   "name": "Consumer Rights Act 2015 (Commencement No. 3, Transitional Provisions, Savings and Consequential Amendments) Order 2015, article 6(1)",
+   "detail": {
+    "ours": "(a) any contract entered into before 1st October 2015",
+    "missing_letters": 203,
+    "unit_letters": 332,
+    "missing_starts": "whichwouldapartfromtheseprovisionsbecoveredbyparts1or2ofthea"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/uksi/2015/1693/regulation/4|unit1arelevantlandlordinrespectofaspecif",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What are the rules on smoke and carbon monoxide alarms?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1693/regulation/4",
+   "name": "Smoke and Carbon Monoxide Alarm (England) Regulations 2015, regulation 4(1)(c)",
+   "detail": {
+    "ours": "a prescribed alarm is found not to be in proper working order, the alarm is repaired or replaced",
+    "missing_letters": 118,
+    "unit_letters": 694,
+    "missing_starts": "1arelevantlandlordinrespectofaspecifiedtenancymustensurethat"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-state-pension-gb.html|https://www.legislation.gov.uk/uksi/2015/173/regulation/2|httpwwwlegislationgovukiduksi20261274reg",
+   "kind": "outstanding",
+   "guide": "guide-state-pension-gb.html",
+   "heading": "Is the State Pension paid while someone is in prison?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/173/regulation/2",
+   "name": "The State Pension Regulations 2015, regulation 2",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1274",
+    "provision": "reg. 2(5)-(8)",
+    "reaches": "E+S+W",
+    "starts": [
+     "2027-04-06"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-state-pension-gb.html|https://www.legislation.gov.uk/uksi/2015/173/regulation/21|unit211anoverseasresidentwhoisentitledto",
+   "kind": "part_quote",
+   "guide": "guide-state-pension-gb.html",
+   "heading": "Can I get my State Pension if I live abroad?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/173/regulation/21",
+   "name": "The State Pension Regulations 2015, regulation 21",
+   "detail": {
+    "ours": "(1) An overseas resident who is entitled to a state pension under Part 1 of the 2014 Act is not entitled to up-rating increases in accordance with this regulati",
+    "missing_letters": 185,
+    "unit_letters": 1353,
+    "missing_starts": "banoverseasresident6forthepurposesofsections184and202and3oft"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-service-complaints.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/10|unit101whereadecisionunderregulation92ao",
+   "kind": "part_quote",
+   "guide": "guide-service-complaints.html",
+   "heading": "How do I appeal?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/10",
+   "name": "The Armed Forces (Service Complaints) Regulations 2015, regulation 10(3) and (4)",
+   "detail": {
+    "ours": "(3) The appeal must be dated and must set out the grounds on which the appeal against the decision is made. (4) If the complainant brings an appeal after the en",
+    "missing_letters": 445,
+    "unit_letters": 895,
+    "missing_starts": "101whereadecisionunderregulation92aorbismadebyapersonorpanel"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-service-complaints.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/4|unit2thestatementofcomplaintmuststateaho",
+   "kind": "part_quote",
+   "guide": "guide-service-complaints.html",
+   "heading": "What are the time limits for a service complaint?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/4",
+   "name": "The Armed Forces (Service Complaints) Regulations 2015, regulation 4(2)(d)",
+   "detail": {
+    "ours": "if the complaint is not made within the period which applies under regulation 6(1), (4) or (5), the reason why the complaint was not made within that period",
+    "missing_letters": 522,
+    "unit_letters": 707,
+    "missing_starts": "2thestatementofcomplaintmuststateahowthecomplainantthinkshim"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-armed-forces.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/6|unit61subjecttoparagraphs4and5apersonmay",
+   "kind": "part_quote",
+   "guide": "guide-armed-forces.html",
+   "heading": "What are the time limits for a service complaint?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/6",
+   "name": "Armed Forces (Service Complaints) Regulations 2015, regulation 6(4)",
+   "detail": {
+    "ours": "(4) If a matter is or has been capable of being pursued as a claim under Chapter 3 of Part 9 of the Equality Act 2010, a service complaint may not be made about",
+    "missing_letters": 342,
+    "unit_letters": 1608,
+    "missing_starts": "3whereitappearstothespecifiedofficerthatbeforeaservicecompla"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-service-complaints.html|https://www.legislation.gov.uk/uksi/2015/1955/regulation/9|unit3thepersonorpanelofpersonsappointedt",
+   "kind": "part_quote",
+   "guide": "guide-service-complaints.html",
+   "heading": "How is my complaint decided?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1955/regulation/9",
+   "name": "The Armed Forces (Service Complaints) Regulations 2015, regulation 9(3)",
+   "detail": {
+    "ours": "must notify the complainant in writing of a decision made under paragraph (2)(a) or (b), giving reasons for the decision.",
+    "missing_letters": 101,
+    "unit_letters": 195,
+    "missing_starts": "3thepersonorpanelofpersonsappointedtodealwiththeservicecompl"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-zero-hours-gb.html|https://www.legislation.gov.uk/uksi/2015/2021/regulation/4|httpwwwlegislationgovukiduksi20261375reg",
+   "kind": "outstanding",
+   "guide": "guide-zero-hours-gb.html",
+   "heading": "What if I am dismissed or treated worse for working elsewhere?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/2021/regulation/4",
+   "name": "The Exclusivity Terms in Zero Hours Contracts (Redress) Regulations 2015, regulation 4",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1375",
+    "provision": "reg. 4(6)(b)",
+    "reaches": "",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-23"
+  },
+  {
+   "key": "outstanding|guide-zero-hours.html|https://www.legislation.gov.uk/uksi/2015/2021/regulation/4|httpwwwlegislationgovukiduksi20261375reg",
+   "kind": "outstanding",
+   "guide": "guide-zero-hours.html",
+   "heading": "What if I am dismissed or treated worse for working elsewhere?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/2021/regulation/4",
+   "name": "The Exclusivity Terms in Zero Hours Contracts (Redress) Regulations 2015, regulation 4",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/1375",
+    "provision": "reg. 4(6)(b)",
+    "reaches": "",
+    "starts": [
+     "2027-01-01"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-23"
+  },
+  {
+   "key": "part_quote|guide-police-pay-leave-pensions-england-wales.html|https://www.legislation.gov.uk/uksi/2015/445/regulation/33|unit4forapersoninserviceasamemberofapoli",
+   "kind": "part_quote",
+   "guide": "guide-police-pay-leave-pensions-england-wales.html",
+   "heading": "How much do officers pay into the police pension scheme?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/445/regulation/33",
+   "name": "The Police Pensions Regulations 2015, regulation 33(4)",
+   "detail": {
+    "ours": "pay to which the member is entitled under the member's terms and conditions of employment.",
+    "missing_letters": 88,
+    "unit_letters": 196,
+    "missing_starts": "4forapersoninserviceasamemberofapoliceforceinenglandandwales"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-refusing-unsafe-work-gb.html|https://www.legislation.gov.uk/uksi/2015/51/regulation/34|unit2wherenecessarytoensurethehealthorsa",
+   "kind": "part_quote",
+   "guide": "guide-refusing-unsafe-work-gb.html",
+   "heading": "What extra rules apply on a building site?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/51/regulation/34",
+   "name": "Construction (Design and Management) Regulations 2015, regulation 34",
+   "detail": {
+    "ours": "(b) any protective clothing or work equipment provided for the use of any person at work there.\"",
+    "missing_letters": 202,
+    "unit_letters": 313,
+    "missing_starts": "2wherenecessarytoensurethehealthorsafetyofpersonsatworkonaco"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/article/4|unit41ifthesecretaryofstateorthelocalpla",
+   "kind": "part_quote",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Do the same permitted development rights apply in every area?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/article/4",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, article 4(1)",
+   "detail": {
+    "ours": "and the direction must specify that it is made under this paragraph.",
+    "missing_letters": 2418,
+    "unit_letters": 3059,
+    "missing_starts": "2adirectionunderparagraph1doesnotaffectthecarryingoutofadeve"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/1/part/1|unit1landwithinaanareadesignatedasaconse",
+   "kind": "part_quote",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Do the same permitted development rights apply in every area?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/1/part/1",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 1, Part 1",
+   "detail": {
+    "ours": "(c) an area specified by the Secretary of State for the purposes of section 41(3) of the Wildlife and Countryside Act 1981 (enhancement and protection of the na",
+    "missing_letters": 46,
+    "unit_letters": 390,
+    "missing_starts": "dthebroadseanationalparkandfaworldheritagesite"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-neighbour-disputes-england-wales.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/2|unitadevelopmentisnotpermittedbyclassaif",
+   "kind": "part_quote",
+   "guide": "guide-neighbour-disputes-england-wales.html",
+   "heading": "What about fence height?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 2, Class A, A.1(b)",
+   "detail": {
+    "ours": "the height of any other gate, fence, wall or means of enclosure erected or constructed would exceed 2 metres above ground level",
+    "missing_letters": 414,
+    "unit_letters": 903,
+    "missing_starts": "atheheightofanygatefencewallormeansofenclosureerectedorconst"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-a-enlargement-improvement-or-other-alteration-of-a-dwellinghouse/paragraph/A.1|a1developmentisnotpermittedbyclassaif",
+   "kind": "not_in_law",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Can I extend my house without planning permission?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-a-enlargement-improvement-or-other-alteration-of-a-dwellinghouse/paragraph/A.1",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 1, Class A, paragraph A.1",
+   "detail": {
+    "ours": "A.1 Development is not permitted by Class A if—",
+    "as_made": true
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-b-additions-etc-to-the-roof-of-a-dwellinghouse/paragraph/B.1|b1developmentisnotpermittedbyclassbif",
+   "kind": "not_in_law",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Can I convert my loft without planning permission?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-b-additions-etc-to-the-roof-of-a-dwellinghouse/paragraph/B.1",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 1, Class B, paragraph B.1",
+   "detail": {
+    "ours": "B.1 Development is not permitted by Class B if—",
+    "as_made": true
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-d-porches/paragraph/D.1|d1developmentisnotpermittedbyclassdif",
+   "kind": "not_in_law",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Can I add a porch without planning permission?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-d-porches/paragraph/D.1",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 1, Class D, paragraph D.1",
+   "detail": {
+    "ours": "D.1 Development is not permitted by Class D if—",
+    "as_made": true
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-e-buildings-etc-incidental-to-the-enjoyment-of-a-dwellinghouse/paragraph/E.1|e1developmentisnotpermittedbyclasseif",
+   "kind": "not_in_law",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Can I build an outbuilding in my garden without planning permission?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-e-buildings-etc-incidental-to-the-enjoyment-of-a-dwellinghouse/paragraph/E.1",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 1, Class E, paragraph E.1",
+   "detail": {
+    "ours": "E.1 Development is not permitted by Class E if—",
+    "as_made": true
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "not_in_law|guide-planning-permission-homes-england.html|https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-e-buildings-etc-incidental-to-the-enjoyment-of-a-dwellinghouse/paragraph/E.2|inthecaseofanylandwithinthecurtilageofth",
+   "kind": "not_in_law",
+   "guide": "guide-planning-permission-homes-england.html",
+   "heading": "Can I build an outbuilding in my garden without planning permission?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/596/schedule/2/part/1/crossheading/class-e-buildings-etc-incidental-to-the-enjoyment-of-a-dwellinghouse/paragraph/E.2",
+   "name": "Town and Country Planning (General Permitted Development) (England) Order 2015, Schedule 2, Part 1, Class E, paragraph E.2",
+   "detail": {
+    "ours": "In the case of any land within the curtilage of the dwellinghouse which is within— (a) an area of outstanding natural beauty; (b) the Broads; (c) a National Park; or (d) a World Heritage Site, development is not permitted by Class E if the total area of ground covered by buildings, enclosures, pools",
+    "as_made": true
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-interns-work-experience.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/3|unit3intheseregulationstheactmeansthenat",
+   "kind": "part_quote",
+   "guide": "guide-interns-work-experience.html",
+   "heading": "Do students on a course placement get the minimum wage?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/3",
+   "name": "National Minimum Wage Regulations 2015, regulation 3",
+   "detail": {
+    "ours": "“higher education course” means—",
+    "missing_letters": 1169,
+    "unit_letters": 2278,
+    "missing_starts": "inenglandacourseofeducationotherthanahighereducationcourseth"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-volunteering-care.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/34|unit2inparagraph1hourstreatedashourswhen",
+   "kind": "part_quote",
+   "guide": "guide-volunteering-care.html",
+   "heading": "Are care workers paid for travel time?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/34",
+   "name": "National Minimum Wage Regulations 2015, regulation 34",
+   "detail": {
+    "ours": "(b) hours when the worker is travelling where it is uncertain whether the worker would otherwise be working because the worker's hours of work vary either as to",
+    "missing_letters": 75,
+    "unit_letters": 437,
+    "missing_starts": "2inparagraph1hourstreatedashourswhentheworkerwouldotherwiseb"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-apprentices-england.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/4A|unit1thehourlyrateofthenationalminimumwa",
+   "kind": "part_quote",
+   "guide": "guide-apprentices-england.html",
+   "heading": "What will I be paid?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/4A",
+   "name": "National Minimum Wage Regulations 2015, regulation 4A",
+   "detail": {
+    "ours": "(d) £8.00 for a worker to whom the apprenticeship rate applies, as determined in accordance with regulation 5.\"",
+    "missing_letters": 101,
+    "unit_letters": 225,
+    "missing_starts": "1thehourlyrateofthenationalminimumwageisab£1085foraworkerwho"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-apprentices-northern-ireland.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/4A|unit1thehourlyrateofthenationalminimumwa",
+   "kind": "part_quote",
+   "guide": "guide-apprentices-northern-ireland.html",
+   "heading": "What will I be paid?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/4A",
+   "name": "National Minimum Wage Regulations 2015, regulation 4A",
+   "detail": {
+    "ours": "(d) £8.00 for a worker to whom the apprenticeship rate applies, as determined in accordance with regulation 5.\"",
+    "missing_letters": 101,
+    "unit_letters": 225,
+    "missing_starts": "1thehourlyrateofthenationalminimumwageisab£1085foraworkerwho"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-farm-workers-england.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/4A|unit1thehourlyrateofthenationalminimumwa",
+   "kind": "part_quote",
+   "guide": "guide-farm-workers-england.html",
+   "heading": "How does the minimum wage apply?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/4A",
+   "name": "National Minimum Wage Regulations 2015, regulation 4A(1)",
+   "detail": {
+    "ours": "(d) £8.00 for a worker to whom the apprenticeship rate applies",
+    "missing_letters": 42,
+    "unit_letters": 225,
+    "missing_starts": "1thehourlyrateofthenationalminimumwageisab£1085foraworkerwho"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-apprentices-scotland.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/5|unit1theapprenticeshiprateappliestoawork",
+   "kind": "part_quote",
+   "guide": "guide-apprentices-scotland.html",
+   "heading": "What will I be paid?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/5",
+   "name": "National Minimum Wage Regulations 2015, regulation 5",
+   "detail": {
+    "ours": "(b) who is within the first 12 months after the commencement of that employment or under 19 years of age.\"",
+    "missing_letters": 276,
+    "unit_letters": 441,
+    "missing_starts": "apprenticeshipagreementwithinthemeaningofsection32oftheappre"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-apprentices-wales.html|https://www.legislation.gov.uk/uksi/2015/621/regulation/5|unit1theapprenticeshiprateappliestoawork",
+   "kind": "part_quote",
+   "guide": "guide-apprentices-wales.html",
+   "heading": "What will I be paid?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/621/regulation/5",
+   "name": "National Minimum Wage Regulations 2015, regulation 5",
+   "detail": {
+    "ours": "(b) who is within the first 12 months after the commencement of that employment or under 19 years of age.\"",
+    "missing_letters": 276,
+    "unit_letters": 441,
+    "missing_starts": "apprenticeshipagreementwithinthemeaningofsection32oftheappre"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-nhs-staff-england-wales.html|https://www.legislation.gov.uk/uksi/2015/94/regulation/30|unit3whereparagraph2ofschedule11determin",
+   "kind": "part_quote",
+   "guide": "guide-nhs-staff-england-wales.html",
+   "heading": "How much do I pay into the NHS Pension Scheme?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/94/regulation/30",
+   "name": "National Health Service Pension Scheme Regulations 2015, regulation 30",
+   "detail": {
+    "ours": "Contribution percentage rate",
+    "missing_letters": 100,
+    "unit_letters": 515,
+    "missing_starts": "upto£1325952%£13260to£2779765%£27798to£3386883%£33869to£5084"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/10|unit101subjecttoregulations135aand143whe",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "Can I ask my landlord for improvements?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/10",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 10(3) to (5)",
+   "detail": {
+    "ours": "(3) This paragraph applies where— (a) another tenant submitted a tenant’s request to that landlord in relation to the same domestic PR property within the six m",
+    "missing_letters": 54,
+    "unit_letters": 2045,
+    "missing_starts": "aparagraph3appliesbparagraph4appliescparagraph5appliesdthela"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/10|unit2alandlordsrefusalofconsentisnotunre",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "Can I ask my landlord for improvements?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/10",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 10(2)(d)",
+   "detail": {
+    "ours": "(d) the landlord relies, or intends to rely, on an exemption in Chapter 3.",
+    "missing_letters": 54,
+    "unit_letters": 159,
+    "missing_starts": "aparagraph3appliesbparagraph4appliescparagraph5appliesdthela"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/24|unit4inparagraph3andintheschedulethecost",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "What are the spending cap and exemptions?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/24",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 24(4)",
+   "detail": {
+    "ours": "\"In paragraph (3) and in the Schedule, \"the cost cap\" means £3,500 less - \"",
+    "missing_letters": 293,
+    "unit_letters": 346,
+    "missing_starts": "athetotalsumincludingvalueaddedtaxspentbythelandlordonunregi"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/31|unit311subjecttoparagraphs2and3regulatio",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "What are the spending cap and exemptions?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/31",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 31(1A) to (3)",
+   "detail": {
+    "ours": "(1A) Subject to paragraphs (2) and (3), regulation 23 does not apply at any time when the landlord has, within the preceding five years, been unable to increase",
+    "missing_letters": 693,
+    "unit_letters": 1478,
+    "missing_starts": "311subjecttoparagraphs2and3regulation27doesnotapplyatanytime"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/34|unit1inthispartenforcementauthorityainre",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "What are the fines for letting a home below the minimum rating?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/34",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 34(1)",
+   "detail": {
+    "ours": "(a) in relation to a domestic PR property means a local authority\"",
+    "missing_letters": 73,
+    "unit_letters": 156,
+    "missing_starts": "binrelationtoanondomesticprpropertymeansalocalweightsandmeas"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/38|unit1anenforcementauthoritymayonorafter1",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "What are the fines for letting a home below the minimum rating?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/38",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 38(1)",
+   "detail": {
+    "ours": "imposing a financial penalty, a publication penalty, or both a financial penalty and a publication penalty, in accordance with this Chapter.",
+    "missing_letters": 41,
+    "unit_letters": 374,
+    "missing_starts": "aregulation23bregulation27cregulation374aimposingafinancialp"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-epc-renting-england-wales.html|https://www.legislation.gov.uk/uksi/2015/962/regulation/6|unit2forthepurposesofparagraphbivinthede",
+   "kind": "part_quote",
+   "guide": "guide-epc-renting-england-wales.html",
+   "heading": "Can I ask my landlord for improvements?",
+   "url": "https://www.legislation.gov.uk/uksi/2015/962/regulation/6",
+   "name": "Energy Efficiency (Private Rented Property) (England and Wales) Regulations 2015, regulation 6(2)",
+   "detail": {
+    "ours": "(b) can be wholly funded by the tenant making the tenant's request",
+    "missing_letters": 185,
+    "unit_letters": 549,
+    "missing_starts": "orccanbewhollyfinancedbyacombinationoftwoormoreofthefinancia"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-bankruptcy-england-wales.html|https://www.legislation.gov.uk/uksi/2016/692/article/2|unit2inthisordertheactmeanstheinsolvency",
+   "kind": "part_quote",
+   "guide": "guide-bankruptcy-england-wales.html",
+   "heading": "How do I apply for bankruptcy and how much does it cost?",
+   "url": "https://www.legislation.gov.uk/uksi/2016/692/article/2",
+   "name": "The Insolvency Proceedings (Fees) Order 2016, article 2",
+   "detail": {
+    "ours": "“official receiver’s administration fee” means the fee payable to the official receiver on the making of a bankruptcy or winding up order out of the chargeable ",
+    "missing_letters": 286,
+    "unit_letters": 839,
+    "missing_starts": "depositmeansonthemakingofabankruptcyapplicationthesumof£550o"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-bankruptcy-england-wales.html|https://www.legislation.gov.uk/uksi/2016/692/article/4|unit41onthemakingofabankruptcyapplicatio",
+   "kind": "part_quote",
+   "guide": "guide-bankruptcy-england-wales.html",
+   "heading": "How are my creditors paid and what does bankruptcy cost from my assets?",
+   "url": "https://www.legislation.gov.uk/uksi/2016/692/article/4",
+   "name": "The Insolvency Proceedings (Fees) Order 2016, article 4",
+   "detail": {
+    "ours": "(1) On the making of a bankruptcy application, the debtor must pay a deposit to the adjudicator as security for the payment of the official receiver’s administr",
+    "missing_letters": 160,
+    "unit_letters": 1826,
+    "missing_starts": "9whereaadepositwaspaidbythepetitionertothecourtandbthepetiti"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-send-appeals-england.html|https://www.legislation.gov.uk/uksi/2017/1306/regulation/3|unit3theseregulationsonlyapplytoanappeal",
+   "kind": "part_quote",
+   "guide": "guide-send-appeals-england.html",
+   "heading": "What can I appeal to the SEND tribunal?",
+   "url": "https://www.legislation.gov.uk/uksi/2017/1306/regulation/3",
+   "name": "Special Educational Needs and Disability (First-tier Tribunal Recommendations Power) Regulations 2017, regulation 3",
+   "detail": {
+    "ours": "(a) against a decision of a local authority where that decision was made on or after 3rd April 2018",
+    "missing_letters": 64,
+    "unit_letters": 202,
+    "missing_starts": "brelatingtoanehcplanwhereitwasmadeoramendedonorafter3rdapril"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-apprentices-england.html|https://www.legislation.gov.uk/uksi/2017/1310/regulation/2|unit2inthisparttheactmeanstheapprentices",
+   "kind": "part_quote",
+   "guide": "guide-apprentices-england.html",
+   "heading": "How long does an apprenticeship last?",
+   "url": "https://www.legislation.gov.uk/uksi/2017/1310/regulation/2",
+   "name": "Apprenticeships (Miscellaneous Provisions) Regulations 2017, regulation 2",
+   "detail": {
+    "ours": "“revised final day” means the final day, as revised by agreement between the apprentice and the employer which takes into account—",
+    "missing_letters": 145,
+    "unit_letters": 641,
+    "missing_starts": "allbreaksinthepracticalperiodifanyandanychangeinthebasisonwh"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-landlord-obligations-england.html|https://www.legislation.gov.uk/uksi/2018/221/article/4|unit4anhmoisofaprescribeddescriptionfort",
+   "kind": "part_quote",
+   "guide": "guide-landlord-obligations-england.html",
+   "heading": "What licences are needed for shared homes (HMOs)?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/221/article/4",
+   "name": "Licensing of Houses in Multiple Occupation (Prescribed Description) (England) Order 2018, article 4",
+   "detail": {
+    "ours": "(b) is occupied by persons living in two or more separate households",
+    "missing_letters": 232,
+    "unit_letters": 387,
+    "missing_starts": "andcmeetsithestandardtestundersection2542oftheactiitheselfco"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-employment-tribunal-northern-ireland.html|https://www.legislation.gov.uk/uksi/2018/58/regulation/26|unit6thecomplaintperiodistheperiodofsixm",
+   "kind": "part_quote",
+   "guide": "guide-employment-tribunal-northern-ireland.html",
+   "heading": "Which claims have a different time limit?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/58/regulation/26",
+   "name": "Merchant Shipping (Maritime Labour Convention) (Hours of Work) Regulations 2018, regulation 26(6)",
+   "detail": {
+    "ours": "The “complaint period” is the period of six months beginning with the date on which it is alleged that the exercise of the right should have been permitted",
+    "missing_letters": 167,
+    "unit_letters": 294,
+    "missing_starts": "orinthecaseofaperiodofannualleaveoradditionalleaveextendingo"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/10|unit2thepricesspecifiedinapackagetravelc",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What about price rises after I book?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/10",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 10(2)",
+   "detail": {
+    "ours": "(c) provides that the traveller has the right to a price reduction corresponding to any decrease in the costs referred to in sub-paragraph (b)",
+    "missing_letters": 136,
+    "unit_letters": 831,
+    "missing_starts": "thatoccursbeforethestartofthepackageoncethecontractisconclud"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/11|unit4theorganisermustwithoutunduedelayin",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if the company changes my holiday before I go?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/11",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 11(4)",
+   "detail": {
+    "ours": "(c) the consequences of the traveller's failure to respond within the period referred to in sub-paragraph (b)\"",
+    "missing_letters": 95,
+    "unit_letters": 507,
+    "missing_starts": "anddanysubstitutepackageofanequivalentorhigherqualityifpossi"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/11|unit8whereathetravellerterminatesthecont",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if the company changes my holiday before I go?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/11",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 11(8)",
+   "detail": {
+    "ours": "the organiser must refund all payments made by or on behalf of the traveller without undue delay and in any event not later than 14 days after the contract is t",
+    "missing_letters": 108,
+    "unit_letters": 247,
+    "missing_starts": "8whereathetravellerterminatesthecontractpursuanttoparagraph5"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/11|unit7whereathechangestothepackagetravelc",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if the company changes my holiday before I go?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/11",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 11(7)",
+   "detail": {
+    "ours": "result in a package of lower quality or cost, the traveller is entitled to an appropriate price reduction.",
+    "missing_letters": 110,
+    "unit_letters": 197,
+    "missing_starts": "7whereathechangestothepackagetravelcontractreferredtoinparag"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/14|unit3anyareimbursementrequiredunderparag",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if the company cancels my holiday?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/14",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 14(3)",
+   "detail": {
+    "ours": "must be made to the traveller without undue delay and in any event not later than 14 days after the package travel contract is terminated.",
+    "missing_letters": 116,
+    "unit_letters": 229,
+    "missing_starts": "3anyareimbursementrequiredunderparagraph2orbrefundrequiredpu"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/15|unit8wheretheorganiserisunabletoprovidea",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if something goes wrong on holiday?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/15",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 15(8)",
+   "detail": {
+    "ours": "Where the organiser is unable to provide a significant proportion of the travel services as agreed in the package travel contract, the organiser must offer, at ",
+    "missing_letters": 62,
+    "unit_letters": 352,
+    "missing_starts": "includingwherethetravellersreturntotheplaceofdepartureisagre"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/15|unit11whereaalackofconformitysubstantial",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if something goes wrong on holiday?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/15",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 15(11)",
+   "detail": {
+    "ours": "the traveller may terminate the package travel contract without paying a termination fee",
+    "missing_letters": 104,
+    "unit_letters": 324,
+    "missing_starts": "andwhereappropriateisentitledtoapricereductionorcompensation"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/15|unit14wheretheorganiserisunabletoensuret",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if something goes wrong on holiday?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/15",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 15(14)",
+   "detail": {
+    "ours": "(a) for a period not exceeding 3 nights per traveller",
+    "missing_letters": 170,
+    "unit_letters": 430,
+    "missing_starts": "orbwhereadifferentperiodisspecifiedintheunionpassengerrights"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/19|unit1theorganiserofapackagewhoisestablis",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if the travel company goes bust?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/19",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 19(1)",
+   "detail": {
+    "ours": "(a) refunding all payments made by or on behalf of travellers for any travel service not performed as a consequence of the insolvency\"",
+    "missing_letters": 302,
+    "unit_letters": 569,
+    "missing_starts": "takingintoaccountthelengthoftheperiodbetweendownpaymentsandf"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/2|unit5intheseregulationssubjecttoparagrap",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "Is it a package?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/2",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 2(5)",
+   "detail": {
+    "ours": "(iii) advertised or sold under the term “package” or under a similar term",
+    "missing_letters": 575,
+    "unit_letters": 1060,
+    "missing_starts": "ivcombinedaftertheconclusionofacontractbywhichatraderentitle"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/2|httpwwwlegislationgovukiduksi2026455reg2",
+   "kind": "outstanding",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if something goes wrong on holiday?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/2",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 2(1)",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/uksi/2026/455",
+    "provision": "reg. 2(5)",
+    "reaches": "E+N.I.+S+W",
+    "starts": [
+     "2027-04-06"
+    ],
+    "prospective": false,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-package-holiday-refunds.html|https://www.legislation.gov.uk/uksi/2018/634/regulation/2|unit1intheseregulationscommencementdatem",
+   "kind": "part_quote",
+   "guide": "guide-package-holiday-refunds.html",
+   "heading": "What if something goes wrong on holiday?",
+   "url": "https://www.legislation.gov.uk/uksi/2018/634/regulation/2",
+   "name": "Package Travel and Linked Travel Arrangements Regulations 2018, regulation 2(1)",
+   "detail": {
+    "ours": "“ unavoidable and extraordinary circumstances ” means a situation—",
+    "missing_letters": 952,
+    "unit_letters": 3479,
+    "missing_starts": "regulationecno2612004oftheeuropeanparliamentandofthecouncile"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-police-officers-england-wales.html|https://www.legislation.gov.uk/uksi/2020/1/rule/4|unit1subjecttoparagraph3apoliceofficerto",
+   "kind": "part_quote",
+   "guide": "guide-police-officers-england-wales.html",
+   "heading": "How do I appeal a misconduct finding to a police appeals tribunal?",
+   "url": "https://www.legislation.gov.uk/uksi/2020/1/rule/4",
+   "name": "Police Appeals Tribunals Rules 2020, rule 4(1)",
+   "detail": {
+    "ours": "(b)any decision to impose disciplinary action under the Conduct Regulations in consequence of that finding.",
+    "missing_letters": 171,
+    "unit_letters": 326,
+    "missing_starts": "1subjecttoparagraph3apoliceofficertowhomparagraph2appliesmay"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-police-officers.html|https://www.legislation.gov.uk/uksi/2020/2/regulation/4|unit1thedescriptionsofcomplaintspecified",
+   "kind": "part_quote",
+   "guide": "guide-police-officers.html",
+   "heading": "What about complaints and serious cases (England and Wales)?",
+   "url": "https://www.legislation.gov.uk/uksi/2020/2/regulation/4",
+   "name": "Police (Complaints and Misconduct) Regulations 2020, regulation 4(1)(a)",
+   "detail": {
+    "ours": "(iii) serious corruption\"",
+    "missing_letters": 854,
+    "unit_letters": 1222,
+    "missing_starts": "includingabuseofpositionforasexualpurposeorthepurposeofpursu"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-police-misconduct-performance-england-wales.html|https://www.legislation.gov.uk/uksi/2020/3/regulation/16|unit6whereadateandtimeisspecifiedandathe",
+   "kind": "part_quote",
+   "guide": "guide-police-misconduct-performance-england-wales.html",
+   "heading": "What happens at a first stage meeting, and what is a written improvement notice?",
+   "url": "https://www.legislation.gov.uk/uksi/2020/3/regulation/16",
+   "name": "The Police (Performance) Regulations 2020, regulation 16",
+   "detail": {
+    "ours": "(b) the officer proposes an alternative time which satisfies paragraph (7),",
+    "missing_letters": 54,
+    "unit_letters": 212,
+    "missing_starts": "themeetingmustbepostponedtothetimeproposedbytheofficer"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-police-misconduct-performance-england-wales.html|https://www.legislation.gov.uk/uksi/2020/3/regulation/32|unit3suchmeetingisreferredtointheseregul",
+   "kind": "part_quote",
+   "guide": "guide-police-misconduct-performance-england-wales.html",
+   "heading": "What happens when gross incompetence is alleged?",
+   "url": "https://www.legislation.gov.uk/uksi/2020/3/regulation/32",
+   "name": "The Police (Performance) Regulations 2020, regulation 32",
+   "detail": {
+    "ours": "in respect of such performance.",
+    "missing_letters": 133,
+    "unit_letters": 159,
+    "missing_starts": "3suchmeetingisreferredtointheseregulationsasasecondstagemeet"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-police-misconduct-performance-england-wales.html|https://www.legislation.gov.uk/uksi/2020/3/regulation/34|unit9assoonastheappropriateauthorityhasa",
+   "kind": "part_quote",
+   "guide": "guide-police-misconduct-performance-england-wales.html",
+   "heading": "How is a second stage meeting arranged?",
+   "url": "https://www.legislation.gov.uk/uksi/2020/3/regulation/34",
+   "name": "The Police (Performance) Regulations 2020, regulation 34",
+   "detail": {
+    "ours": "30, 31, 32 or 33 as the case may be,",
+    "missing_letters": 114,
+    "unit_letters": 345,
+    "missing_starts": "9assoonastheappropriateauthorityhasappointedthepanelmemberst"
+   },
+   "first_seen": "2026-12-11"
+  }
+ ],
+ "reviewed_count": 5,
+ "reviewed": [
+  {
+   "key": "knock_on|guide-cqc-compliance-england.html|https://www.legislation.gov.uk/uksi/2014/2936/schedule/2/paragraph/4|uksi2026495",
+   "kind": "knock_on",
+   "guide": "guide-cqc-compliance-england.html",
+   "heading": "What other activities are not regulated activities?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2936/schedule/2/paragraph/4",
+   "name": "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, Schedule 2 paragraph 4",
+   "detail": {
+    "by": "uksi/2026/495",
+    "title": "The Health and Social Care Act 2008 (Regulated Activities) (Amendment) Regulations 2026",
+    "starts": [],
+    "at": "uksi/2026/495/regulation/2",
+    "words": "ed as follows. 2 In paragraph 4 (treatment of disease, disorder or injury), in sub-paragraph (3), omit paragraphs (f) and (g). 3 In paragraph 9 (transport services, triage and medical advice provided remotely),"
+   },
+   "quiet": false,
+   "reviewed": "2026-12-17: owner added it on card #375; read on legislation.gov.uk today: SI 2026/495 reg 2 amends Schedule 1 paragraphs 4 and 9 (sports and events exceptions), not Schedule 2; Schedule 2 paragraph 4 shows the same words as our box word for word, and its only unapplied effects are the old SI 2022/15 ones (revoked 15.3.2022)"
+  },
+  {
+   "key": "knock_on|guide-cqc-compliance-england.html|https://www.legislation.gov.uk/uksi/2014/2936/schedule/2/paragraph/9|uksi2026495",
+   "kind": "knock_on",
+   "guide": "guide-cqc-compliance-england.html",
+   "heading": "What other activities are not regulated activities?",
+   "url": "https://www.legislation.gov.uk/uksi/2014/2936/schedule/2/paragraph/9",
+   "name": "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, Schedule 2 paragraph 9",
+   "detail": {
+    "by": "uksi/2026/495",
+    "title": "The Health and Social Care Act 2008 (Regulated Activities) (Amendment) Regulations 2026",
+    "starts": [],
+    "at": "uksi/2026/495/regulation/2",
+    "words": "s (f) and (g). 3 In paragraph 9 (transport services, triage and medical advice provided remotely), for sub-paragraph (3) substitute— [new words] ."
+   },
+   "quiet": false,
+   "reviewed": "2026-12-17: owner added it on card #375; read on legislation.gov.uk today: SI 2026/495 reg 2 amends Schedule 1 paragraphs 4 and 9 (sports and events exceptions), not Schedule 2; Schedule 2 paragraph 9 shows the same words as our box word for word, and its only unapplied effects are the old SI 2022/15 ones (revoked 15.3.2022)"
+  },
+  {
+   "key": "knock_on|guide-bankruptcy-england-wales.html|https://www.legislation.gov.uk/uksi/2016/1024/rule/10.132|uksi2026561",
+   "kind": "knock_on",
+   "guide": "guide-bankruptcy-england-wales.html",
+   "heading": "Can I cancel my bankruptcy?",
+   "url": "https://www.legislation.gov.uk/uksi/2016/1024/rule/10.132",
+   "name": "The Insolvency (England and Wales) Rules 2016, rule 10.132",
+   "detail": {
+    "by": "uksi/2026/561",
+    "title": "The Insolvency (England and Wales) (Amendment) Rules 2026",
+    "starts": [
+     "2026-06-22"
+    ],
+    "at": "uksi/2026/561/regulation/13",
+    "words": "13 In rule 10.11(1)(a) and (b) (court in which petition is to be presented), for “…” substitute [new words] ."
+   },
+   "quiet": true,
+   "reviewed": "2026-12-17: owner added it on card #372; read on legislation.gov.uk today: SI 2026/561 (read in full): rule 13 only changes rule 10.11(1)(a) and (b) (the London limit, £50,000 to £500,000); nothing in the SI changes rule 10.132 that our box quotes"
+  },
+  {
+   "key": "knock_on|guide-bankruptcy-england-wales.html|https://www.legislation.gov.uk/uksi/2016/1024/rule/10.4|uksi2026561",
+   "kind": "knock_on",
+   "guide": "guide-bankruptcy-england-wales.html",
+   "heading": "How do I challenge a statutory demand?",
+   "url": "https://www.legislation.gov.uk/uksi/2016/1024/rule/10.4",
+   "name": "The Insolvency (England and Wales) Rules 2016, rule 10.4",
+   "detail": {
+    "by": "uksi/2026/561",
+    "title": "The Insolvency (England and Wales) (Amendment) Rules 2026",
+    "starts": [
+     "2026-06-22"
+    ],
+    "at": "uksi/2026/561/regulation/13",
+    "words": "13 In rule 10.11(1)(a) and (b) (court in which petition is to be presented), for “…” substitute [new words] ."
+   },
+   "quiet": true,
+   "reviewed": "2026-12-17: owner added it on card #372; read on legislation.gov.uk today: SI 2026/561 (read in full): rule 13 only changes rule 10.11(1)(a) and (b) (the London limit, £50,000 to £500,000); nothing in the SI changes rule 10.4 that our box quotes"
+  },
+  {
+   "key": "knock_on|guide-bankruptcy-england-wales.html|https://www.legislation.gov.uk/uksi/2016/1024/rule/10.5|uksi2026561",
+   "kind": "knock_on",
+   "guide": "guide-bankruptcy-england-wales.html",
+   "heading": "How do I challenge a statutory demand?",
+   "url": "https://www.legislation.gov.uk/uksi/2016/1024/rule/10.5",
+   "name": "The Insolvency (England and Wales) Rules 2016, rule 10.5",
+   "detail": {
+    "by": "uksi/2026/561",
+    "title": "The Insolvency (England and Wales) (Amendment) Rules 2026",
+    "starts": [
+     "2026-06-22"
+    ],
+    "at": "uksi/2026/561/regulation/13",
+    "words": "13 In rule 10.11(1)(a) and (b) (court in which petition is to be presented), for “…” substitute [new words] ."
+   },
+   "quiet": true,
+   "reviewed": "2026-12-17: owner added it on card #372; read on legislation.gov.uk today: SI 2026/561 (read in full): rule 13 only changes rule 10.11(1)(a) and (b) (the London limit, £50,000 to £500,000); nothing in the SI changes rule 10.5 that our box quotes"
+  }
+ ],
+ "result": "ok",
+ "why": "legislation.gov.uk answered 202 at https://www.legislation.gov.uk/uksi/2020/3/regulation/4: stopped for tonight",
+ "counts": {
+  "boxes": 18498,
+  "links": 7812,
+  "checked_tonight": 471,
+  "requests": 482,
+  "left_this_round": 703,
+  "open": 4152,
+  "changed": 0,
+  "kinds": {
+   "made_link": 26,
+   "outstanding": 8,
+   "part_quote": 72,
+   "not_in_law": 6
+  },
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new things to look at",
+  "lines": [
+   "{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.",
+   "Every one of these is a question for the owner (a wording file), never an automatic change."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}
