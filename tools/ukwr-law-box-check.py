@@ -299,6 +299,16 @@ def uncovered(U, pieces):
         i = U.find(p)
         while i >= 0:
             mask[i:i + len(p)] = b'\x01' * len(p); i = U.find(p, i + 1)
+    # 29 Dec 2026: a paragraph of a box that runs over two or more subsections is longer than this one, so it is never found
+    # inside it. A run of words that stands whole inside one paragraph on the guide is shown (524 of 1,669 findings were this).
+    wide = [p for p in set(pieces) if len(p) >= 40]
+    i = 0
+    while i < len(U):
+        if mask[i]: i += 1; continue
+        j = i
+        while j < len(U) and not mask[j]: j += 1
+        if j - i >= 40 and any(U[i:j] in p for p in wide): mask[i:j] = b'\x01' * (j - i)
+        i = j
     best = (0, 0); i = 0
     while i < len(U):
         if not mask[i]:

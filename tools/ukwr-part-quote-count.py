@@ -66,10 +66,8 @@ else:
     rep['why'] = '%d part-quote findings open on %d guides, %d new this week; %s' % (
         len(pq), len(by_guide), new_7d,
         'the nightly check has been round the whole site %d time%s' % (rounds, '' if rounds == 1 else 's') if rounds else 'the nightly check has not yet been round the whole site once, so the count still grows')
-    if (today - datetime.date(2026, 12, 5)).days >= 0 and today >= datetime.date(2027, 1, 5):
-        rep['why'] += '. The January build is due: say "build the law box part-quote fixes" in a UKWR chat'
-    else:
-        rep['why'] += '. To fix them now, say "build the law box part-quote fixes" in a UKWR chat; otherwise they wait for the January build'
+    # 29 Dec 2026: the whole pile was read and sorted (site build v1017); findings that need no change are in ukwr-law-box-ok.json
+    rep['why'] += '. The pile was sorted on 29 Dec 2026, so what is open is new or still to be read again by the nightly check'
 json.dump(rep, open(os.path.join(OUT, 'report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('part-quote-count', rep['result'], json.dumps({k: v for k, v in counts.items() if k not in ('top_guides', 'top_laws', 'kinds_last_night')}, sort_keys=True), rep['why'])
 sys.exit(0)
