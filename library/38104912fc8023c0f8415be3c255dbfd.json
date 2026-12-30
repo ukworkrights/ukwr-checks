@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/guidance/apply-for-a-certificate-of-residence-or-letter-of-confirmation",
-"read_at": "2026-12-23T07:15:58+00:00",
+"read_at": "2026-12-30T07:16:09+00:00",
 "status": "200",
 "kind": "gov.uk detailed_guide",
 "title": "Apply for a certificate of residence or letter of confirmation",
@@ -64,6 +64,21 @@ null,
 "li",
 2,
 "you need proof of UK tax residence for another purpose"
+],
+[
+"p",
+null,
+"A certificate of residence or a letter of confirmation does not confirm that you pay UK National Insurance contributions."
+],
+[
+"h",
+null,
+"If you work in 2 or more countries and need confirmation of paying UK National Insurance"
+],
+[
+"p",
+null,
+"Use form CA8421 to apply for a certificate to confirm you pay UK National Insurance when working in 2 or more countries ."
 ],
 [
 "h",
@@ -313,17 +328,7 @@ null,
 [
 "li",
 9,
-"email address — you will get a confirmation code that you can use to sign in"
-],
-[
-"h",
-null,
-"If you are an agent"
-],
-[
-"p",
-null,
-"You’ll need to sign in with the sign in details that you use to access your agent services account."
+"email address — you’ll get a confirmation code that you can use to sign in"
 ],
 [
 "p",
@@ -426,5 +431,5 @@ null,
 "letters of confirmation"
 ]
 ],
-"sha": "ce5a7f1eb392"
+"sha": "c924ff8d9921"
 }

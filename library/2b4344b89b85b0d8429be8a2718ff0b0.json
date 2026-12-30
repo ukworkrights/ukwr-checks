@@ -1,6 +1,6 @@
 {
 "url": "https://www.gov.uk/enduring-power-attorney-duties/stop",
-"read_at": "2026-12-23T07:15:58+00:00",
+"read_at": "2026-12-30T07:16:09+00:00",
 "status": "200",
 "kind": "gov.uk guide",
 "title": "Enduring power of attorney: acting as an attorney",
@@ -83,7 +83,7 @@ null,
 [
 "p",
 null,
-"If an attorney dies and the attorneys were able to make any decisions on their own (called acting ‘jointly and severally’), OPG will update the LPA instead. You must include a return address when you send the EPA ."
+"If an attorney dies and the attorneys were able to make any decisions on their own (called acting ‘jointly and severally’), OPG will update the EPA instead. You must include a return address when you send the EPA ."
 ],
 [
 "p",
@@ -126,5 +126,5 @@ null,
 "Office of the Public Guardian PO Box 16185 Birmingham B2 2WH"
 ]
 ],
-"sha": "180cfdf11e70"
+"sha": "833ae50b77ac"
 }
