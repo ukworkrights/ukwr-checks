@@ -14,7 +14,8 @@
     "netlify/functions/ukwr-auto-state.js",
     "netlify/lib/ukwr-auto-merge-rules.json",
     "netlify/lib/ukwr-auto-store.js",
-    "netlify/lib/ukwr-redis.js"
+    "netlify/lib/ukwr-redis.js",
+    "tools/ukwr-answer-lines.json"
    ],
    "evening_publish": true
   },
@@ -50,6 +51,7 @@
   "10 Dec 2026 (single source plan step 8): the rules move here from 3 copies; this file and the site's copy of it join the protected lists.",
   "10 Dec 2026 (single source plan step 9, the owner's pick \"Move it to a small protected file\"): netlify/lib/ukwr-auto-store.js (the switch and the saved look, read by ukwr-auto-state.js instead of the whole Checks tab code) and netlify/lib/ukwr-redis.js (the one store helper it reads through) join the site list, so a site change that merges itself cannot change the on/paused answer.",
   "10 Dec 2026 (home reader, independent review): tools/ukwr-home-reader.py and tools/ukwr-home-launcher.py join the checks list: they run on the owner's PC, so a change always waits for his Merge. The site copy (netlify/lib/ukwr-auto-merge-rules.json) is remade in the next site build.",
-  "19 Dec 2026 (the owner: \"one at 8am and the other at 8pm\"): site pull requests publish themselves twice a day, in the hours from 08:00 and from 20:00 London (publish_hours; the watcher looks every 15 minutes). URGENT and Undo still go straight out. publish_hour stays (20) for the site copy until the site build that reads publish_hours."
+  "19 Dec 2026 (the owner: \"one at 8am and the other at 8pm\"): site pull requests publish themselves twice a day, in the hours from 08:00 and from 20:00 London (publish_hours; the watcher looks every 15 minutes). URGENT and Undo still go straight out. publish_hour stays (20) for the site copy until the site build that reads publish_hours.",
+  "1 Jan 2027 (the owner's yes, 07:14): every new or changed \"In short\" line waits for his Merge. tools/ukwr-answer-lines.json joins the site list: the publish gate (check 10, v1031) fails a build that changes a line without changing that file, so a pull request that changes a line always touches it. A box whose words change under an unchanged line does not touch it."
  ]
 }
