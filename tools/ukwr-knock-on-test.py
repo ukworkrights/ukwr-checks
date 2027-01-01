@@ -54,6 +54,8 @@ put('if len(boxes) < 1000:', 'if len(boxes) < 1:'); put("if rep['boxes'] < 10000
 put("# 10 Dec 2026: the Publication Log (see", "def get(url):\n    global requests\n    requests += 1; FETCHED.append(url); return FAKE(url)\n# 10 Dec 2026: the Publication Log (see")
 src = src.replace("P, O, ST = sys.argv[1], sys.argv[2], sys.argv[3]", "P, O, ST = SITE, sys.argv[2], sys.argv[3]")
 put("if sys.argv[1] == 'live' and FEED_MAX > 0:", 'if False:')
+# 1 Jan 2027: the made-up laws are from 2026, so the test's clock stays on 16 Dec 2026 (the test broke when the year turned)
+put('now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)', 'now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0); now = now.replace(year=2026, month=12, day=16)')
 BOX = '<div class="q-box"><p class="q-label">The law says</p><blockquote class="q-text">%s</blockquote><p class="q-src"><a href="%s">%s</a></p></div>'
 WORDS = 'where the disputed decision was made under regulation 23(1) of those Regulations'
 def page(text, mark=''):
