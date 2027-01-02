@@ -1,0 +1,58 @@
+{
+ "mode": "up",
+ "at": "2026-12-31T23:30:59+00:00",
+ "liveBuild": "v1027",
+ "pages": [
+  {
+   "url": "https://ukworkrights.co.uk/",
+   "status": "200",
+   "ms": 261,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guides.html",
+   "status": "200",
+   "ms": 312,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guide-adoption-leave-pay-gb.html",
+   "status": "200",
+   "ms": 490,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/guide-limited-company-tax-accounts-closing.html",
+   "status": "200",
+   "ms": 414,
+   "ok": true
+  },
+  {
+   "url": "https://ukworkrights.co.uk/ukwr-build.json",
+   "status": "200",
+   "ms": 171,
+   "ok": true
+  }
+ ],
+ "failed": [],
+ "failedBefore": 0,
+ "down": false,
+ "slowestMs": 490,
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 5,
+  "failed_now": 0,
+  "slowest_ms": 490,
+  "live_build": "v1027",
+  "pages_tested": 5
+ },
+ "notice": {
+  "v": 1,
+  "when": "minute",
+  "title": "the site did not answer twice in a row",
+  "lines": [
+   "{row:why}"
+  ]
+ }
+}

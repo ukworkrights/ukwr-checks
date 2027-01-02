@@ -1,0 +1,22 @@
+{
+ "job": "dated-lines",
+ "ran_at": "2027-01-02T06:35:36+00:00",
+ "ran_at_london": "2027-01-02 06:35",
+ "result": "findings",
+ "why": "2 dated lines in our quote boxes reached today",
+ "counts": {
+  "guides": 366,
+  "boxes": 67041,
+  "dates": 330,
+  "today": 2,
+  "today_table_rows": 0,
+  "changed": 2,
+  "next_7_days": 8,
+  "law_dates": 56,
+  "next": "2027-01-03"
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/53260474597",
+ "script_fingerprint": "none",
+ "due_again_by": "2027-01-03T12:35:36+00:00",
+ "report": "dated-lines/reports/2027-01-02.json"
+}

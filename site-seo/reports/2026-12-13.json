@@ -1,0 +1,29 @@
+{
+ "mode": "seo",
+ "at": "2026-12-13T04:45:45+00:00",
+ "pages": 458,
+ "issues": [],
+ "issueCount": 0,
+ "certDaysLeft": 60,
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 458,
+  "issues": 0,
+  "cert_days_left": 60,
+  "changed": 0
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{issues} pages with problems",
+  "lines": [
+   "{pages} pages checked for title, description, canonical, noindex and one h1. Certificate days left: {cert_days_left|None}."
+  ],
+  "mark": {
+   "first": [
+    "issues"
+   ]
+  }
+ }
+}

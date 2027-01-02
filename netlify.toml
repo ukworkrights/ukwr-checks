@@ -1,0 +1,3 @@
+# status branch: data only, never a site
+[build]
+  ignore = "exit 0"

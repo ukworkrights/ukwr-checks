@@ -1,0 +1,20 @@
+{
+ "job": "site-links",
+ "ran_at": "2027-01-02T04:32:52+00:00",
+ "ran_at_london": "2027-01-02 04:32",
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "pages": 458,
+  "pages_bad": 0,
+  "links_checked": 10,
+  "pdfs_checked": 351,
+  "broken": 0,
+  "broken_pdfs": 0,
+  "changed": 0
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/53248486059",
+ "script_fingerprint": "none",
+ "due_again_by": "2027-01-03T10:32:52+00:00",
+ "report": "site-links/reports/2027-01-02.json"
+}

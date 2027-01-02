@@ -1,0 +1,24 @@
+{
+ "job": "govuk-quick",
+ "ran_at": "2027-01-02T13:16:02+00:00",
+ "ran_at_london": "2027-01-02 13:16",
+ "result": "ok",
+ "why": "",
+ "counts": {
+  "govuk_changes_seen": 1,
+  "our_pages_changed": 0,
+  "since": "2027-01-02T12:35:48+00:00",
+  "until": "2027-01-02T13:15:49+00:00",
+  "our_govuk_pages": 2700,
+  "boxes_checked": 0,
+  "changed": 0,
+  "gone": 0,
+  "carried": 0,
+  "waiting": 0,
+  "turned_down": 0
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/53302515387",
+ "script_fingerprint": "none",
+ "due_again_by": "2027-01-02T15:40:02+00:00",
+ "report": "govuk-quick/reports/2027-01-02.json"
+}

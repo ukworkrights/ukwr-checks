@@ -1,0 +1,24 @@
+{
+ "job": "law-box-check",
+ "ran_at": "2027-01-02T05:04:11+00:00",
+ "ran_at_london": "2027-01-02 05:04",
+ "result": "ok",
+ "why": "legislation.gov.uk answered robots at https://www.legislation.gov.uk/uksi/2026/559/regulation/4/made: stopped for tonight",
+ "counts": {
+  "boxes": 18499,
+  "links": 7817,
+  "checked_tonight": 0,
+  "requests": 0,
+  "left_this_round": 75,
+  "open": 2625,
+  "changed": 0,
+  "kinds": {
+   "made_link": 26
+  },
+  "baseline": false
+ },
+ "run_url": "https://github.com/ukworkrights/ukwr-checks/actions/runs/53251440928",
+ "script_fingerprint": "4f4838807b75",
+ "due_again_by": "2027-01-03T11:04:11+00:00",
+ "report": "law-box-check/reports/2027-01-02.json"
+}

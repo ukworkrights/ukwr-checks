@@ -1,0 +1,27 @@
+{
+ "version": "inbox-look v2 (19 Dec 2026)",
+ "at": "2026-12-31T13:45:53+00:00",
+ "result": "findings",
+ "why": "9 new since the last look: inbox task woken",
+ "counts": {
+  "last_look": "2026-12-30T13:46:09+00:00",
+  "newest_uid": 2465,
+  "box": "[Gmail]/All Mail",
+  "quoted_pages_known": 5091,
+  "opened": 0,
+  "links_followed": 0,
+  "new_mail": 9,
+  "listed": {
+   "LinkedIn newsletters": 3
+  },
+  "news": 3,
+  "matched_pages": 0,
+  "new_site_items": null,
+  "site_items_note": "no UKWR_SITE_READ_TOKEN: owner inbox items not counted (the task reads them itself)",
+  "new_total": 9,
+  "woke_at": "2026-12-31T13:45:53+00:00"
+ },
+ "dry_run": false,
+ "matched": [],
+ "unread": []
+}

@@ -1,0 +1,1188 @@
+{
+ "at": "2026-12-28T17:45:48+00:00",
+ "boxes": 18498,
+ "links": 7812,
+ "checked_tonight": 137,
+ "requests": 139,
+ "left_this_round": 6543,
+ "stopped": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/nisi/1996/1141/article/10: stopped for tonight",
+ "kinds": {
+  "made_link": 26,
+  "part_quote": 26,
+  "outstanding": 25,
+  "not_in_law": 1
+ },
+ "read_first_for_dates": 0,
+ "minutes": 19,
+ "law_updates": {
+  "days": [],
+  "feed_done": "2026-12-27",
+  "feed_pages": 0,
+  "laws_updated_quoted": [],
+  "links_read_first": 0,
+  "left_for_tomorrow": 0,
+  "note": ""
+ },
+ "knock_on": {
+  "laws_read": 0,
+  "laws_waiting": 0,
+  "laws_read_in_all": 849,
+  "matches": 110,
+  "day": "2026-12-27",
+  "note": ""
+ },
+ "resorting": 0,
+ "open": 4152,
+ "baseline": false,
+ "new": [],
+ "new_count": 0,
+ "found_tonight": [
+  {
+   "key": "made_link|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisr/1999/100/regulation/12/made",
+   "name": "Health Services (Pilot Schemes: Miscellaneous Provisions and Consequential Amendments) Regulations (Northern Ireland) 1999, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What are misconduct and gross misconduct?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/4/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 4",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/5/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who do the police conduct rules in Scotland apply to?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/schedule/2/paragraph/3/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, Schedule 2, paragraph 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/6/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 6",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Who can represent a constable in a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/7/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 7",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "Can a constable be suspended during a conduct case?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/8/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 8",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is a misconduct allegation assessed and investigated?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/10/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 10",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens when an allegation involves a constable and a senior officer?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/9/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 9",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/11/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 11",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/12/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 12",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens after the investigator reports?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/13/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 13",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/14/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 14",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How are misconduct meetings and hearings arranged?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/15/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 15",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/16/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 16",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/17/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 17",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/18/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 18",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What happens at a misconduct meeting or hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/19/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 19",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/20/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 20",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "How is the outcome decided and what disciplinary action can be taken?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/21/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 21",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What is an accelerated misconduct hearing?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/276/regulation/22/made",
+   "name": "The Police Service of Scotland (Conduct) Amendment Regulations 2026, regulation 22 (inserting regulation 23N)",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-police-misconduct-performance-scotland.html|https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made|",
+   "kind": "made_link",
+   "guide": "guide-police-misconduct-performance-scotland.html",
+   "heading": "What can a panel decide about a senior officer, and how is it appealed?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/262/regulation/3/made",
+   "name": "The Police (Ethics, Conduct and Scrutiny) (Scotland) Act 2025 (Commencement No. 2 and Transitional Provision) Regulations 2026, regulation 3",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/2/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/2/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-small-claims-northern-ireland.html|https://www.legislation.gov.uk/nisr/2026/187/article/5/made|",
+   "kind": "made_link",
+   "guide": "guide-small-claims-northern-ireland.html",
+   "heading": "What about larger claims?",
+   "url": "https://www.legislation.gov.uk/nisr/2026/187/article/5/made",
+   "name": "County Courts (Financial Limits) Order (Northern Ireland) 2026, article 5",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/regulation/2/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, regulation 2",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "made_link|guide-wills-probate-scotland.html|https://www.legislation.gov.uk/ssi/2026/323/schedule/made|",
+   "kind": "made_link",
+   "guide": "guide-wills-probate-scotland.html",
+   "heading": "Can a partner I lived with claim if there is no will?",
+   "url": "https://www.legislation.gov.uk/ssi/2026/323/schedule/made",
+   "name": "Trusts and Succession (Scotland) Act 2024 (Commencement No. 2 and Saving and Transitory Provision) Regulations 2026, schedule",
+   "detail": "links straight to the original version with no note",
+   "first_seen": "2026-12-15"
+  },
+  {
+   "key": "part_quote|guide-trade-union-recognition-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/1980/schedule/1A/paragraph/29|unit3iftheresultisthattheunionisorunions",
+   "kind": "part_quote",
+   "guide": "guide-trade-union-recognition-northern-ireland.html",
+   "heading": "Do we need a ballot?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/1980/schedule/1A/paragraph/29",
+   "name": "Trade Union and Labour Relations (Northern Ireland) Order 1995, Schedule 1A, paragraph 29",
+   "detail": {
+    "ours": "(b) at least 40 per cent of the workers constituting the bargaining unit,",
+    "missing_letters": 130,
+    "unit_letters": 269,
+    "missing_starts": "thecourtmustissueadeclarationthattheunionisorunionsarerecogn"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-vehicle-tax-mot-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/2994/article/63|unit631apersonwhousesonaroadorotherpubli",
+   "kind": "part_quote",
+   "guide": "guide-vehicle-tax-mot-northern-ireland.html",
+   "heading": "Is it an offence to drive without a test certificate?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/2994/article/63",
+   "name": "Road Traffic (Northern Ireland) Order 1995, Article 63(1)",
+   "detail": {
+    "ours": "(1) A person who uses on a road or other public place at any time, or causes or permits to be so used, a motor vehicle to which this Article applies, and as res",
+    "missing_letters": 1253,
+    "unit_letters": 2649,
+    "missing_starts": "2subjecttoparagraphs3and5themotorvehiclestowhichthisarticlea"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-vehicle-tax-mot-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/2994/article/63|httpwwwlegislationgovukidnia201611art639",
+   "kind": "outstanding",
+   "guide": "guide-vehicle-tax-mot-northern-ireland.html",
+   "heading": "Which vehicles are exempt from the MOT?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/2994/article/63",
+   "name": "Road Traffic (Northern Ireland) Order 1995, Article 63",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2016/11",
+    "provision": "art. 63(9)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "not_in_law|guide-state-pension-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1|1thefollowingrulesapplyforthepurposesoft",
+   "kind": "not_in_law",
+   "guide": "guide-state-pension-northern-ireland.html",
+   "heading": "When do I reach State Pension age?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1",
+   "name": "Pensions (Northern Ireland) Order 1995, Schedule 2 Part 1 paragraph 1",
+   "detail": {
+    "ours": "1. The following rules apply for the purposes of the enactments relating to social security, that is, the following Acts and the instruments (as defined in section 1 of the Interpretation Act (Northern Ireland) 1954) made, or having effect as if made, under them: the Contributions and Benefits Act, ",
+    "as_made": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-state-pension-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1|unit5intables1to4anyreferencetoaperiodin",
+   "kind": "part_quote",
+   "guide": "guide-state-pension-northern-ireland.html",
+   "heading": "When do I reach State Pension age?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1",
+   "name": "Pensions (Northern Ireland) Order 1995, Schedule 2 Part 1 paragraph 1",
+   "detail": {
+    "ours": "Day pensionable age attained",
+    "missing_letters": 105,
+    "unit_letters": 1979,
+    "missing_starts": "5intables1to4anyreferencetoaperiodincolumn1ofthattableinclud"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-state-pension-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1|unit8apersonbornonanydayinaperiodmention",
+   "kind": "part_quote",
+   "guide": "guide-state-pension-northern-ireland.html",
+   "heading": "When do I reach State Pension age?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1",
+   "name": "Pensions (Northern Ireland) Order 1995, Schedule 2 Part 1 paragraph 1",
+   "detail": {
+    "ours": "6th February 1961 to 5th March 1961",
+    "missing_letters": 141,
+    "unit_letters": 698,
+    "missing_starts": "8apersonbornonanydayinaperiodmentionedincolumn1oftable3attai"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-state-pension-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1|unit10apersonbornonanydayinaperiodmentio",
+   "kind": "part_quote",
+   "guide": "guide-state-pension-northern-ireland.html",
+   "heading": "When do I reach State Pension age?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1",
+   "name": "Pensions (Northern Ireland) Order 1995, Schedule 2 Part 1 paragraph 1",
+   "detail": {
+    "ours": "6th March 1978 to 5th April 1978",
+    "missing_letters": 141,
+    "unit_letters": 692,
+    "missing_starts": "10apersonbornonanydayinaperiodmentionedincolumn1oftable4atta"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-state-pension-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1|httpwwwlegislationgovukidnia20123sch2par",
+   "kind": "outstanding",
+   "guide": "guide-state-pension-northern-ireland.html",
+   "heading": "When do I reach State Pension age?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/3213/schedule/2/part/1",
+   "name": "Pensions (Northern Ireland) Order 1995, Schedule 2 Part 1 paragraph 1",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2012/3",
+    "provision": "Sch. 2 para. 18(15)(16)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/10|httpwwwlegislationgovukidnia202218art104",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "Who can apply?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/10",
+   "name": "Children (Northern Ireland) Order 1995, Article 10(2)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 10(4)(a)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/10|httpwwwlegislationgovukidnia202218art105",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "Who can apply?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/10",
+   "name": "Children (Northern Ireland) Order 1995, Article 10(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 10(5A)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/10|httpwwwlegislationgovukidnia202218art107",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "Who can apply?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/10",
+   "name": "Children (Northern Ireland) Order 1995, Article 10(2)",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 10(7A)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/106|unit1061inthisorderfosterachildprivately",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is private fostering?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/106",
+   "name": "The Children (Northern Ireland) Order 1995, Article 106",
+   "detail": {
+    "ours": "a person who is not a parent of his but who has parental responsibility for him; or",
+    "missing_letters": 180,
+    "unit_letters": 703,
+    "missing_starts": "3athedepartmentmaybyregulationsmakeprovisionastothecircumsta"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/107|unit1071achildisnotaprivatelyfosteredchi",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is private fostering?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/107",
+   "name": "The Children (Northern Ireland) Order 1995, Article 107",
+   "detail": {
+    "ours": "but sub-paragraphs (c) to (g) do not apply where the person caring for the child is doing so in his personal capacity and not in the course of carrying out his ",
+    "missing_letters": 281,
+    "unit_letters": 1660,
+    "missing_starts": "7achildisnotaprivatelyfosteredchildwhileaheisplacedinthecare"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/107|unit3achildisnotaprivatelyfosteredchildw",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is private fostering?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/107",
+   "name": "The Children (Northern Ireland) Order 1995, Article 107",
+   "detail": {
+    "ours": "(g) in any home or institution not specified in sub-paragraphs (c) to (f) but provided by the Secretary of State, a government department or a prescribed public",
+    "missing_letters": 194,
+    "unit_letters": 789,
+    "missing_starts": "butsubparagraphsctogdonotapplywherethepersoncaringforthechil"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/107|httpwwwlegislationgovukidnia202218art107",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is private fostering?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/107",
+   "name": "The Children (Northern Ireland) Order 1995, Article 107",
+   "detail": {
+    "change": "word repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 107(7)(b)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/108|unit3whereanypersonwhoisauthorisedbyanau",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/108",
+   "name": "The Children (Northern Ireland) Order 1995, Article 108",
+   "detail": {
+    "ours": "(b) it is proposed to accommodate any such child in any such premises,",
+    "missing_letters": 63,
+    "unit_letters": 304,
+    "missing_starts": "hemayatanyreasonabletimeinspectthosepremisesandanychildrenth"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/108|unit5ifanauthorityisnotsatisfiedthatthew",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/108",
+   "name": "The Children (Northern Ireland) Order 1995, Article 108",
+   "detail": {
+    "ours": "(b) consider the extent to which (if at all) it should exercise any of its functions under this Order with respect to the child.",
+    "missing_letters": 156,
+    "unit_letters": 519,
+    "missing_starts": "5ifanauthorityisnotsatisfiedthatthewelfareofanychildwhoispri"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/108|httpwwwlegislationgovukidnia202218art108",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What does the Trust do when a child is privately fostered?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/108",
+   "name": "The Children (Northern Ireland) Order 1995, Article 108",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 108(3)(b)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-care-needs-assessment-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/17|unit17forthepurposesofthispartachildshal",
+   "kind": "part_quote",
+   "guide": "guide-care-needs-assessment-northern-ireland.html",
+   "heading": "Can my child get help from the Health and Social Care Trust?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/17",
+   "name": "The Children (Northern Ireland) Order 1995, article 17",
+   "detail": {
+    "ours": "(b) his health or development is likely to be significantly impaired, or further impaired, without the provision for him of such services; or",
+    "missing_letters": 140,
+    "unit_letters": 489,
+    "missing_starts": "cheisdisabledandfamilyinrelationtosuchachildincludesanyperso"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/18|httpwwwlegislationgovukidnia202218art186",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-northern-ireland.html",
+   "heading": "Can my child get help from the Health and Social Care Trust?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/18",
+   "name": "The Children (Northern Ireland) Order 1995, article 18",
+   "detail": {
+    "change": "substituted for art. 18(6)",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 18(6)-(6C)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/18|httpwwwlegislationgovukidnisi20152006art",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-northern-ireland.html",
+   "heading": "Can my child get help from the Health and Social Care Trust?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/18",
+   "name": "The Children (Northern Ireland) Order 1995, article 18",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/nisi/2015/2006",
+    "provision": "art. 18(10)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-care-needs-assessment-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/18|httpwwwlegislationgovukidnia201013art189",
+   "kind": "outstanding",
+   "guide": "guide-care-needs-assessment-northern-ireland.html",
+   "heading": "Can my child get help from the Health and Social Care Trust?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/18",
+   "name": "The Children (Northern Ireland) Order 1995, article 18",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2010/13",
+    "provision": "art. 18(9)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/nisi/1995/755/article/18|httpwwwlegislationgovukidnia202218art186",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can a health and social care trust give in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/18",
+   "name": "Children (Northern Ireland) Order 1995, article 18",
+   "detail": {
+    "change": "substituted for art. 18(6)",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 18(6)-(6C)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/nisi/1995/755/article/18|httpwwwlegislationgovukidnisi20152006art",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can a health and social care trust give in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/18",
+   "name": "Children (Northern Ireland) Order 1995, article 18",
+   "detail": {
+    "change": "repealed",
+    "by": "http://www.legislation.gov.uk/id/nisi/2015/2006",
+    "provision": "art. 18(10)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-no-recourse-public-funds.html|https://www.legislation.gov.uk/nisi/1995/755/article/18|httpwwwlegislationgovukidnia201013art189",
+   "kind": "outstanding",
+   "guide": "guide-no-recourse-public-funds.html",
+   "heading": "What help can a health and social care trust give in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/18",
+   "name": "Children (Northern Ireland) Order 1995, article 18",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2010/13",
+    "provision": "art. 18(9)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/25|httpwwwlegislationgovukidnia202218art252",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is foster care in Northern Ireland?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/25",
+   "name": "The Children (Northern Ireland) Order 1995, Article 25",
+   "detail": {
+    "change": "word inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 25(2)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|unit271everyauthoritylookingafterachilds",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "ours": "(5) Where a child is in the care of an authority, it may only allow him to live with a person who falls within paragraph (4) in accordance with regulations made",
+    "missing_letters": 693,
+    "unit_letters": 2254,
+    "missing_starts": "8whereanauthorityprovidesaccommodationforachildwhomitislooki"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|unit4apersonfallswithinthisparagraphifhe",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "ours": "(c) where the child is in care and there was a residence order in force with respect to him immediately before the care order was made, a person in whose favour",
+    "missing_letters": 56,
+    "unit_letters": 279,
+    "missing_starts": "4apersonfallswithinthisparagraphifheisaaparentofthechildbape"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|unit7subjecttoanyregulationsmadebythedep",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "ours": "unless that would not be reasonably practicable or consistent with his welfare.",
+    "missing_letters": 144,
+    "unit_letters": 289,
+    "missing_starts": "7subjecttoanyregulationsmadebythedepartmentforthepurposesoft"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|httpwwwlegislationgovukidnia202218art278",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "change": "word repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 27(8)(a)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|httpwwwlegislationgovukidnia202218art279",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 27(9A)-(9D)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|httpwwwlegislationgovukidnia202218art272",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 27(2)(aa)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/27|httpwwwlegislationgovukidnia202218art277",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What is kinship foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/27",
+   "name": "The Children (Northern Ireland) Order 1995, Article 27",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 27(7A)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/3|unit4thecircumstancesarethatathecourtisc",
+   "kind": "part_quote",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "What must the court think about?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/3",
+   "name": "Children (Northern Ireland) Order 1995, Article 3(4)(a)",
+   "detail": {
+    "ours": "the court is considering whether to make, vary or discharge an Article 8 order, and the making, variation or discharge of the order is opposed by any party to t",
+    "missing_letters": 127,
+    "unit_letters": 293,
+    "missing_starts": "oraathecourtisconsideringwhethertomakeanorderunderarticle7or"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/3|httpwwwlegislationgovukidnia202218art34b",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "What must the court think about?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/3",
+   "name": "Children (Northern Ireland) Order 1995, Article 3(3)",
+   "detail": {
+    "change": "words inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 3(4)(b)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/3|unit2inanyproceedingsinwhichanyquestionw",
+   "kind": "part_quote",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "What must the court think about?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/3",
+   "name": "Children (Northern Ireland) Order 1995, Article 3(2)",
+   "detail": {
+    "ours": "the court shall have regard to the general principle that any delay in determining the question is likely to prejudice the welfare of the child.",
+    "missing_letters": 75,
+    "unit_letters": 194,
+    "missing_starts": "2inanyproceedingsinwhichanyquestionwithrespecttotheupbringin"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/3|unit3inthecircumstancesmentionedinparagr",
+   "kind": "part_quote",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "What must the court think about?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/3",
+   "name": "Children (Northern Ireland) Order 1995, Article 3(3)",
+   "detail": {
+    "ours": "(g) the range of powers available to the court under this Order in the proceedings in question.",
+    "missing_letters": 40,
+    "unit_letters": 580,
+    "missing_starts": "3inthecircumstancesmentionedinparagraph4acourtshallhaveregar"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/34A|unit3inparagraph2eligiblechildmeanssubje",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What help is there for young people leaving foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/34A",
+   "name": "The Children (Northern Ireland) Order 1995, Article 34A",
+   "detail": {
+    "ours": "(b) has been looked after by an authority for a prescribed period, or periods amounting in all to a prescribed period, which began after he reached a prescribed",
+    "missing_letters": 75,
+    "unit_letters": 239,
+    "missing_starts": "3inparagraph2eligiblechildmeanssubjecttoparagraph4achildwhoa"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/34A|unit9theregulationsmayinparticularmakepr",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "What help is there for young people leaving foster care?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/34A",
+   "name": "The Children (Northern Ireland) Order 1995, Article 34A",
+   "detail": {
+    "ours": "(d) the considerations to which the authority is to have regard in carrying out an assessment.",
+    "missing_letters": 48,
+    "unit_letters": 261,
+    "missing_starts": "9theregulationsmayinparticularmakeprovisionaboutawhoistobeco"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|unit2theregulationsmayinparticularmakepr",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "ours": "(j) requiring the authority to monitor the arrangements which it has made with a view to ensuring that they comply with the regulations.",
+    "missing_letters": 43,
+    "unit_letters": 1525,
+    "missing_starts": "2theregulationsmayinparticularmakeprovisionaastothemannerinw"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|unit3everyauthorityshallestablishaproced",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "ours": "(e) such other person as the authority considers has a sufficient interest in the child's welfare to warrant his representations being considered by the authori",
+    "missing_letters": 79,
+    "unit_letters": 516,
+    "missing_starts": "aboutthedischargeofanyoftheauthoritysfunctionsunderthisparti"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|unit4theprocedureshallensurethatatleasto",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "ours": "(b) any discussions which are held by the authority about the action (if any) to be taken in relation to the child in the light of those representations;",
+    "missing_letters": 93,
+    "unit_letters": 354,
+    "missing_starts": "4theprocedureshallensurethatatleastonepersonwhoisnotamembero"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|unit7whereanyrepresentationhasbeenconsid",
+   "kind": "part_quote",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "ours": "of the authority's decision in the matter and the authority's reasons for taking that decision and of any action which the authority has taken, or proposes to t",
+    "missing_letters": 114,
+    "unit_letters": 538,
+    "missing_starts": "7whereanyrepresentationhasbeenconsideredundertheprocedureest"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|httpwwwlegislationgovukidnia202218art453",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 45(3A)-(3C)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|httpwwwlegislationgovukidnia202218art454",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 45(4A)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|httpwwwlegislationgovukidnia202218art455",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "change": "inserted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 45(5A)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-foster-carers-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/45|httpwwwlegislationgovukidnia202218art452",
+   "kind": "outstanding",
+   "guide": "guide-foster-carers-northern-ireland.html",
+   "heading": "How can a foster carer make a complaint or representations?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/45",
+   "name": "The Children (Northern Ireland) Order 1995, Article 45",
+   "detail": {
+    "change": "words repealed",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 45(2)(f)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-school-attendance-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/55|unit4whereachildisathesubjectofaschoolat",
+   "kind": "part_quote",
+   "guide": "guide-school-attendance-northern-ireland.html",
+   "heading": "What is an education supervision order?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/55",
+   "name": "The Children (Northern Ireland) Order 1995, article 55",
+   "detail": {
+    "ours": "(b) a registered pupil at a school which he is not attending regularly within the meaning of Part II of that Schedule,",
+    "missing_letters": 76,
+    "unit_letters": 337,
+    "missing_starts": "thenunlessitisprovedthatheisbeingproperlyeducateditshallbeas"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "part_quote|guide-school-attendance-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/55|unit7wheretheeducationauthorityproposest",
+   "kind": "part_quote",
+   "guide": "guide-school-attendance-northern-ireland.html",
+   "heading": "What is an education supervision order?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/55",
+   "name": "The Children (Northern Ireland) Order 1995, article 55",
+   "detail": {
+    "ours": "(b) in any other case, the authority within whose area the child concerned lives, or will live.",
+    "missing_letters": 124,
+    "unit_letters": 292,
+    "missing_starts": "7wheretheeducationauthorityproposestomakeanapplicationforane"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/7|httpwwwlegislationgovukidnia202218art71b",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "Can parental responsibility end?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/7",
+   "name": "Children (Northern Ireland) Order 1995, Article 7(4)",
+   "detail": {
+    "change": "words substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 7(1B)(b)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  },
+  {
+   "key": "part_quote|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/7|unit4thecourtmaymakeanorderunderparagrap",
+   "kind": "part_quote",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "Can parental responsibility end?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/7",
+   "name": "Children (Northern Ireland) Order 1995, Article 7(4)",
+   "detail": {
+    "ours": "(b) with leave of the court, of the child himself",
+    "missing_letters": 141,
+    "unit_letters": 286,
+    "missing_starts": "subjectinthecaseofparentalresponsibilityacquiredbyaparentoft"
+   },
+   "first_seen": "2026-12-11"
+  },
+  {
+   "key": "outstanding|guide-family-rights-northern-ireland.html|https://www.legislation.gov.uk/nisi/1995/755/article/8|httpwwwlegislationgovukidnia202218art84e",
+   "kind": "outstanding",
+   "guide": "guide-family-rights-northern-ireland.html",
+   "heading": "What happens if we go to court about a child?",
+   "url": "https://www.legislation.gov.uk/nisi/1995/755/article/8",
+   "name": "Children (Northern Ireland) Order 1995, Article 8(1)",
+   "detail": {
+    "change": "substituted",
+    "by": "http://www.legislation.gov.uk/id/nia/2022/18",
+    "provision": "art. 8(4)(e)",
+    "reaches": "N.I.",
+    "starts": [],
+    "prospective": true,
+    "named": false
+   },
+   "first_seen": "2026-12-01"
+  }
+ ],
+ "reviewed_count": 0,
+ "reviewed": [],
+ "result": "ok",
+ "why": "legislation.gov.uk answered 000 at https://www.legislation.gov.uk/nisi/1996/1141/article/10: stopped for tonight",
+ "counts": {
+  "boxes": 18498,
+  "links": 7812,
+  "checked_tonight": 137,
+  "requests": 139,
+  "left_this_round": 6543,
+  "open": 4152,
+  "changed": 0,
+  "kinds": {
+   "made_link": 26,
+   "part_quote": 26,
+   "outstanding": 25,
+   "not_in_law": 1
+  },
+  "baseline": false
+ },
+ "notice": {
+  "v": 1,
+  "when": "day",
+  "title": "{changed} new things to look at",
+  "lines": [
+   "{boxes} law boxes on {links} links. Read tonight: {checked_tonight}. New: {changed}. Open in all: {open}. By kind tonight: {kinds:json}.",
+   "Every one of these is a question for the owner (a wording file), never an automatic change."
+  ],
+  "mark": {
+   "first": [
+    "new"
+   ]
+  }
+ }
+}
