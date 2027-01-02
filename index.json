@@ -1,0 +1,3009 @@
+{
+ "by": "home-reader v3 (10 Dec 2026, self-updating through tools/ukwr-home-launcher.py)",
+ "ran_at": "2027-01-02T02:43:13+00:00",
+ "tried": 400,
+ "read": 359,
+ "pages": {
+  "https://www.gov.scot/binaries/content/documents/govscot/publications/factsheet/2013/04/police-service-of-scotland-regulations-2013-determinations/documents/time-off-for-dependents-annex-17/time-off-for-dependents-annex-17/govscot%3Adocument/Time%2Boff%2Bfor%2Bdependents%2B-%2Bannex%2B17.pdf": {
+   "file": "pages/ce36b009088077fc3b01585b14e4982941e3dab8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 97770,
+   "type": "application/pdf;charset=UTF-8",
+   "sha256": "5d4084c805bc93e202104c10d6602a71fc82eb6de89341f45cb44dbe6a55abf0"
+  },
+  "https://www.mygov.scot/apply-for-level-2-with-barred-list-check": {
+   "file": "pages/56369a7cd58f43ec63a4cd279b869bf5e48b2098.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22277,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "db48a01d152f3d5a30ceae4f0d30c18e13fdcff720895631ff4afdb4145ee09e"
+  },
+  "https://mygov.scot/carer-support-payment/who-can-apply": {
+   "file": "pages/123c30e7ca1ddd3d6b5ba6043d52b0688a01c430.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 30357,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3eb452275d3d3acf9d3c98e526482c58c7dbd94988df7be90b6c8f42a3d91b49"
+  },
+  "https://www.spso.org.uk/how-to-complain-about-public-service": {
+   "file": "pages/44580d15e87c81c7e269c0b52c012fba89c63c51.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43155,
+   "type": "text/html; charset=utf-8",
+   "sha256": "cb306c6558cb8b52987d5de88cad66e3ff575afa412facd3435b1af330391ab1"
+  },
+  "https://www.disclosure.gov.scot/news/2025/06/customer-questions": {
+   "file": "pages/7915de0da23da950e8d2973305de344eb58c87fb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35575,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e233396fdf16f2da55c955db4803e7ea06ca6240a19ebc581aaaf4e27f90daec"
+  },
+  "https://ico.org.uk/for-the-public/what-is-personal-information/": {
+   "file": "pages/953bcfcd541719cea1292b38bbd59dfb3f0c12b8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34362,
+   "type": "text/html; charset=utf-8",
+   "sha256": "42f3c076e3276cc2080f113ccbc6865454c03196ae47bbfc38da2667b7c3ddc2"
+  },
+  "https://gov.scot/publications/scottish-recommended-allowance-for-foster-and-kinship-carers-information-for-carers-and-professionals": {
+   "file": "pages/a4b9c98ceb2d60530281c16b1f91ffb9cb3fbef6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42183,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "397b76f983df90477d8cca6ba50a3856f6a3d2dc6dead45cc2c0ede6bdb1b2b9"
+  },
+  "https://inwo.spso.org.uk/national-whistleblowing-standards": {
+   "file": "pages/09d5d7556d59a06cf2e4bad694c0c2022cd9d4fb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 32768,
+   "type": "text/html; charset=utf-8",
+   "sha256": "14bc2a8c673884d594059e0f6dec67f749bb72d5ab7d3d7da2db1bdb69a7fe13"
+  },
+  "https://www.gov.scot/news/improving-social-care-pay-and-conditions/": {
+   "file": "pages/b2063262878723661098ffd70dc23270a4d5fa86.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 27438,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "627ea50ea2f7d1183ff94993207dd1b4292abf2aa91894952cc0cb106d0fa961"
+  },
+  "https://www.mygov.scot/apply-for-moratorium": {
+   "file": "pages/4d8b2ceba1511157f82a0699b0fe6597612baadd.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18384,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "100d686b5a530772f5846b4437711d75cb53001900280951475c26025af4a16a"
+  },
+  "https://mygov.scot/carer-support-payment": {
+   "file": "pages/4c0c0019bc31f6d2e1358e0a5d23c2c15b455bd6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26736,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "369092634a20f1b12f8319cd2fb75cde0deb0ad1c1530d19253103dfc27ca6b0"
+  },
+  "https://www.spso.org.uk/time-limit-for-making-complaints-to-spso": {
+   "file": "pages/39ce0a35daa9616658369cb1ba710454f3919e0b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35319,
+   "type": "text/html; charset=utf-8",
+   "sha256": "3ce8ec4b50c08c23a8ab7ceb100ef2f02c34d439360a9e8d51867b75aaf35ece"
+  },
+  "https://www.disclosure.gov.scot/news/2025/03/disclosure-act-update": {
+   "file": "pages/de8afcc8505b0cd11e26ffb629c1b13700fee5fd.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37155,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6066e734d961199f4f9c35db1af93ea31893682b498d050ef351f073bb25cbf3"
+  },
+  "https://ico.org.uk/for-the-public/what-rights-do-i-have-over-my-personal-information/": {
+   "file": "pages/a5bcbcd4ee22deb6a6717b707e8e5368edfd1790.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41404,
+   "type": "text/html; charset=utf-8",
+   "sha256": "8db1a9e1946337bf52c58997f3ac00e8a1ea5390b3b414e72cd62d26c470e208"
+  },
+  "https://inwo.spso.org.uk/stage-1-early-resolution": {
+   "file": "pages/05af03b51171468b9bdbc29cc5480572b06909e3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43945,
+   "type": "text/html; charset=utf-8",
+   "sha256": "07c10439cb924c5e9bd8fc2ac48941e3a353b6d47bac014a9ae53d22762a2453"
+  },
+  "https://www.gov.scot/news/nhs-pay-awards/": {
+   "file": "pages/d575c5f5e3ee5a07c8c36497ffa5315432443586.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 27999,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3f1f68fa8da4e67ca512e4ba6b12c4679616ebc47157ed7151b18aa0e7918a57"
+  },
+  "https://www.mygov.scot/apply-social-housing": {
+   "file": "pages/b9b0d01c9c247ca2d358f5c147b2d25e58be9550.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37604,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "be70e51e93a046184c6973b33c6ba0a3735eeb614b2a026a15a7f468d94570ae"
+  },
+  "https://mygov.scot/apply-for-level-1-disclosure": {
+   "file": "pages/35f34e058e150d8176b198d0253f4a0f4f761baa.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21680,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ee30b88d4e43e3ac640c98da727de8cc2a313dfc4beca66004fa9c0040f16900"
+  },
+  "https://www.spso.org.uk/": {
+   "file": "pages/7c84491f0d724910b1c461fde2c2b5d22ec18867.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18225,
+   "type": "text/html; charset=utf-8",
+   "sha256": "60c93e44014a75c2ad9acc26195c4943f22ce4b21a7875ec3cc823fb606e4bbc"
+  },
+  "https://www.disclosure.gov.scot/contact": {
+   "file": "pages/234556fed41d3a3178ebd16307bcf512d6b4a8d3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21096,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "18ba2feba02e96b47de8084ed870140e91e87eac0af5c742f9132e46a259f408"
+  },
+  "https://ico.org.uk/for-the-public/does-an-organisation-need-my-consent/": {
+   "file": "pages/f81bb20579ba87413cb3ade44a05548721e814d2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53486,
+   "type": "text/html; charset=utf-8",
+   "sha256": "2a8504cd03c099146995ee3b92f9058f49bc2fd26cb9e2c1d19d6f41fad3dfeb"
+  },
+  "https://inwo.spso.org.uk/stage-2-investigation": {
+   "file": "pages/5ecd3db38cf3b65f922bfc35967e0243fb5d8717.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 49929,
+   "type": "text/html; charset=utf-8",
+   "sha256": "ce8f63d51fda21a37bf960dc5350f200c5ffc477aedf9a667b3b58ca35b84a54"
+  },
+  "https://www.gov.scot/news/nhs-pay-deal-agreed/": {
+   "file": "pages/2a049eeccdb29b10add5b471ddae0e3ff9ff24ba.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26418,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "407112b742a48c9a2f66746be64cfba6c42ec8624f146e59dbd3923b68bee6b1"
+  },
+  "https://www.mygov.scot/apply-to-pvg-scheme": {
+   "file": "pages/0a68d972bd656c1c65c590ebc8de9bee1ba3ca21.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22442,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "58f0602585f50773cda76c6c7e42f1020580cfbc04c3ed5b299a4886583f6937"
+  },
+  "https://www.spso.org.uk/complaintsprinciples": {
+   "file": "pages/9fdd5539a0407e251a5b357ac4375f90a686d30d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34711,
+   "type": "text/html; charset=utf-8",
+   "sha256": "76759c0182ad98b36aa06f3e863cc35722220fe7d5f4e7e0de603148b0463306"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-be-informed-if-your-personal-data-is-being-used/": {
+   "file": "pages/41f9b74a752912c4bf99d2aee937b4e64937b904.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34430,
+   "type": "text/html; charset=utf-8",
+   "sha256": "76db9c7bc37cd0107519f6999b3bcffa0df19c31ea46708d26d70269e20f0dfd"
+  },
+  "https://inwo.spso.org.uk/node/262": {
+   "file": "pages/169dd563dce12ed5b7268da14fad154a26b6d07b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 27895,
+   "type": "text/html; charset=utf-8",
+   "sha256": "ecff1dea1f6392341fe4e5654e187426aeabb72305e7fe881487da9385f591e6"
+  },
+  "https://www.gov.scot/news/tackling-fuel-poverty-in-privately-rented-homes/": {
+   "file": "pages/b64df3c9197c789f955fc8d97bed6e06698290f6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 29755,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6d3d0d3af5b751ded9e63f413abeca95e05838b3245e02c08f53eeca2ec71f44"
+  },
+  "https://www.mygov.scot/arrested": {
+   "file": "pages/7f0b256c4da9f9efaed39b5bb8fbda18e0275ece.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23018,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a6a1eef086b16eeebdfdbea023991f79778a577313809a6a6434efe185eb8769"
+  },
+  "https://www.spso.org.uk/the-model-complaints-handling-procedures": {
+   "file": "pages/8023cce6f2b217cf98503f09bb7fbf9bce4bb7cf.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 48319,
+   "type": "text/html; charset=utf-8",
+   "sha256": "3c67e74d4b52958a8daf8431a880bb892ae88279b9bc0906993c43d2b4019813"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/": {
+   "file": "pages/a411b8146fa6c3f50d662657d656e5ce1ecf49c3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39237,
+   "type": "text/html; charset=utf-8",
+   "sha256": "6daa37e40ef10cca82b3474e58e6595dc7de85609df4692346f2a10dfa2b8bae"
+  },
+  "https://inwo.spso.org.uk/your-complaint-ready-inwo": {
+   "file": "pages/6ab74ad4b068b0c5561f2b0be18904727cd7db2a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26929,
+   "type": "text/html; charset=utf-8",
+   "sha256": "ac73e2a0a6d1903b5306472143bd608f73abad6e0296f103ca70c2396cebb118"
+  },
+  "https://www.gov.scot/policies/fair-and-inclusive-workplaces/public-sector-grants-and-funding/": {
+   "file": "pages/541ae58932a9c926729924711ece035ed8bbf5fc.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 31573,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "12bc8b37fa953b937cf374ec224f5c67b67b5adbbe5b067ba1fec9f0859d33aa"
+  },
+  "https://www.mygov.scot/arrested/fingerprints-photographs-samples-and-searches": {
+   "file": "pages/4dd1922f5a893bdb52e325069a9e42735d7d30be.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 25377,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "99d20cefaa933d2dfac8f9965d7c20a30e258d521410757b17029ebdf217c81d"
+  },
+  "https://www.spso.org.uk/difficulties-and-delays-the-complaints-process": {
+   "file": "pages/273930a63dbdf2b34efcc9b5d8677e592e8dd23a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36449,
+   "type": "text/html; charset=utf-8",
+   "sha256": "0bcb12f8ad61d90619607f9a7e98f1a32bba09b64b7e0e4efcedf75e7e6d1a9c"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-get-your-data-corrected/": {
+   "file": "pages/905d7b5658b033540de1df698e8f631142c59af5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39280,
+   "type": "text/html; charset=utf-8",
+   "sha256": "9a7b1432e15fc1b82b6a07bdb3338b423b296fa10987055053f213fcd9f04bd4"
+  },
+  "https://inwo.spso.org.uk/what-whistleblowing": {
+   "file": "pages/333d128224263dcb23c72e94d4acd0ade4907b24.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 32241,
+   "type": "text/html; charset=utf-8",
+   "sha256": "04f0963009d1c3ddd736578686e919d8d57d74e781e443d0cc2d16c68e932a85"
+  },
+  "https://www.gov.scot/policies/homelessness/": {
+   "file": "pages/1c83a64c6c69c31f1aef3c868a77e622af9346ca.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 31397,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a95365a805923e03328d7577229a45bacff57cfd19c0f9e1018eba1b59b09a0d"
+  },
+  "https://www.mygov.scot/arrested/how-long-you-can-be-held-in-custody": {
+   "file": "pages/d2c96c2380c6fe6a1a40a5493139720f398e2781.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23723,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6f43bc866848481de41b9f9ec64c978e00829e115bbdf5074177fcfe2df52bfe"
+  },
+  "https://www.spso.org.uk/how-we-handle-complaints": {
+   "file": "pages/cc941f672ca149fd29898c972bda7d03d30ad334.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45824,
+   "type": "text/html; charset=utf-8",
+   "sha256": "645bfd100b13fd2c073919839cda6c97cc35cfec3b1db4bb9180f003b5ef079c"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/": {
+   "file": "pages/00ee5b81c0c72a7ebbfc25071c5163f3b0dab4c3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40885,
+   "type": "text/html; charset=utf-8",
+   "sha256": "67681f2069e9157ade9b9e15f66e2f885cf3bd8f92743ff8b8b84593d6b59870"
+  },
+  "https://inwo.spso.org.uk/": {
+   "file": "pages/dfce627e090e7e762fc11f718d8242399d1b7be0.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 29353,
+   "type": "text/html; charset=utf-8",
+   "sha256": "46ba9e91aabb1aaa5f4c82bee73f04cb190351f2cc5a4130837a0dc4e5096f81"
+  },
+  "https://www.gov.scot/policies/homelessness/homelessness-guidance/": {
+   "file": "pages/207046106af0e64874f0b49d065183efe42eb3cb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 31337,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "861562629abbaae4043c9402d15ddee9ecad99b034eeb851b862ea985cc95650"
+  },
+  "https://www.mygov.scot/arrested/legal-advice-at-police-station": {
+   "file": "pages/331d4287a1f011902e830558b932d1f6357fea7e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23774,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f08d3f147999af2cd08e3443b848f37f2a3a31334fc4d57d15967d733611e624"
+  },
+  "https://www.spso.org.uk/sites/spso/files/csa/NHSPublicFacingGuideJan2021.pdf": {
+   "file": "pages/a4ef82af6cd9b7575ee52c0610a2ebbb9dcb6250.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 530196,
+   "type": "application/pdf",
+   "sha256": "716b68ec8808d1d0262767591bffaf0f18fb0d4aa8c4d2653693bac6392ac5a0"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-limit-what-an-organisation-does-with-your-information/": {
+   "file": "pages/53fc8b6f04a6eb337e769d7c3b7f37105cf5fbdb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39668,
+   "type": "text/html; charset=utf-8",
+   "sha256": "f39c3c583379f3e69b44a29b5b092a33c20f468262185c2e5ec56a18d99447f4"
+  },
+  "https://www.gov.scot/policies/homelessness/homelessness-prevention/": {
+   "file": "pages/7be3de9b72e712acac10c93f96df2984512e3b40.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36446,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c6b39ba178f29a7baef2ea0cdff31c00ce175c1bb6de57bdb2e1613deb49fba6"
+  },
+  "https://www.mygov.scot/arrested/when-youre-arrested": {
+   "file": "pages/f01a9b23f8fffb90eb1da88bfd945323bdbb0fb9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24216,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "db5290aebe292bb84a594502fcb70b130ba02aa34f8216dcc6fce7239463e62f"
+  },
+  "https://ico.org.uk/for-the-public/your-right-to-data-portability/": {
+   "file": "pages/3ac065c4860a91543a15c2947f765b22849df50e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41175,
+   "type": "text/html; charset=utf-8",
+   "sha256": "c4d2dbff2d923ebd138e263830ee6f9852c877eed374f0b7cc00914b79947033"
+  },
+  "https://www.gov.scot/policies/human-trafficking/support-victims-trafficking/": {
+   "file": "pages/438baf5b910c65f5059034d5c9ae27fafce2a252.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40449,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "947884a25985208cb88e96c1d6d9a62552787f735bf7d4878e73c2a3b99b9b0b"
+  },
+  "https://www.mygov.scot/arrested/young-people-and-vulnerable-adults": {
+   "file": "pages/330b242dc32a6bb0ef3e333bee0662966dae72d4.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24919,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c46e4183510e4706b5e40fee40e1cfd4c45ba34d3dcb41ad192f86ed8440f1c2"
+  },
+  "https://ico.org.uk/for-the-public/the-right-to-object-to-the-use-of-your-information/": {
+   "file": "pages/019fd5b967c3819fbc23639707eb94887fc59f69.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45476,
+   "type": "text/html; charset=utf-8",
+   "sha256": "75833d07ec57d9c5c95ad616e592169279c1a9eef7ef6d9f2f2ffece6abfb2cf"
+  },
+  "https://www.gov.scot/policies/independent-living/hospital-care/": {
+   "file": "pages/23cca6c96411693fd7e01d08b95ac192818cf8a1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 32108,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "9321783afb033b2a6ae31f1d0c4b0e250d3622112074d70a71c2afb73c392f69"
+  },
+  "https://www.mygov.scot/bankruptcy-guide": {
+   "file": "pages/c83f4e1b0dbc02cfdfe034456f9cf6a967dd9a26.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23406,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "cdb394bc882d22619e4d77cad188372ac1e054cfc9464f253af5d6ff630b4656"
+  },
+  "https://ico.org.uk/for-the-public/nuisance-calls/": {
+   "file": "pages/ea055a184efe620293d188195930e71f8f78742a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39677,
+   "type": "text/html; charset=utf-8",
+   "sha256": "8094380c0914e24c62c623dbc278b9c640202a36fc21c62758b2211afd1ffbd8"
+  },
+  "https://www.gov.scot/policies/local-government/council-tax/": {
+   "file": "pages/9b3174a3f70d0808fb6535a48f1326a7fbf32a5d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35960,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8db3cbbb6006c43823768644ddcde75472526e202e75f742217a9df95b4dfaef"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/assets": {
+   "file": "pages/099afba57d9313c2e885ab60d0e5e3f249ff1851.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22960,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ba5e787eb543e5b52f9a95d06c48a1c27fb3cd0adf50e41208059ad472dd1ec2"
+  },
+  "https://ico.org.uk/for-the-public/texts/": {
+   "file": "pages/e350fa5d3031be7f7b4e25540d624a26ebe94b94.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41989,
+   "type": "text/html; charset=utf-8",
+   "sha256": "e0da6c32cb516fb9d4ff1a4f16d558e58f3125db15e8aed68b188ab301d8e4f6"
+  },
+  "https://www.gov.scot/policies/looked-after-children/children-leaving-care/": {
+   "file": "pages/c17f071778c5746370f29dbf9ca16840d9442054.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37258,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2cd4144064cb203d7d99bbfa75b76a9b41838930fe506f8be52cecd57ead43a5"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/bankruptcy-application-process": {
+   "file": "pages/cceaf15628ba292525bd521a8b91673e8ee6ebdc.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24016,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c3eb3ceb139311023caa0b664e1a093c3bd36222b05b8bc4b94bffc3b5056869"
+  },
+  "https://ico.org.uk/make-a-complaint/nuisance-calls-and-messages/spam-texts-and-nuisance-calls/": {
+   "file": "pages/e9cc7c3f7c50aa5b18e0a700acc267d40012a2b6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 33957,
+   "type": "text/html; charset=utf-8",
+   "sha256": "9410734bdc73aaf70ea96d7f7c0dac3a634a5f114d891c672ce2dfb1023b1509"
+  },
+  "https://www.gov.scot/policies/looked-after-children/foster-care/": {
+   "file": "pages/2c65f18ffc82097ee55353b194d1defeb83bb93c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34960,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "461a5fda83e06157784358b76d3c64e7db469e6731c142668148c5e4d33b35bf"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/bankruptcy-payments": {
+   "file": "pages/95d655bd493aac1f1a524ef6ef6ea354baf27afb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24832,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "41c38604c1f75af1825e6322f16498eb75b390fd9cd9589f431ccc6af1f26760"
+  },
+  "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-is-a-personal-data-breach-and-how-will-i-know-if-i-ve-been-affected-by-one/": {
+   "file": "pages/eadd5c08e09650a0feded10bf2603cdfef184f2a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42316,
+   "type": "text/html; charset=utf-8",
+   "sha256": "c7586342932b5513117d35f145c4fa7a93671970c25eb71191259fe1a4de2da8"
+  },
+  "https://www.gov.scot/policies/looked-after-children/keeping-siblings-together/": {
+   "file": "pages/19c0fa92af0c2fd4271c1b0a2b59bb1a4e4b240d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34736,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f0b6a072e44d2a8b7bd5e63db34479fdc193586ee8a06eeefcdaa4813c9cfe47"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/bankruptcy-restrictions": {
+   "file": "pages/7b7854ac63c75728d060c5e9339e56ba208f3d7c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23857,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e63274ef74de1459b143944833682e0a9bb6a93657ed0819a00755d2826d17ac"
+  },
+  "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/what-steps-can-i-take-if-i-ve-been-affected-by-a-personal-data-breach/": {
+   "file": "pages/4e4b0bd1e0d82ef1f88296f6f18d35a3e3f7cc48.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 44617,
+   "type": "text/html; charset=utf-8",
+   "sha256": "0acecdffbb693eefb98218e9e75fe83e722ec7ec28722a1081c3149cc31d5bdf"
+  },
+  "https://www.gov.scot/policies/looked-after-children/kinship-care/": {
+   "file": "pages/e25e31121873739d38d30e2a7d658f8f970bdea0.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39559,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "93e28be0660cf9d77f52b14b3ae06ef5f77fd704cf4a0a2fd60cac3f0e0a9b09"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/debts-you-can-include": {
+   "file": "pages/989ffd56af751c5d6392a360a8def806026504f0.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23635,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b07a98b374a1969d123120e6a8bb3c21dffb40a9bb796dcea5784ecbc3c8008e"
+  },
+  "https://ico.org.uk/for-the-public/how-to-make-a-data-protection-complaint/": {
+   "file": "pages/e0cc17dd7333fb2b4c585627702a96a3b5b9551b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 50096,
+   "type": "text/html; charset=utf-8",
+   "sha256": "e636e1c5ff503ce8003aad57b9da7c729e654e4f2ec12059b473139e36bec418"
+  },
+  "https://www.gov.scot/policies/police/police-terms-and-conditions": {
+   "file": "pages/b49abbb36e8c816fb3be5ef060839eb8edd674d5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 32035,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5572fb0d144e5d0ae834591865e5b2f1f911a6e5a01c242041d415478e07b151"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/how-bankruptcy-can-affect-you": {
+   "file": "pages/76f51ef7bb2042e585d2ac9caaa69b5bcd4bb2d3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 25446,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "72852a205ab0f11ec6ae99c7eabae038eab8162911bca9de0c77629abed7359b"
+  },
+  "https://ico.org.uk/make-a-complaint/data-protection-complaints/": {
+   "file": "pages/c22807c20c2e9f8461d01c1604474e0298ba630c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39227,
+   "type": "text/html; charset=utf-8",
+   "sha256": "cbf418f1af265b6708be87fe8e1b86552b774fa767d2bfcb027931c7b4b3956e"
+  },
+  "https://www.gov.scot/policies/private-renting/dispute-resolution/": {
+   "file": "pages/f72f3f727f8697525b40bd04e1ed2a42d3758c70.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 30668,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7b8c0e4200060b2a61e585188b271e817dadbbb6cdc5f20073ce9ed365d35de4"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/trustee": {
+   "file": "pages/4bba9b84d2574fe7fc41881622bd5f992a7e38ba.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24240,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e6da9d77fbcffc8e4a1540d1bd2f3e7671dbad2919ddc976f76405793027264d"
+  },
+  "https://ico.org.uk/for-the-public/i-m-worried-an-organisation-hasn-t-kept-my-information-safe-what-should-i-do/can-i-take-legal-action-against-the-organisation/": {
+   "file": "pages/b707f5042432b52139739b33515d03fdda28ba58.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36797,
+   "type": "text/html; charset=utf-8",
+   "sha256": "f33df013d069af18a52ea4b26a18780a53df850e274b8133b756a5fa8b802f43"
+  },
+  "https://www.gov.scot/policies/private-renting/ending-a-tenancy/": {
+   "file": "pages/b432786310397dc20f3fe599f25eb4258f374919.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 32544,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f58f18f85f753a5c57eec1bf50f3a9abacf3a1a6b3bab230d011a5b0e6536d68"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/when-bankruptcy-ends": {
+   "file": "pages/181978e9bee2c6db3c5fa4af8c50d6b967a99519.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24690,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "14ffa4bcd749c9ce1b4ae8cfe39ed1dbf74fd85883df959471a910170d800389"
+  },
+  "https://ico.org.uk/for-the-public/data-protection-and-journalism/taking-your-case-to-court-and-claiming-compensation/": {
+   "file": "pages/875274097aeb9c4bc4e7871f1ebb62a9688c3922.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 54575,
+   "type": "text/html; charset=utf-8",
+   "sha256": "424c73a1438b9dea98fbaad83ce4a0da84f9779c1ce64d80c375a841424ab996"
+  },
+  "https://www.gov.scot/policies/private-renting/housing-standards/": {
+   "file": "pages/de24c6b3f4fa27801d0c61ec230164cd07699e2b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 30490,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5369b221f25c73e8326aea4039464a3edb101481f7968a5146472f58ac5371e3"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/who-can-go-bankrupt": {
+   "file": "pages/c4920a1cfe3a104e174e85e8815ead943fe7dd30.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24361,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "77220afc9e0b0045aae9841384d3d6c2c242950e1e0b6c2804799eaa32211dab"
+  },
+  "https://ico.org.uk/make-a-complaint/data-protection-complaints/check-if-you-can-complain/": {
+   "file": "pages/8537441588306dd680671f16b3545111df4c7d14.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 30593,
+   "type": "text/html; charset=utf-8",
+   "sha256": "4667da3271f91c9c98593b6744725e453c1f2ed0877711e0a85603458f5226f8"
+  },
+  "https://www.gov.scot/policies/private-renting/regulation/": {
+   "file": "pages/707856dc896bdaff982dd310cf29035cbe0d898f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34885,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "79d329552ae472775c1c7fc74aad611c7c1243f21a5c662e70cdd67b7c770720"
+  },
+  "https://www.mygov.scot/bankruptcy-guide/your-home": {
+   "file": "pages/b4062464c1adb338130d374529ab8cef260177ad.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24395,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "dc4a9074002a506e4ffb9fa5ca4f029cd3c9659905407a1dc98fd5b4c6c94455"
+  },
+  "https://ico.org.uk/for-the-public/official-information/": {
+   "file": "pages/60cd49aff83174be990836cf6d251cf0533349e0.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46614,
+   "type": "text/html; charset=utf-8",
+   "sha256": "04420600aa4d2d823366cf4534651fae539c228eaba25b313d31e7c1b95002b4"
+  },
+  "https://www.gov.scot/policies/private-renting/rent-controls/": {
+   "file": "pages/448ad48a1eb57523d64010d1afc4a14b467592e7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34422,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e960313d475ef55d3c5ab75dd3d79b2ae9453343a79ed00397953218d956336e"
+  },
+  "https://www.mygov.scot/bankruptcy-restrictions-orders": {
+   "file": "pages/9a9e6b65b83efac12672d94af739c189de44d131.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19913,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "0272648205fce17c14e43a171130bda9841b63d76f5fd1d2ec14b32916ea3ef0"
+  },
+  "https://ico.org.uk/for-the-public/official-information/what-to-expect-after-making-an-information-request/": {
+   "file": "pages/215aabc7bd2d7b57d8dbdfadf287308448dbf065.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42630,
+   "type": "text/html; charset=utf-8",
+   "sha256": "0352c970dde1ba4de2771f9a1d39d5ce31387937f60a7c293fdcfff2306b3eb6"
+  },
+  "https://www.gov.scot/policies/private-renting/tenant-rights-and-protections/": {
+   "file": "pages/0ce4c11fd0df1382d3b9a5f65e63d31f29d2ba97.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 32765,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7d3cbf2365b7004f1543ac787bcc3181da8ec60f9f97dde04797aeaa151bed22"
+  },
+  "https://www.mygov.scot/benefit-overpayments": {
+   "file": "pages/53d765bd1621de83c3d068732db8b35733f0e848.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36224,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ace6861afc58cf56c18b90c6a11d1a5cb361d606f09d6c39d80f9efc656d97c3"
+  },
+  "https://ico.org.uk/for-the-public/official-information/preparing-and-submitting-your-information-request/": {
+   "file": "pages/90e264a23e1c9f3eef1820f3b9b72a0c7452a2b5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46543,
+   "type": "text/html; charset=utf-8",
+   "sha256": "bda45b0ebb8782570fd2a37270fd09de062ea3fafe0fca06eba06bcb70d03d4c"
+  },
+  "https://www.gov.scot/policies/refugees-and-asylum-seekers/": {
+   "file": "pages/06644a4bc2411103879d91ce627f13c0f5525d9f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 33332,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f8ea7e0cbde4c56d57c9686168d1f3e23285b76798e57beff2cd47e79e570173"
+  },
+  "https://www.mygov.scot/best-start-grant-best-start-foods": {
+   "file": "pages/cadd5697202a519e177dbc47ed12dfeeed9e776e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37100,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8c4307c8146ec1d8d66bd917a4aa27dd42c39e526d665944f90659a4b927d7e5"
+  },
+  "https://ico.org.uk/for-the-public/official-information/what-to-do-if-you-are-dissatisfied-with-the-response/": {
+   "file": "pages/b825e6cd5154d321784ef917681fd6bca58abcc6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43064,
+   "type": "text/html; charset=utf-8",
+   "sha256": "89fb265198e0d689fda5dc32bfcc216270c2b5fb098f084d89cccb22326922b0"
+  },
+  "https://www.gov.scot/policies/schools/additional-support-for-learning/": {
+   "file": "pages/229e2ad5eeea7076c15b3f2f93f5a2d9008d3a75.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47058,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f9fa8c4c0520cc57cf670bdc84969f568be2850663e713ee3687696e4c141be6"
+  },
+  "https://www.mygov.scot/best-start-grant-best-start-foods/no-public-funds": {
+   "file": "pages/b3820a83fa3323bad054f8146c1b65fecc24b926.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 25919,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5ec0754ff508956333a9d5778b66a1806679799720b536ecd2590dec61e1d759"
+  },
+  "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/what-to-expect-from-the-ico-when-making-an-foi-or-eir-complaint/": {
+   "file": "pages/d02ea3ea3a71688117e37e374ccba56ae94d2dce.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37435,
+   "type": "text/html; charset=utf-8",
+   "sha256": "f7877354cc29e10c9b1ed7698478f190253983b542ebc8fc7898ed7e5e7eec2d"
+  },
+  "https://www.gov.scot/policies/schools/teachers/": {
+   "file": "pages/176103cdb0c53628dd7f10df28f7f2ff87d177a3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43222,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "bd8dbb2e2446896c1a31de35856d2c1e1d11274081f3919cf1c7d689236d5379"
+  },
+  "https://www.mygov.scot/boundary-disputes": {
+   "file": "pages/14bcdb771bc6eaf58dd3a28a31ebff4459e4c72d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53387,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "eaf37873501c16cffd59f96430fe72613acb54a62fef1ad253cebcf2ff19ec34"
+  },
+  "https://ico.org.uk/make-a-complaint/foi-and-eir-complaints/foi-and-eir-complaints/": {
+   "file": "pages/ebae01ded5eeab5a3da78f38a1b42d64f00f374a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 31955,
+   "type": "text/html; charset=utf-8",
+   "sha256": "fca41cc48d05de420bfcd980df157f24d703cec95853e821e20b7d26347e3cfb"
+  },
+  "https://www.gov.scot/policies/social-care/adult-support-and-protection/": {
+   "file": "pages/f71939b91b46ae460c31a9c1fea951d73a91ac4c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40571,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7166415936204ae809290f52528130e3fd5dfc6670a6562372c4e1903e6bc297"
+  },
+  "https://www.mygov.scot/cancel-bankruptcy": {
+   "file": "pages/8868719a9356672680de0790919ea63aff491d75.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22613,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "81d8a82933ec438f1256950ffad71225128639bcbc1c01238df0763dac51e77a"
+  },
+  "https://ico.org.uk/for-the-public/home-cctv-systems/": {
+   "file": "pages/7f95938ac2405cf253200c083d62b7be24fca867.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47562,
+   "type": "text/html; charset=utf-8",
+   "sha256": "327a66b499669bd20a3cab3ffe641fba7668fa27c2a9246934f4c2fa37f1c825"
+  },
+  "https://www.gov.scot/policies/social-care/social-care-support/": {
+   "file": "pages/14818b21e461cd2b45f5fc24623ac83b6877bae7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 44191,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f037de306302c152e7e17503967acc9592dfd1a3860f6ec75134a6c0332918ed"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage": {
+   "file": "pages/da9732c62989e93c511ad7b3f59626457aad2742.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20954,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "412d6f81957f1855aca5cbf45b9b9a99a58b4bebe2dddcbf6e60ee8ab33ce222"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-is-the-right-of-access/": {
+   "file": "pages/240e90af35eb50c97a6fab17782fa92b4cd3ff7b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 52941,
+   "type": "text/html; charset=utf-8",
+   "sha256": "8ab2d967fe3a39585ec635a25d1aefe04e5fd82e4d797e704a1e6fae65462910"
+  },
+  "https://www.gov.scot/policies/water/water-charges-and-exemptions/": {
+   "file": "pages/937f1b36042cf7bbc521c231df4aff6d44661bd3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 33503,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4e0c48505d3515432203a7a86521b12080ace12183803923b9db91528cdf3647"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/check-if-you-have-mortgage-insurance": {
+   "file": "pages/a17e6994d66527878b1b45482dc814fcf08d39c9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21023,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f422ae52273ea9b0250c0c84ac05a70a0ff99046000424fd33adf241fd6fa83a"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-recognise-a-subject-access-request-sar/": {
+   "file": "pages/5d9ee4bf1db3f0ddcedc276d805481d3161c66ef.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 67831,
+   "type": "text/html; charset=utf-8",
+   "sha256": "c8434eed14111baae9ab019698f98193ef7ce6d5f7d6ad3b723c1a4732490220"
+  },
+  "https://www.gov.scot/publications/about-rent-service-scotland/": {
+   "file": "pages/8e2122ca5b73d3b255184a710baaac1253a35b82.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46743,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e12ae9556726e42f14ee1476bebdefa9aa62ec36908eb8be6e42948402162148"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/get-legal-advice": {
+   "file": "pages/0841dce5ea4c024b5696c52430a3eaa149d9ddc8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20454,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2bdc5fa2011361659bdcc49fa3795c94ed05087911bb85c5cfbd8d72ee205d45"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/what-to-expect-after-making-a-subject-access-request/": {
+   "file": "pages/c38e136790065e5dbad4470815f520feb50a08a6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43332,
+   "type": "text/html; charset=utf-8",
+   "sha256": "a0f4cc78f8400e21b8c524ca0935dcf2a270a1ff8b5c41b3ad8484fe955a5daa"
+  },
+  "https://www.gov.scot/publications/adult-social-care-workers-minimum-pay/": {
+   "file": "pages/5a543ea31c9362d4c783a0df320cc22099b8cfec.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40075,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ca463f7cb3e4ac461b50dd40c29c7c0802ce5621da1ccd7022dce0b0123fd13c"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/government-help": {
+   "file": "pages/de2e1f895794932ce7bb68d5c0e5c12a2c8c5dc5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22011,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "9b9dea0cd0aaf803d9cbb2610574ab2998aa77b7568a6168caa910287ab6b22c"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-should-we-consider-when-responding-to-a-request/": {
+   "file": "pages/80e3382655d6677e63ae782867fb8b8ed1df753c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 78679,
+   "type": "text/html; charset=utf-8",
+   "sha256": "173fa43fe5d429d62319523587e287b7b09ac11be08d868d4b7145acae69e143"
+  },
+  "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-code-practice-3/pages/13/": {
+   "file": "pages/6dfc4c20290564589d595815a5a665da2fec720f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 50686,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a49fc5185ae90ee1ed67feb9aef46b35cdce97a06b9d3c18ed04d8e9c18773dd"
+  },
+  "https://www.mygov.scot/cant-afford-pay-mortgage/talk-to-your-lender": {
+   "file": "pages/33f5b49e8da2eadbc80811b3c72568ba238c876b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21297,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "098eb263db1593f505b65d87523862d3b1d1d6d2305aae7bad895a4701ac27f3"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/when-can-we-consider-a-sar-to-be-manifestly-unfounded-or-excessive/": {
+   "file": "pages/8b8935848f24698c9aeaaeb6bb317e3ed4983c4f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53650,
+   "type": "text/html; charset=utf-8",
+   "sha256": "3c5a19ed318bfb4dcd889f77918d6b18d9a4a69ba9f3342d36d0f322960f1166"
+  },
+  "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-code-practice-3/pages/5/": {
+   "file": "pages/67cdd4ab0105fac14325a16888fb0d2408a508f9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 91071,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c3bc41a9d424767c544f358d66680711d1064e27da5bd711a844dabc1362ce50"
+  },
+  "https://www.mygov.scot/care-complain-feedback": {
+   "file": "pages/974af76b48887cd78b0c86a9f6f5beb689f00ad7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20782,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "58e7b8229a960d3e2b1fda2df4768ae59ad0ae680b7c52c8bfc13acec862eb08"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/why-organisations-might-partially-or-fully-refuse-a-subject-access-request/": {
+   "file": "pages/0bce55f53bcb2268eac7a94412da29c906360cbb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39040,
+   "type": "text/html; charset=utf-8",
+   "sha256": "b6060c9881166bd0263521c222ae8e27191e8740db7351bac5aa712167a9e8fc"
+  },
+  "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-code-practice-3/pages/7/": {
+   "file": "pages/61a624291c674a252148782689ac4656a339ed26.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 57142,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7a2d0c82fd7569f0fed8db36499459815a0c38283aa0a7b3a67ab50c57219583"
+  },
+  "https://www.mygov.scot/care-complain-feedback/complain-about-care-service": {
+   "file": "pages/b2cf8c899f98368a054e91549696c693e06604fb.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21896,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "95e24e817aab781a722a219718826dfa5e9f5c1d68f03fbcedb2bc2cff77f0ac"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/what-exemptions-are-relevant-for-sars/": {
+   "file": "pages/08fc0373540428e3147c9787afc8d6df1b7eae77.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 121225,
+   "type": "text/html; charset=utf-8",
+   "sha256": "c8253acaf3799349bf2e22f4d20d8a2d786c065ee6bd5c31f084d90890d7c46f"
+  },
+  "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-code-practice-3/pages/8/": {
+   "file": "pages/56fb9b84a5ead76ec040f8019d314d46fe2cac06.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 56060,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f041bd3498182877f127a66c5747eda625cc9718a43e1fda264f3e9d7835738a"
+  },
+  "https://www.mygov.scot/care-complain-feedback/complain-about-mental-welfare-issue": {
+   "file": "pages/272238ea25f1b9abe444bf275f747efadae57a15.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20921,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "adaa152ae9c238bbedf258aba68e7b06b7af0ce4d75248bae25847725b4ee2ea"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-do-we-find-and-retrieve-the-relevant-information/": {
+   "file": "pages/699b6c30c6b523d3c9891b8fba6b897c6a37b642.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 59104,
+   "type": "text/html; charset=utf-8",
+   "sha256": "072d5596b37a920ca45333535cec408ea5c71d25249cfd6fdbd6d48259a00940"
+  },
+  "https://www.gov.scot/publications/adults-incapacity-scotland-act-2000-code-practice-persons-authorised-under-intervention-orders-guardians/pages/11/": {
+   "file": "pages/2ddc5b591824f88cb8e62f5d5057fd1a04ace736.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 70295,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "67fdbeb140e7d5bbf2049ef0b241200dbf62f701f34000c15c8ab3b6e5dd7279"
+  },
+  "https://www.mygov.scot/care-complain-feedback/further-information": {
+   "file": "pages/32fd633d71865ad4d52760946e4c9369e7962ad9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20831,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "175fe02f5bf7a36a99b75fdbee0f4e08ac85a3db211ba56d0e314e73eed7eb4d"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/a-guide-to-the-data-protection-exemptions/": {
+   "file": "pages/c28bf80bbca1979273e605d9cf52a873c1212f70.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 172315,
+   "type": "text/html; charset=utf-8",
+   "sha256": "588fd230d4df74db97fce58e8406be06a60d88ed22b17ff9216d2f0c50a40b65"
+  },
+  "https://www.gov.scot/publications/adults-incapacity-scotland-act-2000-code-practice-persons-authorised-under-intervention-orders-guardians/pages/3/": {
+   "file": "pages/72b96813079c3721e8b711fd1a1b08f99bdd9775.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 65090,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a51392301880c13718f68518b54eb9edbbcd3b5f9cf9dc906292d754da9df07d"
+  },
+  "https://www.mygov.scot/care-complain-feedback/if-your-complaint-still-is-not-settled": {
+   "file": "pages/53b530a9fd2ac27cbd341f2199e3e1e9f26557b6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21282,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "09fc9199231946800ad780da3f9c83c49f5a1c1c6500ba5eb07a7c03abcf824a"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/exemptions/immigration-exemption-a-guide/": {
+   "file": "pages/4b311d48a1001af11555a9fe19b12ce955a6ca3d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 67052,
+   "type": "text/html; charset=utf-8",
+   "sha256": "9c8b193e5000aad25c31a118d56a6ce0223f40153e0db05e10ea2a548ef23dab"
+  },
+  "https://www.gov.scot/publications/adults-with-incapacity-act-principles/": {
+   "file": "pages/870ef37d4f64f97f8d26b17464d595579bd80208.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 28270,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b1e13f2b7f076483102bf1bf11afe61d761f21f671872d8f994d300ab3370d31"
+  },
+  "https://www.mygov.scot/care-complain-feedback/social-work": {
+   "file": "pages/c46e8e39d8d0cf6d799a34c1d55fe940e0968da5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38797,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "873804b460a15b94798eb04d291ce3d0b6283577f23060414ab1edcefbecd789"
+  },
+  "https://ico.org.uk/for-the-public/schools/pupils-info/": {
+   "file": "pages/f43e3c64c985653e236377e597d207ee03aaa4fe.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40177,
+   "type": "text/html; charset=utf-8",
+   "sha256": "37e9bd35778b46f61719604825ca48aab4ecaf6497924af31b6f184e3435ca1e"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/": {
+   "file": "pages/956a16290f33304df75e1c0e781c86dcfeb920f9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39248,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e3ee73d349b7023dc4f53bdf266b284a7a7ea03a666d12c18e25ae47a5516c41"
+  },
+  "https://www.mygov.scot/care-equipment-adapt-home/how-to-apply": {
+   "file": "pages/e9387f8d0e69037b41c4ed88d804a9b9db0435fe.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39142,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6a0a0f2b8a3760b8dedfbf1fa7b26a6ac2a1f9fdfbbb7648d90b325a1e2675ac"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/education-information/": {
+   "file": "pages/d7203f23217e153db5c50a0cf7b1bab4421ae0c3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 58889,
+   "type": "text/html; charset=utf-8",
+   "sha256": "0f420ce3872a5d4cd2bdee049429ff2df582582dfd5008b8f709876bac07a918"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/2/": {
+   "file": "pages/54f3c19a5a8fa9bce692ee767ce682d9f31f2c67.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37920,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e42e53a3aa52935e05e1199f17c97118010fa300c85a6c52932dffdb3ee8e879"
+  },
+  "https://www.mygov.scot/care-equipment-adapt-home/what-you-can-get": {
+   "file": "pages/545fb88769499e806d62f2fd3784a29e4c935623.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22355,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8d676c66ad126fc2f759f101f6fe8fe80900bc3e78c90c54a2e06ba3ba175c7f"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/health-information/": {
+   "file": "pages/23fa3a20a2f3a485cfdcb9b547ddcd23640ec297.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 64436,
+   "type": "text/html; charset=utf-8",
+   "sha256": "b71854fd4487cf8cc9d4dab07f0abcfaee742e5f7f0f8c7ab6b64fa218dddbe6"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/3/": {
+   "file": "pages/5f40c83301e83ee7da0d1be53cc9229d88a5098c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38201,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "26d89f32f9f69a0a80a720a585fa8b13d996d081a02ff5d4b11958dde25b45ff"
+  },
+  "https://www.mygov.scot/care-for-yourself-at-home": {
+   "file": "pages/53d6655a88697fb6020bb6a08f58f72eab19f7ef.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38987,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "85d77e7f8105a5059efb636042acbc5fbdafbbaf8e9d95554353361479757a72"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/social-work-information/": {
+   "file": "pages/dabeb9c17fd1bfd6d46feb2ce65e7d9edee4aba6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 56225,
+   "type": "text/html; charset=utf-8",
+   "sha256": "0cbe7cb0b88584b9ef100a75c0ab14ca618483a58220ad3ddafad289833236ca"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/4/": {
+   "file": "pages/5b9178cc23a1f10d6c4e221c1ca862a25a2afec5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 44422,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5f57703892838033cc4687c61ff3d6092c9ddd6d87bba1aa7ca5de556520ae73"
+  },
+  "https://www.mygov.scot/care-homes": {
+   "file": "pages/f15be00012c544305a6503bc5b89a86ae7318181.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53983,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "82d515c47e820ee6d78cf117bb1833a690868b590f7f1000ad801671b5a7d3c1"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/are-there-any-special-cases/": {
+   "file": "pages/852f536b6800e8d53b72ec6a37ead8301983fbcd.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47374,
+   "type": "text/html; charset=utf-8",
+   "sha256": "9a9ff42c9a100fc91fa8846d7f9394d37d2cbf268f3037bd1a6f9c6c0e2cdab5"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/5/": {
+   "file": "pages/3984833b5a5da705ee89eebd8136f34aa4b0875e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40180,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e1a7e504b8a8bffd6d6c617c82095824188b3930e84971a6d88dd5d4e382bb0a"
+  },
+  "https://www.mygov.scot/care-rights": {
+   "file": "pages/6309d62263c37910f2f043120e43cb35142f8f06.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35748,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d8dd87e5080538283fa23300e14496448e83690463e643abc01ac8ea4d5934a8"
+  },
+  "https://ico.org.uk/for-the-public/credit/": {
+   "file": "pages/f3f154760ed279c0a083814e5054a7394cb20ae9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 63797,
+   "type": "text/html; charset=utf-8",
+   "sha256": "ac0b415bd4ecbcc072177554bbf31b194b149f01240440c6fe4147090222f03a"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/6/": {
+   "file": "pages/455179017a50473da1722f0e7ea2a36f57be017e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38043,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "70949c809ab7b776302dcd6e4c92ac10757e6b369871399be54fe56c541435b0"
+  },
+  "https://www.mygov.scot/carer-support-payment": {
+   "file": "pages/de05d0b11a36044351e9b44d97212ad0f9913642.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26736,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "369092634a20f1b12f8319cd2fb75cde0deb0ad1c1530d19253103dfc27ca6b0"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/how-can-we-supply-information-to-the-requester/": {
+   "file": "pages/8af949391c1201bab7846c090b19077b35f51fa8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 61221,
+   "type": "text/html; charset=utf-8",
+   "sha256": "4fd4a8b54d68bcdc912536348a481f1efa860540edfcc0b63708832bc5ac40d1"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/7/": {
+   "file": "pages/f7ca8631228837f4a98adfb4503d07a9b778151d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41164,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "abfc364e7507d53153b64f0631cad9ed4748f74f1e3a9f37bee605ccc1eaa5f2"
+  },
+  "https://www.mygov.scot/carer-support-payment/additional-people-you-care-for": {
+   "file": "pages/635273679e04c70e4efec0326d229a2855ac0b9e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24807,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a612a6eb938d81270526d4a1970dddf7780f1579ba08fc7a0ffe85e3502a6473"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/getting-a-response-to-your-subject-access-request/": {
+   "file": "pages/78f82515bcd45cea3236b97a0fe607257511dbb9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41941,
+   "type": "text/html; charset=utf-8",
+   "sha256": "fb8a62c2e1bd4604dbe4fcfd21863adeebaba276af4d1c29ab74dbc60e4f6ef1"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-order-no-73-2026/pages/8/": {
+   "file": "pages/25fd0a1b66ac66efbfdca397f278349d8a627cd7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39159,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3a1e4f2526bdfbb01cd618f72551cfda1e4ceb08628d5b547152a39c2916885e"
+  },
+  "https://www.mygov.scot/carer-support-payment/effect-on-other-benefits": {
+   "file": "pages/f62765f199ceae58d39e13fe2b96736fe12b7d85.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 27607,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "56ce5f122e27d199d7f606822189aea0ddd00fdb907ec88343b787c486b704ea"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-we-force-a-person-to-make-a-sar/": {
+   "file": "pages/48efe6030229915c6d1b55c4ca4872ed4d17610f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 59816,
+   "type": "text/html; charset=utf-8",
+   "sha256": "ebece043892e2e818552f81538fbc0199178de813850181e7dc37aed251ce072"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/": {
+   "file": "pages/64af11105b0190a79039f83a85245143824e8859.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40345,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7e7dc72382703d9600a8d92453f5b994bf2e49640b8733e0e75a2018dbc9217e"
+  },
+  "https://www.mygov.scot/carer-support-payment/how-to-apply": {
+   "file": "pages/7f5d229301104e0ada3d02888d554c09a62cfef6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 29122,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "1f18910c240702a9dabdf9c26629270db2004125a198c46a55d15fc9eb700151"
+  },
+  "https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/what-to-do-if-you-dont-get-a-response-or-youre-unhappy-with-it/": {
+   "file": "pages/c2c99c5af79dd1d110a3331c080cb112ddf0c0b1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40235,
+   "type": "text/html; charset=utf-8",
+   "sha256": "1cf5c3aa66e74ed0a636cfded368e033678254317e92ba698bec839c9421e23b"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/10/": {
+   "file": "pages/c53571f3a3e38ad8edc3b6794b51ea7d1b7afbaf.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41807,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "608f199925aa75791c12006f402d9dbde576c27906d1f79920f522a5b9641ae2"
+  },
+  "https://www.mygov.scot/carer-support-payment/if-you-study": {
+   "file": "pages/71484382c8fc9f76df137fd221b811e7caa97ed8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24909,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "85e951b12e098505871a4c4153e2d1c1fe048eebf7d9f478d0df2cdf532d3285"
+  },
+  "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/can-the-right-of-access-be-enforced/": {
+   "file": "pages/bb416112e2a341bc3f0d485180f1b5f9778ac866.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47100,
+   "type": "text/html; charset=utf-8",
+   "sha256": "e9ba7046540a89a9609169b34b7b4e885e4e74f04aec6d93799576c157a7ab6f"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/11/": {
+   "file": "pages/3d290e09322feb243b079896a6f490405551804f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 48478,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "960825e347082bb8a0b7cfc9199be30cfe18a2e842b69063ae9f90c6a103e4a0"
+  },
+  "https://www.mygov.scot/carer-support-payment/if-you-work": {
+   "file": "pages/c213548318c94b5f0d0a9c5344f57cdc27af6f80.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37381,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "28e5c7bddebce891d58772fc9cd850ca09d44448cef8cfb7fa49d3f9f2a822cf"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/2/": {
+   "file": "pages/f557fbea2b9e6174b44719d76976838b139b89ab.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40676,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "37975e8050b7585f69f38eda21a6d20bf4bcd5667d689c227799dacc02a239ea"
+  },
+  "https://www.mygov.scot/carer-support-payment/overlapping-benefits": {
+   "file": "pages/1cdb80c37f6e1af4a736ca591a21a4364697a7c8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 30591,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4cccf927fb7de2726df1792e709edc694bee3fe9af2b8e523ac9197cf910f3fc"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/3/": {
+   "file": "pages/1e667660d6b50119a6c394563abb44be38bd8ac6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40057,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b80587a6f0b62a50d3f775627e432f477b396e0e1ba19dba9b90a5381f99f925"
+  },
+  "https://www.mygov.scot/carer-support-payment/who-can-apply": {
+   "file": "pages/9a83d0a9f7cb03c86ab9005548840d357935431b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 30357,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3eb452275d3d3acf9d3c98e526482c58c7dbd94988df7be90b6c8f42a3d91b49"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/4/": {
+   "file": "pages/6297615f8670f5c464d7964025d8d19e693b3b3a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43014,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "12baf66c3b40aad2162b77e818e07d6dfe330fee51e0467cbcc1d082f5c1d46c"
+  },
+  "https://www.mygov.scot/carers-allowance-supplement": {
+   "file": "pages/d2c1e4ff4d4f32a85fb86f10663a776071d984ec.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19584,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "162e6b38e44ba84cd64eb6598833017d8a6c9e26ae2069a864e55de1751413a7"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/5/": {
+   "file": "pages/a6658fb4397d77d83768057da6225b88d723ec16.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 48651,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "68dcfc8f174abbddb42bd85e782b90d8e81969c2520de5bbfdb6d4613f89a4fe"
+  },
+  "https://www.mygov.scot/change-property-factor": {
+   "file": "pages/04e4c9e648fb37f4037fcb17a4734539da60e41d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21719,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c4ee981383f35757a79a0a57a07b16263fa3765220e69ed5a65f37c3ada2d093"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/6/": {
+   "file": "pages/443b4dfb2adea9552ea183af818170ece8cc0da1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43497,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "cba4adf0b3d9d6b5c71e90779ebdde0f8fba86bddf3ff3c7bb49ed5ed2d2ce2e"
+  },
+  "https://www.mygov.scot/check-role-needs-pvg": {
+   "file": "pages/916e4bccdbd7d144865fdff7ba45a6ed2da87d83.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 17601,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d6632d2899487d7be3eaa928de9366de105d3dc3222a424a445c7a55d2edb8f3"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/7/": {
+   "file": "pages/02189026623936796c48356279f17410e83bbbc7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40055,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "fb7f91d5643a529071399fb5a2419eab49bc2e6190a516a8918bcabb47d0b4a8"
+  },
+  "https://www.mygov.scot/check-tenancy-type": {
+   "file": "pages/8b3000c634c46a49643945cff87b7a96c0b5a981.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20081,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "af31e7de5def68ad861d09d82d11bff6b29368c4e629da519ec0e26236bc5967"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/8/": {
+   "file": "pages/15e474397e16df1cb37de7575e549945724fd3bd.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45824,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ad39cd727c120d06f9fba176ee378624a4b0986cf0e5dc77f42202d80921ef72"
+  },
+  "https://www.mygov.scot/child-disability-payment": {
+   "file": "pages/86df4278689c8864034c3b1fd407f52f2b5a235d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 24934,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4b8ef6a0d78015509533e62d1ebaf8c9423e3f4e7c7d9cf77d58953f1cc799b9"
+  },
+  "https://www.gov.scot/publications/agricultural-wages-scotland-thirtieth-edition-guide-workers-employers/pages/9/": {
+   "file": "pages/1b5fbecd6b117e1696c1297fbf22e4a81f9e4b77.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42943,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b00cb1e1d2a53cb91834d7b5fed73b726f3f6681bbde1150f069db78fdbef2e4"
+  },
+  "https://www.mygov.scot/child-disability-payment/applicants": {
+   "file": "pages/393c1c7ad8e34a9987a188e511caa414a2c69f27.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 25702,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7be877d24daf64deee62ed23aa20250edcb3021e5dbdf9c80237e095ec6301a0"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-landlords-scotland/": {
+   "file": "pages/9d67b3f068b6a47a4a3713e598fb8dfd71b7320f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41789,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ea07f093eaa5211c88bc3c3d011ad94a6fe90477f78d58e0456cb618d6f6c66b"
+  },
+  "https://www.mygov.scot/child-disability-payment/how-to-apply": {
+   "file": "pages/6909d740d33efd9855eb1b74b92d9aa47b4e8471.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 25869,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6bb23de2898c446c31fb93f121cf0f02fb64e2fb4821da2c4e7f9c321f550a50"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-landlords-scotland/pages/2/": {
+   "file": "pages/b846b437b9641d2ba7ac156868a09c22adec7e00.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47381,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "92286672460001a88aecab21e30bb4becf286c004f6c6d0534a17527e9c4aa7a"
+  },
+  "https://www.mygov.scot/child-disability-payment/payments": {
+   "file": "pages/3921a488aa36ae1d9720abbd68468f8da104fecf.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42060,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "9efd0d87866f0ceeb20841edb5d442fc058d418775b6e0cf4ec566d875f562b3"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-landlords-scotland/pages/4/": {
+   "file": "pages/f95565d443898a1a4cc6467dd2383e6731357c4a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47945,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5af335618215a124a6660159c6587c6ccecc2edc290ecaf21139e1df0d492cc0"
+  },
+  "https://www.mygov.scot/child-winter-heating-payment": {
+   "file": "pages/54c454a75dbce1ce861aaf8694ce0bb7f48a5348.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18862,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "220395f3b99bfe6652f6d1ae8b9ecbd25013b57ea09f4e7a3730e98f6edfcb0a"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-landlords-scotland/pages/6/": {
+   "file": "pages/b55f440da7c6ad849ceba82b11c27d5c270b410c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42558,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "959afd062ffef265f7b6bad6384370b01795a5b50a49261202bf0f93bd24f0fc"
+  },
+  "https://www.mygov.scot/child-winter-heating-payment/who-can-get-child-winter-heating-payment": {
+   "file": "pages/e8c529ffdb6d3484216e75b16761b1e9bff7e881.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26029,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "81005f63b27f617ce42868a7083e85707d91aa450a998eff91489535444f6499"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-landlords-scotland/pages/7/": {
+   "file": "pages/df45a40a92d444af036bd7360b240eaebe9b55e6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41619,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ee1afb4356eb9005188847b2daeb15cc2be9945cbd8072b7b2dec0b2cfbb4c0f"
+  },
+  "https://www.mygov.scot/childcare-costs-help/funded-early-learning-and-childcare-for-2-year-olds": {
+   "file": "pages/242ce406406fa5dcd645838b050079640912af62.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39649,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4fc1ba7523f4b42cfd17026dbbc69ac542c7502d2626e6a84a13da4300861623"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/1/": {
+   "file": "pages/c5bebdca9cd04f475a89ebe69cdb35a0264040e6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35899,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2c70960950343f0a6cc95c31d39879f6cb7ddec3f6e9639082b3202e30a7ede1"
+  },
+  "https://www.mygov.scot/choose-school-for-child": {
+   "file": "pages/9d5e5760143004d878b808a8b6ef2f98f7a09690.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 72606,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f943cda7609cab0c1e3d4ddb0a931191630e8d45c78bbacb0a486924fb98a5c8"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/2/": {
+   "file": "pages/ad7950652fc7ecfdb7f0a39a1025eb7edef6be1f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40608,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c9bd891e6271e9fd54bb675b5c29626120a244fe2068d9e63f30017754c04556"
+  },
+  "https://www.mygov.scot/claim-court-expenses": {
+   "file": "pages/696329f4e819561caafd32159f9d1824d07627f6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18755,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8ccfceb9108bb37dc169191b80c3fe8599a7689305cf6f4e3542307719bab178"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/3/": {
+   "file": "pages/9a212e7e268a6825a99ec0d33f491046363b39ff.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38891,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "89620d3f1acbd9f27e3ae672dcf3f76eaaf9f7145137b54e19a0ba449e13575f"
+  },
+  "https://www.mygov.scot/compensation-criminal-injury": {
+   "file": "pages/8b209df128db387723e46aeac3deeacafda2a44e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21392,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5bae391a0f7ab80871c78f7e702b2861935113e8f16a8ae6fe84048ab1cc7a6c"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/4/": {
+   "file": "pages/2548309245239619e5aeaa74c7ea18157ea8e3f3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38842,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "7a0ae7f9745e92c965565caa335008025b9d3b72f8f98f4782d21d57ccf5e006"
+  },
+  "https://www.mygov.scot/compensation-criminal-injury/terrorism-abroad": {
+   "file": "pages/acf2f95c1068a9f2337482942c9b1fdb18b15a51.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20131,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "337a1bfa1f749afd1a17e08a656c975f70cf2aee17b514b0868a6276252ae7e9"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/5/": {
+   "file": "pages/81dd63c1f469b04937f653a38d34d25db504f248.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36109,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ef4055d4981c11cff2b1910181a11d2abe8127b4fe5d4d1f84ef430add3a62d0"
+  },
+  "https://www.mygov.scot/complain-public-service": {
+   "file": "pages/0645d728f0d6a9365eae1672062437df61df2b4e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 16894,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a589cbcd6d00509bddd95fa41e171f7ef667e94fc6c529aaa40767adc36add28"
+  },
+  "https://www.gov.scot/publications/awaabs-law-guidance-tenants-scotland/pages/6/": {
+   "file": "pages/140294eb6eec8ee21e262553d2a28f5365bcd67f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35442,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c3e1f31578ef973158330bfdcdadfad6ce4cce78b0456e0dbc5fb17c7a380ad0"
+  },
+  "https://www.mygov.scot/complain-scottish-legal-aid-board": {
+   "file": "pages/3428e4064d2ac1975795586afa5fa6124eee96a5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 16919,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c5f293181a26d8d24e96030571974a1c0a7a1399db404e7e17bd238d38fa7284"
+  },
+  "https://www.gov.scot/publications/building-standards-procedural-handbook-third-edition-version-1-9/pages/2/": {
+   "file": "pages/0db297e5ddddba541ed46b01fd4683fa1d3ab630.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 57691,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2205ba4775fe7f04087155b0939b96918f69fa82da3c0e191fe09d438558043a"
+  },
+  "https://www.mygov.scot/complain-social-service-worker": {
+   "file": "pages/253195403b93d0eaddb096cc272b5c7bd70df2f7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 16929,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "190abcce9a568265542234580f0c24325dd68d7ede49424bd362b2eaa2466f95"
+  },
+  "https://www.gov.scot/publications/building-standards-procedural-handbook-third-edition-version-1-9/pages/3/": {
+   "file": "pages/cc51ebc91138436589c40bdd982963e1daf71e91.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 123988,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "59f375a88cfea88bd9415ccaea7b95ed0163c44eeb3a35d981074c9326c90cb0"
+  },
+  "https://www.mygov.scot/contact-police": {
+   "file": "pages/165e489ae5c8e6b7c5e6bd7791df73a0e549d5c4.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26377,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ffa7a26182fe2fa3fe66f1c96cbbea72e5093808ba91d643227ad94afb5ae3ec"
+  },
+  "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/2/": {
+   "file": "pages/b2b311e431c4abbb256bd4a420d5dd466d3a64ea.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 94935,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "96cb7cc374f797969e05d497e312daa6f2344a495c1370b2d858f33e5c3b49ba"
+  },
+  "https://www.mygov.scot/council-tax": {
+   "file": "pages/08c92edc22f1e4a478cd93ff5b4820d433db2473.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36844,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f413d3992541e05163996cd17864b25a6ec6f7518671776875a9b8f694d347d0"
+  },
+  "https://www.gov.scot/publications/charter-patient-rights-responsibilities-revised-june-2022/pages/3/": {
+   "file": "pages/a6b3aea79c36762cb11098e506ac3ec12f85d0e2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38598,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "59e10d258500422098fd3b95d5e76cd840149fe6d9c69731b41c3606971de459"
+  },
+  "https://www.mygov.scot/council-tax/discounts-exemptions-and-reductions": {
+   "file": "pages/0f91ca48b071c98f205ff5c15f46829c74c2100c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45544,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f62acc476a3f063c075738e8197c4f01e01f94758a6b9862f2e156e1cbca9483"
+  },
+  "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/1/": {
+   "file": "pages/e32b384f2e31b934690a4f804e71a4096d8db593.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 34236,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "0319696ef6484a48138db5d0e3eac694eb3f41b86f399a4061e8195b1d18c172"
+  },
+  "https://www.mygov.scot/council-tax/empty-and-second-homes": {
+   "file": "pages/98ee797038ee1e66c8a86c4853cf45fcda996d33.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39232,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3c26f6a313248f2474a3871e925b92db87e13aee641945b9fe2786c89b4c584b"
+  },
+  "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/2/": {
+   "file": "pages/245ab86948670e846ff756eb1dad816ba832be16.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47111,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2fa458b1fca84203f46a975b0b58ee44aa944f027e9c738b26eaa05f70e6d108"
+  },
+  "https://www.mygov.scot/council-tax/if-you-cannot-pay": {
+   "file": "pages/75657b68fd82b565a80ae395ed7f3852cf044646.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37935,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a960203b05d81ef342aab561de052e7b17bb73b6e0473db9788d993ea85f8a34"
+  },
+  "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/3/": {
+   "file": "pages/bf7c15857e9afd422ac4fafc8b376deee322cb34.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40317,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f00f34f25fb7593a83bb0d5a55bed09833e941d897475b8f5f9a96e09fe75733"
+  },
+  "https://www.mygov.scot/council-tax/pay-your-bill": {
+   "file": "pages/3aae7add9a262732576fee9dd817d0e407f1aa7b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39096,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "652ae63d17a6451ad95408b062caff086bd929fd6720936cd9c08ec54ea47c02"
+  },
+  "https://www.gov.scot/publications/choosing-school-guide-parents-nov-16/pages/4/": {
+   "file": "pages/1d4392e4d3d802076f5cf6c0e27caef4b1ffec64.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53071,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "02665e87d82ab0c068b7634dbb419a8f157de6c41cd49e65788490e77677539a"
+  },
+  "https://www.mygov.scot/council-tax/register": {
+   "file": "pages/24cb6716ee7d509526688e66b20f755c2f7ec5fc.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35904,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "410b4237e3989c766363aff89b65171ff324f6edd50a7c4d9712da1668382bdf"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/1/": {
+   "file": "pages/a386015e529601f373416e34f3d5ffcd233285e3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41312,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f5fb8187f5f654b49e84960151dfae10cd63263dc99391a608684b644b5f959f"
+  },
+  "https://www.mygov.scot/court-claim-money": {
+   "file": "pages/88b087e33cd01a4845912ec3c6c5222b33b21d15.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20060,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6eebd1e1930574c64334abc7159983e5b84df5d84d47c015ea5b252fe37fcb4b"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/2/": {
+   "file": "pages/df4073e30807191bcd9c090fe4063a9dd35dd5d9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43425,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "80e62be2080b8b1a0e234905f7e85169163b70e0f041204626ae34a50e6259c3"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/3/": {
+   "file": "pages/1ba88f5d1dd42ca6d1bf210d4713794d29eb508b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 52908,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d0ef83bf5604874dc274409e5de8d5dee06549c4bfb9173ea28376ad5f7455aa"
+  },
+  "https://www.mygov.scot/create-will": {
+   "file": "pages/32373e585ae60b262c880fe8a352d68d42b42131.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20593,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b53c3401c5c5baab46270f3f0f0d6d5184245b3b366528330737b430d1b84f64"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/4/": {
+   "file": "pages/23ad908a80612e672306165d6d92398e6313c8a1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 91048,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "52ababd513f1a624b468bd474d68405d903034bec78d1b15be4462b8ad14e70f"
+  },
+  "https://www.mygov.scot/create-will/sign-witness-will": {
+   "file": "pages/664e54a51dbd9aa8bfb59528ef04ee7f7e6fb214.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20842,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "0aac94ae1dd242b1e51a2f3f363708110ab0cf6b7a5cbf6dc3ddf884a7dec706"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/5/": {
+   "file": "pages/8a2904b1f6363cf807a762b4acabf5eb07c89f30.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 49546,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "103013bdf5068f83fe84a0679dfd1c6f9406d637f2232c3c3e84525c54b5dfb9"
+  },
+  "https://www.mygov.scot/create-will/update-will": {
+   "file": "pages/efe136b2039808f767438d99022163c09d0d57ff.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20162,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e8950e9e6f8c1c3ef072c1d50f5718842a984f9de99a384717cabe343d5a1cb2"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/6/": {
+   "file": "pages/8a97ff699c3a519c5cb82343c825faa4d7528f93.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 65724,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "16efe6f1a6c2d0f7e2198f69113ba56a872b5d7425c3cdddc4a127155bc419bf"
+  },
+  "https://www.mygov.scot/create-will/write-will": {
+   "file": "pages/e61d1279069471f96565a91e8a8b875b6d4bab6a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20583,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e06228c7b9c6e1e7a3817eedfce7b7ba174cb3e531ff7ee7d956c2fdf8ea09ee"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/7/": {
+   "file": "pages/19767e0e02e7ee1d883e3754ec8de84360b2db53.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 49606,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "913296561e174f82fee9810e90664fa6471a625db67149cf4010b2e715ac398b"
+  },
+  "https://www.mygov.scot/creditor-make-you-bankrupt": {
+   "file": "pages/4ccef304727948344a21de4c8666cff440213e10.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20764,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "73bb52ab0604a662b61e719acd0646bc938c7ca90a37a611b30f6b025e4e6be8"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/8/": {
+   "file": "pages/9ba2fc520c3841b439b8a998e8634206ab631ad3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41855,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a1b42e6b955072d9df31feb65fedcf2877d8487e05ce0320e066330bd4ace951"
+  },
+  "https://www.mygov.scot/debt-decrees": {
+   "file": "pages/d5f6668edbdd11b4c1044e17c8f801820b22a21f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21270,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f54fbf55452e7f6e7c43bee05da406de1137c23e327bd211290938039faf34aa"
+  },
+  "https://www.gov.scot/publications/circular-1-2024-householder-permitted-development-rights/pages/9/": {
+   "file": "pages/e65e6d5fa3eb1b2c58fd4080ee9db00c21092f37.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47666,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "21fb96b08b0e0a1004faf878a0f64419444f22652daf72c571c8954b309be17f"
+  },
+  "https://www.mygov.scot/disagree-decision": {
+   "file": "pages/1111100582f9a0505ffb5afdb11a006aab9f7866.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20595,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "378e7a23b049c91da4c746d71caf51450f9252a70fc9d7d05ecc1aa8fbf1e0fb"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/10/": {
+   "file": "pages/a9f18bffa97763ecde68c9950cdcbbac8761e739.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 54704,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "aa7baedd69eb1d3909560b116a363a106ab60183a8b186bdcb67a3bfb208cea3"
+  },
+  "https://www.mygov.scot/disagree-decision/financial-help-while-you-challenge-decision": {
+   "file": "pages/6799b8698a28e4b4e5ec472b8deef97957a48685.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20956,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "22d0ff5254de3a25a2d84c4d47e08cde8f9c30d2957fee654bfe53eb08a001ab"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/11/": {
+   "file": "pages/b373cf975c530f4eb7a79b115174d37325642803.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 50841,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "37e1d9192618ad1bf71c4ecc0f8c6be857a888aed71a9aa95d2ff2101f87c246"
+  },
+  "https://www.mygov.scot/disagree-decision/how-to-challenge-a-decision": {
+   "file": "pages/25a964d4fc77dfb1f20206d6208d0101cebd921e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26139,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8235f9a7fa3074cba6abe30d9ece0176f89c942c07abe10b6afc05bb0f140de0"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/12/": {
+   "file": "pages/61ce38646d19499e58c0907e49e96312a45f816f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 50851,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2ee9cd821a02387ce82ff68bbce3c6771fa84129e6a0fe6a315596bf3e61efbe"
+  },
+  "https://www.mygov.scot/disagree-decision/how-to-challenge-decision": {
+   "file": "pages/3cb27db0aa81841cef5d4558d746794e3bc2cd89.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26139,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8235f9a7fa3074cba6abe30d9ece0176f89c942c07abe10b6afc05bb0f140de0"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/3/": {
+   "file": "pages/be1402babbfe8a0d91c53d7dece9267e379dff27.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 104479,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "85402a289ddffec5006dcde7a324fdd8f9bfc8c86644c1365846fd8dbeca5931"
+  },
+  "https://www.mygov.scot/disagree-decision/request-redetermination-or-appeal": {
+   "file": "pages/5bbc17082c94b2d66d0f90b38d24aaee649f48ee.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23857,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d1ed3bcd2968d68b66352dc04eb3a958fb402271fa1f804ca35b421f480770ca"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/5/": {
+   "file": "pages/6e977673a232fd794e61b5cc50119301ce085daa.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 66149,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6acacb08754b613a472d16e9c4cbf70fd6a7639078b8226336612b8f77445819"
+  },
+  "https://www.mygov.scot/disclosure-behaviour-under-12": {
+   "file": "pages/295a2ed4909f2c569d10f0b3dfba236db8c3e667.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20774,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "1f6aa15e8f374ee16d65c098d8c3b02ff250b918b39c7ad02c46423d04bcabe8"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/6/": {
+   "file": "pages/d5a7e46aa7d4c4eb45d5c02de9e67c83433f4009.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 52630,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f8153570a47138a137d130ed7893ef6a6c32db2ab74198a7f69980bc456679e0"
+  },
+  "https://www.mygov.scot/disclosure-convictions-review": {
+   "file": "pages/bb5e1ff29dde456890714529e820552712837ec9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20549,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "024b91ab26beff4043299c454cf9324c72e3e14518662e43a7048c586ce539da"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/7/": {
+   "file": "pages/437f806b0aff0a51d86cf848d63508ad78f3d21a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53261,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "bd640f1c82afbb6a899c0b608dd45143f996cf75ca79c8fdc07574aebc30d940"
+  },
+  "https://www.mygov.scot/disclosure-levels": {
+   "file": "pages/516c0ea830de25d92900313bd04e169fba35ede1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19862,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b3b8244c59c16496a17eece936d151b747deccf2df60892413ffeae22fd0c1c0"
+  },
+  "https://www.gov.scot/publications/code-guidance-homelessness-2/pages/9/": {
+   "file": "pages/8221863bd45bdb9f4de7010b0ae5922c07918869.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 89997,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e3861508f3c53c0487176c830efff58364d33c98a739913d7784acfd6150374b"
+  },
+  "https://www.mygov.scot/disclosure-offline-options": {
+   "file": "pages/8e9fe1e39174131758090b7c64f89867080b2136.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18873,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "02601941e28a69a95d20e84a830d994775893646ae19760ea88acf4ca22d0d9a"
+  },
+  "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/2/": {
+   "file": "pages/cede8aa31ec8bc78acf1119e2ba626eec088af27.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 61061,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "0f34109f130a9c08bff7f524589d46ffb7b8b35037c6aafcec59e6f52fa2a89c"
+  },
+  "https://www.mygov.scot/disclosure-review-application": {
+   "file": "pages/2112bed26cada75f5b4fd2fefdc413fb64b2a4ea.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19878,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d968568009c1cf3ed3f98e2fad51690d1245a4a1f668636b3ab2b72a130dc92d"
+  },
+  "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/3/": {
+   "file": "pages/5963dd01e644ce0328f08ab546d861bfbe618ea9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 59858,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3551b3ff687bfde7569f6fb417a20295b8ada57296552d89360dd4e0cc692874"
+  },
+  "https://www.mygov.scot/dog-barking": {
+   "file": "pages/18d6bf61cdc648d41eb8ed05ef8a825c6c0afc54.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35757,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4d8fe736dd331789f6004f6e46a451357244397b6e3c4b26240b67262546f319"
+  },
+  "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/4/": {
+   "file": "pages/ce919dbe40ecf61fe8131f204a40531cf7033760.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 55848,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "fbd55feb71de0bfe4619e7161e8b614a7006de304b69641e59bb781058e081d6"
+  },
+  "https://www.mygov.scot/domestic-abuse": {
+   "file": "pages/81df8d9d47dd150fc6dd957e2baaf2b90d8908a2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23728,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5f9bdb545a325f023f575daaba1c7d8b3a78a3718ae8767e98f928973ee46f9b"
+  },
+  "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/5/": {
+   "file": "pages/ff41c66da6a0349292ef9c964a3ba9d914608496.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 72429,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6184c8c5e5f1a4c773a624480b0bba44e31e51fd3d5c49ba2792b11deb5f7e53"
+  },
+  "https://www.mygov.scot/domestic-abuse/contact-police": {
+   "file": "pages/181090d21e42005a8eb78cd5ab2a32f495ff9fd4.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 26588,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "90fdb4e8b411be6e6e498fbd25946de04dc8c5cfff25cbe4a40718495d3d52ce"
+  },
+  "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/6/": {
+   "file": "pages/c0f8e13f07dd41520b777d482fe6a057e20b666a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 82360,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3f376de597454ce92d3ac26b8472e8bc6e1c7356d22adb0d552f4708a126e59c"
+  },
+  "https://www.mygov.scot/domestic-abuse/end-relationship": {
+   "file": "pages/91ead2109b2c01d9b5b39aab97b165b37e881ce3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 25916,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "56a75c1b361e9f5d3113d16535bdbed4eb56cca8cb2f18657de34cc6b7fec863"
+  },
+  "https://www.gov.scot/publications/code-practice-continuing-welfare-attorneys-second-edition-updated-february-2018/pages/7/": {
+   "file": "pages/04b2d5d1148dc3966162e0e5d23a16297ac1c8e9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42909,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "173b415fa280bcb4994152ce7efdbb05bbb03154f0dc29940711373fcbb7ef52"
+  },
+  "https://www.mygov.scot/energy-advice": {
+   "file": "pages/607ba2c38733e689ac1cadc797dabdd27c290675.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18389,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "04b5e949c152501837d2cf4f2a4a38c254b7dacfc931788b7c5c2c990125cf03"
+  },
+  "https://www.gov.scot/publications/code-practice-exercise-constables-power-stop-search-person-scotland/pages/2/": {
+   "file": "pages/0d812ab421e2c14e81b37411aae0362447b42222.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53665,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a4306f0c7377537254441ee43b3e659b96ddb80a007af73c76c113fa3971cf63"
+  },
+  "https://www.mygov.scot/energy-performance-certificates": {
+   "file": "pages/74e6e3e2b8616599952c68fac6b5e42df3759a3b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19494,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "bafb8f564ede63256cee8fea53ae3f1a809742d784cfd3fd70db8aebe091fc60"
+  },
+  "https://www.gov.scot/publications/code-practice-exercise-constables-power-stop-search-person-scotland/pages/4/": {
+   "file": "pages/a593aa3baa5ef85f42d5d45666cee03671e318c8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 75573,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "bdceb724901dc5d213629462d125c1a98efdb56f526fd58d4cd66b0c3cf08d40"
+  },
+  "https://www.mygov.scot/energy-performance-certificates/complain-about-epc": {
+   "file": "pages/319e38388a8cc8dc00b38ba58c46d60f6d515608.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19936,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3b034cfaa1cd0a233d1d98c0da2a8bbaa03c2b7bc551cc6943cd0b8335e428c0"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/11/": {
+   "file": "pages/3cc648916064039d86578eb00b08ad088a0a834f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47695,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "93df18b88741c51ab3105cbf56d05eaefdfe440990961024ed7b729efcec6d3c"
+  },
+  "https://www.mygov.scot/energy-performance-certificates/how-to-get-and-display-epc": {
+   "file": "pages/c8303311c6bbfed370baecc7a579ca541920927c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20949,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "bd8c635d06babe689ac65a89fe6849325fc5897e091f179ea3cea1824b4706b8"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/12/": {
+   "file": "pages/4f837b41a00b5b7704e6717fdef3660d7e1eede3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 48864,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "607a3ef4d196a955f234a89cde957f5f2ce7a310cfbbec14b0e9947613251443"
+  },
+  "https://www.mygov.scot/energy-performance-certificates/when-you-need-epc": {
+   "file": "pages/5ed5677f67e9f98597fb29148a1a069e16c9c707.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20235,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f37bebc3c103e4fe786c0153c1c0dd2e66f00578ee278c4c5c630dbdc62658c2"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/13/": {
+   "file": "pages/723c488f29001f89bbbbdffe69412af87914109d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 48750,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2f2774e4c80559a1ff344b1f6a56effd891775054ef10236f0b78515bf818384"
+  },
+  "https://www.mygov.scot/energy-saving-funding/warmer-homes-scotland-scheme": {
+   "file": "pages/ce3aa4cbcd1d4910a4306ef45e51d1dc615264d3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 23191,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a854e7566848591d10f20c549911c2dcd4739e43521a202f9cf325640a01973e"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/14/": {
+   "file": "pages/475a883827bc5435360bb9cb20060597e939d488.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46436,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "729becef7953448d90749d52bd988d86c1905fd125890a9233ed81126ac7a20d"
+  },
+  "https://www.mygov.scot/executor-will": {
+   "file": "pages/7aa5371fd7a181b0b5119142a2735178b3542c72.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 18492,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4fa87cb8c0ed78defa81dd512a4ecbb3fea2c7a5f6287f38dcda560b73fde618"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/16/": {
+   "file": "pages/273ea9643925cfa779303f4815abb684b4629183.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45076,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "dae7e9463c1fecf13ce73b62f65c73cb9e6a210a4cf0456d10ff1e4afe1e4188"
+  },
+  "https://www.mygov.scot/fair-rent-register": {
+   "file": "pages/8909d45ead6bed7d3f4e59e47ca817c1b642038f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19563,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b8c9047af290b539151a302436edc66c9814f5ce6d7ae7f467267e55cb50c3c0"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/19/": {
+   "file": "pages/78e2f215fe1a7a326aa73feffb41afbf514776b2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45486,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d03a3723edf844df9b30e2d2b27aef6f40b8416d1af4da4ba7d518e9aa3aee9e"
+  },
+  "https://www.mygov.scot/financial-assessments-care": {
+   "file": "pages/987b5f614f9fd33458f5a3baecd1aeea5a916cb2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37463,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f5035fde0fb468196447365373be61e25bbce89a8c82ff7ec9b6308b1a77297d"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/20/": {
+   "file": "pages/b5a6274b7f73969d6936416538f1fd9aa2738547.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45491,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6867650dfd2f8366c4887d0ab0148f0365ef4887956ca32492f52c0e209fd0c6"
+  },
+  "https://www.mygov.scot/find-job-with-a-conviction/disclosing-convictions": {
+   "file": "pages/0d03ef77130d25cf5e7f37349161243874c291de.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22792,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "733087b91aec1b4c7d761b061bb8a3ce070e4d7333eec944b50dabb668e7efe0"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/21/": {
+   "file": "pages/e380ad8403480b2e9112f6966ae90c927a316094.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45566,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ea6aafb2188e2371c03c3988129633fae736dc445e7bf5a780cf43b9214294ed"
+  },
+  "https://www.mygov.scot/find-job-with-a-conviction/disclosure-certificates": {
+   "file": "pages/37db63e8d1f1db2079013e0a8bb5b2d8dcdc1e85.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21393,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6dc48f23834f1b14f252c4a66caf421bb2dafa96fc4d5ca3fcd8fca5d8ccb3ae"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/22/": {
+   "file": "pages/1046ecceac658e3aed6353b3700cab882b14ac44.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46601,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d913ca74c91664c859c5b40611a9b60ca56872d914e0902274ca7729882d6dc2"
+  },
+  "https://www.mygov.scot/find-job-with-a-conviction/spent-unspent-convictions": {
+   "file": "pages/115dd40838af48e8b89041355d446bb5df890ce8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22021,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c984e1828ab47087d05b4e4d7f242e7a327ecae2ab8b7c0ec7d1cef1ad26d58f"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/23/": {
+   "file": "pages/9acbbb7c4645bb2978a8324a50144255e233f4f5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46738,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b4ffbea7b677ec365f324316f5260c34df196ac7186871fc3bc37406017948ab"
+  },
+  "https://www.mygov.scot/find-solicitor": {
+   "file": "pages/08252af32525303ea96d7f2d7c932252061ad3f8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22286,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "86d2ceb19f341528a113ca1f3a321379fe5c354e0a676a5af36ecb4a0cddec4c"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/24/": {
+   "file": "pages/d90db73bd93633f3717e23e700935111f6e05519.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45018,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5277893ecc86d1956128b185ea9d2a45f05bc1e778caa3e322f83eff2efaf762"
+  },
+  "https://www.mygov.scot/finding-will": {
+   "file": "pages/b94fdf09a0ac4ac3f2c570ed6f287cc8ec530b6f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 17695,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f1d77819e813b60467b562b1dc362e193277653d941260ca5d5cae877f357b26"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/25/": {
+   "file": "pages/ab37c059f9fa171256b34542d68f9a194df6b636.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 44527,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ccdf7c1b59bacada3fe3e6ee490d6e94c2ddc24587239ce1225da46d8a90fc13"
+  },
+  "https://www.mygov.scot/foi-request": {
+   "file": "pages/29c7347e023ad95ca686d0f4e23b17a671d2ca32.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 16497,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2438022514db24514b0294288b26b0ae306b114f7836f83a27ee1f704b1340b1"
+  },
+  "https://www.gov.scot/publications/death-scotland-practical-advice-times-bereavement-revised-11th-edition-2016-9781786522726/pages/26/": {
+   "file": "pages/80a98794fe83986d62859e83ca02758aa9c9c41d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 45796,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e33cf8795cbf3e02eae8594d11775a8e9317409d19d9d35289c50a057e94cebe"
+  },
+  "https://www.mygov.scot/forced-marriage/stop-forced-marriage": {
+   "file": "pages/d107d26bf494d4ec7f6f98b9bafd6565925b9ba3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22832,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "58a580d8eca7f4540e3889e63f021c351bc184627589be20096944225af4dbf6"
+  },
+  "https://www.gov.scot/publications/ending-destitution-together/pages/9/": {
+   "file": "pages/03d78c425fa2c2761261a6d32077c7dfb2b93db1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 54945,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "fc90d2fd8198c335680286d44f9ce36f2e63756eb98906d5f40dc76d8a0152dd"
+  },
+  "https://www.mygov.scot/foster-care": {
+   "file": "pages/c475e7a3fddfb3625b823574421246a51c9be326.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21317,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ed9ec5f0040f52e90acdc7a972d2876b7fd21613dce3ea09c6f686eaff743131"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificate-reform-updates/": {
+   "file": "pages/e442dffc5e3801307ffcfbe6407f2b703f94f947.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 50864,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c70555b52cfc0e7f107fefafbb543f64c8e532d329cb841727b9a3cf857e84c3"
+  },
+  "https://www.mygov.scot/foster-care/become-foster-carer": {
+   "file": "pages/144fa42d7d9a37b9d162d878fd718b6ea964f01f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 42008,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5939fd6459b43f8429135e7693534c90c6c1d814474fc6dbe971604eb3b6b93f"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/": {
+   "file": "pages/12728406bc8e034f0e0e0a4e08acf85dec3e557f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36670,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2db154714b6e22f766af3fdf5827a91848174b0864a37f694cc2c465ff615859"
+  },
+  "https://www.mygov.scot/foster-care/financial-support": {
+   "file": "pages/992458756e8856ef3cdb254a069d2d7e8b01d7e2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41324,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "14028839349f67f9c32e7042ebbad855a5ceaa6dc04dc27d6cb962c53769e27f"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/assessment-process/": {
+   "file": "pages/59faae848256351466a9a137d4f4d61edea4660a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40204,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "3b8dc0fd938e3d6626b361c582e7e0896aba5e1b050ab646b3fe8f410b40ecbc"
+  },
+  "https://www.mygov.scot/foster-care/help": {
+   "file": "pages/b6d1867b3d79ae22e17462a1ed84a28b6ea51b55.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38250,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c95793818ff4a0d3ea60853cd40d790584b73dcf8c41e080e94e7f22be2e9a40"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/buildings-for-let/": {
+   "file": "pages/f02654fcd1ab9e9c22951b6161a99d74ef37e0ba.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39362,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "1c763c2bc1b7a23d1a77f0823df8d571c06f0996511afd0a60f9db190f290a54"
+  },
+  "https://www.mygov.scot/foster-care/in-foster-care": {
+   "file": "pages/11e7ea6bd024a2bb29cd3ea4e6c17b07cc4366de.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22855,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "626c44429126ee85c176cc9c12d3db6a969c10c13fd5d45f4a70c308b0eb6575"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/epcs-are-changing/": {
+   "file": "pages/0e934be66e0c255b011c3869ccd4c4b9861cfaea.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41908,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "417a6ed45e05ed7fc86de454ad261e7a6a1af17ab62847af7b98d14ac8c0aa36"
+  },
+  "https://www.mygov.scot/free-debt-advice": {
+   "file": "pages/dd7dfe36006e076a73ddd030e7abca1b6f43c9b9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36921,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e5743e7a713b18e3ce083dc1d1a8ff476ecaabbd17beae955efac5d7965c108b"
+  },
+  "https://www.gov.scot/publications/energy-performance-certificates-guide/pages/exceptions/": {
+   "file": "pages/48d25bfad15446a3a43fd913244ac424dc95e2db.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36753,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "144414bfd0454fae752e33b593d45befe2d0b3740118ad87fd1f55e2eeaae4c6"
+  },
+  "https://www.mygov.scot/free-eye-tests": {
+   "file": "pages/3af5deeedd07449b46ea2635a32d160d6b65ae6d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 15376,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "805a6870557816698760146009f67fe4b05af8ad76215cfb659a82f680a07548"
+  },
+  "https://www.gov.scot/publications/home-education-guidance-2/pages/4/": {
+   "file": "pages/af6cd69ee65299747b3b418b9e1ecc0e8142edcd.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 44431,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "189c769bda386c3ae8b9a1f41e43ca527a571cd13d949df226d91bbfb5d200a9"
+  },
+  "https://www.mygov.scot/free-school-transport": {
+   "file": "pages/c6c22742afa0cf6c8f6b8bb2b5c3fa6c64cfafbe.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 53374,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c9a08a8833e708d47a22316224849355c8b44a688bb46cf14f1233f8f91bc1fd"
+  },
+  "https://www.gov.scot/publications/home-education-guidance-2/pages/5/": {
+   "file": "pages/3f08d167c954423b564a18ee2669a5dd7150042d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47074,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "1e4196dac19e8d6e1fe35766e1483ea362c6f492c54271772989adc4ceb96d4f"
+  },
+  "https://www.mygov.scot/get-disclosure-verified": {
+   "file": "pages/5e1a5725b6fea62abf6152172e6050eb7b616b5c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 19047,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5f85613bd62ddb56bbeab8bbdfeda5f117fe6ab36c4c61b17ba7acaa574214e0"
+  },
+  "https://www.gov.scot/publications/home-education-guidance-2/pages/6/": {
+   "file": "pages/25ca63c51d48b7ebdd619b499e51359be8e5db78.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 46227,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "805d309e9441b4b6d6e27e283e6029feede6bf86cec4965b1b996e1a869c24ca"
+  },
+  "https://www.mygov.scot/guardianship": {
+   "file": "pages/268b5c7272815b0f331987a84272b99c22201d95.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20164,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "aba2ed1117a86202623330cc28196ea386a849d5bee36aed82ea51fed2a30a69"
+  },
+  "https://www.gov.scot/publications/home-owner-debtor-protection-scotland-act-2010-guidance-pre-action-requirements-creditors/": {
+   "file": "pages/2e688445b9915fb9dddb166b0b580b367d0b55f4.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 54211,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "577091ab1e6a60ebf562eb2c961f0cd96e54a573c3952cd343c0c780bee0f818"
+  },
+  "https://www.mygov.scot/guardianship/cost-set-up-guardianship": {
+   "file": "pages/7ef6f3850db41b0d95d9d6efdd4ff1c17bbb30b2.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20318,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2fe82a1b80d98fa381e95b77e0890d159b991e09783f5d36dddccb9b98f32ecb"
+  },
+  "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/4/": {
+   "file": "pages/4ad4df0af83a6da65acfea4f550d1971b7b28288.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37175,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "d804e8ca3d7f0e8adb09dbd1f92822b0aa131be9e5a1e3e798fe7076d20d1133"
+  },
+  "https://www.mygov.scot/guardianship/how-guardianship-is-set-up": {
+   "file": "pages/db1a6a74591520dc6bcd4218f8c594c2955ec92e.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21884,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "c8b9d4663522cac54f7f140aa0addd43f2bea3c1796397ddfc53b58b165dc8bb"
+  },
+  "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/5/": {
+   "file": "pages/ba5974c96c15852a1a6c3b98a6cf438e229d8e9b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 38416,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "85693149f961fddff1d12932723b4a48dc8929459871f6450c0654d909a8c2b4"
+  },
+  "https://www.mygov.scot/guidance-property-factors": {
+   "file": "pages/f3cd5344f83dfee284650bf66e256693bb050525.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21655,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b1175b73b97913b89ccb63feb1f24db42c97ec24233d5218212bcf8e64024b90"
+  },
+  "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/6/": {
+   "file": "pages/3180b514ccecc008d3a5f9cbbc7eb2a7efc5a770.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37603,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e8c7022bf63461a35a52c72311f3accbed0888aac4e6c28b7a5077de20a43768"
+  },
+  "https://www.mygov.scot/hate-crime": {
+   "file": "pages/5554b186ccfb614baf28f6c9e9266cf8f25cb864.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21241,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "efe9d7e79abc60fcb335bbd8945c07be8aeeffbb98f61acbf158068390a1c77c"
+  },
+  "https://www.gov.scot/publications/houses-multiple-occupation-guidance-planning-control-licensing/pages/7/": {
+   "file": "pages/93ce6025376dac6e405db42e56e9decf57b83a50.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 37328,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b7e5a79856bd29631194a4ae80f842e59b0f0f4da8f0a09b57233ff5a3ae25e1"
+  },
+  "https://www.mygov.scot/help-death-partner": {
+   "file": "pages/6db3ef96964d9bf94236558e911ad1fe748eddcd.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39236,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "707a9b1da97abd43128c69d105d733dd7840585c8a060ff3bf49ecdf92f6434a"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/1/": {
+   "file": "pages/9618609afa179bcbc5a933291de821c4dc9d0452.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 41232,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "24df31c6fab1e1f790e7d9793e254fed04a561d5dbd3663c48ab19f4b94ad28d"
+  },
+  "https://www.mygov.scot/help-for-carer": {
+   "file": "pages/49a8587a8ec4d5d5ce60c6d616df511ec087dd58.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22749,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b8288c9c355b0c90072c1b84fbd047c627d0c93a89be52dfa8025f96151eca2c"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/10/": {
+   "file": "pages/d1aa26c66056befbb25a06a21a34c9af7bd85c89.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 54165,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "355e973f0afa70321d7a103ba1a477ba7801816a3613d00003caa0d00ddf43ed"
+  },
+  "https://www.mygov.scot/help-for-carer/carer-support-plan": {
+   "file": "pages/770fd413a93329784f124ab8093d7d028c5cd972.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 39958,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e2514a75236fa8f21d45715d5f2e42a73ed122da8288e73f73793ce3da7e64a2"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/13/": {
+   "file": "pages/8a7b7a6c19e4c240799350daf7b4a628ea123c6b.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 44636,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ea7b4f7a1e84b0247b0b06784a4d9816b2cfdce5c0c12d8b6a5fac13cb5eee54"
+  },
+  "https://www.mygov.scot/help-for-carer/short-breaks-from-caring": {
+   "file": "pages/d827bb525e7e50e32622c4077a00b31b8ee8ffda.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 56895,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b65c73b6e53ce7e94afb7e855e173faf608b56f79c666a8e9299fb904ed6a2cc"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/2/": {
+   "file": "pages/0d8840bdfb01597d9d5e2e346d4d8269d27f82e3.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 49477,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8d50b185df49e38598fd2f0c978fe8a87af6fb6b7baacb1e2bf6b8fcd7e1d227"
+  },
+  "https://www.mygov.scot/help-for-carer/who-is-carer": {
+   "file": "pages/2c64f75c86eb8459cd486de56b6a1624f0b6f2e6.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22710,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "90afdc89ea1dcc46e7e16afb39c7240bfa3e00d9a04ed079d33307026b61366e"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/7/": {
+   "file": "pages/7bf781e14c064bf5ffe6431c511134fc4f29bac7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 47686,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5af9618be7572deb50bc6d8829997fc458692da9df343effbfc89c97e1b12023"
+  },
+  "https://www.mygov.scot/help-for-young-people-with-experience-of-care": {
+   "file": "pages/2b8026909b886d4dbdbc1bd52db33895739abab9.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21515,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "af9d69ff1f276dfa50f5410448e2304f33223108702ed8644e2284aebea1a05c"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/8/": {
+   "file": "pages/9bf6864ff730a2d93d1da55ca0a8bfea264cd4b5.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 48023,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ff2efb8f234d22a280f03811d17a70b3287d2cf457d1c3b3412d2352ec2ba6b9"
+  },
+  "https://www.mygov.scot/help-leave-hospital": {
+   "file": "pages/f445c3aed1b27b18b5b2cadd1d7ed0fb9cc2d64a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 52682,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2a064e276f4452d971ae04038a552e71b580f68feb607f17f181b56e12f28090"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-1-improving-attendance-scotlands-schools/pages/9/": {
+   "file": "pages/568571e312ecea7f8a77d0857ae3a02ebc14c78d.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 59175,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "36085dc5f2fcd3e7dc2fee4f1a327abb047a276b1a8a47ee3b6b474d034b95fb"
+  },
+  "https://www.mygov.scot/high-hedge-disputes": {
+   "file": "pages/7f6e34c556b48e7d259017ad8ad8bbd5a30ae15f.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36769,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "67cc72a93f2d75de614bccd21f858ba0971d39c7d1db40755058df1acc14d9b8"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/10/": {
+   "file": "pages/a2c0cb8cc2818f27e57971306f0dc74c402b78a1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 49634,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ef9396c41cfb4b26d2ff915e5f38d8a184e3700745f009fb2169ebca69ea93fa"
+  },
+  "https://www.mygov.scot/home-owners-support-fund": {
+   "file": "pages/19f239d173a78971fb70967d87a3647cf1894ac4.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21336,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "2fd9cbb97d2a02c9cf0ed0f957550b5b65b9b32bf637a8e78710162a94d6414c"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/8/": {
+   "file": "pages/88125e8aa83627477355039d7cae63edba4b2f9c.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 52976,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "0e5879896813a9629505f478a777db34d8b912c3adc9cc7baa10e2dc6d61a35a"
+  },
+  "https://www.mygov.scot/home-owners-support-fund/after-applying": {
+   "file": "pages/71a53046389285d749b0b0a7851f7338dfeb3735.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21565,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "adb5d0f1da2ba13d107b54484db1832d161622467dde974f77186078a55f02e5"
+  },
+  "https://www.gov.scot/publications/included-engaged-involved-part-2-positive-approach-preventing-managing-school/pages/9/": {
+   "file": "pages/474a84a1c89ebbd1918ac1666e48ad24e6cc9cee.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 73627,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "5508adb5d4acc1a02a19dcbe3e41c8f17052d15175a5527a0a4c5c80c7ebbe0e"
+  },
+  "https://www.mygov.scot/home-owners-support-fund/applying": {
+   "file": "pages/e89d9ef3063d90311685067c48cad452c818d754.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22669,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "b41ec29ae54c919c87f19fcd010e38d3203f2bbe6ae5a9614674f2e4d08897ae"
+  },
+  "https://www.gov.scot/publications/letting-agent-code-practice/pages/1/": {
+   "file": "pages/a8e759595f19f25ea3ba7e9271b19d3a3021d9af.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 40316,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "8d6e2c4c56a0e6e61f6732c6c9440e5622a5ffbf2b934fcb9a014179b4908e57"
+  },
+  "https://www.mygov.scot/home-owners-support-fund/money-advice": {
+   "file": "pages/8e11f67ec5585849f32c2cb7e9f29f372cc8f141.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21115,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "89e1073d3bb911276329e937e1bb21d07db9cb23bb7d0662239be77859b9b03e"
+  },
+  "https://www.gov.scot/publications/letting-agent-code-practice/pages/4/": {
+   "file": "pages/8b8bcf9478737388359532322e851b781f92ed06.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 43589,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "790ed678a9ed1c7cd16702168b7436a966e230d22fa3d08c65d185c9dfcc5039"
+  },
+  "https://www.mygov.scot/home-owners-support-fund/who-can-apply": {
+   "file": "pages/c6b6fca15f8aea2af81022d35ec5384bd9abf892.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 22198,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "e1a858f7aadb811a84bb061cbbee318cdf07bc57d61bd110d6616f8f08f9be58"
+  },
+  "https://www.gov.scot/publications/letting-agent-code-practice/pages/7/": {
+   "file": "pages/d621dc86f7d5104f474a24b59a79bc0aa0dbb6c8.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 36368,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "0525d020e1182008d165e023728941dd90ce0a7032da83b1ed7db5c8ec3eba96"
+  },
+  "https://www.mygov.scot/homelessness": {
+   "file": "pages/df6f6a675ccf192bf7afc5d686c72f93422b626a.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 35811,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "fa9b14be962240e65e3c948cc0cc035650644806ee15e29c76a763f796b35e93"
+  },
+  "https://www.gov.scot/publications/nhs-staff-pay/pages/agenda-for-change-staff/": {
+   "file": "pages/d9759416a30fb771a74ad10e769d2ef029df9258.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 68451,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "6180cd7154fe06b3ca168b23fd767e738372ab693ee5dde442fde8b871e8631e"
+  },
+  "https://www.mygov.scot/homeowner-has-died": {
+   "file": "pages/8f40c14fdac327b62479edef8e9002eb3deb5873.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21282,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "4e3a318c36b69e58aee9c86b44914797e350f0697c6b11ed3c7dbb349a3fca8b"
+  },
+  "https://www.gov.scot/publications/non-native-species-code-practice/pages/5/": {
+   "file": "pages/c75728fccd59f96f804b914e9c3fa3f847190cc7.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 52210,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "a0177877095e8ad6a0c00fbdb7b1e59de4016fb5593d64b1d873def25dfb7ef5"
+  },
+  "https://www.mygov.scot/hospital-to-care-home": {
+   "file": "pages/31e46e11eac7ac413f9f3e25421c028653dac6f1.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 21054,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "ce32ca664a1aecde5bb19b094ef7d1b6abcd33f4ea2e3218e25f543c45f7ce40"
+  },
+  "https://www.gov.scot/publications/non-native-species-code-practice/pages/9/": {
+   "file": "pages/b7d96b5bd025d9df1149ab2ce104cc34cf3af6ae.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 56805,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "f0875018149505a5cc4941888825590043fa9074a60b0ca30d8ac2a0fb3388af"
+  },
+  "https://www.mygov.scot/how-care-is-regulated": {
+   "file": "pages/688c216ce619305b18b86ba444b8d11aa82dd169.bin",
+   "code": "200",
+   "at": "2027-01-02T02:43:13+00:00",
+   "bytes": 20164,
+   "type": "text/html;charset=UTF-8",
+   "sha256": "115788c87913f0d40f2777cab7c10d681df10c5852333140d89c103e52dd4802"
+  }
+ },
+ "not_read": {
+  "https://www.communities-ni.gov.uk/sites/default/files/publications/communities/appeals-service-information-booklet.pdf": {
+   "code": "robots"
+  },
+  "https://www.daera-ni.gov.uk/sites/default/files/2026-03/Agricultural%20Wages%20%28Amendment%29%20Order%202026.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/2026-06/Factsheet%20-%20what%20to%20do%20when%20you%20have%20been%20made%20redundant%20in%20an%20insolvency%20situation.docx": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-01/Advice%20for%20P6%20Parents%20-%20January%202026.pdf": {
+   "code": "robots"
+  },
+  "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1%28N%29.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2025-12/HE1%2025%20379860%20%20HSC%20%28AfC%29%20%286%29%202025%20-%20Agenda%20for%20Change%20Pay%20Arrangements%202025-26.pdf": {
+   "code": "robots"
+  },
+  "https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/rules-on-drivers-hours-and-tachographs-goods-vehicles-nov20-v2.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/2026-01/epa-notes-for-guidance.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/articles/unfair-trading": {
+   "code": "403",
+   "bytes": 44821
+  },
+  "https://www.england.nhs.uk/long-read/the-future-of-freedom-to-speak-up/": {
+   "code": "challenge",
+   "bytes": 65513
+  },
+  "https://www.ros.gov.uk/services/order-deeds/how-to-search-and-order-copies-of-documents-in-our-registers/property-boundaries": {
+   "code": "403",
+   "bytes": 5862
+  },
+  "https://www.communities-ni.gov.uk/sites/default/files/publications/dsd/repairs-whose-job-is-it.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/2026-08/Apprenticeship%20Programmes%20-%20August%202026.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-01/Teachers%20Pay%20and%20Allowances%20from%201%20September%202025.pdf": {
+   "code": "robots"
+  },
+  "https://www.finance-ni.gov.uk/sites/default/files/publications/dfp/Notes%20on%20completing%20form%20GR1.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2026-03/Circular%20HSC%20%28CHU%29%201%202026%20Charges%20for%20Residential%20Accommodation%202026%2027.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-fee-schedule-1-april-2026.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-04/mandatory-reconsideration-guidance-notes-mr2ni.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/del/code-practice-picketing.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-08/Circular%202026%2015%20-%20Attendance%20and%20absence%20recording%2026%2027.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2026-05/Foster%20care%20allowances%202026-27.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/2026-06/court-of-judicature-non-contentious-probate-fee-schedule-1-april-2026.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-05/industrial-injuries-disablement-benefit-claim-form-bi100pd-guidance-notes.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Calculate-redundancy-entitlement-table.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-08/Frequently%20asked%20questions%20-%20Pupil%20attendance%20and%20absence%20recording%202026%2027%20academic%20year.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/2026-11/Letter%20to%20Employers%20-%20Uplift%20to%20National%20Living%20Wage%202026%2027_0.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/f1-notes-for-uidance.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-05/list-diseases-bi100pd.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/Public-Interest-Disclosure-PID-guidance.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/2026-10/Circular%202026%2020%20-%20Open%20Enrolment%20in%20Primary%20Schools%20.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/publications/dhssps/hsc-eccu-1-2010.pdf": {
+   "code": "robots"
+  },
+  "https://www.justice-ni.gov.uk/sites/default/files/publications/justice/small-claims-guide-8th-september-2022.pdf": {
+   "code": "robots"
+  },
+  "https://www.nidirect.gov.uk/sites/default/files/2026-07/industrial-injuries-disablement-bi100a-guidance-notes.pdf": {
+   "code": "robots"
+  },
+  "https://www.economy-ni.gov.uk/sites/default/files/publications/economy/payment-in-lieu-of-notice-explained.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/de/1987-59-teachers-conditions-of-service.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-guide-healthcare-ni-18-may-2022.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%20-201210-waiting-list-guidance-english.pdf": {
+   "code": "robots"
+  },
+  "https://www.health-ni.gov.uk/sites/default/files/publications/health/doh-kinship-care-standards-amended-jan-2019.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/education/Circular%202021-04%20-Suspensions%20and%20Expulsions%20Arrangements%20for%20pupils%20in%20grant-aided%20schools%20in%20Northern%20Ireland_0.pdf": {
+   "code": "robots"
+  },
+  "https://www.education-ni.gov.uk/sites/default/files/publications/education/Method%20of%20Calculation%20of%20Additional%20Days%20and%20Hours%20for%20Part-Time%20Teachers.pdf": {
+   "code": "robots"
+  },
+  "https://www.mygov.scot/create-rent-increase-referral": {
+   "code": "challenge",
+   "bytes": 23971
+  }
+ }
+}
